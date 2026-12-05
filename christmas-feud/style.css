@@ -76,3 +76,7 @@ a.primary { display: inline-block; padding: .65rem 1rem; border-radius: .55rem; 
   .display footer .team strong { display: inline; margin-left: .55em; }
   .display #strikes { font-size: clamp(1rem, 7vh, 2rem); }
 }
+
+.display.presentation header > a,
+.display:fullscreen header > a,
+:fullscreen .display header > a { display: none; }

@@ -197,28 +197,59 @@ async function hostGame() {
 }
 
 function setupFullscreen() {
-  if (!document.fullscreenEnabled) return;
   const button = byId('fullscreen');
+  const presentation = () => document.body.classList.contains('presentation');
   button.hidden = false;
+
+  function updateLabel() {
+    button.textContent = document.fullscreenElement ? 'Exit fullscreen'
+      : presentation() ? 'Exit presentation' : 'Fullscreen';
+  }
+
   button.onclick = async () => {
-    try {
-      if (document.fullscreenElement) {
-        await document.exitFullscreen();
-      } else {
+    if (document.fullscreenElement) {
+      await document.exitFullscreen();
+    } else if (presentation()) {
+      document.body.classList.remove('presentation');
+    } else {
+      try {
         await document.documentElement.requestFullscreen();
+      } catch {
+        document.body.classList.add('presentation');
       }
-    } catch {
-      button.textContent = 'Fullscreen unavailable';
     }
+    updateLabel();
   };
-  document.addEventListener('fullscreenchange', () => {
-    button.textContent = document.fullscreenElement ? 'Exit fullscreen' : 'Fullscreen';
-  });
+  document.addEventListener('fullscreenchange', updateLabel);
+}
+
+function keepBoardAwake() {
+  if (!navigator.wakeLock) return;
+  let lock;
+  let requesting = false;
+
+  async function acquire() {
+    if (document.visibilityState !== 'visible' || requesting || (lock && !lock.released)) return;
+    requesting = true;
+    try {
+      lock = await navigator.wakeLock.request('screen');
+    } catch {
+      // The browser or operating system can decline the request.
+    } finally {
+      requesting = false;
+    }
+  }
+
+  document.addEventListener('visibilitychange', acquire);
+  document.addEventListener('fullscreenchange', acquire);
+  byId('fullscreen').addEventListener('click', acquire);
+  acquire();
 }
 
 async function tvBoard(code) {
   document.body.classList.add('display');
   setupFullscreen();
+  keepBoardAwake();
   app.replaceChildren(element('h1', 'Waiting for the host…'), element('p', `Game code ${code}`));
   status.textContent = 'Connecting';
   let started = false;

@@ -1,0 +1,366 @@
+[
+  {
+    "question": "Name a Christmas song.",
+    "answers": [
+      [
+        "Silent Night",
+        38
+      ],
+      [
+        "White Christmas",
+        26
+      ],
+      [
+        "Jingle Bells",
+        20
+      ],
+      [
+        "Noel",
+        6
+      ],
+      [
+        "Joy to the World",
+        4
+      ],
+      [
+        "Deck the Halls",
+        2
+      ]
+    ],
+    "source": "Aired on Family Feud, August 4, 1976"
+  },
+  {
+    "question": "Besides the tree and lights, name your favorite Christmas decoration.",
+    "answers": [
+      [
+        "Ornaments",
+        28
+      ],
+      [
+        "Wreaths",
+        16
+      ],
+      [
+        "Santa",
+        14
+      ],
+      [
+        "Garland",
+        11
+      ],
+      [
+        "Snowflakes",
+        9
+      ],
+      [
+        "Snowmen",
+        9
+      ],
+      [
+        "Candy canes",
+        8
+      ],
+      [
+        "Reindeer",
+        4
+      ]
+    ],
+    "source": "Angi (1,500 Americans who decorate)"
+  },
+  {
+    "question": "When does your family open most of the Christmas presents?",
+    "answers": [
+      [
+        "Christmas morning",
+        43
+      ],
+      [
+        "Christmas Eve",
+        23
+      ],
+      [
+        "Christmas afternoon or evening",
+        10
+      ],
+      [
+        "Before Christmas Eve",
+        6
+      ],
+      [
+        "After Christmas",
+        5
+      ]
+    ],
+    "source": "YouGov (2,311 U.S. adults, Dec 2024)"
+  },
+  {
+    "question": "Name a Christmas TV special you never miss.",
+    "answers": [
+      [
+        "Rudolph the Red-Nosed Reindeer",
+        32
+      ],
+      [
+        "A Charlie Brown Christmas",
+        24
+      ],
+      [
+        "How the Grinch Stole Christmas",
+        14
+      ],
+      [
+        "Frosty the Snowman",
+        12
+      ],
+      [
+        "The Nightmare Before Christmas",
+        2
+      ],
+      [
+        "The Polar Express",
+        2
+      ]
+    ],
+    "source": "Monmouth University Poll (open-ended)"
+  },
+  {
+    "question": "Name your favorite Christmas movie.",
+    "answers": [
+      [
+        "Home Alone",
+        15
+      ],
+      [
+        "It's a Wonderful Life",
+        12
+      ],
+      [
+        "Christmas Vacation",
+        12
+      ],
+      [
+        "Elf",
+        12
+      ],
+      [
+        "A Christmas Story",
+        11
+      ]
+    ],
+    "source": "YouGov (open-ended, U.S. adults)"
+  },
+  {
+    "question": "Name a Christmas song that makes you change the station.",
+    "answers": [
+      [
+        "Santa Baby",
+        32
+      ],
+      [
+        "Grandma Got Run Over by a Reindeer",
+        31
+      ],
+      [
+        "I Saw Mommy Kissing Santa Claus",
+        28
+      ],
+      [
+        "Wonderful Christmastime",
+        24
+      ],
+      [
+        "Last Christmas",
+        22
+      ],
+      [
+        "All I Want for Christmas Is You",
+        22
+      ],
+      [
+        "Baby, It's Cold Outside",
+        22
+      ],
+      [
+        "Mary, Did You Know?",
+        20
+      ]
+    ],
+    "source": "YouGov (1,000 U.S. adults)"
+  },
+  {
+    "question": "Name a Santa tradition kids do every Christmas.",
+    "answers": [
+      [
+        "Hang a stocking",
+        56
+      ],
+      [
+        "Leave cookies and milk",
+        55
+      ],
+      [
+        "Visit Santa",
+        46
+      ],
+      [
+        "Leave food for the reindeer",
+        44
+      ],
+      [
+        "Write Santa a letter",
+        44
+      ]
+    ],
+    "source": "YouGov (U.S. parents, Dec 2025)"
+  },
+  {
+    "question": "Name someone who's a nightmare to buy a gift for.",
+    "answers": [
+      [
+        "Someone who \"has everything",
+        67
+      ],
+      [
+        "Parents or in-laws",
+        33
+      ],
+      [
+        "Teens or young adults",
+        31
+      ],
+      [
+        "Gift exchange / Secret Santa",
+        23
+      ],
+      [
+        "Kids",
+        18
+      ]
+    ],
+    "source": "Deloitte Holiday Retail Survey (1,724 U.S. shoppers, 2025)"
+  },
+  {
+    "question": "Name a gift nobody really wants for Christmas.",
+    "answers": [
+      [
+        "Ugly sweater",
+        41
+      ],
+      [
+        "Tie",
+        27
+      ],
+      [
+        "Mug",
+        26
+      ],
+      [
+        "Scarf",
+        26
+      ],
+      [
+        "Robe",
+        24
+      ],
+      [
+        "Candle",
+        22
+      ],
+      [
+        "Socks",
+        19
+      ],
+      [
+        "Unusual jewelry",
+        18
+      ]
+    ],
+    "source": "OnePoll (2,000 Americans)"
+  },
+  {
+    "question": "Name a gift that's a nightmare to wrap.",
+    "answers": [
+      [
+        "Bicycle",
+        55
+      ],
+      [
+        "Gym equipment",
+        46
+      ],
+      [
+        "Sports ball",
+        45
+      ],
+      [
+        "Guitar",
+        45
+      ],
+      [
+        "Candle",
+        22
+      ]
+    ],
+    "source": "OnePoll for Slickdeals (2,000 Americans)"
+  },
+  {
+    "question": "Name something people do with a lousy gift.",
+    "answers": [
+      [
+        "Make the best of it",
+        44
+      ],
+      [
+        "Hide it",
+        39
+      ],
+      [
+        "Donate it",
+        18
+      ],
+      [
+        "Regift it",
+        15
+      ],
+      [
+        "Return it",
+        11
+      ],
+      [
+        "Throw it out",
+        11
+      ],
+      [
+        "Sell it",
+        6
+      ]
+    ],
+    "source": "Consumer Reports (1,017 U.S. adults)"
+  },
+  {
+    "question": "Name somewhere you've had to sleep when visiting family for the holidays.",
+    "answers": [
+      [
+        "The couch",
+        62
+      ],
+      [
+        "The floor or a sleeping bag",
+        44
+      ],
+      [
+        "A bed that's way too small",
+        39
+      ],
+      [
+        "A kid's themed bed",
+        13
+      ],
+      [
+        "A tent",
+        7
+      ]
+    ],
+    "source": "INTEX study of U.S. adults"
+  }
+]

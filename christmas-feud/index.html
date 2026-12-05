@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102b24">
+<title>Christmas Family Feud</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="game.js"></script>
+</head>
+<body>
+<header><a href="./">❄ Christmas Family Feud</a><span id="status" role="status"></span></header>
+<main id="app"><p>Loading game…</p></main>
+<template id="host">
+  <section class="setup">
+    <div><label for="round">Round</label><select id="round"></select></div>
+    <div><label for="multiplier">Points</label><select id="multiplier"><option value="1">1×</option><option value="2">2×</option><option value="3">3×</option></select></div>
+    <details><summary>Connect TV</summary>
+      <p>Open the board link on your TV browser, or open it on a computer and cast only that browser tab. You can also open this page on the TV, choose TV board, and enter the code below. Keep this host page open on your phone.</p>
+      <div class="actions"><strong id="code"></strong><button id="copy">Copy board link</button><a id="open" target="_blank" rel="noopener">Open board</a></div>
+    </details>
+  </section>
+  <h1 id="question"></h1>
+  <div id="answers" class="host-answers"></div>
+  <p id="source"></p>
+  <section class="controls">
+    <div class="actions"><button id="strike">Add strike</button><button id="clear">Clear strikes</button><button id="uncover">Show remaining</button><button id="undo">Undo</button></div>
+    <p class="bank" id="bank"></p>
+    <div id="teams" class="teams"></div>
+  </section>
+</template>
+<template id="board">
+  <section class="board-top"><p id="round-label"></p><p id="bank" class="bank"></p></section>
+  <h1 id="question"></h1>
+  <div id="answers" class="board-answers"></div>
+  <footer><div id="teams" class="teams"></div><div id="strikes" aria-label="Strikes"></div></footer>
+</template>
+</body>
+</html>

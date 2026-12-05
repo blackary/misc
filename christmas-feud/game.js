@@ -31,10 +31,24 @@ function answerTile(index, label, points, tag = 'div') {
   return tile;
 }
 
+function normalizeRound({ answers, ...round }) {
+  const total = answers.reduce((sum, [, votes]) => sum + votes, 0);
+  const shares = answers.map(([label, votes], index) => ({
+    label,
+    index,
+    points: Math.floor(votes * 100 / total),
+    remainder: (votes * 100) % total,
+  }));
+  const remaining = 100 - shares.reduce((sum, answer) => sum + answer.points, 0);
+  const ranked = [...shares].sort((a, b) => b.remainder - a.remainder || a.index - b.index);
+  ranked.slice(0, remaining).forEach((answer) => { answer.points += 1; });
+  return { ...round, answers: shares.map(({ label, points }) => [label, points]) };
+}
+
 async function hostGame() {
   const response = await fetch('questions.json');
   if (!response.ok) throw new Error('Questions unavailable');
-  const rounds = await response.json();
+  const rounds = (await response.json()).map(normalizeRound);
   const storageKey = 'christmas-feud-host-v1';
   const blankRound = () => ({ found: [], strikes: 0, review: false, winner: null, multiplier: 1 });
   const defaultState = {
@@ -143,7 +157,7 @@ async function hostGame() {
     byId('multiplier').value = current.multiplier;
     byId('multiplier').disabled = locked;
     byId('question').textContent = round.question;
-    byId('source').textContent = round.source;
+    byId('source').textContent = round.source + ' · Board scaled to 100 points';
     byId('answers').replaceChildren(...round.answers.map(([label, points], rank) => {
       const tile = answerTile(rank, label, points, 'button');
       tile.setAttribute('aria-pressed', current.found.includes(rank));

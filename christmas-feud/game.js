@@ -19,37 +19,10 @@ function showMenu(message = '') {
     <p><a class="primary" href="?mode=host">Host game</a></p>
     <form>
       <label for="room">TV board · enter the code shown on the host phone</label>
-      <div class="actions"><input id="room" name="room" required maxlength="8" pattern="[A-Fa-f0-9]{8}" autocapitalize="characters" autocomplete="off"><button name="mode" value="board">Open TV board</button></div>
+      <div class="actions"><input id="room" name="room" required maxlength="4" pattern="[A-HJ-NP-Za-hj-np-z2-9]{4}" autocapitalize="characters" autocomplete="off"><button name="mode" value="board">Open TV board</button></div>
     </form>
   `;
   status.textContent = message;
-}
-
-async function connectPeer(id, onStatus) {
-  try {
-    if (!window.Peer) {
-      await new Promise((resolve, reject) => {
-        const script = document.createElement('script');
-        script.src = 'https://cdn.jsdelivr.net/npm/peerjs@1.5.5/dist/peerjs.min.js';
-        script.onload = resolve;
-        script.onerror = reject;
-        document.head.append(script);
-      });
-    }
-    const peer = id ? new window.Peer(id) : new window.Peer();
-    peer.on('error', () => onStatus());
-    peer.on('disconnected', () => {
-      onStatus();
-      if (!peer.destroyed) peer.reconnect();
-    });
-    addEventListener('pagehide', (event) => {
-      if (!event.persisted) peer.destroy();
-    });
-    return peer;
-  } catch {
-    onStatus();
-    return null;
-  }
 }
 
 function answerTile(index, label, points, tag = 'div') {
@@ -65,23 +38,26 @@ async function hostGame() {
   const storageKey = 'christmas-feud-host-v1';
   const blankRound = () => ({ found: [], strikes: 0, review: false, winner: null, multiplier: 1 });
   const defaultState = {
-    code: Array.from(crypto.getRandomValues(new Uint8Array(4)), (byte) => byte.toString(16).padStart(2, '0')).join('').toUpperCase(),
     index: 0,
     names: ['Team 1', 'Team 2'],
     play: rounds.map(blankRound),
   };
   let game = JSON.parse(sessionStorage.getItem(storageKey)) ?? defaultState;
   const history = [];
-  const channel = typeof BroadcastChannel === 'function' ? new BroadcastChannel('feud-' + game.code) : null;
-  const viewers = new Set();
-  let localBoard = false;
-  function boardStatus() {
-    status.textContent = (localBoard || viewers.size) ? 'TV board connected' : 'Waiting for TV board';
-  }
-  const boardLink = new URL(`?mode=board&room=${game.code}`, location.href);
+  let room = JSON.parse(sessionStorage.getItem(storageKey + '-room'));
+  let boardLink;
   useTemplate('host');
-  byId('code').textContent = game.code;
-  byId('open').href = boardLink;
+
+  function updatePairing() {
+    byId('code').textContent = room?.code ?? '…';
+    byId('copy').disabled = !room;
+    byId('open').hidden = !room;
+    if (!room) return;
+    boardLink = new URL(`?mode=board&room=${room.code}`, location.href);
+    byId('open').href = boardLink;
+  }
+
+  updatePairing();
   byId('copy').onclick = async () => {
     try {
       await navigator.clipboard.writeText(boardLink.href);
@@ -116,12 +92,45 @@ async function hostGame() {
     render();
   }
 
-  function publish() {
-    const view = snapshot();
-    channel?.postMessage(view);
-    viewers.forEach((connection) => {
-      if (connection.open) connection.send(view);
-    });
+  let needsPublish = false;
+  let publishing = false;
+
+  async function publish() {
+    needsPublish = true;
+    if (publishing) return;
+    publishing = true;
+    try {
+      while (needsPublish) {
+        needsPublish = false;
+        const response = await fetch(room ? 'api/rooms/' + room.code : 'api/rooms', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            ...(room ? { Authorization: 'Bearer ' + room.token } : {}),
+          },
+          body: JSON.stringify(snapshot()),
+        });
+        if (room && (response.status === 404 || response.status === 403)) {
+          room = null;
+          sessionStorage.removeItem(storageKey + '-room');
+          updatePairing();
+          needsPublish = true;
+          continue;
+        }
+        if (!response.ok) throw new Error('Unable to update board');
+        if (!room) {
+          room = await response.json();
+          sessionStorage.setItem(storageKey + '-room', JSON.stringify(room));
+          updatePairing();
+        }
+        status.textContent = 'Game code ' + room.code;
+      }
+    } catch {
+      status.textContent = 'Board sync interrupted · retrying';
+      setTimeout(publish, 3000);
+    } finally {
+      publishing = false;
+    }
   }
 
   function render() {
@@ -184,32 +193,7 @@ async function hostGame() {
     game.names = names;
     render();
   };
-  channel?.addEventListener('message', (event) => {
-    if (event.data === 'sync') publish();
-    if (event.data === 'local-board-ready') {
-      localBoard = true;
-      boardStatus();
-    }
-  });
-  boardStatus();
   render();
-  const peer = await connectPeer('blackary-feud-' + game.code, () => {
-    if (!localBoard && !viewers.size) status.textContent = 'Remote board unavailable · same-browser board still works';
-  });
-  peer?.on('open', boardStatus);
-  peer?.on('connection', (connection) => {
-    connection.on('open', () => {
-      viewers.add(connection);
-      boardStatus();
-      connection.send(snapshot());
-    });
-    const remove = () => {
-      viewers.delete(connection);
-      boardStatus();
-    };
-    connection.on('close', remove);
-    connection.on('error', remove);
-  });
 }
 
 async function tvBoard(code) {
@@ -239,55 +223,37 @@ async function tvBoard(code) {
       return panel;
     }));
   }
-  const channel = typeof BroadcastChannel === 'function' ? new BroadcastChannel('feud-' + code) : null;
-  let localBoard = false;
-  channel?.addEventListener('message', (event) => {
-    if (!Array.isArray(event.data?.slots)) return;
-    if (!localBoard) channel.postMessage('local-board-ready');
-    localBoard = true;
-    render(event.data);
-  });
-  channel?.postMessage('sync');
-  const peer = await connectPeer(null, () => {
-    if (!started) status.textContent = 'Waiting for host · check the code and Wi-Fi';
-  });
-  if (!peer) return;
-  let retryTimer;
-  function join() {
-    if (localBoard || !peer.open) return;
-    clearTimeout(retryTimer);
-    const connection = peer.connect('blackary-feud-' + code, { reliable: true });
-    const retry = () => {
-      if (localBoard) return;
-      status.textContent = 'Reconnecting · keep the host page open';
-      clearTimeout(retryTimer);
-      retryTimer = setTimeout(join, 3000);
-    };
-    const deadline = setTimeout(() => {
-      connection.close();
-      retry();
-    }, 7000);
-    connection.on('open', () => clearTimeout(deadline));
-    connection.on('data', (view) => {
-      if (!localBoard) render(view);
-    });
-    connection.on('close', () => {
-      clearTimeout(deadline);
-      retry();
-    });
-    connection.on('error', () => {
-      clearTimeout(deadline);
-      retry();
-    });
+  let lastView;
+  async function refresh() {
+    let delay = 750;
+    try {
+      const response = await fetch('api/rooms/' + code, { cache: 'no-store' });
+      if (response.status === 404) {
+        status.textContent = 'Waiting for game · check the host code';
+        delay = 2000;
+      } else {
+        if (!response.ok) throw new Error('Board unavailable');
+        const data = await response.text();
+        if (data !== lastView) {
+          render(JSON.parse(data));
+          lastView = data;
+        }
+        status.textContent = 'TV board';
+      }
+    } catch {
+      status.textContent = 'Connection interrupted · retrying';
+      delay = 2000;
+    }
+    setTimeout(refresh, delay);
   }
-  peer.on('open', join);
+  refresh();
 }
 
 const code = params.get('room')?.toUpperCase();
 if (mode === 'host') {
   hostGame().catch(() => showMenu('The question list could not load. Refresh the page to retry.'));
-} else if (mode === 'board' && /^[0-9A-F]{8}$/.test(code)) {
+} else if (mode === 'board' && /^[A-HJ-NP-Z2-9]{4}$/.test(code)) {
   tvBoard(code);
 } else {
-  showMenu(mode === 'board' ? 'Enter the eight-character game code.' : '');
+  showMenu(mode === 'board' ? 'Enter the four-character game code.' : '');
 }

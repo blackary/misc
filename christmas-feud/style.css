@@ -52,3 +52,27 @@ footer .teams { width: min(70%, 34rem); }
 }
 a.primary { display: inline-block; padding: .65rem 1rem; border-radius: .55rem; text-decoration: none; }
 #room { width: 10ch; text-transform: uppercase; letter-spacing: .08em; }
+
+#fullscreen { margin-left: auto; }
+.display header #status { margin-left: auto; }
+.display header #fullscreen { margin-left: 0; }
+
+@media (orientation: landscape) and (max-height: 540px) {
+  .display header { gap: .25rem .6rem; padding: .15rem 2vw; font-size: .8rem; }
+  .display #status { font-size: .7rem; }
+  .display #fullscreen { min-height: 30px; padding: .1rem .5rem; font-size: .75rem; }
+  .display main { padding: .15rem 2vw .3rem; }
+  .display .board-top { font-size: clamp(.65rem, 3.1vh, .95rem); }
+  .display h1 { font-size: clamp(1rem, 5.5vh, 2rem); margin: .12em 0 .32em; }
+  .board-answers { gap: clamp(3px, 1.1vh, .45rem) .5rem; }
+  .board-answers .answer {
+    min-height: min(13vh, 56px);
+    padding: .12em .45em;
+    gap: .35em;
+    font-size: clamp(.72rem, min(2.5vw, 4.7vh), 1.25rem);
+  }
+  .display footer { margin-top: .25rem; }
+  .display footer .team { padding: .13em .5em; font-size: clamp(.68rem, 3.6vh, 1rem); }
+  .display footer .team strong { display: inline; margin-left: .55em; }
+  .display #strikes { font-size: clamp(1rem, 7vh, 2rem); }
+}

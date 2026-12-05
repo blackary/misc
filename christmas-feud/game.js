@@ -196,8 +196,29 @@ async function hostGame() {
   render();
 }
 
+function setupFullscreen() {
+  if (!document.fullscreenEnabled) return;
+  const button = byId('fullscreen');
+  button.hidden = false;
+  button.onclick = async () => {
+    try {
+      if (document.fullscreenElement) {
+        await document.exitFullscreen();
+      } else {
+        await document.documentElement.requestFullscreen();
+      }
+    } catch {
+      button.textContent = 'Fullscreen unavailable';
+    }
+  };
+  document.addEventListener('fullscreenchange', () => {
+    button.textContent = document.fullscreenElement ? 'Exit fullscreen' : 'Fullscreen';
+  });
+}
+
 async function tvBoard(code) {
   document.body.classList.add('display');
+  setupFullscreen();
   app.replaceChildren(element('h1', 'Waiting for the host…'), element('p', `Game code ${code}`));
   status.textContent = 'Connecting';
   let started = false;

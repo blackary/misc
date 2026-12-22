@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Christmas Surprise</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="referrer" content="no-referrer" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Playfair Display (serif) & Plus Jakarta Sans (clean sans-serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FAF5EC',
+            parchment: '#F3EADB',
+            forest: {
+              DEFAULT: '#244736',
+              light: '#35624B',
+              dark: '#193226',
+            },
+            terracotta: {
+              DEFAULT: '#C65D43',
+              light: '#D97B63',
+              dark: '#A4462F',
+            },
+            gold: {
+              DEFAULT: '#C8A15A',
+              light: '#E3C992',
+              dark: '#9E7B3B',
+            }
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            script: ['"Caveat"', 'cursive'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Base warm cream background with subtle paper grain + gingham corner accents */
+    body {
+      background-color: #FAF5EC;
+      background-image:
+        radial-gradient(rgba(36, 71, 54, 0.04) 1px, transparent 0),
+        radial-gradient(rgba(198, 93, 67, 0.03) 1px, transparent 0);
+      background-size: 28px 28px;
+      background-position: 0 0, 14px 14px;
+      color: #244736;
+      overflow-x: hidden;
+    }
+
+    /* Subtle picnic gingham stripe pattern for decorative accents */
+    .gingham-bg {
+      background-color: #F3EADB;
+      background-image:
+        linear-gradient(90deg, rgba(198, 93, 67, 0.08) 50%, transparent 50%),
+        linear-gradient(rgba(198, 93, 67, 0.08) 50%, transparent 50%);
+      background-size: 26px 26px;
+    }
+
+    .gingham-green {
+      background-color: #244736;
+      background-image:
+        linear-gradient(90deg, rgba(255, 255, 255, 0.05) 50%, transparent 50%),
+        linear-gradient(rgba(255, 255, 255, 0.05) 50%, transparent 50%);
+      background-size: 22px 22px;
+    }
+
+    /* Envelope Wax Seal Styling & Animation */
+    .wax-seal {
+      background: radial-gradient(circle at 35% 30%, #D97B63 0%, #C65D43 55%, #8F3722 100%);
+      box-shadow:
+        0 8px 20px rgba(143, 55, 34, 0.45),
+        inset 0 2px 4px rgba(255, 255, 255, 0.35),
+        inset 0 -3px 6px rgba(70, 20, 10, 0.4);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+    }
+    .wax-seal:hover {
+      transform: scale(1.07) rotate(-3deg);
+      box-shadow:
+        0 12px 28px rgba(143, 55, 34, 0.55),
+        inset 0 2px 4px rgba(255, 255, 255, 0.45),
+        inset 0 -3px 6px rgba(70, 20, 10, 0.4);
+    }
+    .seal-breaking {
+      animation: breakSeal 0.75s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+    }
+    @keyframes breakSeal {
+      0% { transform: scale(1) rotate(0deg); opacity: 1; }
+      35% { transform: scale(1.18) rotate(-8deg); opacity: 1; }
+      100% { transform: scale(0.3) rotate(18deg) translateY(20px); opacity: 0; }
+    }
+
+    /* Envelope flap opening */
+    .envelope-card {
+      transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.55s ease;
+    }
+    .envelope-exit {
+      transform: translateY(-28px) scale(0.95);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    /* 3D Flip Card Styling */
+    .perspective {
+      perspective: 1200px;
+    }
+    .card-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transition: transform 0.75s cubic-bezier(0.23, 1, 0.32, 1);
+      transform-style: preserve-3d;
+    }
+    .card-flipped .card-inner {
+      transform: rotateY(180deg);
+    }
+    .card-face {
+      position: absolute;
+      inset: 0;
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
+    }
+    .card-back {
+      transform: rotateY(180deg);
+    }
+
+    /* Floating subtle icons */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-10px) rotate(4deg); }
+    }
+    .float-slow {
+      animation: floatSlow 6s ease-in-out infinite;
+    }
+    .float-delay {
+      animation-delay: 2s;
+    }
+    .float-delay-2 {
+      animation-delay: 4s;
+    }
+
+    /* Smooth section transitions */
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-in {
+      animation: fadeSlideUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Vintage Ticket Perforated Edge */
+    .ticket-notch-left, .ticket-notch-right {
+      position: absolute;
+      top: 50%;
+      width: 28px;
+      height: 28px;
+      background-color: #FAF5EC;
+      border-radius: 9999px;
+      transform: translateY(-50%);
+      z-index: 10;
+    }
+    .ticket-notch-left { left: -14px; box-shadow: inset -2px 0 3px rgba(36,71,54,0.08); }
+    .ticket-notch-right { right: -14px; box-shadow: inset 2px 0 3px rgba(36,71,54,0.08); }
+
+    /* Postage Stamp Border */
+    .stamp-border {
+      border: 2px dashed rgba(198, 93, 67, 0.45);
+    }
+
+    /* Subtle pulse for active CTA */
+    @keyframes warmPulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(198, 93, 67, 0.45); }
+      50% { box-shadow: 0 0 0 12px rgba(198, 93, 67, 0); }
+    }
+    .pulse-cta {
+      animation: warmPulse 2.2s infinite;
+    }
+  </style>
+</head>
+<body class="min-h-screen font-sans antialiased flex flex-col selection:bg-terracotta/20 selection:text-forest-dark">
+
+  <!-- Confetti Canvas Overlay -->
+  <canvas id="confetti-canvas" class="fixed inset-0 pointer-events-none z-50"></canvas>
+
+  <!-- Subtle Floating Background Accents -->
+  <div class="fixed inset-0 pointer-events-none overflow-hidden z-0 opacity-20 select-none" aria-hidden="true">
+    <div class="absolute top-12 left-6 text-4xl float-slow">🌿</div>
+    <div class="absolute top-28 right-10 text-3xl float-slow float-delay">✨</div>
+    <div class="absolute bottom-24 left-10 text-3xl float-slow float-delay-2">🥐</div>
+    <div class="absolute bottom-16 right-8 text-4xl float-slow">🧺</div>
+  </div>
+
+  <!-- Top Utility Bar -->
+  <header class="relative z-20 w-full max-w-4xl mx-auto px-4 sm:px-6 pt-5 pb-2 flex items-center justify-between">
+    <div class="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-forest/70">
+      <span class="inline-block w-2 h-2 rounded-full bg-terracotta"></span>
+      Christmas Delivery
+    </div>
+    <button id="sound-toggle" type="button" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-parchment/90 border border-gold/40 text-xs font-medium text-forest hover:bg-white transition cursor-pointer shadow-sm" title="Toggle Chime Sounds">
+      <span id="sound-icon">🔔</span>
+      <span id="sound-label">Sound On</span>
+    </button>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="relative z-10 flex-1 w-full max-w-4xl mx-auto px-4 sm:px-6 py-6 sm:py-10 flex flex-col items-center justify-center">
+
+    <!-- ==========================================
+         STEP 1: WELCOME & WAX-SEAL ENVELOPE
+         ========================================== -->
+    <section id="step-welcome" class="w-full max-w-xl mx-auto envelope-card">
+      <div class="relative bg-[#FFFDF9] rounded-3xl shadow-[0_24px_60px_rgba(36,71,54,0.12)] border border-gold/30 p-7 sm:p-11 overflow-hidden text-center">
+        <!-- Decorative gingham top strip -->
+        <div class="absolute top-0 left-0 right-0 h-3 gingham-bg border-b border-terracotta/15"></div>
+
+        <!-- Postage Stamp Badge -->
+        <div class="inline-flex flex-col items-center justify-center stamp-border rounded-xl px-4 py-2 mb-6 bg-cream/70 rotate-2">
+          <span class="text-[10px] uppercase tracking-[0.25em] font-bold text-terracotta">Christmas • Secret</span>
+          <span class="font-script text-lg text-forest leading-tight">Admit Five Guests</span>
+        </div>
+
+        <p class="text-xs sm:text-sm uppercase tracking-[0.22em] text-gold-dark font-semibold mb-2">
+          You Have a Surprise Waiting
+        </p>
+
+        <h1 class="font-serif text-3xl sm:text-5xl font-bold text-forest leading-tight mb-4">
+          A Christmas Surprise for <br />
+          <span class="italic text-terracotta">Allen &amp; Eleni’s Family</span>
+        </h1>
+
+        <p class="text-sm sm:text-base text-forest/75 max-w-md mx-auto leading-relaxed mb-8">
+          Allen, Eleni, Henry, Marian and Gemma — something delicious and a little bit mysterious awaits all five of you!
+        </p>
+
+        <!-- Interactive Wax Seal & Ribbon -->
+        <div class="relative flex flex-col items-center justify-center my-6">
+          <!-- Decorative horizontal ribbon -->
+          <div class="w-full max-w-xs h-1 bg-gradient-to-r from-transparent via-gold/70 to-transparent rounded-full absolute top-1/2 -translate-y-1/2"></div>
+
+          <button id="open-seal-btn" type="button" class="relative z-10 w-28 h-28 sm:w-32 sm:h-32 rounded-full wax-seal flex flex-col items-center justify-center text-cream cursor-pointer focus:outline-none focus:ring-4 focus:ring-terracotta/30" aria-label="Tap to break the seal and unwrap your gift">
+            <span class="font-serif italic text-xl sm:text-2xl font-bold tracking-wide">A &amp; E</span>
+            <span class="text-[9px] uppercase tracking-[0.2em] mt-0.5 text-cream/90">Tap Seal</span>
+          </button>
+        </div>
+
+        <button id="unwrap-text-btn" type="button" class="mt-4 inline-flex items-center gap-2 px-6 py-3 rounded-full bg-forest text-cream text-sm font-semibold tracking-wide hover:bg-forest-light transition shadow-md cursor-pointer">
+          <span>Break the Seal &amp; Unwrap</span>
+          <span aria-hidden="true">→</span>
+        </button>
+
+        <p class="mt-6 font-script text-2xl text-forest/70">
+          With love, Zachary and Flo
+        </p>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         STEP 2: INTERACTIVE CLUE CARDS
+         ========================================== -->
+    <section id="step-clues" class="hidden w-full mx-auto text-center">
+      <div class="mb-8">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-parchment border border-gold/40 text-xs font-semibold uppercase tracking-[0.2em] text-forest/80 mb-3">
+          Before We Reveal Everything...
+        </span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-forest mb-2">
+          Unlock Your 3 Mystery Clues
+        </h2>
+        <p class="text-sm sm:text-base text-forest/75 max-w-lg mx-auto">
+          Tap each postcard below to flip it over and uncover a hint about your upcoming adventure.
+        </p>
+
+        <!-- Progress Indicator -->
+        <div class="mt-5 inline-flex items-center gap-3 px-4 py-2 rounded-full bg-[#FFFDF9] border border-gold/30 shadow-sm">
+          <div class="flex gap-1.5" id="progress-dots">
+            <span class="w-2.5 h-2.5 rounded-full bg-forest/20 transition-colors duration-300"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-forest/20 transition-colors duration-300"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-forest/20 transition-colors duration-300"></span>
+          </div>
+          <span id="progress-text" class="text-xs font-bold tracking-wider uppercase text-forest/80">
+            0 / 3 Clues Unlocked
+          </span>
+        </div>
+      </div>
+
+      <!-- 3 Flip Cards Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+
+        <!-- Clue 1 -->
+        <div class="clue-card perspective h-64 sm:h-72 cursor-pointer group" data-clue="1" tabindex="0" role="button" aria-label="Flip Clue 1: The Vibe">
+          <div class="card-inner">
+            <!-- Front -->
+            <div class="card-face rounded-2xl bg-[#FFFDF9] border-2 border-dashed border-gold/60 shadow-lg flex flex-col items-center justify-center p-6 transition group-hover:border-terracotta/70">
+              <div class="w-12 h-12 rounded-full bg-parchment flex items-center justify-center text-2xl mb-3 shadow-inner">
+                👟
+              </div>
+              <span class="text-xs uppercase tracking-[0.22em] font-bold text-terracotta mb-1">Clue 01</span>
+              <h3 class="font-serif text-xl font-bold text-forest">The Vibe</h3>
+              <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-semibold text-forest/60 bg-cream px-3 py-1.5 rounded-full border border-gold/30">
+                Tap to reveal
+              </span>
+            </div>
+            <!-- Back -->
+            <div class="card-face card-back rounded-2xl gingham-green text-cream shadow-xl border border-gold/40 flex flex-col items-center justify-center p-6">
+              <span class="text-xs uppercase tracking-[0.22em] font-bold text-gold-light mb-3">Clue 01 • Unlocked</span>
+              <p class="font-serif italic text-lg sm:text-xl leading-relaxed">
+                “Five explorers, one adventure. Bring your appetite!”
+              </p>
+              <span class="mt-5 text-2xl">☀️</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Clue 2 -->
+        <div class="clue-card perspective h-64 sm:h-72 cursor-pointer group" data-clue="2" tabindex="0" role="button" aria-label="Flip Clue 2: The Twist">
+          <div class="card-inner">
+            <!-- Front -->
+            <div class="card-face rounded-2xl bg-[#FFFDF9] border-2 border-dashed border-gold/60 shadow-lg flex flex-col items-center justify-center p-6 transition group-hover:border-terracotta/70">
+              <div class="w-12 h-12 rounded-full bg-parchment flex items-center justify-center text-2xl mb-3 shadow-inner">
+                🗺️
+              </div>
+              <span class="text-xs uppercase tracking-[0.22em] font-bold text-terracotta mb-1">Clue 02</span>
+              <h3 class="font-serif text-xl font-bold text-forest">The Twist</h3>
+              <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-semibold text-forest/60 bg-cream px-3 py-1.5 rounded-full border border-gold/30">
+                Tap to reveal
+              </span>
+            </div>
+            <!-- Back -->
+            <div class="card-face card-back rounded-2xl bg-terracotta text-cream shadow-xl border border-gold/30 flex flex-col items-center justify-center p-6">
+              <span class="text-xs uppercase tracking-[0.22em] font-bold text-cream/85 mb-3">Clue 02 • Unlocked</span>
+              <p class="font-serif italic text-lg sm:text-xl leading-relaxed">
+                “Solve a few riddles together to discover your next tasty stop.”
+              </p>
+              <span class="mt-5 text-2xl">🔍</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Clue 3 -->
+        <div class="clue-card perspective h-64 sm:h-72 cursor-pointer group" data-clue="3" tabindex="0" role="button" aria-label="Flip Clue 3: The Destination">
+          <div class="card-inner">
+            <!-- Front -->
+            <div class="card-face rounded-2xl bg-[#FFFDF9] border-2 border-dashed border-gold/60 shadow-lg flex flex-col items-center justify-center p-6 transition group-hover:border-terracotta/70">
+              <div class="w-12 h-12 rounded-full bg-parchment flex items-center justify-center text-2xl mb-3 shadow-inner">
+                🧺
+              </div>
+              <span class="text-xs uppercase tracking-[0.22em] font-bold text-terracotta mb-1">Clue 03</span>
+              <h3 class="font-serif text-xl font-bold text-forest">The Destination</h3>
+              <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-semibold text-forest/60 bg-cream px-3 py-1.5 rounded-full border border-gold/30">
+                Tap to reveal
+              </span>
+            </div>
+            <!-- Back -->
+            <div class="card-face card-back rounded-2xl bg-[#2C5541] text-cream shadow-xl border border-gold/40 flex flex-col items-center justify-center p-6">
+              <span class="text-xs uppercase tracking-[0.22em] font-bold text-gold-light mb-3">Clue 03 • Unlocked</span>
+              <p class="font-serif italic text-lg sm:text-xl leading-relaxed">
+                “A delicious picnic is waiting somewhere in Denver.”
+              </p>
+              <span class="mt-5 text-2xl">🥖</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Final Reveal Button (Locked until 3/3 clues flipped) -->
+      <div>
+        <button id="reveal-gift-btn" type="button" disabled class="inline-flex items-center gap-2.5 px-8 py-4 rounded-full font-serif font-bold text-lg tracking-wide transition-all duration-300 bg-forest/20 text-forest/50 cursor-not-allowed">
+          <span id="reveal-btn-icon">🔒</span>
+          <span id="reveal-btn-text">Unlock All 3 Clues to Reveal</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         STEP 3: THE BIG REVEAL & VOUCHER
+         ========================================== -->
+    <section id="step-reveal" class="hidden w-full mx-auto">
+
+      <!-- Celebratory Header -->
+      <div class="text-center mb-7">
+        <p class="font-script text-3xl text-terracotta mb-1">Surprise!</p>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-forest">
+          Your Family Mystery Picnic Awaits
+        </h2>
+      </div>
+
+      <!-- Vintage Voucher / Ticket Card -->
+      <div class="relative bg-[#FFFDF9] rounded-3xl shadow-[0_24px_60px_rgba(36,71,54,0.14)] border border-gold/40 overflow-hidden mb-8">
+        <div class="ticket-notch-left hidden sm:block"></div>
+        <div class="ticket-notch-right hidden sm:block"></div>
+
+        <!-- Top Gingham Banner -->
+        <div class="gingham-green text-cream px-6 sm:px-10 py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <span class="text-[11px] uppercase tracking-[0.25em] text-gold-light font-semibold">An AmazingCo Christmas Gift</span>
+            <h3 class="font-serif text-2xl sm:text-4xl font-bold mt-1">
+              Family Mystery Picnic
+            </h3>
+          </div>
+          <div class="inline-flex flex-col items-start sm:items-end justify-center border border-gold/40 rounded-xl px-4 py-2 bg-forest-dark/40">
+            <span class="text-[10px] uppercase tracking-[0.2em] text-gold-light">Admits</span>
+            <span class="font-serif text-lg font-bold">5 Guests</span>
+          </div>
+        </div>
+
+        <!-- Ticket Body -->
+        <div class="p-6 sm:p-10">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pb-8 border-b border-dashed border-gold/50">
+            <div>
+              <p class="text-[11px] uppercase tracking-[0.2em] text-forest/60 font-bold mb-1">Prepared Exclusively For</p>
+              <p class="font-serif text-xl font-bold text-forest">Allen, Eleni, Henry, Marian &amp; Gemma</p>
+            </div>
+            <div>
+              <p class="text-[11px] uppercase tracking-[0.2em] text-forest/60 font-bold mb-1">Experience</p>
+              <p class="font-serif text-2xl font-bold text-terracotta">Capitol Hill, Denver</p>
+            </div>
+          </div>
+
+          <div class="py-7 text-center border-b border-dashed border-gold/50">
+            <p class="font-script text-3xl text-terracotta mb-2">Merry Christmas!</p>
+            <p class="font-serif text-lg sm:text-xl text-forest leading-relaxed max-w-lg mx-auto">We hope this is a wonderful experience for your family of exploring and eating together.</p>
+            <p class="font-script text-2xl text-forest/80 mt-4">With love, Zachary and Flo</p>
+          </div>
+
+          <!-- How It Works Steps -->
+          <div class="py-8 border-b border-dashed border-gold/50">
+            <h4 class="text-xs uppercase tracking-[0.22em] font-bold text-forest/70 text-center mb-6">
+              How Your Adventure Works
+            </h4>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <div class="bg-cream/80 rounded-2xl p-5 border border-gold/25 text-center">
+                <div class="w-10 h-10 rounded-full bg-forest text-cream font-serif font-bold flex items-center justify-center mx-auto mb-3 shadow-sm">
+                  1
+                </div>
+                <p class="font-serif font-bold text-forest mb-1">Get Your Clues</p>
+                <p class="text-xs sm:text-sm text-forest/75 leading-relaxed">
+                  Book your date with AmazingCo and follow the mystery clues.
+                </p>
+              </div>
+              <div class="bg-cream/80 rounded-2xl p-5 border border-gold/25 text-center">
+                <div class="w-10 h-10 rounded-full bg-terracotta text-cream font-serif font-bold flex items-center justify-center mx-auto mb-3 shadow-sm">
+                  2
+                </div>
+                <p class="font-serif font-bold text-forest mb-1">Collect Treats</p>
+                <p class="text-xs sm:text-sm text-forest/75 leading-relaxed">
+                  Discover local food stops together and gather your picnic treats.
+                </p>
+              </div>
+              <div class="bg-cream/80 rounded-2xl p-5 border border-gold/25 text-center">
+                <div class="w-10 h-10 rounded-full bg-gold-dark text-cream font-serif font-bold flex items-center justify-center mx-auto mb-3 shadow-sm">
+                  3
+                </div>
+                <p class="font-serif font-bold text-forest mb-1">Feast &amp; Unwind</p>
+                <p class="text-xs sm:text-sm text-forest/75 leading-relaxed">
+                  Finish your adventure by enjoying a picnic together.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-8">
+            <h4 class="font-serif text-xl font-bold text-forest mb-4">Your Gift Details</h4>
+            <div class="bg-parchment/60 rounded-2xl p-5 sm:p-6 border border-gold/30 grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <p class="text-[10px] uppercase tracking-[0.2em] font-bold text-forest/60">Included</p>
+                <p class="font-semibold text-forest mt-0.5">3 adults and 2 children</p>
+              </div>
+              <div>
+                <p class="text-[10px] uppercase tracking-[0.2em] font-bold text-forest/60">Valid until</p>
+                <p class="font-semibold text-forest mt-0.5">December 11, 2031</p>
+              </div>
+              <div class="sm:col-span-2">
+                <a href="https://www.amazingco.me/redeem" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-forest text-cream text-sm font-semibold hover:bg-forest-light transition shadow-md">Redeem with AmazingCo →</a>
+                <p class="text-xs text-forest/75 mt-3">Choose your date and book through AmazingCo using the gift card we’ll send you separately. Subject to AmazingCo’s terms and availability.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Replay Controls -->
+      <div class="flex flex-wrap items-center justify-center gap-3">
+        <button id="replay-confetti-btn" type="button" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-terracotta text-cream text-sm font-semibold hover:bg-terracotta-dark transition shadow-md cursor-pointer">
+          <span>🎉 More Confetti</span>
+        </button>
+        <button id="replay-btn" type="button" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#FFFDF9] border border-gold/50 text-forest text-sm font-semibold hover:bg-parchment transition shadow-sm cursor-pointer">
+          <span>↻ Replay Reveal</span>
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Subtle Toast Notification (Replaces alert) -->
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-2.5 rounded-full bg-forest text-cream text-xs font-semibold shadow-xl opacity-0 pointer-events-none transition-all duration-300 translate-y-3">
+    Copied to clipboard!
+  </div>
+
+  <footer class="relative z-10 text-center py-6 text-xs text-forest/50">
+    Merry Christmas from Zachary and Flo!
+  </footer>
+
+  <script>
+    /* ==========================================
+       WEB AUDIO CHIME SYNTH (No External URLs)
+       ========================================== */
+    let soundEnabled = true;
+    let audioCtx = null;
+
+    function playChime(type = 'flip') {
+      if (!soundEnabled) return;
+      try {
+        if (!audioCtx) {
+          audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        }
+        if (audioCtx.state === 'suspended') {
+          audioCtx.resume();
+        }
+        const now = audioCtx.currentTime;
+        const notes =
+          type === 'open' ? [523.25, 659.25, 783.99] :
+          type === 'reveal' ? [523.25, 659.25, 783.99, 1046.5] :
+          [587.33, 880.0];
+
+        notes.forEach((freq, i) => {
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(freq, now + i * 0.08);
+          gain.gain.setValueAtTime(0.001, now + i * 0.08);
+          gain.gain.exponentialRampToValueAtTime(0.08, now + i * 0.08 + 0.03);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.08 + 0.5);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start(now + i * 0.08);
+          osc.stop(now + i * 0.08 + 0.55);
+        });
+      } catch (e) {
+        // Silently ignore audio errors on restricted devices
+      }
+    }
+
+    const soundToggle = document.getElementById('sound-toggle');
+    const soundIcon = document.getElementById('sound-icon');
+    const soundLabel = document.getElementById('sound-label');
+    soundToggle.addEventListener('click', () => {
+      soundEnabled = !soundEnabled;
+      soundIcon.textContent = soundEnabled ? '🔔' : '🔕';
+      soundLabel.textContent = soundEnabled ? 'Sound On' : 'Muted';
+    });
+
+    /* ==========================================
+       TOAST HELPER (No alert())
+       ========================================== */
+    const toastEl = document.getElementById('toast');
+    let toastTimer;
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.remove('opacity-0', 'translate-y-3');
+      toastEl.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toastEl.classList.remove('opacity-100', 'translate-y-0');
+        toastEl.classList.add('opacity-0', 'translate-y-3');
+      }, 2200);
+    }
+
+    /* ==========================================
+       PURE CANVAS CONFETTI
+       ========================================== */
+    const canvas = document.getElementById('confetti-canvas');
+    const ctx = canvas.getContext('2d');
+    let particles = [];
+    let animId = null;
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    const confettiColors = ['#244736', '#C65D43', '#C8A15A', '#E3C992', '#D97B63', '#35624B'];
+
+    function launchConfetti(count = 130) {
+      for (let i = 0; i < count; i++) {
+        particles.push({
+          x: Math.random() * canvas.width,
+          y: -20 - Math.random() * canvas.height * 0.35,
+          w: 6 + Math.random() * 6,
+          h: 6 + Math.random() * 8,
+          color: confettiColors[Math.floor(Math.random() * confettiColors.length)],
+          vx: (Math.random() - 0.5) * 4.5,
+          vy: 2.5 + Math.random() * 4.5,
+          rot: Math.random() * 360,
+          vrot: (Math.random() - 0.5) * 10,
+          opacity: 1
+        });
+      }
+      if (!animId) {
+        animateConfetti();
+      }
+    }
+
+    function animateConfetti() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      particles.forEach((p, idx) => {
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += 0.05; // gentle gravity
+        p.rot += p.vrot;
+        if (p.y > canvas.height + 20) {
+          particles.splice(idx, 1);
+        } else {
+          ctx.save();
+          ctx.translate(p.x, p.y);
+          ctx.rotate((p.rot * Math.PI) / 180);
+          ctx.fillStyle = p.color;
+          ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+          ctx.restore();
+        }
+      });
+
+      if (particles.length > 0) {
+        animId = requestAnimationFrame(animateConfetti);
+      } else {
+        animId = null;
+      }
+    }
+
+    /* ==========================================
+       MULTI-STEP REVEAL FLOW
+       ========================================== */
+    const stepWelcome = document.getElementById('step-welcome');
+    const stepClues = document.getElementById('step-clues');
+    const stepReveal = document.getElementById('step-reveal');
+    const openSealBtn = document.getElementById('open-seal-btn');
+    const unwrapTextBtn = document.getElementById('unwrap-text-btn');
+
+    function startUnwrap() {
+      if (openSealBtn.classList.contains('seal-breaking')) return;
+      playChime('open');
+      openSealBtn.classList.add('seal-breaking');
+      setTimeout(() => {
+        stepWelcome.classList.add('envelope-exit');
+        setTimeout(() => {
+          stepWelcome.classList.add('hidden');
+          stepClues.classList.remove('hidden');
+          stepClues.classList.add('animate-in');
+          window.scrollTo(0, 0);
+        }, 420);
+      }, 450);
+    }
+
+    openSealBtn.addEventListener('click', startUnwrap);
+    unwrapTextBtn.addEventListener('click', startUnwrap);
+
+    // Clue Cards Flip Logic
+    const clueCards = document.querySelectorAll('.clue-card');
+    const progressDots = document.querySelectorAll('#progress-dots span');
+    const progressText = document.getElementById('progress-text');
+    const revealGiftBtn = document.getElementById('reveal-gift-btn');
+    const revealBtnIcon = document.getElementById('reveal-btn-icon');
+    const revealBtnText = document.getElementById('reveal-btn-text');
+    const unlockedSet = new Set();
+
+    function updateProgress() {
+      const count = unlockedSet.size;
+      progressText.textContent = `${count} / 3 Clues Unlocked`;
+      progressDots.forEach((dot, i) => {
+        if (i < count) {
+          dot.classList.remove('bg-forest/20');
+          dot.classList.add('bg-terracotta');
+        } else {
+          dot.classList.remove('bg-terracotta');
+          dot.classList.add('bg-forest/20');
+        }
+      });
+
+      if (count === 3) {
+        revealGiftBtn.disabled = false;
+        revealGiftBtn.className = 'inline-flex items-center gap-2.5 px-8 py-4 rounded-full font-serif font-bold text-lg tracking-wide transition-all duration-300 bg-terracotta text-cream hover:bg-terracotta-dark cursor-pointer shadow-lg pulse-cta';
+        revealBtnIcon.textContent = '🎁';
+        revealBtnText.textContent = 'Reveal Your Gift!';
+      }
+    }
+
+    clueCards.forEach((card) => {
+      const flipHandler = () => {
+        const id = card.dataset.clue;
+        if (!card.classList.contains('card-flipped')) {
+          card.classList.add('card-flipped');
+          playChime('flip');
+          unlockedSet.add(id);
+          updateProgress();
+        } else {
+          card.classList.remove('card-flipped');
+        }
+      };
+      card.addEventListener('click', flipHandler);
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          flipHandler();
+        }
+      });
+    });
+
+    // Big Reveal Transition
+    revealGiftBtn.addEventListener('click', () => {
+      if (revealGiftBtn.disabled) return;
+      playChime('reveal');
+      stepClues.classList.add('hidden');
+      stepReveal.classList.remove('hidden');
+      stepReveal.classList.add('animate-in');
+      window.scrollTo(0, 0);
+      launchConfetti(160);
+      setTimeout(() => launchConfetti(90), 750);
+    });
+
+    // Replay Confetti & Full Replay
+    document.getElementById('replay-confetti-btn').addEventListener('click', () => {
+      playChime('reveal');
+      launchConfetti(140);
+    });
+
+    document.getElementById('replay-btn').addEventListener('click', () => {
+      stepReveal.classList.add('hidden');
+      stepClues.classList.add('hidden');
+      stepWelcome.classList.remove('hidden', 'envelope-exit');
+      openSealBtn.classList.remove('seal-breaking');
+      clueCards.forEach((c) => c.classList.remove('card-flipped'));
+      unlockedSet.clear();
+      updateProgress();
+      revealGiftBtn.disabled = true;
+      revealGiftBtn.className = 'inline-flex items-center gap-2.5 px-8 py-4 rounded-full font-serif font-bold text-lg tracking-wide transition-all duration-300 bg-forest/20 text-forest/50 cursor-not-allowed';
+      revealBtnIcon.textContent = '🔒';
+      revealBtnText.textContent = 'Unlock All 3 Clues to Reveal';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+  </script>
+</body>
+</html>

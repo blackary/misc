@@ -1356,6 +1356,31 @@ tbody tr:hover {
   }
 }
 @media (pointer: coarse), (max-width: 630px) {
+  body input:not([type="checkbox"]),
+  body select,
+  .toolbar select,
+  .filter-row select,
+  .top-search input {
+    font-size: 16px;
+    min-height: 44px;
+    min-width: 0;
+  }
+  button,
+  .toolbar button,
+  .sidebar nav button,
+  .inspector button,
+  .head-actions button,
+  .toggle button,
+  .table-name,
+  .tree-footer button,
+  summary,
+  .toolbar label {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  summary {
+    padding-block: 12px;
+  }
   .top-search kbd {
     display: none;
   }
@@ -1381,31 +1406,6 @@ tbody tr:hover {
   }
   .top-search input {
     padding-right: 10px;
-  }
-  body input:not([type="checkbox"]),
-  body select,
-  .toolbar select,
-  .filter-row select,
-  .top-search input {
-    font-size: 16px;
-    min-height: 44px;
-    min-width: 0;
-  }
-  button,
-  .toolbar button,
-  .sidebar nav button,
-  .inspector button,
-  .head-actions button,
-  .toggle button,
-  .table-name,
-  .tree-footer button,
-  summary,
-  .toolbar label {
-    min-height: 44px;
-    min-width: 44px;
-  }
-  summary {
-    padding-block: 12px;
   }
   .sidebar nav button {
     padding: 8px;
@@ -1599,5 +1599,12 @@ tbody tr:hover {
   .tree-viewport .more-node {
     min-width: 44px;
     min-height: 44px;
+  }
+}
+
+/* Keep the tree usable when a phone rotates past the narrow layout. */
+@media (pointer: coarse) and (min-width: 631px) and (max-height: 500px) {
+  .tree-viewport {
+    min-height: max(200px, 65vh);
   }
 }

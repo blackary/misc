@@ -27,15 +27,25 @@ def validate(data: dict, public: bool = True) -> None:
     require(bool(re.fullmatch(r"\d{4}-\d{2}-\d{2}", data["updated"])), "Invalid updated date")
     if data.get("sourceModified"):
         stamp = data["sourceModified"]
-        require(stamp.endswith("Z") and "T" in stamp, "Expected UTC sourceModified")
+        require(isinstance(stamp, str) and re.fullmatch(
+            r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:\.[0-9]+)?Z", stamp
+        ), "Expected UTC sourceModified")
         datetime.fromisoformat(stamp[:-1] + "+00:00")
     if "sourceSha256" in data:
         require(bool(re.fullmatch("[0-9a-fA-F]{64}", data["sourceSha256"])), "Invalid source checksum")
     for source in sources.values():
         if source.get("url"):
-            url = urlsplit(source["url"])
-            require(url.scheme == "https" and url.hostname and not url.username
-                    and not any(c.isspace() for c in source["url"]), "Invalid source URL")
+            raw = source["url"]
+            require(isinstance(raw, str) and raw.isprintable() and "\\" not in raw
+                    and not any(c.isspace() for c in raw), "Invalid source URL")
+            try:
+                url = urlsplit(raw)
+                # urlsplit defers port parsing and range checks until access.
+                port = url.port
+            except ValueError:
+                raise ValueError("Invalid source URL") from None
+            require(url.scheme == "https" and url.hostname and url.username is None
+                    and port != 0, "Invalid source URL")
     used = set()
     def source_refs(item: dict) -> None:
         require(bool(item.get("sources")), "Missing source references")
@@ -97,8 +107,9 @@ def validate(data: dict, public: bool = True) -> None:
         require(connected == set(people), "Unconnected person")
         branches = {b["label"] for b in data["branches"]}
         require(all(p["branch"] in branches for p in people.values()), "Unknown branch")
-        serialized = json.dumps(data)
-        require(not re.search(r"(?<!\d)(?:\+?1[-. ]?)?\(?\d{3}\)?[-. ]\d{3}[-. ]\d{4}\b", serialized), "Possible phone number")
+        serialized = json.dumps(data, ensure_ascii=False)
+        phone = r"(?<!\d)(?:\+?1[-.\s]*)?(?:\(\d{3}\)[-.\s]*|\(?\d{3}\)?[-.\s]+)\d{3}[-.\s]+\d{4}\b"
+        require(not re.search(phone, re.sub(r"\\[tnr]", " ", serialized)), "Possible phone number")
         require(not re.search(r"\b\d{3}-\d{2}-\d{4}\b", serialized), "Possible US Social Security number")
         require(not re.search(r"[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}", serialized), "Possible email address")
     print(f"Validated {len(people)} people, {len(data['links'])} links, {len(sources)} sources, "

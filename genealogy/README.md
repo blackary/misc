@@ -27,8 +27,13 @@ When the research document is updated:
    Do not put sensitive data anywhere in the Git history, even a branch or draft PR.
 4. Run `python genealogy/validate.py`, `python genealogy/test_data.py`, and `node genealogy/test_search.js`.
    Review the diff, especially new or corrected links, and the rendered browser.
-5. Commit only the public-safe `tree.json` update and open a PR. Once merged,
-   the existing Pages workflow publishes the update. Bump the `updated` date and record the Google Doc's actual modification timestamp as `sourceModified` (ISO UTC). Compare that value to the latest document revision at each refresh; the Sources view shows the precise revision included.
+5. The authorized scheduled sync may commit only the validated public-safe `tree.json`
+   to `main` using its current blob SHA to avoid overwriting a concurrent update.
+   If any validation or privacy check fails, stop and request review. The existing
+   Pages workflow publishes the change; verify its outcome. Bump `updated` when
+   historical data changes, record `sourceModified`, and record the provider's
+   `sourceSha256` when available, in the same JSON update. Never advance the
+   checkpoint before successful review. The Sources view shows the included revision.
 
 ### Prompt for an authorized research agent
 
@@ -36,13 +41,13 @@ When the research document is updated:
 > research into blackary/misc/genealogy/tree.json following this README. Preserve
 > stable IDs, correct superseded data, retain conflicts, attach individual sources
 > to each relationship, and never expose living-person or sensitive information
-> in the public repository. Validate the JSON, inspect the diff, and open a PR for
-> review. If the document hasn't materially changed, don't commit.
+> in the public repository. Validate the JSON, inspect the diff, and publish only
+> validated public-safe data. If the document fingerprint is unchanged, don't commit.
 
 This workflow intentionally does not provide a public URL for the private Google
 Doc, nor does it ask the browser for access tokens. Direct live synchronization
-from a private unstructured Google Doc would require a secure authorized service
-and an extraction/review process; this file-based workflow is the safe alternative.
+from a private unstructured Google Doc is performed by the authorized scheduled
+agent, not the public browser.
 
 ### Local private data
 
@@ -68,7 +73,7 @@ file, even temporarily. To validate one locally use
 - `issues`: `title`, `people`, `detail`, `next`, `sources`,
   `status` (open/conflict/resolved).
 - `branches`: `label` and `root` person ID for navigation shortcuts.
-- `updated`: ISO date of the public projection; `sourceModified`: ISO UTC timestamp of the Google Doc revision included. `schemaVersion`: 1.
+- `updated`: ISO date of the public projection; `sourceModified`: ISO UTC timestamp of the Google Doc revision reviewed; optional `sourceSha256`: the provider-reported SHA-256 checksum of that same reviewed revision. `schemaVersion`: 1.
 
 Evidence label **supported** means the supplied research has affirmative evidence,
 not that every detail has been proven by an original record. **Tentative** denotes

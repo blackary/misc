@@ -245,10 +245,13 @@
       "birth": "1880-05-20",
       "death": "1945-04-09",
       "place": "Idana, Kansas",
-      "notes": "Married Rosetta Kerr on 3 Sep 1902. Parentage of John W. Blackwood and possible second marriage are unresolved.",
+      "notes": "Married Rosetta Kerr on 3 Sep 1902. A shared marker and cemetery index support a later marriage to Mary Belle Black. The three proposed sons still need independent confirmation.",
       "sources": [
         "mcc",
-        "wiki"
+        "wiki",
+        "roosevelt-marker",
+        "roosevelt-index",
+        "mary-belle-memorial"
       ],
       "status": "supported",
       "private": false,
@@ -259,15 +262,16 @@
       "name": "Rosetta Xemenia Kerr",
       "branch": "Blackwood",
       "birth": "1879-01-28",
-      "death": "1913 or 1957",
+      "death": "1913-04-20 or 1957",
       "place": "Idana, Kansas",
-      "notes": "1912 family history gives January 28, Idana, and that she taught school. Earlier WikiTree-derived date/place differ. 1913 cemetery index death is more plausible than 1957; obtain gravestone or death notice.",
+      "notes": "The 1912 history describes a teacher born in Idana on January 28. Earlier tree data give a different date and place. A Lincoln Cemetery memorial agrees on her birth and favors April 20, 1913 over the weakly sourced 1957 death year.",
       "sources": [
         "mcc",
         "ss",
         "kerr",
         "wiki",
-        "mcc-page93"
+        "mcc-page93",
+        "rosetta-memorial"
       ],
       "status": "conflict",
       "private": false,
@@ -2130,7 +2134,8 @@
       "place": "Denver, Colorado",
       "notes": "Buried Fort Logan National Cemetery; possible later child of Robert Urie. Parentage from a weak aggregator remains unproved.",
       "sources": [
-        "research"
+        "research",
+        "mary-belle-memorial"
       ],
       "status": "tentative",
       "private": false,
@@ -2140,16 +2145,23 @@
       "id": "mary-belle-black",
       "name": "Mary Belle Black",
       "branch": "Blackwood",
-      "birth": "",
-      "death": "",
-      "place": "",
-      "notes": "Reported mother of John W. in a weak aggregator; possible second wife of Robert Urie. Unverified.",
+      "birth": "1884-07-21",
+      "death": "1971-12-06",
+      "place": "Roosevelt Cemetery, Kiowa County, Oklahoma",
+      "notes": "The marker confirms the years. The cemetery index supplies the precise dates and maiden name and identifies Robert as her husband. Her parents remain unknown.",
       "sources": [
-        "research"
+        "research",
+        "roosevelt-marker",
+        "roosevelt-index",
+        "mary-belle-memorial",
+        "wichita-1971"
       ],
-      "status": "tentative",
+      "status": "supported",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Mary Belle Blackwood",
+        "Mary Belle Black Blackwood"
+      ]
     },
     {
       "id": "isabel-reynolds",
@@ -3278,6 +3290,42 @@
         "Lucy Rooney",
         "Lucy Long",
         "Lucy Frances Rooney"
+      ]
+    },
+    {
+      "id": "glenn-foster-blackwood",
+      "name": "Glenn Foster Blackwood",
+      "branch": "Blackwood",
+      "birth": "1918-05-01",
+      "death": "2010",
+      "place": "Clay County, Kansas",
+      "notes": "A World War II Navy veteran and CPA, Glenn earned degrees at Sterling College and the University of Wisconsin and retired from Illinois College. His obituary omits his parents.",
+      "sources": [
+        "glenn-obit",
+        "mary-belle-memorial"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": [
+        "Glenn Blackwood"
+      ]
+    },
+    {
+      "id": "wallace-bernard-blackwood",
+      "name": "Wallace Bernard Blackwood",
+      "branch": "Blackwood",
+      "birth": "1921",
+      "death": "2010",
+      "place": "",
+      "notes": "The Wichita index lists two December 2010 notices. His proposed parents come from a memorial index.",
+      "sources": [
+        "mary-belle-memorial",
+        "wichita-2010"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": [
+        "Wallace Blackwood"
       ]
     }
   ],
@@ -5347,9 +5395,10 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "research"
+        "research",
+        "mary-belle-memorial"
       ],
-      "note": "Possible second marriage; no independent parentage confirmation.",
+      "note": "Parentage reported in a memorial index only.",
       "from": "robert-blackwood",
       "to": "john-w-blackwood"
     },
@@ -5357,19 +5406,22 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "research"
+        "research",
+        "mary-belle-memorial"
       ],
-      "note": "",
+      "note": "Parentage reported in a memorial index only.",
       "from": "mary-belle-black",
       "to": "john-w-blackwood"
     },
     {
       "type": "spouse",
-      "status": "tentative",
+      "status": "supported",
       "sources": [
-        "research"
+        "research",
+        "roosevelt-marker",
+        "roosevelt-index"
       ],
-      "note": "Possible second marriage.",
+      "note": "Shared grave marker and cemetery index. Marriage date and place unknown.",
       "from": "robert-blackwood",
       "to": "mary-belle-black"
     },
@@ -6482,6 +6534,46 @@
         "long-household"
       ],
       "note": ""
+    },
+    {
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "mary-belle-memorial"
+      ],
+      "note": "Reported by the memorial index. Seek a birth or household record.",
+      "from": "robert-blackwood",
+      "to": "glenn-foster-blackwood"
+    },
+    {
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "mary-belle-memorial"
+      ],
+      "note": "Reported by the memorial index. Seek a birth or household record.",
+      "from": "mary-belle-black",
+      "to": "glenn-foster-blackwood"
+    },
+    {
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "mary-belle-memorial"
+      ],
+      "note": "Reported by the memorial index. Seek a birth or household record.",
+      "from": "robert-blackwood",
+      "to": "wallace-bernard-blackwood"
+    },
+    {
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "mary-belle-memorial"
+      ],
+      "note": "Reported by the memorial index. Seek a birth or household record.",
+      "from": "mary-belle-black",
+      "to": "wallace-bernard-blackwood"
     }
   ],
   "sources": [
@@ -7268,6 +7360,55 @@
       "kind": "Original census",
       "url": "https://1950census.archives.gov/search/?scheduleId=1599331",
       "detail": "Lines 17–21 show a Slack and Seneker household. The page does not connect it to Lois."
+    },
+    {
+      "id": "rosetta-memorial",
+      "title": "Lincoln Cemetery · Rosetta Xemenia Kerr Blackwood",
+      "kind": "Memorial index",
+      "detail": "Reports burial near Clay Center, Kansas. The death date needs primary confirmation.",
+      "url": "https://peoplelegacy.com/mrs_rosetta_xemenia_kerr_blackwood-752m2."
+    },
+    {
+      "id": "roosevelt-marker",
+      "title": "Roosevelt Cemetery · Robert Urie and Mary Belle Blackwood",
+      "kind": "Gravestone photograph",
+      "detail": "Shared Blackwood marker in Kiowa County, Oklahoma. Only the years are inscribed.",
+      "url": "https://www.okcemeteries.net/kiowa/roosevelt/blackwoodmbru-hs.htm"
+    },
+    {
+      "id": "roosevelt-index",
+      "title": "Roosevelt Cemetery · Blackwood entries",
+      "kind": "Cemetery index",
+      "detail": "Identifies spouses and supplies Mary Belle’s maiden name and full dates.",
+      "url": "https://www.okcemeteries.net/kiowa/roosevelt/roosevelt.htm"
+    },
+    {
+      "id": "mary-belle-memorial",
+      "title": "Mary Belle Black Blackwood · family links",
+      "kind": "Memorial index",
+      "detail": "Lists three sons. Independent proof of parentage is still needed.",
+      "url": "https://peoplelegacy.com/mary_belle_black_blackwood-3f2L2b"
+    },
+    {
+      "id": "glenn-obit",
+      "title": "Glenn Blackwood · published obituary",
+      "kind": "Obituary",
+      "detail": "Documents his Kansas birth, service, education and career. Parents are unnamed.",
+      "url": "https://www.legacy.com/us/obituaries/legacyremembers/glenn-blackwood-obituary?id=27426957"
+    },
+    {
+      "id": "wichita-1971",
+      "title": "Wichita obituary index · 1971",
+      "kind": "Newspaper index",
+      "detail": "Mary Belle Blackwood, volume IV, page 12.",
+      "url": "https://mhgswichita.org/wp/1971-wichita-eaglebeacon-obituaries/"
+    },
+    {
+      "id": "wichita-2010",
+      "title": "Wichita obituary index · 2010",
+      "kind": "Newspaper index",
+      "detail": "Wallace Blackwood, December 7 and 8.",
+      "url": "https://mhgswichita.org/wp/2010-wichita-eaglebeacon-obituaries/"
     }
   ],
   "events": [
@@ -8110,6 +8251,20 @@
       ],
       "note": "In 1986 he described how a study changed his view of Calumet Township. Reducing fraud alone could not meet the need for relief.",
       "kind": "Milestone"
+    },
+    {
+      "year": 1948,
+      "date": "1948-07-19",
+      "title": "Glenn Foster Blackwood marries",
+      "people": [
+        "glenn-foster-blackwood"
+      ],
+      "place": "",
+      "sources": [
+        "glenn-obit"
+      ],
+      "note": "The wedding date appears in his obituary.",
+      "kind": "Marriage"
     }
   ],
   "issues": [
@@ -8163,12 +8318,13 @@
         "rosetta-kerr",
         "robert-blackwood"
       ],
-      "detail": "1879 Idana per 1912 history; earlier Pennsylvania claim. Death 1913 versus 1957.",
-      "next": "Find 1902 marriage record, Lincoln Cemetery stone or 1913 obituary, parents.",
+      "detail": "The 1912 history places her birth in Idana, while an earlier claim points to Pennsylvania. The cemetery memorial reports 20 April 1913, conflicting with 1957.",
+      "next": "Check Clay County’s 1902 marriage register, the Kansas death certificate and April 1913 Clay Center newspapers for her parents.",
       "sources": [
         "mcc",
         "kerr",
-        "wiki"
+        "wiki",
+        "rosetta-memorial"
       ],
       "status": "conflict"
     },
@@ -8348,18 +8504,25 @@
       "status": "resolved"
     },
     {
-      "title": "Robert Urie's possible second marriage",
+      "title": "Robert Urie and Mary Belle Blackwood · marriage record and possible children",
       "people": [
         "robert-blackwood",
         "john-w-blackwood",
         "mary-belle-black",
-        "rosetta-kerr"
+        "rosetta-kerr",
+        "glenn-foster-blackwood",
+        "wallace-bernard-blackwood"
       ],
-      "detail": "John W. is historically documented but the proposed parentage and marriage rest on a weak aggregator. Rosetta's possible 1913 death is not yet confirmed.",
-      "next": "Obtain marriage and birth records and confirm Rosetta's death date.",
+      "detail": "The cemetery index identifies the couple on the shared stone as spouses. Only the memorial links Glenn, John and Wallace as sons. Glenn’s obituary does not establish parentage.",
+      "next": "Locate the marriage return and compare the 1915, 1920 and 1925 households with birth records.",
       "sources": [
         "research",
-        "kerr"
+        "kerr",
+        "roosevelt-marker",
+        "roosevelt-index",
+        "mary-belle-memorial",
+        "glenn-obit",
+        "wichita-2010"
       ],
       "status": "open"
     },
@@ -8619,6 +8782,6 @@
       "root": "angela-cook"
     }
   ],
-  "sourceModified": "2026-12-27T14:07:17.683Z",
-  "sourceSha256": "88018603540f64e5f307e453b65a3ad7cb0f56e70268f76882c29613a3003953"
+  "sourceModified": "2026-12-27T14:23:01.639Z",
+  "sourceSha256": "6d980acea0cd03cf7d9f86fa5dec03137a6c3ae2c9848334201876507c97dde5"
 }

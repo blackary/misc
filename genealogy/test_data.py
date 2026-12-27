@@ -37,6 +37,22 @@ class AtlasTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             validate(d)
 
+    def test_release_guards(self):
+        for section, field, value in [
+            ("people", "branch", "Unknown family line"),
+            ("sources", "url", "http://example.org"),
+            ("people", "notes", "Call (317) 555-0100"),
+        ]:
+            with self.subTest(field=field), self.assertRaises(ValueError):
+                d = copy.deepcopy(self.data)
+                d[section][0][field] = value
+                validate(d)
+        for section in ("sources", "people"):
+            with self.subTest(section=section), self.assertRaises(ValueError):
+                d = copy.deepcopy(self.data)
+                d[section].append(dict(d[section][-1], id="orphan"))
+                validate(d)
+
     def test_no_cycles(self):
         d = copy.deepcopy(self.data)
         d["links"].append(dict(**{"from": "family", "to": "blackwood-parent"}, type="parent",

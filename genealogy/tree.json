@@ -7177,7 +7177,8 @@
       ],
       "place": "Warrenpoint, Ireland",
       "sources": [
-        "mcc"
+        "mcc",
+        "mcc-bible"
       ],
       "note": "Family Bible describes the voyage, departure and arrival.",
       "kind": "Migration"
@@ -7193,7 +7194,8 @@
       ],
       "place": "New York, New York",
       "sources": [
-        "mcc"
+        "mcc",
+        "mcc-bible"
       ],
       "note": "Travelled through Philadelphia toward Pittsburgh; arrived at Samuel Wallace's in Washington County on August 6.",
       "kind": "Migration"

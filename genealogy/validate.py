@@ -2,6 +2,8 @@
 from __future__ import annotations
 
 import argparse
+from datetime import date, datetime
+from urllib.parse import urlsplit
 import json
 import re
 from pathlib import Path
@@ -21,9 +23,24 @@ def validate(data: dict, public: bool = True) -> None:
     require(len(people) == len(data["people"]), "Duplicate person IDs")
     require(len(sources) == len(data["sources"]), "Duplicate source IDs")
 
+    date.fromisoformat(data["updated"])
+    require(bool(re.fullmatch(r"\d{4}-\d{2}-\d{2}", data["updated"])), "Invalid updated date")
+    if data.get("sourceModified"):
+        stamp = data["sourceModified"]
+        require(stamp.endswith("Z") and "T" in stamp, "Expected UTC sourceModified")
+        datetime.fromisoformat(stamp[:-1] + "+00:00")
+    if "sourceSha256" in data:
+        require(bool(re.fullmatch("[0-9a-fA-F]{64}", data["sourceSha256"])), "Invalid source checksum")
+    for source in sources.values():
+        if source.get("url"):
+            url = urlsplit(source["url"])
+            require(url.scheme == "https" and url.hostname and not url.username
+                    and not any(c.isspace() for c in source["url"]), "Invalid source URL")
+    used = set()
     def source_refs(item: dict) -> None:
-        require(bool(item.get("sources")), f"Missing source refs: {item}")
-        require(set(item["sources"]) <= sources.keys(), f"Unknown source: {item}")
+        require(bool(item.get("sources")), "Missing source references")
+        used.update(item["sources"])
+        require(set(item["sources"]) <= sources.keys(), "Unknown source")
 
     for p in people.values():
         require(p["name"] and p["branch"], f"Missing name/branch: {p['id']}")
@@ -39,8 +56,8 @@ def validate(data: dict, public: bool = True) -> None:
     seen = set()
     for l in data["links"]:
         a, b, kind = l["from"], l["to"], l["type"]
-        require(a in people and b in people and a != b, f"Invalid relationship: {a} → {b}")
-        require(kind in ("parent", "spouse") and l["status"] in statuses, f"Invalid link: {l}")
+        require(a in people and b in people and a != b, "Invalid relationship")
+        require(kind in ("parent", "spouse") and l["status"] in statuses, "Invalid link")
         key = (a, b, kind) if kind == "parent" else (*sorted((a, b)), kind)
         require(key not in seen, f"Duplicate link: {key}")
         seen.add(key)
@@ -63,7 +80,7 @@ def validate(data: dict, public: bool = True) -> None:
         visit(k)
     for section in ("events", "issues"):
         for x in data[section]:
-            require(bool(x["title"]) and set(x["people"]) <= people.keys(), f"Invalid {section} record: {x}")
+            require(bool(x["title"]) and set(x["people"]) <= people.keys(), "Invalid event or issue")
             source_refs(x)
             if section == "events":
                 require(type(x["year"]) is int and 1 <= x["year"] <= 2200, "Invalid event year")
@@ -75,7 +92,13 @@ def validate(data: dict, public: bool = True) -> None:
     for b in data["branches"]:
         require(b["root"] in people and b["label"], "Invalid branch")
     if public:
+        require(used == set(sources), "Unused source")
+        connected = {l[k] for l in data["links"] for k in ("from", "to")}
+        require(connected == set(people), "Unconnected person")
+        branches = {b["label"] for b in data["branches"]}
+        require(all(p["branch"] in branches for p in people.values()), "Unknown branch")
         serialized = json.dumps(data)
+        require(not re.search(r"(?<!\d)(?:\+?1[-. ]?)?\(?\d{3}\)?[-. ]\d{3}[-. ]\d{4}\b", serialized), "Possible phone number")
         require(not re.search(r"\b\d{3}-\d{2}-\d{4}\b", serialized), "Possible US Social Security number")
         require(not re.search(r"[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}", serialized), "Possible email address")
     print(f"Validated {len(people)} people, {len(data['links'])} links, {len(sources)} sources, "

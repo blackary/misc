@@ -3,6 +3,8 @@ name: Deploy static content to Pages
 
 on:
   # Runs on pushes targeting the default branch
+  pull_request:
+    branches: ["main"]
   push:
     branches: ["main"]
 
@@ -18,12 +20,31 @@ permissions:
 # Allow only one concurrent deployment, skipping runs queued between the run in-progress and latest queued.
 # However, do NOT cancel in-progress runs as we want to allow these production deployments to complete.
 concurrency:
-  group: "pages"
+  group: ${{ github.event_name == 'pull_request' && format('atlas-pr-{0}', github.event.number) || 'pages' }}
   cancel-in-progress: false
 
 jobs:
-  # Single deploy job since we're just deploying
+  validate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate public atlas and run regression checks
+        run: |
+          python3 genealogy/validate.py
+          python3 genealogy/test_data.py
+          node --check genealogy/app.js
+          node --check genealogy/search.js
+          node genealogy/test_search.js
+          python3 -m json.tool genealogy/tree.schema.json > /dev/null
+          python3 genealogy/atlas_cli.py --help > /dev/null
+
   deploy:
+    needs: validate
+    if: github.event_name != 'pull_request'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

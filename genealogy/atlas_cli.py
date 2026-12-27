@@ -1,0 +1,68 @@
+"""Summarize atlas changes or validate and apply a single public person patch."""
+import argparse
+import json
+import subprocess
+from pathlib import Path
+
+from validate import validate
+
+TREE = Path(__file__).with_name("tree.json")
+
+
+def index(section, rows):
+    def key(row):
+        if section == "links":
+            pair = (row["from"], row["to"])
+            if row["type"] == "spouse":
+                pair = tuple(sorted(pair))
+            return row["type"], pair
+        if section == "events":
+            return row["title"], row["year"], tuple(row["people"])
+        return row.get("id") or row.get("label") or row["title"]
+
+    return {key(row): row for row in rows}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    commands = parser.add_subparsers(dest="command", required=True)
+    diff = commands.add_parser("diff-summary")
+    diff.add_argument("--base", type=Path, help="Baseline JSON instead of Git HEAD")
+    upsert = commands.add_parser("upsert-person")
+    upsert.add_argument("patch", type=Path, help="JSON object with a stable id")
+    upsert.add_argument("--write", action="store_true", help="Apply after validation")
+    args = parser.parse_args()
+    raw = TREE.read_bytes()
+    data = json.loads(raw)
+    if args.command == "diff-summary":
+        old = json.loads(args.base.read_bytes() if args.base else subprocess.check_output(
+            ["git", "show", "HEAD:genealogy/tree.json"], cwd=TREE.parent
+        ))
+        for section in ("people", "links", "sources", "events", "issues", "branches"):
+            a, b = index(section, old[section]), index(section, data[section])
+            changed = sum(a[k] != b[k] for k in a.keys() & b.keys())
+            print(f"- {section}: +{len(b.keys()-a.keys())} / ~{changed} / -{len(a.keys()-b.keys())}")
+        return
+    patch = json.loads(args.patch.read_bytes())
+    if not isinstance(patch, dict) or not patch.get("id"):
+        parser.error("Expected a person object with id")
+    if patch.keys() - set().union(*(p.keys() for p in data["people"])):
+        parser.error("Unexpected person fields")
+    person = next((p for p in data["people"] if p["id"] == patch["id"]), None)
+    if person is None:
+        person = {}
+        data["people"].append(person)
+    person.update(sorted(patch.items()))
+    validate(data)
+    if args.write:
+        if TREE.read_bytes() != raw:
+            parser.error("Atlas changed during validation")
+        tmp = TREE.with_suffix(".json.tmp")
+        with tmp.open("x", encoding="utf-8") as f:
+            json.dump(data, f, ensure_ascii=False, indent=2)
+            f.write("\n")
+        tmp.replace(TREE)
+
+
+if __name__ == "__main__":
+    main()

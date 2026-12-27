@@ -48,3 +48,24 @@ assert.deepEqual(
 );
 assert.ok(filterRanked(ranked, "Henry Blackwood", "all").length > 2);
 console.log("Smart vs all fields: passed");
+
+const { formatDate } = require("./search.js");
+for (const [input, expected] of [
+  ["1885-02-07?", "Feb 7, 1885?"],
+  ["1966-09", "Sep 1966"],
+  ["1927-08-03 / 1927-08-08", "Aug 3, 1927 / Aug 8, 1927"],
+  ["1807-03-25 or 1807-05-25", "Mar 25, 1807 or May 25, 1807"],
+  ["1880-08-05/06", "Aug 5/6, 1880"],
+  ["3 Sep 1902", "Sep 3, 1902"],
+  ["25 December 1955", "Dec 25, 1955"],
+  ["c. 1845", "c. 1845"],
+  ["1900-02-29", "1900-02-29"],
+  ["2000-02-29", "Feb 29, 2000"],
+  ["1900-04-30/31", "1900-04-30/31"],
+]) {
+  assert.equal(formatDate(input), expected);
+  assert.equal(formatDate(expected), expected);
+}
+const sample = { name: "Example", birth: "1885-02-07?" };
+assert(score(sample, "Feb 7, 1885") > 0);
+assert(score(sample, "1885-02-07") > 0);

@@ -8,6 +8,30 @@ const AtlasSearch = (() => {
       .replace(/[^a-z0-9]+/g, " ")
       .trim();
   const words = (x) => norm(x).split(" ").filter(Boolean);
+  const months = [
+    "January", "February", "March", "April", "May", "June",
+    "July", "August", "September", "October", "November", "December",
+  ];
+  // Replace complete tokens only. Keep uncertainty, alternatives and ranges intact.
+  function formatDate(value) {
+    function token(raw, year, month, day, alternate) {
+      const label = months[+month - 1]?.slice(0, 3);
+      if (!label) return raw;
+      if (!day) return label + " " + year;
+      const last = new Date(Date.UTC(+year, +month, 0)).getUTCDate();
+      if (+day < 1 || +day > last || (alternate && (+alternate < 1 || +alternate > last)))
+        return raw;
+      const days = String(+day) + (alternate ? "/" + Number(alternate) : "");
+      return label + " " + days + ", " + year;
+    }
+    return String(value ?? "")
+      .replace(/\b(\d{4})-(\d{2})(?:-(\d{2})(?:\/(\d{2}))?)?\b(?!-\d)/g, token)
+      .replace(/\b(\d{1,2}) ([A-Za-z]+) (\d{4})\b/g, (raw, day, name, year) => {
+        const index = months.findIndex((m) => m === name || m.slice(0, 3) === name);
+        return token(raw, year, index + 1, day);
+      });
+  }
+
   function near(a, b) {
     if (a.length < 4 || Math.abs(a.length - b.length) > 1) return false;
     let i = 0,
@@ -62,6 +86,8 @@ const AtlasSearch = (() => {
         person.place,
         person.birth,
         person.death,
+        formatDate(person.birth),
+        formatDate(person.death),
         person.notes,
       ].join(" "),
     );
@@ -85,7 +111,7 @@ const AtlasSearch = (() => {
     if (scope === "names") return names;
     return scope === "smart" && names.length ? names : matches;
   }
-  return { norm, score, filterRanked };
+  return { norm, score, filterRanked, formatDate };
 })();
 if (typeof module !== "undefined" && module.exports)
   module.exports = AtlasSearch;

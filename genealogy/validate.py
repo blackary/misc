@@ -1,0 +1,90 @@
+"""Validate an atlas data file before publishing: python genealogy/validate.py."""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+from pathlib import Path
+
+
+def validate(data: dict, public: bool = True) -> None:
+    def require(condition: bool, message: str) -> None:
+        if not condition:
+            raise ValueError(message)
+
+    require(data.get("schemaVersion") == 1, "Unsupported schema version")
+    for key in ("people", "links", "sources", "events", "issues", "branches"):
+        require(isinstance(data.get(key), list), f"Invalid {key} list")
+    statuses = {"supported", "tentative", "conflict"}
+    people = {p["id"]: p for p in data["people"]}
+    sources = {s["id"]: s for s in data["sources"]}
+    require(len(people) == len(data["people"]), "Duplicate person IDs")
+    require(len(sources) == len(data["sources"]), "Duplicate source IDs")
+
+    def source_refs(item: dict) -> None:
+        require(bool(item.get("sources")), f"Missing source refs: {item}")
+        require(set(item["sources"]) <= sources.keys(), f"Unknown source: {item}")
+
+    for p in people.values():
+        require(p["name"] and p["branch"], f"Missing name/branch: {p['id']}")
+        require(p["status"] in statuses, f"Invalid status: {p['id']}")
+        source_refs(p)
+        if public and p.get("private"):
+            require(not any(p.get(k) for k in ("birth", "death", "place", "aliases")), f"Private details in {p['id']}")
+            require("private" in p["name"].lower() or p["id"] == "family", f"Non-anonymous private name: {p['id']}")
+        if public and not p.get("private"):
+            birth = re.search(r"\b(19\d{2}|20\d{2})\b", p.get("birth", ""))
+            require(not birth or int(birth[0]) < 1920 or p.get("death"), f"Possibly living person: {p['id']}")
+    graph = {key: [] for key in people}
+    seen = set()
+    for l in data["links"]:
+        a, b, kind = l["from"], l["to"], l["type"]
+        require(a in people and b in people and a != b, f"Invalid relationship: {a} → {b}")
+        require(kind in ("parent", "spouse") and l["status"] in statuses, f"Invalid link: {l}")
+        key = (a, b, kind) if kind == "parent" else (*sorted((a, b)), kind)
+        require(key not in seen, f"Duplicate link: {key}")
+        seen.add(key)
+        source_refs(l)
+        if kind == "parent":
+            graph[a].append(b)
+    visiting, done = set(), set()
+
+    def visit(k: str) -> None:
+        require(k not in visiting, f"Parentage cycle involving {k}")
+        if k in done:
+            return
+        visiting.add(k)
+        for child in graph[k]:
+            visit(child)
+        visiting.remove(k)
+        done.add(k)
+
+    for k in graph:
+        visit(k)
+    for section in ("events", "issues"):
+        for x in data[section]:
+            require(bool(x["title"]) and set(x["people"]) <= people.keys(), f"Invalid {section} record: {x}")
+            source_refs(x)
+            if section == "events":
+                require(type(x["year"]) is int and 1 <= x["year"] <= 2200, "Invalid event year")
+                if public:
+                    require(not any(people[k]["private"] for k in x["people"]), "Private connector in public timeline")
+            else:
+                require(x["status"] in ("open", "conflict", "resolved"), "Invalid research status")
+    require(bool(data["branches"]), "No branches")
+    for b in data["branches"]:
+        require(b["root"] in people and b["label"], "Invalid branch")
+    if public:
+        serialized = json.dumps(data)
+        require(not re.search(r"\b\d{3}-\d{2}-\d{4}\b", serialized), "Possible US Social Security number")
+        require(not re.search(r"[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}", serialized), "Possible email address")
+    print(f"Validated {len(people)} people, {len(data['links'])} links, {len(sources)} sources, "
+          f"{len(data['events'])} events, {len(data['issues'])} research questions.")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("path", type=Path, nargs="?", default=Path(__file__).with_name("tree.json"))
+    parser.add_argument("--private", action="store_true", help="Validate a local-only file; never commit it")
+    args = parser.parse_args()
+    validate(json.loads(args.path.read_text()), public=not args.private)

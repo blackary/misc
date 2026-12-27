@@ -1,0 +1,91 @@
+# Blackwood Family Atlas
+
+A static, responsive genealogy explorer hosted by GitHub Pages at `/misc/genealogy/`.
+There is no build step, external API, analytics, font service, or JavaScript dependency.
+
+## Updating the atlas
+
+The research document is the **source of truth**, and `tree.json` is its structured,
+public-safe projection. The explorer loads the JSON at runtime, so a data change
+automatically updates the tree, profiles, search, people index, branches, timeline,
+research ledger, and source index. No HTML/CSS/JS changes are necessary.
+
+When the research document is updated:
+
+1. Read the latest authorized copy of the family research document in Google Docs.
+   Read the addenda first: corrections based on stronger sources supersede earlier
+   notes. Do not change document sharing or publish its raw content.
+2. Compare it against `tree.json`. Add people, aliases, links, dated events,
+   evidence, and research questions; update existing records using their stable IDs.
+   Do not silently delete competing claims: move them into the notes/ledger and
+   mark the status accordingly.
+3. Review privacy manually. This is a **public repository**. Include only historical
+   deceased persons or persons securely known to have lived long ago, historical
+   locations and non-sensitive notes. Anonymize recent-generation connectors and
+   never publish living people's names, ages, precise birth dates, current addresses,
+   contact details, health information, minor children, or identifying numbers.
+   Do not put sensitive data anywhere in the Git history, even a branch or draft PR.
+4. Run `python genealogy/validate.py` and `node --check genealogy/app.js`.
+   Review the diff, especially new or corrected links, and the rendered browser.
+5. Commit only the public-safe `tree.json` update and open a PR. Once merged,
+   the existing Pages workflow publishes the update. Bump the `updated` date.
+
+### Prompt for an authorized research agent
+
+> When you finish updating the family research document, synchronize the historical
+> research into blackary/misc/genealogy/tree.json following this README. Preserve
+> stable IDs, correct superseded data, retain conflicts, attach individual sources
+> to each relationship, and never expose living-person or sensitive information
+> in the public repository. Validate the JSON, inspect the diff, and open a PR for
+> review. If the document hasn't materially changed, don't commit.
+
+This workflow intentionally does not provide a public URL for the private Google
+Doc, nor does it ask the browser for access tokens. Direct live synchronization
+from a private unstructured Google Doc would require a secure authorized service
+and an extraction/review process; this file-based workflow is the safe alternative.
+
+### Local private data
+
+Use **Open data file** in the explorer to load a compatible JSON on your own device.
+The file is parsed in-memory; it is never uploaded, saved to local storage, or
+shared. Refreshing the page restores the public dataset. Do not commit a private
+file, even temporarily. To validate one locally use
+`python genealogy/validate.py --private /path/to/private.json`.
+
+## Data format (schema version 1)
+
+- `people`: stable unique `id`, `name`, `branch`, text `birth`, `death`,
+  `place`, `notes`, optional `aliases` array, `sources` source ID array,
+  `status` (supported/tentative/conflict), and optional `private` boolean.
+  Keep dates as strings so ranges, approximate and competing dates remain visible.
+- `links`: `from`, `to` person IDs, `type` (parent/spouse), `status`,
+  `sources`, and `note`. **Parent links point parent → child.** One direction is
+  sufficient for spouse links. Do not insert a speculative relationship as supported.
+- `sources`: unique `id`, `title`, `kind`, optional HTTPS `url`, `detail`.
+- `events`: numeric `year`, human-readable `date`, `title`, `people` ID array,
+  `place`, `sources`, `note`, and `kind` (Migration/Marriage/Faith/Record/Milestone).
+  Birth/death events are generated from people when requested in the timeline.
+- `issues`: `title`, `people`, `detail`, `next`, `sources`,
+  `status` (open/conflict/resolved).
+- `branches`: `label` and `root` person ID for navigation shortcuts.
+- `updated`: ISO date of the public projection. `schemaVersion`: 1.
+
+Evidence label **supported** means the supplied research has affirmative evidence,
+not that every detail has been proven by an original record. **Tentative** denotes
+a working hypothesis; **conflict** denotes competing evidence. Sources distinguish
+original records, contemporary histories, indexes, and user-contributed trees.
+
+## Local preview and checks
+
+From the repo root:
+
+```sh
+python genealogy/validate.py
+node --check genealogy/app.js
+python -m http.server 8000
+```
+
+Open `http://localhost:8000/genealogy/`. Test the tree in both directions, turn
+hypotheses off, change generations and zoom, search aliases (e.g. Eleseander),
+filter by year/branch/evidence, jump across the timeline, inspect a source and
+research question, and load the public JSON locally with the file picker.

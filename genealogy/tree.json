@@ -1,0 +1,4686 @@
+{
+  "schemaVersion": 1,
+  "title": "Blackwood family atlas",
+  "updated": "2026-12-26",
+  "description": "Historical family research, with evidence and working hypotheses distinguished.",
+  "people": [
+    {
+      "id": "family",
+      "name": "Family today",
+      "branch": "Blackwood",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "Recent generations are deliberately anonymous in this public edition.",
+      "sources": [
+        "research"
+      ],
+      "status": "supported",
+      "private": true,
+      "aliases": []
+    },
+    {
+      "id": "blackwood-parent",
+      "name": "Blackwood parent · private",
+      "branch": "Blackwood",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "",
+      "sources": [
+        "research"
+      ],
+      "status": "supported",
+      "private": true,
+      "aliases": []
+    },
+    {
+      "id": "faris-parent",
+      "name": "Faris parent · private",
+      "branch": "Faris",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "",
+      "sources": [
+        "research"
+      ],
+      "status": "supported",
+      "private": true,
+      "aliases": []
+    },
+    {
+      "id": "blackwood-grandparent",
+      "name": "Blackwood grandparent · private",
+      "branch": "Blackwood",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "",
+      "sources": [
+        "research"
+      ],
+      "status": "supported",
+      "private": true,
+      "aliases": []
+    },
+    {
+      "id": "cole-grandparent",
+      "name": "Cole grandparent · private",
+      "branch": "Cole / Scott",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "",
+      "sources": [
+        "research"
+      ],
+      "status": "supported",
+      "private": true,
+      "aliases": []
+    },
+    {
+      "id": "faris-grandparent",
+      "name": "Faris grandparent · private",
+      "branch": "Faris",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "",
+      "sources": [
+        "research"
+      ],
+      "status": "supported",
+      "private": true,
+      "aliases": []
+    },
+    {
+      "id": "blackwood-greatgrandparent",
+      "name": "Blackwood great-grandparent · private",
+      "branch": "Blackwood",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "",
+      "sources": [
+        "research"
+      ],
+      "status": "supported",
+      "private": true,
+      "aliases": []
+    },
+    {
+      "id": "scott-greatgrandparent",
+      "name": "Scott great-grandparent · private",
+      "branch": "Cole / Scott",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "",
+      "sources": [
+        "research"
+      ],
+      "status": "supported",
+      "private": true,
+      "aliases": []
+    },
+    {
+      "id": "thomas-blackwood",
+      "name": "Thomas Blackwood",
+      "branch": "Blackwood",
+      "birth": "",
+      "death": "",
+      "place": "County Tyrone, Ireland",
+      "notes": "Farmer; father of eleven children named in Samuel's 1891 biography. Andrew as his father remains unproved.",
+      "sources": [
+        "ohio",
+        "wiki"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "martha-aiken",
+      "name": "Martha Jane Aiken",
+      "branch": "Blackwood",
+      "birth": "",
+      "death": "",
+      "place": "Ulster, Ireland",
+      "notes": "Named as Thomas's spouse in a contributed family tree, not identified in the 1891 biography.",
+      "sources": [
+        "wiki"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "andrew-blackwood",
+      "name": "Andrew Blackwood?",
+      "branch": "Blackwood",
+      "birth": "",
+      "death": "",
+      "place": "Ireland",
+      "notes": "Possible father of Thomas; no record connects the two. Do not conflate with other Andrew Blackwoods.",
+      "sources": [
+        "research"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "samuel-blackwood",
+      "name": "Samuel Morrow Blackwood",
+      "branch": "Blackwood",
+      "birth": "1810",
+      "death": "1889-10-21",
+      "place": "County Tyrone, Ireland",
+      "notes": "Farmer, Covenanter from youth. Emigrated with sister Margaret to Ohio, lived in Lawrence County, Pennsylvania for six years, then Harrison County, Ohio. Married 18 Dec 1844.",
+      "sources": [
+        "ohio",
+        "john"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "margaret-martin",
+      "name": "Margaret Martin / Morgan",
+      "branch": "Blackwood",
+      "birth": "c. 1823",
+      "death": "",
+      "place": "Ohio",
+      "notes": "FamilySearch gives Martin; 1891 biography OCR gives Morgan. Examine original print and marriage register.",
+      "sources": [
+        "ohio",
+        "john"
+      ],
+      "status": "conflict",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "william-blackwood",
+      "name": "William Blackwood",
+      "branch": "Blackwood",
+      "birth": "1847-09-22",
+      "death": "1921 or 1929",
+      "place": "Glencoe, Ohio",
+      "notes": "Married Nancy Ellen 4 Apr 1871, DeWitt, Iowa. The 1912 family history gives 1847; online trees differ (1846 and two death dates). Twelve children in the family history.",
+      "sources": [
+        "mcc",
+        "wiki",
+        "ohio"
+      ],
+      "status": "conflict",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "nancy-mcclenahan",
+      "name": "Nancy Ellen McClenahan",
+      "branch": "McClenahan / Urie",
+      "birth": "1847-04-15",
+      "death": "1902-02-05",
+      "place": "Fairview, Ohio",
+      "notes": "1912 genealogy gives birth 1847 and death at Idana, Kansas, burial Lincoln Cemetery. Earlier WikiTree dates 1850–1929 are superseded by stronger family-history evidence.",
+      "sources": [
+        "mcc",
+        "wiki"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "robert-blackwood",
+      "name": "Robert Urie Blackwood",
+      "branch": "Blackwood",
+      "birth": "1880-05-20",
+      "death": "1945-04-09",
+      "place": "Idana, Kansas",
+      "notes": "Married Rosetta Kerr on 3 Sep 1902. Parentage of John W. Blackwood and possible second marriage are unresolved.",
+      "sources": [
+        "mcc",
+        "wiki"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "rosetta-kerr",
+      "name": "Rosetta Xemenia Kerr",
+      "branch": "Blackwood",
+      "birth": "1879-01-28",
+      "death": "1913 or 1957",
+      "place": "Idana, Kansas",
+      "notes": "1912 family history gives January 28, Idana, and that she taught school. Earlier WikiTree-derived date/place differ. 1913 cemetery index death is more plausible than 1957; obtain gravestone or death notice.",
+      "sources": [
+        "mcc",
+        "ss",
+        "kerr",
+        "wiki"
+      ],
+      "status": "conflict",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "henry-blackwood",
+      "name": "Henry George Blackwood",
+      "branch": "Blackwood",
+      "birth": "1903-08-18",
+      "death": "1996-12-17",
+      "place": "Idana, Kansas",
+      "notes": "Married Florence Jane Wright 15 May 1925, Gove County, Kansas. Eleven children in full Beatty genealogy; one obituary says ten. FamilySearch suggests later marriage to Alice Ferne Weaver in 1950.",
+      "sources": [
+        "mcc",
+        "ss",
+        "beatty",
+        "obits",
+        "henryfs"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "florence-wright",
+      "name": "Florence Jane Wright",
+      "branch": "Wright / Beatty",
+      "birth": "1904-06-06",
+      "death": "1942",
+      "place": "Greenville, Pennsylvania",
+      "notes": "Daughter of Earl and Ora; census abstracts corroborate. Death 26 April (Beatty) versus 26 May (earlier WikiTree assignment), unresolved.",
+      "sources": [
+        "beatty",
+        "censuswright",
+        "wiki"
+      ],
+      "status": "conflict",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "barbara-mitchell",
+      "name": "Barbara Jo Mitchell",
+      "branch": "Mitchell / Allen",
+      "birth": "1939",
+      "death": "2014",
+      "place": "Topeka, Kansas",
+      "notes": "Obituary identifies parents as Edwin Mitchell and Minnie Allen. Later married Jack Wallace.",
+      "sources": [
+        "barbara",
+        "wallace"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "edwin-mitchell",
+      "name": "Edwin Mitchell",
+      "branch": "Mitchell / Allen",
+      "birth": "",
+      "death": "",
+      "place": "Topeka, Kansas",
+      "notes": "Father named in Barbara's obituary. Candidate Edwin Orland Mitchell (1906–1978) is not yet established as the same man.",
+      "sources": [
+        "barbara",
+        "mitchell"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "minnie-allen",
+      "name": "Minnie Allen",
+      "branch": "Mitchell / Allen",
+      "birth": "",
+      "death": "",
+      "place": "Topeka, Kansas",
+      "notes": "Mother named in Barbara's obituary; no confirmed dates or parents. Same-name burial records do not establish identity.",
+      "sources": [
+        "barbara"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "jack-wallace",
+      "name": "Jack A. Wallace",
+      "branch": "Mitchell / Allen",
+      "birth": "1927",
+      "death": "2009",
+      "place": "Muncie, Indiana",
+      "notes": "Barbara's later husband. Bell Telephone directory artist; marriage date unknown.",
+      "sources": [
+        "wallace"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "jim-cole",
+      "name": "Jim Cole",
+      "branch": "Cole / Scott",
+      "birth": "",
+      "death": "before 2012",
+      "place": "",
+      "notes": "Full legal name, dates and parents unknown. The Cole branch stops here.",
+      "sources": [
+        "cole"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "howard-scott",
+      "name": "Howard B. Scott",
+      "branch": "Cole / Scott",
+      "birth": "c. 1902–1903",
+      "death": "",
+      "place": "Henry County, Indiana",
+      "notes": "1950 census: 47, Indiana-born, self-employed farmer. Earlier c.1906 birth and c.1960 death estimates should not be treated as established. Parents unknown.",
+      "sources": [
+        "scott",
+        "scottobits",
+        "scottwiki"
+      ],
+      "status": "conflict",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "ruth-reynolds",
+      "name": "Ruth M. Reynolds",
+      "branch": "Cole / Scott",
+      "birth": "1906–1907",
+      "death": "1992",
+      "place": "Henry County, Indiana",
+      "notes": "1950 census confirms spouse and approximate age. Later surname Thomas may indicate remarriage; date and spouse not established.",
+      "sources": [
+        "scott",
+        "scottobits",
+        "scottwiki"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "ben-reynolds",
+      "name": "Benjamin Franklin Reynolds",
+      "branch": "Reynolds",
+      "birth": "1883-03-08",
+      "death": "1942-10-23",
+      "place": "Middletown, Indiana",
+      "notes": "Son of James and Mary; 1884 county history names him and gives birth date.",
+      "sources": [
+        "reynolds",
+        "scottwiki"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "charity-wisehart",
+      "name": "Charity Estella Wisehart",
+      "branch": "Wisehart / McCarty",
+      "birth": "1879-08-11",
+      "death": "1942-12-27",
+      "place": "Henry County, Indiana",
+      "notes": "Named as daughter of Nelson and Nancy in Nelson's contemporary biography.",
+      "sources": [
+        "wisehart",
+        "scottwiki"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "james-reynolds",
+      "name": "James Reynolds",
+      "branch": "Reynolds",
+      "birth": "1858-12-19",
+      "death": "1916-03-10",
+      "place": "Cincinnati, Ohio",
+      "notes": "Farmer; married Mary M. Hodson 25 May 1882 per 1884 history (22 June per tree). United Brethren.",
+      "sources": [
+        "reynolds",
+        "scottwiki"
+      ],
+      "status": "conflict",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "mary-hodson",
+      "name": "Mary Mahalia Hodson",
+      "branch": "Hodson / Quaker",
+      "birth": "1853-06-29",
+      "death": "1935",
+      "place": "Greensboro, North Carolina",
+      "notes": "1884 history names parents John and Ann. Later quoted as informant in Walker's family genealogy, naming grandfather George Washington Hodson.",
+      "sources": [
+        "reynolds",
+        "quaker",
+        "scottwiki"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "alex-reynolds",
+      "name": "Alexander Reynolds",
+      "branch": "Reynolds",
+      "birth": "1827-03-31",
+      "death": "1892",
+      "place": "County Westmeath, Ireland",
+      "notes": "Immigrated around 1849; lived Cincinnati 18 years; farm west of Cadiz, Indiana from March 1867. Census spelling Eleseander/Raynols; earlier birth estimate 1826.",
+      "sources": [
+        "reynolds",
+        "scottwiki"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "Eleseander Reynolds",
+        "Raynols"
+      ]
+    },
+    {
+      "id": "fannie-cluggish",
+      "name": "Fannie Cluggish",
+      "branch": "Reynolds",
+      "birth": "c. 1840",
+      "death": "1907?",
+      "place": "County Down, Ireland",
+      "notes": "Married Alexander 10 Dec 1855. 1884 bio differs from web tree's Frances, Belfast, 1833. Brought up Episcopalian; later United Brethren.",
+      "sources": [
+        "reynolds",
+        "scottwiki"
+      ],
+      "status": "conflict",
+      "private": false,
+      "aliases": [
+        "Frances Reynolds"
+      ]
+    },
+    {
+      "id": "john-hodson",
+      "name": "John T. Hodson",
+      "branch": "Hodson / Quaker",
+      "birth": "1818-10-26",
+      "death": "1883-12-20",
+      "place": "Highland County, Ohio",
+      "notes": "John and Ann named as Mary's parents in 1884 biography; exact middle initial and dates derive from tree and census citations.",
+      "sources": [
+        "reynolds",
+        "hodsoncensus",
+        "quaker"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "ann-hodson",
+      "name": "Ann Hodson",
+      "branch": "Hodson / Quaker",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "Identified as Mary's mother in 1884 history. Possible Sarah Ann Williams identification has conflicting dates; marriage record needed.",
+      "sources": [
+        "reynolds",
+        "quaker"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "gw-hodson",
+      "name": "George Washington Hodson",
+      "branch": "Hodson / Quaker",
+      "birth": "c. 1770–1772",
+      "death": "1831 or 1837",
+      "place": "North Carolina",
+      "notes": "Mary's recollection names him as grandfather. Migrated North Carolina to Ohio to Indiana. Possible Friends heritage, formal membership not established.",
+      "sources": [
+        "quaker"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "sarah-powell",
+      "name": "Sarah Elizabeth Powell",
+      "branch": "Hodson / Quaker",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "Proposed spouse of George Washington; reported marriage 1798. Original records needed.",
+      "sources": [
+        "quaker"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "george-hodson-jr",
+      "name": "George Hodson Jr.",
+      "branch": "Hodson / Quaker",
+      "birth": "c. 1737",
+      "death": "1813",
+      "place": "North Carolina",
+      "notes": "Will dated 1808, probate 1813, needs inspection. Secondary research reports disownment for marriage c.1764, readmission 1797 and transfer 1798.",
+      "sources": [
+        "quaker"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "rachel-oldham",
+      "name": "Rachel (possibly Oldham)",
+      "branch": "Hodson / Quaker",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "Married George Jr. c.1764; surname and alternative identity need verification.",
+      "sources": [
+        "quaker"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "george-hodson-sr",
+      "name": "George Hodson Sr.",
+      "branch": "Hodson / Quaker",
+      "birth": "c. 1700–1701",
+      "death": "1774",
+      "place": "",
+      "notes": "Married Mary Thatcher 21 Feb 1729, Old Swedes Church, Wilmington. Will dated 5 Jun 1764 reportedly names George Jr. Moved to North Carolina from Pennsylvania/Delaware.",
+      "sources": [
+        "quaker"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "mary-thatcher",
+      "name": "Mary Thatcher",
+      "branch": "Hodson / Quaker",
+      "birth": "",
+      "death": "",
+      "place": "Pennsylvania / Delaware",
+      "notes": "Reported disownment in 1729 for marriage outside Friends' prescribed procedure. Proposed parents Jonathan Thatcher and Hannah Dicks.",
+      "sources": [
+        "quaker"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "jonathan-thatcher",
+      "name": "Jonathan Thatcher",
+      "branch": "Hodson / Quaker",
+      "birth": "1667",
+      "death": "",
+      "place": "Uffington, Berkshire, England",
+      "notes": "Local history says arrived Pennsylvania 1685 and land patented 1694; father Richard named. Original records needed.",
+      "sources": [
+        "thatcher",
+        "quaker"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "hannah-dicks",
+      "name": "Hannah Dicks",
+      "branch": "Hodson / Quaker",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "Proposed mother of Mary Thatcher; parents not established.",
+      "sources": [
+        "quaker"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "richard-thatcher",
+      "name": "Richard Thatcher",
+      "branch": "Hodson / Quaker",
+      "birth": "",
+      "death": "",
+      "place": "England",
+      "notes": "Named as Jonathan's father in township history; possible wife unproved.",
+      "sources": [
+        "thatcher"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "nelson-wisehart",
+      "name": "Nelson W. Wisehart",
+      "branch": "Wisehart / McCarty",
+      "birth": "1839-06-28",
+      "death": "1913-06-10",
+      "place": "Indiana",
+      "notes": "County history says Fall Creek Township, prior tree says Frankfort. Farmer, Methodist Episcopal. Biography names parents, wife Nancy and six surviving children.",
+      "sources": [
+        "wisehart",
+        "scottwiki"
+      ],
+      "status": "conflict",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "nancy-mccarty",
+      "name": "Nancy Ann McCarty",
+      "branch": "Wisehart / McCarty",
+      "birth": "1843-11-26",
+      "death": "1927-08-09",
+      "place": "Hancock County, Indiana",
+      "notes": "Married Nelson in Hancock County. Proposed mother Angela Cook McCarty derives from a photo caption.",
+      "sources": [
+        "wisehart",
+        "scottwiki"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "james-wisehart",
+      "name": "James F. Wisehart",
+      "branch": "Wisehart / McCarty",
+      "birth": "1807-05-25",
+      "death": "1868-10-24",
+      "place": "Montgomery County, Virginia",
+      "notes": "Moved Virginia to Ohio to Fall Creek Township, Indiana. Proposed parents Thomas and Mary not independently proved.",
+      "sources": [
+        "wisehart",
+        "adair",
+        "scottwiki"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "sarah-fowler",
+      "name": "Sarah Fowler",
+      "branch": "Wisehart / McCarty",
+      "birth": "1812-03-07",
+      "death": "1890-06-30",
+      "place": "Virginia or New York",
+      "notes": "1884 biography reports Virginia native, online tree says New York; parents unproved.",
+      "sources": [
+        "wisehart",
+        "scottwiki"
+      ],
+      "status": "conflict",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "thomas-wisehart",
+      "name": "Thomas Jefferson Wisehart",
+      "branch": "Wisehart / McCarty",
+      "birth": "",
+      "death": "",
+      "place": "Virginia",
+      "notes": "Marriage abstract records Thomas and Mary 27 Jul 1805. Link to James F. is a working hypothesis.",
+      "sources": [
+        "adair"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "mary-adair",
+      "name": "Mary Adair / Addair",
+      "branch": "Wisehart / McCarty",
+      "birth": "",
+      "death": "",
+      "place": "Virginia",
+      "notes": "Marriage abstract names father James Addair, but link to James F. Wisehart is not yet proved.",
+      "sources": [
+        "adair"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "james-adair",
+      "name": "James Addair",
+      "branch": "Wisehart / McCarty",
+      "birth": "",
+      "death": "",
+      "place": "Virginia",
+      "notes": "Named as Mary's father in derivative marriage abstract.",
+      "sources": [
+        "adair"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": [
+        "James Adair"
+      ]
+    },
+    {
+      "id": "angela-cook",
+      "name": "Angela Cook McCarty",
+      "branch": "Wisehart / McCarty",
+      "birth": "c. 1823",
+      "death": "c. 1890",
+      "place": "Hancock County, Indiana",
+      "notes": "Proposed mother of Nancy from family photo caption; original records needed.",
+      "sources": [
+        "scottwiki"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "earl-wright",
+      "name": "Earl Morrison Wright",
+      "branch": "Wright / Beatty",
+      "birth": "1879-03-27",
+      "death": "1953-05-05",
+      "place": "Mercer County, Pennsylvania",
+      "notes": "Farmer and carpenter. Married Ora on 24 Jun 1903. Moved to Kansas around 1905; buried Quinter.",
+      "sources": [
+        "beatty",
+        "earl",
+        "censuswright"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "ora-nelson",
+      "name": "Ora Lillian Nelson",
+      "branch": "Wright / Beatty",
+      "birth": "1880-08-05/06",
+      "death": "1957-01-24",
+      "place": "near Cochranton, Pennsylvania",
+      "notes": "Also appears as Orinda in 1900 census. Census and marriage records corroborate daughter Florence.",
+      "sources": [
+        "earl",
+        "censuswright",
+        "nelson"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "Orinda Nelson"
+      ]
+    },
+    {
+      "id": "david-nelson",
+      "name": "W. David Nelson",
+      "branch": "Wright / Beatty",
+      "birth": "1828-05-20",
+      "death": "1914-12-20",
+      "place": "near Greenville, Pennsylvania",
+      "notes": "Farmer and schoolteacher; married Lilah Mariah 26 Aug 1858, Jackson Township. Buried Cochranton Cemetery.",
+      "sources": [
+        "nelson",
+        "earl"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "lilah-rodgers",
+      "name": "Lilah Mariah Rodgers",
+      "branch": "Wright / Beatty",
+      "birth": "1841-09-28",
+      "death": "1925-06-29",
+      "place": "Pennsylvania",
+      "notes": "Death certificate abstract explicitly names David Rodgers and Lily Beatty as parents.",
+      "sources": [
+        "rodgers",
+        "nelson"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "hugh-nelson",
+      "name": "Hugh Nelson",
+      "branch": "Wright / Beatty",
+      "birth": "1788",
+      "death": "",
+      "place": "County Down, Ireland",
+      "notes": "Reportedly arrived America as infant; War of 1812 veteran and Seceder church elder.",
+      "sources": [
+        "hugh"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "mary-atchison",
+      "name": "Mary Atchison",
+      "branch": "Wright / Beatty",
+      "birth": "",
+      "death": "",
+      "place": "Mercer County, Pennsylvania",
+      "notes": "Named in county history as mother of David Nelson.",
+      "sources": [
+        "hugh"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "david-rodgers",
+      "name": "David M. Rodgers",
+      "branch": "Wright / Beatty",
+      "birth": "1807-12-24",
+      "death": "1864-03-18",
+      "place": "Ireland",
+      "notes": "Will dated 23 Dec 1863, probate 25 March 1864, Venango County Book 3:344½.",
+      "sources": [
+        "rodgers"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "lilah-beatty",
+      "name": "Lilah Beatty",
+      "branch": "Wright / Beatty",
+      "birth": "1806-07-15",
+      "death": "1888-04-28",
+      "place": "Pennsylvania",
+      "notes": "Daughter of Robert and Agnes; supported by Robert's will.",
+      "sources": [
+        "beattywill",
+        "rodgers"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "robert-beatty",
+      "name": "Robert Beatty",
+      "branch": "Wright / Beatty",
+      "birth": "c. 1760",
+      "death": "1823-05-16",
+      "place": "Pennsylvania",
+      "notes": "Settled Sugar Creek valley April 1797; 1806 land warrant application describes home and crops. Presbyterian church member and reported donor of church land.",
+      "sources": [
+        "robertbeatty",
+        "venango",
+        "beattywill"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "agnes-beatty",
+      "name": "Agnes Beatty",
+      "branch": "Wright / Beatty",
+      "birth": "c. 1766",
+      "death": "after 1850",
+      "place": "",
+      "notes": "Traditionally Nancy/Agnes Calhoun; proposed Calhoun parents explicitly unproved.",
+      "sources": [
+        "robertbeatty"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": [
+        "Nancy Calhoun"
+      ]
+    },
+    {
+      "id": "robert-mcc",
+      "name": "Robert McClenahan",
+      "branch": "McClenahan / Urie",
+      "birth": "1808-08",
+      "death": "1900-09-06",
+      "place": "Rathfriland, County Down, Ireland",
+      "notes": "Arrived America as small child in 1812. Elder at Fairview and DeWitt; married Nancy Stewart 14 Dec 1831.",
+      "sources": [
+        "mcc"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "nancy-stewart",
+      "name": "Nancy Stewart",
+      "branch": "McClenahan / Urie",
+      "birth": "1805-07-22",
+      "death": "",
+      "place": "Guernsey County, Ohio",
+      "notes": "Daughter of John and Mary Stewart, per family history.",
+      "sources": [
+        "mcc"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "john-mcc",
+      "name": "John McClenahan",
+      "branch": "McClenahan / Urie",
+      "birth": "1780-10-29",
+      "death": "1861-12-31",
+      "place": "County Down, Ireland",
+      "notes": "Weaver, farmer, church elder; married Mary Urie 23 Mar 1800. Family Bible recounts voyage from Warrenpoint in 1812.",
+      "sources": [
+        "mcc"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "mary-urie",
+      "name": "Mary Urie",
+      "branch": "McClenahan / Urie",
+      "birth": "c. 1779",
+      "death": "1867-09-18",
+      "place": "Ireland",
+      "notes": "Daughter of Robert Urie and a woman surnamed Gillespie. Arrived with family in 1812.",
+      "sources": [
+        "mcc"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "robert-urie",
+      "name": "Robert Urie",
+      "branch": "McClenahan / Urie",
+      "birth": "",
+      "death": "",
+      "place": "Ireland",
+      "notes": "Named as Mary's father in 1912 family history.",
+      "sources": [
+        "mcc"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "gillespie",
+      "name": "Unknown Gillespie",
+      "branch": "McClenahan / Urie",
+      "birth": "",
+      "death": "",
+      "place": "Ireland",
+      "notes": "Given name not established; maiden surname reported in family history.",
+      "sources": [
+        "mcc"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "john-stewart",
+      "name": "John Stewart",
+      "branch": "McClenahan / Urie",
+      "birth": "",
+      "death": "",
+      "place": "Guernsey County, Ohio",
+      "notes": "Named father of Nancy Stewart in family history.",
+      "sources": [
+        "mcc"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "mary-stewart",
+      "name": "Mary Stewart",
+      "branch": "McClenahan / Urie",
+      "birth": "",
+      "death": "",
+      "place": "Guernsey County, Ohio",
+      "notes": "Named mother of Nancy Stewart; maiden name unestablished.",
+      "sources": [
+        "mcc"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "paul-faris",
+      "name": "Rev. Paul Eugene Faris",
+      "branch": "Faris",
+      "birth": "1916-06-27",
+      "death": "2010-06-05",
+      "place": "Mayetta, Kansas",
+      "notes": "RP minister: Quinter (1945–57), Sterling (1957–71), Lisbon, NY (1971–84). Moderator of Synod twice. Retired to Indiana.",
+      "sources": [
+        "faris"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "ruth-prosser",
+      "name": "Ruth Prosser",
+      "branch": "Faris",
+      "birth": "",
+      "death": "1986",
+      "place": "Beaver Falls, Pennsylvania",
+      "notes": "Married Paul on 14 Sep 1944.",
+      "sources": [
+        "faris"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "henry-faris",
+      "name": "Henry Faris",
+      "branch": "Faris",
+      "birth": "1885-02-07?",
+      "death": "1966-09",
+      "place": "Kansas",
+      "notes": "Denison RPC clerk of session; Mayetta cooperative board member. Dates from weak aggregator; son of Isaiah is not yet directly documented.",
+      "sources": [
+        "faris",
+        "research"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "alice-mccrory",
+      "name": "Alice E. McCrory",
+      "branch": "Faris",
+      "birth": "",
+      "death": "",
+      "place": "Kansas",
+      "notes": "Paul's mother, named in obituary.",
+      "sources": [
+        "faris"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "isaiah-faris",
+      "name": "Rev. Isaiah Faris",
+      "branch": "Faris",
+      "birth": "1846-04-25",
+      "death": "1930",
+      "place": "Bloomington, Indiana",
+      "notes": "Indiana University 1863, theological studies at Allegheny; pastor Walnut City, IA 1870–77 and Vernon, WI from 1878. Married Anna Pauly 1871 and Julia McLaughlin 1880.",
+      "sources": [
+        "isaiah"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "anna-pauly",
+      "name": "Anna M. Pauly",
+      "branch": "Faris",
+      "birth": "",
+      "death": "",
+      "place": "Sparta, Illinois",
+      "notes": "First wife of Isaiah, married 29 Mar 1871.",
+      "sources": [
+        "isaiah"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "julia-mclaughlin",
+      "name": "Julia McLaughlin",
+      "branch": "Faris",
+      "birth": "",
+      "death": "",
+      "place": "Vernon, Wisconsin",
+      "notes": "Second wife of Isaiah, married 26 Oct 1880; not established as Henry's mother.",
+      "sources": [
+        "isaiah"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "james-faris-1791",
+      "name": "Rev. James Faris",
+      "branch": "Faris",
+      "birth": "1791-05",
+      "death": "1855-05-20",
+      "place": "Chester District, South Carolina",
+      "notes": "Columbia College 1816; taught Pendleton Academy; first pastor Bloomington Covenanter church 1827–55. Married Nancy Smith 29 Apr 1823. His historic home survives; purported Underground Railroad conductor.",
+      "sources": [
+        "jamesfaris",
+        "isaiah"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "nancy-smith",
+      "name": "Nancy Smith",
+      "branch": "Faris",
+      "birth": "1800-11-02",
+      "death": "1881-08-20",
+      "place": "South Carolina",
+      "notes": "Wife of James, ten children. Agnes Smith was James's aunt, not another wife.",
+      "sources": [
+        "jamesfaris"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "james-faris-1752",
+      "name": "James (Farrie) Faris",
+      "branch": "Faris",
+      "birth": "c. 1752",
+      "death": "",
+      "place": "Ulster, Ireland",
+      "notes": "Reported immigrant aboard Pennsylvania Farmer in 1772; father-son link to James 1791 from compiled genealogy only.",
+      "sources": [
+        "farrie"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "mary-beckett",
+      "name": "Mary Ann Beckett",
+      "branch": "Faris",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "Reported spouse of James (1752).",
+      "sources": [
+        "farrie"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "david-faris-1715",
+      "name": "David (Farrie) Faris",
+      "branch": "Faris",
+      "birth": "1715",
+      "death": "",
+      "place": "Ireland",
+      "notes": "Proposed father of James; sons reportedly migrated to South Carolina around 1770.",
+      "sources": [
+        "farrie"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "david-faris-1677",
+      "name": "David (Farrie) Faris",
+      "branch": "Faris",
+      "birth": "c. 1677–1681",
+      "death": "",
+      "place": "Ballymoney, County Antrim, Ireland",
+      "notes": "Compiled genealogy places family in Ballymoney; parentage not independently verified.",
+      "sources": [
+        "farrie"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "david-fairie",
+      "name": "David Fairie",
+      "branch": "Faris",
+      "birth": "",
+      "death": "1681-10-10",
+      "place": "Ayr, Scotland",
+      "notes": "Covenanter martyr documented in The Scots Worthies. The historical man is documented; descent from him is a proposed pedigree.",
+      "sources": [
+        "martyr",
+        "farrie"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "David Farrie",
+        "David Faris"
+      ]
+    },
+    {
+      "id": "junior",
+      "name": "Junior Henry Blackwood",
+      "branch": "Blackwood",
+      "birth": "1926",
+      "death": "2012",
+      "place": "Kansas",
+      "notes": "Child of Henry George Blackwood and Florence Jane Wright.",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "dewayne",
+      "name": "DeWayne Edward Blackwood",
+      "branch": "Blackwood",
+      "birth": "1925 or 1927",
+      "death": "1957",
+      "place": "Kansas",
+      "notes": "Child of Henry George Blackwood and Florence Jane Wright.",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "status": "conflict",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "dale",
+      "name": "Dale Keith Blackwood",
+      "branch": "Blackwood",
+      "birth": "1935 or 1936",
+      "death": "2010",
+      "place": "Kansas",
+      "notes": "Child of Henry George Blackwood and Florence Jane Wright.",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "status": "conflict",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "fern",
+      "name": "Fern Alice Blackwood Sublette",
+      "branch": "Blackwood",
+      "birth": "1928",
+      "death": "2016",
+      "place": "Kansas",
+      "notes": "Child of Henry George Blackwood and Florence Jane Wright.",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "lois",
+      "name": "Lois Ellen Blackwood Wing",
+      "branch": "Blackwood",
+      "birth": "c. 1930",
+      "death": "2015",
+      "place": "Kansas",
+      "notes": "Child of Henry George Blackwood and Florence Jane Wright.",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "della",
+      "name": "Della I. Blackwood Crissman",
+      "branch": "Blackwood",
+      "birth": "1937",
+      "death": "2019",
+      "place": "Kansas",
+      "notes": "Child of Henry George Blackwood and Florence Jane Wright.",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "louise",
+      "name": "Louise Eleanor Blackwood",
+      "branch": "Blackwood",
+      "birth": "1931-05-13",
+      "death": "1931-07-26",
+      "place": "Kansas",
+      "notes": "Child of Henry George Blackwood and Florence Jane Wright.",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "alta",
+      "name": "Alta Marie Blackwood Tweed",
+      "branch": "Blackwood",
+      "birth": "1932",
+      "death": "2022",
+      "place": "Kansas",
+      "notes": "Child of Henry George Blackwood and Florence Jane Wright.",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "twila",
+      "name": "Twila May Blackwood Cunningham",
+      "branch": "Blackwood",
+      "birth": "1933",
+      "death": "2024",
+      "place": "Kansas",
+      "notes": "Child of Henry George Blackwood and Florence Jane Wright.",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "corajean",
+      "name": "Corajean L. Blackwood Smiley",
+      "branch": "Blackwood",
+      "birth": "1941",
+      "death": "2023",
+      "place": "Kansas",
+      "notes": "Child of Henry George Blackwood and Florence Jane Wright.",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "martha-jane-blackwood",
+      "name": "Martha Jane Blackwood",
+      "branch": "Blackwood",
+      "birth": "1850-12-22",
+      "death": "1929-12-01",
+      "place": "Ohio",
+      "notes": "Child of Samuel and Margaret named in 1891 biography.",
+      "sources": [
+        "ohio",
+        "john"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "john-blackwood",
+      "name": "John Blackwood",
+      "branch": "Blackwood",
+      "birth": "1855",
+      "death": "1899",
+      "place": "Ohio",
+      "notes": "Child of Samuel and Margaret named in 1891 biography.",
+      "sources": [
+        "ohio",
+        "john"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "thomas-son",
+      "name": "Thomas Blackwood (twin)",
+      "branch": "Blackwood",
+      "birth": "",
+      "death": "",
+      "place": "Ohio",
+      "notes": "Child of Samuel and Margaret named in 1891 biography.",
+      "sources": [
+        "ohio",
+        "john"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "james-son",
+      "name": "James Blackwood (twin)",
+      "branch": "Blackwood",
+      "birth": "",
+      "death": "",
+      "place": "Ohio",
+      "notes": "Child of Samuel and Margaret named in 1891 biography.",
+      "sources": [
+        "ohio",
+        "john"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "andrew-son",
+      "name": "Andrew Blackwood (Samuel's son)",
+      "branch": "Blackwood",
+      "birth": "",
+      "death": "",
+      "place": "Ohio",
+      "notes": "Child of Samuel and Margaret named in 1891 biography.",
+      "sources": [
+        "ohio",
+        "john"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "margaret-son",
+      "name": "Margaret Blackwood",
+      "branch": "Blackwood",
+      "birth": "",
+      "death": "",
+      "place": "Ohio",
+      "notes": "Child of Samuel and Margaret named in 1891 biography.",
+      "sources": [
+        "ohio",
+        "john"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "mary-son",
+      "name": "Mary Blackwood",
+      "branch": "Blackwood",
+      "birth": "",
+      "death": "",
+      "place": "Ohio",
+      "notes": "Child of Samuel and Margaret named in 1891 biography.",
+      "sources": [
+        "ohio",
+        "john"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "hugh-son",
+      "name": "Hugh M. Blackwood",
+      "branch": "Blackwood",
+      "birth": "",
+      "death": "",
+      "place": "Ohio",
+      "notes": "Child of Samuel and Margaret named in 1891 biography.",
+      "sources": [
+        "ohio",
+        "john"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "anna-margaret",
+      "name": "Anna Margaret Blackwood",
+      "branch": "Blackwood",
+      "birth": "1873",
+      "death": "",
+      "place": "",
+      "notes": "Child of William and Nancy Ellen listed in the 1912 genealogy.",
+      "sources": [
+        "mcc"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "samuel-martin",
+      "name": "Samuel Martin Blackwood",
+      "branch": "Blackwood",
+      "birth": "1874",
+      "death": "1910",
+      "place": "",
+      "notes": "Child of William and Nancy Ellen listed in the 1912 genealogy.",
+      "sources": [
+        "mcc"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "mabel",
+      "name": "Mabel Stewart Blackwood",
+      "branch": "Blackwood",
+      "birth": "1877",
+      "death": "",
+      "place": "",
+      "notes": "Child of William and Nancy Ellen listed in the 1912 genealogy.",
+      "sources": [
+        "mcc"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "fanny",
+      "name": "Fanny Mary Blackwood",
+      "branch": "Blackwood",
+      "birth": "1878",
+      "death": "",
+      "place": "",
+      "notes": "Child of William and Nancy Ellen listed in the 1912 genealogy.",
+      "sources": [
+        "mcc"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "martha-belle",
+      "name": "Martha Belle Blackwood",
+      "branch": "Blackwood",
+      "birth": "1882",
+      "death": "",
+      "place": "",
+      "notes": "Child of William and Nancy Ellen listed in the 1912 genealogy.",
+      "sources": [
+        "mcc"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "thomas-arthur",
+      "name": "Thomas Arthur Blackwood",
+      "branch": "Blackwood",
+      "birth": "1888",
+      "death": "",
+      "place": "",
+      "notes": "Child of William and Nancy Ellen listed in the 1912 genealogy.",
+      "sources": [
+        "mcc"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "james-irwin",
+      "name": "James Irwin Blackwood",
+      "branch": "Blackwood",
+      "birth": "1888",
+      "death": "",
+      "place": "",
+      "notes": "Child of William and Nancy Ellen listed in the 1912 genealogy.",
+      "sources": [
+        "mcc"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "lorena",
+      "name": "Lorena Ellen Blackwood",
+      "branch": "Blackwood",
+      "birth": "1889",
+      "death": "",
+      "place": "",
+      "notes": "Child of William and Nancy Ellen listed in the 1912 genealogy.",
+      "sources": [
+        "mcc"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "salena",
+      "name": "Salena Frances Blackwood",
+      "branch": "Blackwood",
+      "birth": "1889",
+      "death": "",
+      "place": "",
+      "notes": "Child of William and Nancy Ellen listed in the 1912 genealogy.",
+      "sources": [
+        "mcc"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "unnamed-daughter",
+      "name": "Unnamed daughter Blackwood",
+      "branch": "Blackwood",
+      "birth": "1872",
+      "death": "1872",
+      "place": "",
+      "notes": "Child of William and Nancy Ellen listed in the 1912 genealogy.",
+      "sources": [
+        "mcc"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "unnamed-son",
+      "name": "Unnamed son Blackwood",
+      "branch": "Blackwood",
+      "birth": "1891",
+      "death": "1891",
+      "place": "",
+      "notes": "Child of William and Nancy Ellen listed in the 1912 genealogy.",
+      "sources": [
+        "mcc"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "john-mcc-son",
+      "name": "John McClenahan",
+      "branch": "McClenahan / Urie",
+      "birth": "1832",
+      "death": "",
+      "place": "",
+      "notes": "Child of Robert and Nancy listed in 1912 genealogy.",
+      "sources": [
+        "mcc"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "mary-mcc-son",
+      "name": "Mary McClenahan",
+      "branch": "McClenahan / Urie",
+      "birth": "1834",
+      "death": "",
+      "place": "",
+      "notes": "Child of Robert and Nancy listed in 1912 genealogy.",
+      "sources": [
+        "mcc"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "james-urie",
+      "name": "James Urie McClenahan",
+      "branch": "McClenahan / Urie",
+      "birth": "1836",
+      "death": "",
+      "place": "",
+      "notes": "Child of Robert and Nancy listed in 1912 genealogy. James Urie and Robert Stewart became ministers.",
+      "sources": [
+        "mcc"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "robert-stewart",
+      "name": "Robert Stewart McClenahan",
+      "branch": "McClenahan / Urie",
+      "birth": "1838",
+      "death": "",
+      "place": "",
+      "notes": "Child of Robert and Nancy listed in 1912 genealogy. James Urie and Robert Stewart became ministers.",
+      "sources": [
+        "mcc"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "william-francis",
+      "name": "William Francis McClenahan",
+      "branch": "McClenahan / Urie",
+      "birth": "1840",
+      "death": "",
+      "place": "",
+      "notes": "Child of Robert and Nancy listed in 1912 genealogy.",
+      "sources": [
+        "mcc"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "martha-mcc",
+      "name": "Martha Jane McClenahan",
+      "branch": "McClenahan / Urie",
+      "birth": "1843",
+      "death": "",
+      "place": "",
+      "notes": "Child of Robert and Nancy listed in 1912 genealogy.",
+      "sources": [
+        "mcc"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "anna-mcc",
+      "name": "Anna Margaret McClenahan",
+      "branch": "McClenahan / Urie",
+      "birth": "1850",
+      "death": "",
+      "place": "",
+      "notes": "Child of Robert and Nancy listed in 1912 genealogy.",
+      "sources": [
+        "mcc"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    }
+  ],
+  "links": [
+    {
+      "to": "family",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "research"
+      ],
+      "note": "",
+      "from": "blackwood-parent"
+    },
+    {
+      "to": "family",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "research"
+      ],
+      "note": "",
+      "from": "faris-parent"
+    },
+    {
+      "to": "blackwood-parent",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "research"
+      ],
+      "note": "",
+      "from": "blackwood-grandparent"
+    },
+    {
+      "to": "blackwood-parent",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "research"
+      ],
+      "note": "",
+      "from": "cole-grandparent"
+    },
+    {
+      "to": "blackwood-grandparent",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "barbara"
+      ],
+      "note": "",
+      "from": "blackwood-greatgrandparent"
+    },
+    {
+      "to": "blackwood-grandparent",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "barbara"
+      ],
+      "note": "",
+      "from": "barbara-mitchell"
+    },
+    {
+      "to": "blackwood-greatgrandparent",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "note": "",
+      "from": "henry-blackwood"
+    },
+    {
+      "to": "blackwood-greatgrandparent",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "note": "",
+      "from": "florence-wright"
+    },
+    {
+      "to": "cole-grandparent",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "cole"
+      ],
+      "note": "",
+      "from": "jim-cole"
+    },
+    {
+      "to": "cole-grandparent",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "cole"
+      ],
+      "note": "",
+      "from": "scott-greatgrandparent"
+    },
+    {
+      "to": "scott-greatgrandparent",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "scott",
+        "scottobits"
+      ],
+      "note": "",
+      "from": "howard-scott"
+    },
+    {
+      "to": "scott-greatgrandparent",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "scott",
+        "scottobits"
+      ],
+      "note": "",
+      "from": "ruth-reynolds"
+    },
+    {
+      "to": "faris-parent",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "research"
+      ],
+      "note": "",
+      "from": "faris-grandparent"
+    },
+    {
+      "to": "faris-grandparent",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "faris"
+      ],
+      "note": "",
+      "from": "paul-faris"
+    },
+    {
+      "to": "faris-grandparent",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "faris"
+      ],
+      "note": "",
+      "from": "ruth-prosser"
+    },
+    {
+      "to": "thomas-blackwood",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "research"
+      ],
+      "note": "Family lead only, no connecting record.",
+      "from": "andrew-blackwood"
+    },
+    {
+      "to": "samuel-blackwood",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "ohio"
+      ],
+      "note": "",
+      "from": "thomas-blackwood"
+    },
+    {
+      "to": "samuel-blackwood",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "wiki"
+      ],
+      "note": "",
+      "from": "martha-aiken"
+    },
+    {
+      "to": "william-blackwood",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "ohio",
+        "john"
+      ],
+      "note": "",
+      "from": "samuel-blackwood"
+    },
+    {
+      "to": "william-blackwood",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "ohio",
+        "john"
+      ],
+      "note": "",
+      "from": "margaret-martin"
+    },
+    {
+      "to": "robert-blackwood",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "william-blackwood"
+    },
+    {
+      "to": "robert-blackwood",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "nancy-mcclenahan"
+    },
+    {
+      "to": "henry-blackwood",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc",
+        "ss"
+      ],
+      "note": "",
+      "from": "robert-blackwood"
+    },
+    {
+      "to": "henry-blackwood",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc",
+        "ss"
+      ],
+      "note": "",
+      "from": "rosetta-kerr"
+    },
+    {
+      "to": "barbara-mitchell",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "barbara"
+      ],
+      "note": "",
+      "from": "edwin-mitchell"
+    },
+    {
+      "to": "barbara-mitchell",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "barbara"
+      ],
+      "note": "",
+      "from": "minnie-allen"
+    },
+    {
+      "to": "ruth-reynolds",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "scottwiki"
+      ],
+      "note": "",
+      "from": "ben-reynolds"
+    },
+    {
+      "to": "ruth-reynolds",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "scottwiki"
+      ],
+      "note": "",
+      "from": "charity-wisehart"
+    },
+    {
+      "to": "ben-reynolds",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "reynolds"
+      ],
+      "note": "",
+      "from": "james-reynolds"
+    },
+    {
+      "to": "ben-reynolds",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "reynolds"
+      ],
+      "note": "",
+      "from": "mary-hodson"
+    },
+    {
+      "to": "james-reynolds",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "reynolds"
+      ],
+      "note": "",
+      "from": "alex-reynolds"
+    },
+    {
+      "to": "james-reynolds",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "reynolds"
+      ],
+      "note": "",
+      "from": "fannie-cluggish"
+    },
+    {
+      "to": "mary-hodson",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "reynolds"
+      ],
+      "note": "",
+      "from": "john-hodson"
+    },
+    {
+      "to": "mary-hodson",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "reynolds"
+      ],
+      "note": "",
+      "from": "ann-hodson"
+    },
+    {
+      "to": "john-hodson",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "quaker"
+      ],
+      "note": "Working pedigree, not original-record proof.",
+      "from": "gw-hodson"
+    },
+    {
+      "to": "john-hodson",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "quaker"
+      ],
+      "note": "Working pedigree, not original-record proof.",
+      "from": "sarah-powell"
+    },
+    {
+      "to": "gw-hodson",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "quaker"
+      ],
+      "note": "Obtain 1808 will and meeting records.",
+      "from": "george-hodson-jr"
+    },
+    {
+      "to": "gw-hodson",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "quaker"
+      ],
+      "note": "Obtain 1808 will and meeting records.",
+      "from": "rachel-oldham"
+    },
+    {
+      "to": "george-hodson-jr",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "quaker"
+      ],
+      "note": "",
+      "from": "george-hodson-sr"
+    },
+    {
+      "to": "george-hodson-jr",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "quaker"
+      ],
+      "note": "",
+      "from": "mary-thatcher"
+    },
+    {
+      "to": "mary-thatcher",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "quaker"
+      ],
+      "note": "",
+      "from": "jonathan-thatcher"
+    },
+    {
+      "to": "mary-thatcher",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "quaker"
+      ],
+      "note": "",
+      "from": "hannah-dicks"
+    },
+    {
+      "to": "jonathan-thatcher",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "thatcher"
+      ],
+      "note": "",
+      "from": "richard-thatcher"
+    },
+    {
+      "to": "charity-wisehart",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "wisehart"
+      ],
+      "note": "",
+      "from": "nelson-wisehart"
+    },
+    {
+      "to": "charity-wisehart",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "wisehart"
+      ],
+      "note": "",
+      "from": "nancy-mccarty"
+    },
+    {
+      "to": "nelson-wisehart",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "wisehart"
+      ],
+      "note": "",
+      "from": "james-wisehart"
+    },
+    {
+      "to": "nelson-wisehart",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "wisehart"
+      ],
+      "note": "",
+      "from": "sarah-fowler"
+    },
+    {
+      "to": "james-wisehart",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "adair"
+      ],
+      "note": "Marriage abstract does not prove James's parentage.",
+      "from": "thomas-wisehart"
+    },
+    {
+      "to": "james-wisehart",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "adair"
+      ],
+      "note": "Marriage abstract does not prove James's parentage.",
+      "from": "mary-adair"
+    },
+    {
+      "to": "mary-adair",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "adair"
+      ],
+      "note": "",
+      "from": "james-adair"
+    },
+    {
+      "to": "nancy-mccarty",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "scottwiki"
+      ],
+      "note": "",
+      "from": "angela-cook"
+    },
+    {
+      "to": "florence-wright",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "beatty",
+        "censuswright"
+      ],
+      "note": "",
+      "from": "earl-wright"
+    },
+    {
+      "to": "florence-wright",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "beatty",
+        "censuswright"
+      ],
+      "note": "",
+      "from": "ora-nelson"
+    },
+    {
+      "to": "ora-nelson",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "earl",
+        "nelson"
+      ],
+      "note": "",
+      "from": "david-nelson"
+    },
+    {
+      "to": "ora-nelson",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "earl",
+        "nelson"
+      ],
+      "note": "",
+      "from": "lilah-rodgers"
+    },
+    {
+      "to": "david-nelson",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "hugh"
+      ],
+      "note": "",
+      "from": "hugh-nelson"
+    },
+    {
+      "to": "david-nelson",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "hugh"
+      ],
+      "note": "",
+      "from": "mary-atchison"
+    },
+    {
+      "to": "lilah-rodgers",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "rodgers"
+      ],
+      "note": "",
+      "from": "david-rodgers"
+    },
+    {
+      "to": "lilah-rodgers",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "rodgers"
+      ],
+      "note": "",
+      "from": "lilah-beatty"
+    },
+    {
+      "to": "lilah-beatty",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "beattywill",
+        "robertbeatty"
+      ],
+      "note": "",
+      "from": "robert-beatty"
+    },
+    {
+      "to": "lilah-beatty",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "beattywill",
+        "robertbeatty"
+      ],
+      "note": "",
+      "from": "agnes-beatty"
+    },
+    {
+      "to": "nancy-mcclenahan",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "robert-mcc"
+    },
+    {
+      "to": "nancy-mcclenahan",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "nancy-stewart"
+    },
+    {
+      "to": "robert-mcc",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "john-mcc"
+    },
+    {
+      "to": "robert-mcc",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "mary-urie"
+    },
+    {
+      "to": "mary-urie",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "robert-urie"
+    },
+    {
+      "to": "mary-urie",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "gillespie"
+    },
+    {
+      "to": "nancy-stewart",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "john-stewart"
+    },
+    {
+      "to": "nancy-stewart",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "mary-stewart"
+    },
+    {
+      "to": "paul-faris",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "faris"
+      ],
+      "note": "",
+      "from": "henry-faris"
+    },
+    {
+      "to": "paul-faris",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "faris"
+      ],
+      "note": "",
+      "from": "alice-mccrory"
+    },
+    {
+      "to": "henry-faris",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "research",
+        "isaiah"
+      ],
+      "note": "Family chain; no direct parentage record yet. Do not assign mother.",
+      "from": "isaiah-faris"
+    },
+    {
+      "to": "isaiah-faris",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "isaiah",
+        "jamesfaris"
+      ],
+      "note": "",
+      "from": "james-faris-1791"
+    },
+    {
+      "to": "isaiah-faris",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "isaiah",
+        "jamesfaris"
+      ],
+      "note": "",
+      "from": "nancy-smith"
+    },
+    {
+      "to": "james-faris-1791",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "farrie"
+      ],
+      "note": "",
+      "from": "james-faris-1752"
+    },
+    {
+      "to": "james-faris-1791",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "farrie"
+      ],
+      "note": "",
+      "from": "mary-beckett"
+    },
+    {
+      "to": "james-faris-1752",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "farrie"
+      ],
+      "note": "",
+      "from": "david-faris-1715"
+    },
+    {
+      "to": "david-faris-1715",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "farrie"
+      ],
+      "note": "",
+      "from": "david-faris-1677"
+    },
+    {
+      "to": "david-faris-1677",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "farrie"
+      ],
+      "note": "Documented martyr; descent not independently established.",
+      "from": "david-fairie"
+    },
+    {
+      "to": "martha-aiken",
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "wiki"
+      ],
+      "note": "",
+      "from": "thomas-blackwood"
+    },
+    {
+      "to": "margaret-martin",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "ohio",
+        "john"
+      ],
+      "note": "",
+      "from": "samuel-blackwood"
+    },
+    {
+      "to": "nancy-mcclenahan",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "william-blackwood"
+    },
+    {
+      "to": "rosetta-kerr",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "robert-blackwood"
+    },
+    {
+      "to": "florence-wright",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "ss",
+        "beatty"
+      ],
+      "note": "",
+      "from": "henry-blackwood"
+    },
+    {
+      "to": "barbara-mitchell",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "barbara"
+      ],
+      "note": "",
+      "from": "blackwood-greatgrandparent"
+    },
+    {
+      "to": "jack-wallace",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "wallace"
+      ],
+      "note": "",
+      "from": "barbara-mitchell"
+    },
+    {
+      "to": "ruth-reynolds",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "scott"
+      ],
+      "note": "",
+      "from": "howard-scott"
+    },
+    {
+      "to": "charity-wisehart",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "scottwiki"
+      ],
+      "note": "",
+      "from": "ben-reynolds"
+    },
+    {
+      "to": "mary-hodson",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "reynolds"
+      ],
+      "note": "",
+      "from": "james-reynolds"
+    },
+    {
+      "to": "fannie-cluggish",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "reynolds"
+      ],
+      "note": "",
+      "from": "alex-reynolds"
+    },
+    {
+      "to": "ann-hodson",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "reynolds"
+      ],
+      "note": "",
+      "from": "john-hodson"
+    },
+    {
+      "to": "sarah-powell",
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "quaker"
+      ],
+      "note": "",
+      "from": "gw-hodson"
+    },
+    {
+      "to": "rachel-oldham",
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "quaker"
+      ],
+      "note": "",
+      "from": "george-hodson-jr"
+    },
+    {
+      "to": "mary-thatcher",
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "quaker"
+      ],
+      "note": "",
+      "from": "george-hodson-sr"
+    },
+    {
+      "to": "hannah-dicks",
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "quaker"
+      ],
+      "note": "",
+      "from": "jonathan-thatcher"
+    },
+    {
+      "to": "nancy-mccarty",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "wisehart"
+      ],
+      "note": "",
+      "from": "nelson-wisehart"
+    },
+    {
+      "to": "sarah-fowler",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "wisehart"
+      ],
+      "note": "",
+      "from": "james-wisehart"
+    },
+    {
+      "to": "mary-adair",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "adair"
+      ],
+      "note": "",
+      "from": "thomas-wisehart"
+    },
+    {
+      "to": "ora-nelson",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "earl"
+      ],
+      "note": "",
+      "from": "earl-wright"
+    },
+    {
+      "to": "lilah-rodgers",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "nelson"
+      ],
+      "note": "",
+      "from": "david-nelson"
+    },
+    {
+      "to": "mary-atchison",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "hugh"
+      ],
+      "note": "",
+      "from": "hugh-nelson"
+    },
+    {
+      "to": "lilah-beatty",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "rodgers"
+      ],
+      "note": "",
+      "from": "david-rodgers"
+    },
+    {
+      "to": "agnes-beatty",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "robertbeatty"
+      ],
+      "note": "",
+      "from": "robert-beatty"
+    },
+    {
+      "to": "nancy-stewart",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "robert-mcc"
+    },
+    {
+      "to": "mary-urie",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "john-mcc"
+    },
+    {
+      "to": "gillespie",
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "robert-urie"
+    },
+    {
+      "to": "mary-stewart",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "john-stewart"
+    },
+    {
+      "to": "ruth-prosser",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "faris"
+      ],
+      "note": "",
+      "from": "paul-faris"
+    },
+    {
+      "to": "alice-mccrory",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "faris"
+      ],
+      "note": "",
+      "from": "henry-faris"
+    },
+    {
+      "to": "anna-pauly",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "isaiah"
+      ],
+      "note": "",
+      "from": "isaiah-faris"
+    },
+    {
+      "to": "julia-mclaughlin",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "isaiah"
+      ],
+      "note": "",
+      "from": "isaiah-faris"
+    },
+    {
+      "to": "nancy-smith",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "jamesfaris"
+      ],
+      "note": "",
+      "from": "james-faris-1791"
+    },
+    {
+      "to": "mary-beckett",
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "farrie"
+      ],
+      "note": "",
+      "from": "james-faris-1752"
+    },
+    {
+      "to": "junior",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "note": "",
+      "from": "henry-blackwood"
+    },
+    {
+      "to": "junior",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "note": "",
+      "from": "florence-wright"
+    },
+    {
+      "to": "dewayne",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "note": "",
+      "from": "henry-blackwood"
+    },
+    {
+      "to": "dewayne",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "note": "",
+      "from": "florence-wright"
+    },
+    {
+      "to": "dale",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "note": "",
+      "from": "henry-blackwood"
+    },
+    {
+      "to": "dale",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "note": "",
+      "from": "florence-wright"
+    },
+    {
+      "to": "fern",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "note": "",
+      "from": "henry-blackwood"
+    },
+    {
+      "to": "fern",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "note": "",
+      "from": "florence-wright"
+    },
+    {
+      "to": "lois",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "note": "",
+      "from": "henry-blackwood"
+    },
+    {
+      "to": "lois",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "note": "",
+      "from": "florence-wright"
+    },
+    {
+      "to": "della",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "note": "",
+      "from": "henry-blackwood"
+    },
+    {
+      "to": "della",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "note": "",
+      "from": "florence-wright"
+    },
+    {
+      "to": "louise",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "note": "",
+      "from": "henry-blackwood"
+    },
+    {
+      "to": "louise",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "note": "",
+      "from": "florence-wright"
+    },
+    {
+      "to": "alta",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "note": "",
+      "from": "henry-blackwood"
+    },
+    {
+      "to": "alta",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "note": "",
+      "from": "florence-wright"
+    },
+    {
+      "to": "twila",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "note": "",
+      "from": "henry-blackwood"
+    },
+    {
+      "to": "twila",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "note": "",
+      "from": "florence-wright"
+    },
+    {
+      "to": "corajean",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "note": "",
+      "from": "henry-blackwood"
+    },
+    {
+      "to": "corajean",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "note": "",
+      "from": "florence-wright"
+    },
+    {
+      "to": "martha-jane-blackwood",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "ohio",
+        "john"
+      ],
+      "note": "",
+      "from": "samuel-blackwood"
+    },
+    {
+      "to": "martha-jane-blackwood",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "ohio",
+        "john"
+      ],
+      "note": "",
+      "from": "margaret-martin"
+    },
+    {
+      "to": "john-blackwood",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "ohio",
+        "john"
+      ],
+      "note": "",
+      "from": "samuel-blackwood"
+    },
+    {
+      "to": "john-blackwood",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "ohio",
+        "john"
+      ],
+      "note": "",
+      "from": "margaret-martin"
+    },
+    {
+      "to": "thomas-son",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "ohio",
+        "john"
+      ],
+      "note": "",
+      "from": "samuel-blackwood"
+    },
+    {
+      "to": "thomas-son",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "ohio",
+        "john"
+      ],
+      "note": "",
+      "from": "margaret-martin"
+    },
+    {
+      "to": "james-son",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "ohio",
+        "john"
+      ],
+      "note": "",
+      "from": "samuel-blackwood"
+    },
+    {
+      "to": "james-son",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "ohio",
+        "john"
+      ],
+      "note": "",
+      "from": "margaret-martin"
+    },
+    {
+      "to": "andrew-son",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "ohio",
+        "john"
+      ],
+      "note": "",
+      "from": "samuel-blackwood"
+    },
+    {
+      "to": "andrew-son",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "ohio",
+        "john"
+      ],
+      "note": "",
+      "from": "margaret-martin"
+    },
+    {
+      "to": "margaret-son",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "ohio",
+        "john"
+      ],
+      "note": "",
+      "from": "samuel-blackwood"
+    },
+    {
+      "to": "margaret-son",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "ohio",
+        "john"
+      ],
+      "note": "",
+      "from": "margaret-martin"
+    },
+    {
+      "to": "mary-son",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "ohio",
+        "john"
+      ],
+      "note": "",
+      "from": "samuel-blackwood"
+    },
+    {
+      "to": "mary-son",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "ohio",
+        "john"
+      ],
+      "note": "",
+      "from": "margaret-martin"
+    },
+    {
+      "to": "hugh-son",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "ohio",
+        "john"
+      ],
+      "note": "",
+      "from": "samuel-blackwood"
+    },
+    {
+      "to": "hugh-son",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "ohio",
+        "john"
+      ],
+      "note": "",
+      "from": "margaret-martin"
+    },
+    {
+      "to": "anna-margaret",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "william-blackwood"
+    },
+    {
+      "to": "anna-margaret",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "nancy-mcclenahan"
+    },
+    {
+      "to": "samuel-martin",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "william-blackwood"
+    },
+    {
+      "to": "samuel-martin",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "nancy-mcclenahan"
+    },
+    {
+      "to": "mabel",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "william-blackwood"
+    },
+    {
+      "to": "mabel",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "nancy-mcclenahan"
+    },
+    {
+      "to": "fanny",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "william-blackwood"
+    },
+    {
+      "to": "fanny",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "nancy-mcclenahan"
+    },
+    {
+      "to": "martha-belle",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "william-blackwood"
+    },
+    {
+      "to": "martha-belle",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "nancy-mcclenahan"
+    },
+    {
+      "to": "thomas-arthur",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "william-blackwood"
+    },
+    {
+      "to": "thomas-arthur",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "nancy-mcclenahan"
+    },
+    {
+      "to": "james-irwin",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "william-blackwood"
+    },
+    {
+      "to": "james-irwin",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "nancy-mcclenahan"
+    },
+    {
+      "to": "lorena",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "william-blackwood"
+    },
+    {
+      "to": "lorena",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "nancy-mcclenahan"
+    },
+    {
+      "to": "salena",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "william-blackwood"
+    },
+    {
+      "to": "salena",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "nancy-mcclenahan"
+    },
+    {
+      "to": "unnamed-daughter",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "william-blackwood"
+    },
+    {
+      "to": "unnamed-daughter",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "nancy-mcclenahan"
+    },
+    {
+      "to": "unnamed-son",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "william-blackwood"
+    },
+    {
+      "to": "unnamed-son",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "nancy-mcclenahan"
+    },
+    {
+      "to": "john-mcc-son",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "robert-mcc"
+    },
+    {
+      "to": "john-mcc-son",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "nancy-stewart"
+    },
+    {
+      "to": "mary-mcc-son",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "robert-mcc"
+    },
+    {
+      "to": "mary-mcc-son",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "nancy-stewart"
+    },
+    {
+      "to": "james-urie",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "robert-mcc"
+    },
+    {
+      "to": "james-urie",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "nancy-stewart"
+    },
+    {
+      "to": "robert-stewart",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "robert-mcc"
+    },
+    {
+      "to": "robert-stewart",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "nancy-stewart"
+    },
+    {
+      "to": "william-francis",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "robert-mcc"
+    },
+    {
+      "to": "william-francis",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "nancy-stewart"
+    },
+    {
+      "to": "martha-mcc",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "robert-mcc"
+    },
+    {
+      "to": "martha-mcc",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "nancy-stewart"
+    },
+    {
+      "to": "anna-mcc",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "robert-mcc"
+    },
+    {
+      "to": "anna-mcc",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "nancy-stewart"
+    }
+  ],
+  "sources": [
+    {
+      "id": "ohio",
+      "title": "Commemorative Biographical Record of Harrison and Carroll Counties (1891), p. 751",
+      "kind": "Contemporary biography",
+      "detail": "Samuel M. Blackwood biography: family, birthplace, migration, work and church.",
+      "url": "https://archive.org/details/commemorativebio00jhb/page/751/mode/1up"
+    },
+    {
+      "id": "mcc",
+      "title": "Sarah J. Henderson, The John McClenahan Folk (1912)",
+      "kind": "Historical family history",
+      "detail": "Pages 3, 12, 75, 85, 92–93, 120. Family Bible and recollections.",
+      "url": "https://archive.org/details/johnmcclenahanfo00hend"
+    },
+    {
+      "id": "wiki",
+      "title": "WikiTree Blackwood family profiles",
+      "kind": "User-contributed tree",
+      "detail": "Compare MaryAnn Blackwood's profile and confirm with original records.",
+      "url": "https://www.wikitree.com/wiki/Blackwood-1493"
+    },
+    {
+      "id": "john",
+      "title": "FamilySearch: John Blackwood (1855–1899)",
+      "kind": "User-contributed tree",
+      "detail": "Identifies siblings and parents; cites the 1870 census.",
+      "url": "https://ancestors.familysearch.org/en/KD13-Q4N/john-blackwood-1855-1899"
+    },
+    {
+      "id": "beatty",
+      "title": "Helen M. Snyder, Genealogy of Robert Beatty, pp. 103–105",
+      "kind": "Compiled genealogy",
+      "detail": "Henry and Florence's family and Florence's parents.",
+      "url": "https://www.west-penn-families.com/venango/f44124.htm"
+    },
+    {
+      "id": "earl",
+      "title": "Western Pennsylvania Genealogy: Earl Wright and Ora Nelson",
+      "kind": "Compiled genealogy",
+      "detail": "",
+      "url": "https://www.west-penn-families.com/venango/f269418.htm"
+    },
+    {
+      "id": "censuswright",
+      "title": "Speaking of Family: Earl and Ora Wright",
+      "kind": "Record abstracts",
+      "detail": "Marriage and 1910/1920 census household abstracts.",
+      "url": "https://www.speakingoffamily.com/p842.htm"
+    },
+    {
+      "id": "nelson",
+      "title": "J. G. White, Twentieth Century History of Mercer County (1909), pp. 718–719",
+      "kind": "County history",
+      "detail": "",
+      "url": "https://www.west-penn-families.com/venango/f269485.htm"
+    },
+    {
+      "id": "hugh",
+      "title": "Western Pennsylvania Genealogy: Hugh Nelson and Mary Atchison",
+      "kind": "County history citation",
+      "detail": "",
+      "url": "https://www.west-penn-families.com/venango/f20145.htm"
+    },
+    {
+      "id": "rodgers",
+      "title": "Speaking of Family: Lilah Mariah Rodgers",
+      "kind": "Record abstracts",
+      "detail": "Death certificate and Rodgers probate.",
+      "url": "https://www.speakingoffamily.com/p829.htm"
+    },
+    {
+      "id": "beattywill",
+      "title": "Speaking of Family: Lilah Beatty",
+      "kind": "Will abstract",
+      "detail": "",
+      "url": "https://www.speakingoffamily.com/p71.htm"
+    },
+    {
+      "id": "robertbeatty",
+      "title": "Speaking of Family: Robert and Agnes Beatty",
+      "kind": "Record abstracts",
+      "detail": "Land records; Calhoun ancestry explicitly unproved.",
+      "url": "https://www.speakingoffamily.com/p70.htm"
+    },
+    {
+      "id": "venango",
+      "title": "History of Venango County (1890), pp. 91, 689",
+      "kind": "County history",
+      "detail": "",
+      "url": "https://archive.org/details/historyofvenango00bell_0"
+    },
+    {
+      "id": "reynolds",
+      "title": "History of Henry County, Indiana (1884), pp. 675–676",
+      "kind": "Contemporary biography",
+      "detail": "Biographies of Alexander and James Reynolds.",
+      "url": "https://ldsgenealogy.com/IN/books/History-of-Henry-County-Indiana-part-62.htm"
+    },
+    {
+      "id": "wisehart",
+      "title": "History of Henry County, Indiana (1884), p. 911",
+      "kind": "Contemporary biography",
+      "detail": "Nelson Wisehart biography explicitly names parents and children.",
+      "url": "https://ldsgenealogy.com/IN/books/History-of-Henry-County-Indiana-part-85.htm"
+    },
+    {
+      "id": "scott",
+      "title": "1950 U.S. census, Henry County, Indiana, ED 33-7, sheet 1",
+      "kind": "Original census",
+      "detail": "Scott household, lines 11–16; identifies Howard B., Ruth M., approximate ages and occupation. Search by enumeration district.",
+      "url": "https://1950census.archives.gov/"
+    },
+    {
+      "id": "scottwiki",
+      "title": "WikiTree Scott-36521 and Reynolds-9733",
+      "kind": "User-contributed tree",
+      "detail": "Family records passed to Marjorie Reynolds. Howard's earlier dates are superseded by the 1950 census.",
+      "url": "https://www.wikitree.com/wiki/Reynolds-9733"
+    },
+    {
+      "id": "quaker",
+      "title": "Jnana Hodson, Generation Six: George and Rachel Hodson",
+      "kind": "Secondary research",
+      "detail": "Quotes family history, Quaker meeting records and wills; original scans needed.",
+      "url": "https://jmunrohodson.wordpress.com/2014/05/15/generation-six-george-and-rachel-hodson/"
+    },
+    {
+      "id": "hodsoncensus",
+      "title": "FamilySearch 1860 John Hodson census citation",
+      "kind": "Census index",
+      "detail": "",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M4F1-QZB"
+    },
+    {
+      "id": "thatcher",
+      "title": "Thornbury Township historical account of Jonathan Thatcher",
+      "kind": "Local history",
+      "detail": "",
+      "url": "https://www.thornbury.org/media/4711"
+    },
+    {
+      "id": "faris",
+      "title": "Reformed Presbyterian Witness, obituary of Rev. Paul Faris",
+      "kind": "Obituary",
+      "detail": "Parents, education, marriage, pastorates; published 2010.",
+      "url": "https://rpwitness.org/"
+    },
+    {
+      "id": "isaiah",
+      "title": "Isaiah Faris, biographical entry and RP Synod minutes",
+      "kind": "Biography / compiled tree",
+      "detail": "1888 biographical account names his father; cemetery and marriage index corroborate spouse.",
+      "url": "https://www.wikitree.com/wiki/Faris-333"
+    },
+    {
+      "id": "jamesfaris",
+      "title": "Counties of Morgan, Monroe, and Brown, Indiana (1884); Glasgow's RP church history (1888)",
+      "kind": "Contemporary history",
+      "detail": "James Faris ministry, education and Nancy Smith marriage.",
+      "url": "https://archive.org/"
+    },
+    {
+      "id": "farrie",
+      "title": "Descendants of David (Farrie) Faris, Stormont family records",
+      "kind": "Compiled genealogy",
+      "detail": "Earlier generations remain a working pedigree pending original proof.",
+      "url": "https://delta7book.com/"
+    },
+    {
+      "id": "martyr",
+      "title": "John Howie, The Scots Worthies, David Fairie",
+      "kind": "Historical biography",
+      "detail": "Documents David Fairie's martyrdom on 10 October 1681, Edinburgh.",
+      "url": "https://archive.org/"
+    },
+    {
+      "id": "obits",
+      "title": "Family obituaries, Blackwood siblings, 2012–2024",
+      "kind": "Obituaries",
+      "detail": "Chapel Oaks, Dignity Memorial, Holton Recorder, Valley Falls Vindicator, Lord & Stephens."
+    },
+    {
+      "id": "barbara",
+      "title": "Hinsey-Brown Funeral Service obituary, Barbara Jo Wallace (2014)",
+      "kind": "Obituary",
+      "detail": "Names Edwin Mitchell and Minnie Allen as parents."
+    },
+    {
+      "id": "cole",
+      "title": "Richard Lee Cole obituary (2025); Eugene Hale obituary (2012)",
+      "kind": "Obituaries",
+      "detail": "Cole household and family relationships."
+    },
+    {
+      "id": "scottobits",
+      "title": "Marcia Mae Hale and Margaret Boles Rose obituaries (2026)",
+      "kind": "Obituaries",
+      "detail": "Parents Howard Scott and Ruth (Reynolds) Scott/Thomas."
+    },
+    {
+      "id": "ss",
+      "title": "SSA NUMIDENT / SS-5 index, Henry George Blackwood",
+      "kind": "Record index",
+      "detail": "Names Rosetta Xemenia Kerr as mother; sensitive identifiers excluded.",
+      "url": "https://sortedbyname.com/"
+    },
+    {
+      "id": "kerr",
+      "title": "Cemetery derivative, PeopleLegacy",
+      "kind": "Derivative index",
+      "detail": "Reports Rosetta death in 1913; not yet verified.",
+      "url": "https://peoplelegacy.com/henry_c_blackwood-6p7A5J"
+    },
+    {
+      "id": "henryfs",
+      "title": "FamilySearch: Henry George Blackwood",
+      "kind": "User-contributed tree",
+      "detail": "Includes later marriage and children; check originals.",
+      "url": "https://ancestors.familysearch.org/en/L6YF-N9B"
+    },
+    {
+      "id": "wallace",
+      "title": "GenealogyBuff, Henry County obituary collection, p. 57",
+      "kind": "Obituary",
+      "detail": "Jack Wallace, 2009."
+    },
+    {
+      "id": "mitchell",
+      "title": "Find a Grave memorial 121227930",
+      "kind": "Cemetery index",
+      "detail": "Candidate Edwin Orland Mitchell; identity unproved.",
+      "url": "https://www.findagrave.com/memorial/121227930"
+    },
+    {
+      "id": "adair",
+      "title": "Montgomery County, VA marriage abstract, FHL film 32633, p.108",
+      "kind": "Derivative marriage abstract",
+      "detail": "Thomas Wisehart and Mary Addair, 27 July 1805; Mary's father James. Their parentage of James F. still unproved."
+    },
+    {
+      "id": "research",
+      "title": "Family research notes, December 2026",
+      "kind": "Working notes",
+      "detail": "Historical facts summarized from the research document; unresolved claims remain distinguished."
+    }
+  ],
+  "events": [
+    {
+      "year": 1681,
+      "date": "10 Oct 1681",
+      "title": "David Fairie dies as a Covenanter martyr",
+      "people": [
+        "david-fairie"
+      ],
+      "place": "Edinburgh, Scotland",
+      "sources": [
+        "martyr"
+      ],
+      "note": "His life is documented; the proposed descent to the later Farises remains tentative.",
+      "kind": "Faith"
+    },
+    {
+      "year": 1685,
+      "date": "1685",
+      "title": "Jonathan Thatcher arrives in Pennsylvania (reported)",
+      "people": [
+        "jonathan-thatcher"
+      ],
+      "place": "Pennsylvania",
+      "sources": [
+        "thatcher"
+      ],
+      "note": "",
+      "kind": "Migration"
+    },
+    {
+      "year": 1729,
+      "date": "21 Feb 1729",
+      "title": "George Hodson and Mary Thatcher marry",
+      "people": [
+        "george-hodson-sr",
+        "mary-thatcher"
+      ],
+      "place": "Wilmington, Delaware",
+      "sources": [
+        "quaker"
+      ],
+      "note": "Meeting disownment reported; original records still needed.",
+      "kind": "Marriage"
+    },
+    {
+      "year": 1764,
+      "date": "c. 1764",
+      "title": "George Hodson Jr. marries Rachel",
+      "people": [
+        "george-hodson-jr",
+        "rachel-oldham"
+      ],
+      "place": "North Carolina",
+      "sources": [
+        "quaker"
+      ],
+      "note": "Working pedigree; reported readmission to Friends in 1797.",
+      "kind": "Marriage"
+    },
+    {
+      "year": 1772,
+      "date": "1772",
+      "title": "James Faris reportedly immigrates aboard Pennsylvania Farmer",
+      "people": [
+        "james-faris-1752"
+      ],
+      "place": "Ulster → South Carolina",
+      "sources": [
+        "farrie"
+      ],
+      "note": "",
+      "kind": "Migration"
+    },
+    {
+      "year": 1797,
+      "date": "Apr 1797",
+      "title": "Robert Beatty settles Sugar Creek valley",
+      "people": [
+        "robert-beatty",
+        "agnes-beatty"
+      ],
+      "place": "Venango County, Pennsylvania",
+      "sources": [
+        "venango",
+        "robertbeatty"
+      ],
+      "note": "",
+      "kind": "Migration"
+    },
+    {
+      "year": 1805,
+      "date": "27 Jul 1805",
+      "title": "Thomas Wisehart marries Mary Addair",
+      "people": [
+        "thomas-wisehart",
+        "mary-adair"
+      ],
+      "place": "Montgomery County, Virginia",
+      "sources": [
+        "adair"
+      ],
+      "note": "Their relationship to James F. is still tentative.",
+      "kind": "Marriage"
+    },
+    {
+      "year": 1812,
+      "date": "10 May 1812",
+      "title": "The McClenahans leave Ireland aboard Standard",
+      "people": [
+        "john-mcc",
+        "mary-urie",
+        "robert-mcc"
+      ],
+      "place": "Warrenpoint, Ireland",
+      "sources": [
+        "mcc"
+      ],
+      "note": "Family Bible describes the voyage, departure and arrival.",
+      "kind": "Migration"
+    },
+    {
+      "year": 1812,
+      "date": "17 Jun 1812",
+      "title": "McClenahan family arrives in New York",
+      "people": [
+        "john-mcc",
+        "mary-urie",
+        "robert-mcc"
+      ],
+      "place": "New York, New York",
+      "sources": [
+        "mcc"
+      ],
+      "note": "Travelled through Philadelphia toward Pittsburgh; arrived at Samuel Wallace's in Washington County on August 6.",
+      "kind": "Migration"
+    },
+    {
+      "year": 1823,
+      "date": "29 Apr 1823",
+      "title": "James Faris marries Nancy Smith",
+      "people": [
+        "james-faris-1791",
+        "nancy-smith"
+      ],
+      "place": "South Carolina",
+      "sources": [
+        "jamesfaris"
+      ],
+      "note": "",
+      "kind": "Marriage"
+    },
+    {
+      "year": 1827,
+      "date": "22 Nov 1827",
+      "title": "James Faris becomes Bloomington's first RP pastor",
+      "people": [
+        "james-faris-1791"
+      ],
+      "place": "Bloomington, Indiana",
+      "sources": [
+        "jamesfaris"
+      ],
+      "note": "",
+      "kind": "Faith"
+    },
+    {
+      "year": 1844,
+      "date": "18 Dec 1844",
+      "title": "Samuel Blackwood marries Margaret",
+      "people": [
+        "samuel-blackwood",
+        "margaret-martin"
+      ],
+      "place": "Ohio",
+      "sources": [
+        "ohio",
+        "john"
+      ],
+      "note": "Surname Martin/Morgan unresolved.",
+      "kind": "Marriage"
+    },
+    {
+      "year": 1849,
+      "date": "c. 1849",
+      "title": "Alexander Reynolds immigrates from Ireland",
+      "people": [
+        "alex-reynolds"
+      ],
+      "place": "Westmeath → Cincinnati",
+      "sources": [
+        "reynolds"
+      ],
+      "note": "",
+      "kind": "Migration"
+    },
+    {
+      "year": 1858,
+      "date": "26 Aug 1858",
+      "title": "David Nelson marries Lilah Rodgers",
+      "people": [
+        "david-nelson",
+        "lilah-rodgers"
+      ],
+      "place": "Venango County, Pennsylvania",
+      "sources": [
+        "nelson"
+      ],
+      "note": "",
+      "kind": "Marriage"
+    },
+    {
+      "year": 1867,
+      "date": "Mar 1867",
+      "title": "Reynolds family moves to Henry County",
+      "people": [
+        "alex-reynolds",
+        "fannie-cluggish",
+        "james-reynolds"
+      ],
+      "place": "Cadiz, Indiana",
+      "sources": [
+        "reynolds"
+      ],
+      "note": "",
+      "kind": "Migration"
+    },
+    {
+      "year": 1871,
+      "date": "4 Apr 1871",
+      "title": "William Blackwood marries Nancy McClenahan",
+      "people": [
+        "william-blackwood",
+        "nancy-mcclenahan"
+      ],
+      "place": "DeWitt, Iowa",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "kind": "Marriage"
+    },
+    {
+      "year": 1878,
+      "date": "22 Nov 1878",
+      "title": "Isaiah Faris begins Vernon pastorate",
+      "people": [
+        "isaiah-faris"
+      ],
+      "place": "Vernon, Wisconsin",
+      "sources": [
+        "isaiah"
+      ],
+      "note": "",
+      "kind": "Faith"
+    },
+    {
+      "year": 1882,
+      "date": "1882",
+      "title": "James Reynolds marries Mary Hodson",
+      "people": [
+        "james-reynolds",
+        "mary-hodson"
+      ],
+      "place": "Henry County, Indiana",
+      "sources": [
+        "reynolds",
+        "scottwiki"
+      ],
+      "note": "May 25 in 1884 biography, June 22 in online tree.",
+      "kind": "Marriage"
+    },
+    {
+      "year": 1902,
+      "date": "3 Sep 1902",
+      "title": "Robert Blackwood marries Rosetta Kerr",
+      "people": [
+        "robert-blackwood",
+        "rosetta-kerr"
+      ],
+      "place": "Kansas",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "kind": "Marriage"
+    },
+    {
+      "year": 1903,
+      "date": "24 Jun 1903",
+      "title": "Earl Wright marries Ora Nelson",
+      "people": [
+        "earl-wright",
+        "ora-nelson"
+      ],
+      "place": "Mercer County, Pennsylvania",
+      "sources": [
+        "censuswright",
+        "earl"
+      ],
+      "note": "",
+      "kind": "Marriage"
+    },
+    {
+      "year": 1905,
+      "date": "c. 1905",
+      "title": "Wrights move to Kansas",
+      "people": [
+        "earl-wright",
+        "ora-nelson",
+        "florence-wright"
+      ],
+      "place": "Pennsylvania → Kansas",
+      "sources": [
+        "censuswright",
+        "earl"
+      ],
+      "note": "",
+      "kind": "Migration"
+    },
+    {
+      "year": 1925,
+      "date": "15 May 1925",
+      "title": "Henry Blackwood marries Florence Wright",
+      "people": [
+        "henry-blackwood",
+        "florence-wright"
+      ],
+      "place": "Gove County, Kansas",
+      "sources": [
+        "ss",
+        "beatty"
+      ],
+      "note": "",
+      "kind": "Marriage"
+    },
+    {
+      "year": 1945,
+      "date": "1945",
+      "title": "Paul Faris begins ministry in Quinter",
+      "people": [
+        "paul-faris"
+      ],
+      "place": "Quinter, Kansas",
+      "sources": [
+        "faris"
+      ],
+      "note": "",
+      "kind": "Faith"
+    },
+    {
+      "year": 1950,
+      "date": "1950",
+      "title": "Scott household recorded in original census",
+      "people": [
+        "howard-scott",
+        "ruth-reynolds"
+      ],
+      "place": "Fall Creek Township, Henry County, Indiana",
+      "sources": [
+        "scott"
+      ],
+      "note": "Age and occupation evidence supersedes earlier tree estimates.",
+      "kind": "Record"
+    },
+    {
+      "year": 1957,
+      "date": "1957",
+      "title": "Paul Faris begins Sterling pastorate",
+      "people": [
+        "paul-faris"
+      ],
+      "place": "Sterling, Kansas",
+      "sources": [
+        "faris"
+      ],
+      "note": "",
+      "kind": "Faith"
+    },
+    {
+      "year": 1971,
+      "date": "1971",
+      "title": "Paul Faris begins Lisbon pastorate",
+      "people": [
+        "paul-faris"
+      ],
+      "place": "Lisbon, New York",
+      "sources": [
+        "faris"
+      ],
+      "note": "",
+      "kind": "Faith"
+    }
+  ],
+  "issues": [
+    {
+      "title": "Thomas Blackwood's parents and spouse",
+      "people": [
+        "thomas-blackwood",
+        "andrew-blackwood",
+        "martha-aiken"
+      ],
+      "detail": "Thomas is documented as Samuel's father; Aiken/Andrew identities remain a working lead.",
+      "next": "Search County Tyrone Covenanter and Irish records; no same-name substitutions.",
+      "sources": [
+        "ohio",
+        "wiki"
+      ],
+      "status": "open"
+    },
+    {
+      "title": "Margaret: Martin or Morgan?",
+      "people": [
+        "margaret-martin",
+        "samuel-blackwood"
+      ],
+      "detail": "Ohio biography OCR and family tree disagree.",
+      "next": "Inspect original printed page and December 1844 marriage register.",
+      "sources": [
+        "ohio",
+        "john"
+      ],
+      "status": "conflict"
+    },
+    {
+      "title": "William and Nancy's conflicting dates",
+      "people": [
+        "william-blackwood",
+        "nancy-mcclenahan"
+      ],
+      "detail": "1912 genealogy is stronger than modern trees, especially Nancy's 1847–1902 dates. William's death dates remain competing.",
+      "next": "Check cemetery, death certificate, and original Bible.",
+      "sources": [
+        "mcc",
+        "wiki"
+      ],
+      "status": "conflict"
+    },
+    {
+      "title": "Rosetta Kerr: birthplace and death",
+      "people": [
+        "rosetta-kerr",
+        "robert-blackwood"
+      ],
+      "detail": "1879 Idana per 1912 history; earlier Pennsylvania claim. Death 1913 versus 1957.",
+      "next": "Find 1902 marriage record, Lincoln Cemetery stone or 1913 obituary, parents.",
+      "sources": [
+        "mcc",
+        "kerr",
+        "wiki"
+      ],
+      "status": "conflict"
+    },
+    {
+      "title": "Florence Wright's exact death date",
+      "people": [
+        "florence-wright"
+      ],
+      "detail": "Two sources differ by one month in 1942.",
+      "next": "Obtain death certificate or headstone.",
+      "sources": [
+        "beatty",
+        "wiki"
+      ],
+      "status": "conflict"
+    },
+    {
+      "title": "Eleven or ten children?",
+      "people": [
+        "henry-blackwood",
+        "florence-wright"
+      ],
+      "detail": "Full Beatty genealogy lists eleven, including Louise; one obituary says ten.",
+      "next": "Compare original family records and obituary wording.",
+      "sources": [
+        "beatty",
+        "obits"
+      ],
+      "status": "conflict"
+    },
+    {
+      "title": "Mitchell and Allen identities",
+      "people": [
+        "edwin-mitchell",
+        "minnie-allen"
+      ],
+      "detail": "Parents named by obituary; candidate Edwin Orland is not established and Minnie's family is unknown.",
+      "next": "1940 census and Topeka directories, cemetery and family vital records.",
+      "sources": [
+        "barbara",
+        "mitchell"
+      ],
+      "status": "open"
+    },
+    {
+      "title": "Cole and Scott brick walls",
+      "people": [
+        "jim-cole",
+        "howard-scott",
+        "ruth-reynolds"
+      ],
+      "detail": "Jim's full legal name and parents unknown; Howard's parents and exact death date unresolved. Ruth later called Thomas.",
+      "next": "Marriage/death records and original census households.",
+      "sources": [
+        "cole",
+        "scott",
+        "scottobits"
+      ],
+      "status": "open"
+    },
+    {
+      "title": "Hodson Quaker pedigree",
+      "people": [
+        "john-hodson",
+        "ann-hodson",
+        "gw-hodson",
+        "george-hodson-jr",
+        "george-hodson-sr",
+        "mary-thatcher"
+      ],
+      "detail": "John and Ann → Mary supported by 1884 history; colonial generations are a researched hypothesis.",
+      "next": "Inspect original 1808/1813 and 1764/1774 wills, monthly meeting/removal records and John/Ann marriage.",
+      "sources": [
+        "reynolds",
+        "quaker",
+        "hodsoncensus"
+      ],
+      "status": "open"
+    },
+    {
+      "title": "Wisehart–Adair connection",
+      "people": [
+        "james-wisehart",
+        "thomas-wisehart",
+        "mary-adair",
+        "james-adair"
+      ],
+      "detail": "Marriage abstract identifies Thomas, Mary and Mary's father, not their son James.",
+      "next": "Obtain Montgomery County probate/land and original marriage bond.",
+      "sources": [
+        "wisehart",
+        "adair"
+      ],
+      "status": "open"
+    },
+    {
+      "title": "Faris father-son link",
+      "people": [
+        "henry-faris",
+        "isaiah-faris"
+      ],
+      "detail": "Paul's obituary proves Henry's identity; Henry → Isaiah lacks direct document.",
+      "next": "Locate Isaiah obituary, census or Faris Family of Bloomington, Indiana (1989).",
+      "sources": [
+        "faris",
+        "isaiah"
+      ],
+      "status": "open"
+    },
+    {
+      "title": "Faris colonial generations",
+      "people": [
+        "james-faris-1791",
+        "james-faris-1752",
+        "david-faris-1715",
+        "david-faris-1677",
+        "david-fairie"
+      ],
+      "detail": "Martyr's life is documented; sequential father-son links are compiled genealogy, not independently established.",
+      "next": "Inspect 1772 passenger records, Ulster church records and David Faris's family history.",
+      "sources": [
+        "farrie",
+        "martyr"
+      ],
+      "status": "open"
+    },
+    {
+      "title": "Agnes Beatty's maiden name",
+      "people": [
+        "agnes-beatty",
+        "robert-beatty"
+      ],
+      "detail": "Calhoun is traditional; proposed parents explicitly unproved.",
+      "next": "Search land, probate, church and marriage records.",
+      "sources": [
+        "robertbeatty"
+      ],
+      "status": "open"
+    },
+    {
+      "title": "James Faris's spouse",
+      "people": [
+        "james-faris-1791",
+        "nancy-smith"
+      ],
+      "detail": "Nancy Smith is named by contemporary sources. Agnes Smith was an aunt; second marriage belongs to son James B.",
+      "next": "Retain correction in conflict ledger.",
+      "sources": [
+        "jamesfaris"
+      ],
+      "status": "resolved"
+    },
+    {
+      "title": "Howard Scott's birth estimate",
+      "people": [
+        "howard-scott"
+      ],
+      "detail": "1950 census age 47 supersedes c.1906 estimate, but exact date unknown.",
+      "next": "Locate birth/death records.",
+      "sources": [
+        "scott",
+        "scottwiki"
+      ],
+      "status": "resolved"
+    }
+  ],
+  "branches": [
+    {
+      "label": "Family today",
+      "root": "family"
+    },
+    {
+      "label": "Blackwood",
+      "root": "henry-blackwood"
+    },
+    {
+      "label": "McClenahan / Urie",
+      "root": "nancy-mcclenahan"
+    },
+    {
+      "label": "Wright / Beatty",
+      "root": "florence-wright"
+    },
+    {
+      "label": "Mitchell / Allen",
+      "root": "barbara-mitchell"
+    },
+    {
+      "label": "Cole / Scott",
+      "root": "scott-greatgrandparent"
+    },
+    {
+      "label": "Reynolds",
+      "root": "ben-reynolds"
+    },
+    {
+      "label": "Hodson / Quaker",
+      "root": "mary-hodson"
+    },
+    {
+      "label": "Wisehart / McCarty",
+      "root": "charity-wisehart"
+    },
+    {
+      "label": "Faris",
+      "root": "paul-faris"
+    }
+  ]
+}

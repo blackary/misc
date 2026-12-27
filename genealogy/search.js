@@ -43,6 +43,13 @@ const AtlasSearch = (() => {
     if(terms.every(t=>all.includes(t)))best=Math.max(best,100+terms.filter(t=>nameText.includes(t)).length*50);
     return best;
   }
-  return {norm,score};
+  function filterRanked(ranked,query,scope="smart") {
+    if(!words(query).length)return ranked;
+    const matches=ranked.filter(x=>x.score>0);
+    const names=matches.filter(x=>x.score>=700);
+    if(scope==="names")return names;
+    return scope==="smart"&&names.length?names:matches;
+  }
+  return {norm,score,filterRanked};
 })();
 if(typeof module!=="undefined"&&module.exports)module.exports=AtlasSearch;

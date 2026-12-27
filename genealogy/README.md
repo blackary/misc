@@ -89,5 +89,5 @@ python -m http.server 8000
 
 Open `http://localhost:8000/genealogy/`. Test the tree in both directions, turn
 hypotheses off, change generations and zoom, search aliases (e.g. Eleseander),
-filter by year/branch/evidence, jump across the timeline, inspect a source and
+filter by year/branch/evidence, compare Smart search against All fields, jump across the timeline, inspect a source and
 research question, and load the public JSON locally with the file picker.

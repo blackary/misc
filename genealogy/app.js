@@ -11,7 +11,7 @@ const lifesp=p=>p.birth||p.death?[p.birth?dt(p.birth):"?",p.death?dt(p.death):"?
 const evidence=s=>({supported:"Supported",tentative:"Tentative",conflict:"Conflicting",private:"Private",open:"Open",resolved:"Resolved"}[s]||s);
 const chip=s=>`<span class="chip ${esc(s)}">${esc(evidence(s))}</span>`;
 let data,publicData,P,S,parents,children,spouses,localMode=false;
-let state={view:"tree",focus:"family",selected:null,direction:"ancestors",depth:4,hypotheses:true,zoom:1,query:"",branch:"",evidence:"",from:"",to:"",sort:"relevance",kind:"Milestone",span:25,issueStatus:"all",sourceKind:""};
+let state={view:"tree",focus:"family",selected:null,direction:"ancestors",depth:4,hypotheses:true,zoom:1,query:"",branch:"",evidence:"",from:"",to:"",sort:"relevance",scope:"smart",kind:"Milestone",span:25,issueStatus:"all",sourceKind:""};
 const main=$("#main"), inspector=$("#inspector");
 function validate(d){
  if(!d||d.schemaVersion!==1||!["people","links","sources","events","issues","branches"].every(k=>Array.isArray(d[k])))throw Error("This isn't an atlas data file (schema version 1).");
@@ -44,7 +44,7 @@ function renderNav(){
  $("#branch-menu").innerHTML=data.branches.map(b=>`<button data-root="${esc(b.root)}" class="${state.view==="tree"&&state.focus===b.root?"active":""}"><span class="branch-dot" style="--branch:${color(P.get(b.root).branch)}"></span>${esc(b.label)}</button>`).join("")
 }
 function render(){renderNav();setHash();({tree:renderTree,people:renderPeople,timeline:renderTimeline,research:renderResearch,sources:renderSources}[state.view])()}
-function switchView(v){$("#global-search").value="";$("#suggestions").hidden=true;state.view=v;state.query="";state.branch="";state.evidence="";state.from="";state.to="";closeInspector();render()}
+function switchView(v){$("#global-search").value="";$("#suggestions").hidden=true;state.view=v;state.query="";state.scope="smart";state.branch="";state.evidence="";state.from="";state.to="";closeInspector();render()}
 function focus(id,direction="ancestors"){if(!P.has(id))return;$("#global-search").value="";$("#suggestions").hidden=true;state.focus=id;state.direction=direction;state.view="tree";state.selected=null;closeInspector();render()}
 const header=(title,description,extra="")=>`<div class="view-heading"><div><h1>${esc(title)}</h1><p>${esc(description)}</p></div>${extra}</div>`;
 const options=(arr,sel,all="")=>`<option value="">${esc(all)}</option>`+arr.map(v=>`<option ${v===sel?"selected":""} value="${esc(v)}">${esc(v)}</option>`).join("");
@@ -52,6 +52,7 @@ const branches=()=>Array.from(new Set(data.people.filter(p=>!p.private).map(p=>p
 const searchText=p=>slug([p.name,p.branch,p.birth,p.death,p.place,p.notes,...(p.aliases||[]),...p.sources.map(id=>S.get(id)?.title)].join(" "));
 const searchScore=(p,q)=>AtlasSearch.score(p,q,p.sources.map(id=>S.get(id)?.title||"").join(" "));
 const matches=(p,q)=>!q||searchScore(p,q)>0;
+const limitSearch=(people,q,scope="smart")=>AtlasSearch.filterRanked(people.map(p=>({p,score:searchScore(p,q)})),q,scope).map(x=>x.p);
 function personFilter(p){
  if(state.branch&&p.branch!==state.branch)return false;
  if(state.evidence&&state.evidence!==(p.private?"private":p.status))return false;
@@ -91,13 +92,13 @@ function renderTree(){
 function centerTree(){const v=$("#tree-viewport"),r=$(".tree-card");if(!v||!r)return;const vr=v.getBoundingClientRect(),rr=r.getBoundingClientRect();v.scrollLeft=0;v.scrollTop=Math.max(0,v.scrollTop+rr.top-vr.top-(v.clientHeight-rr.height)/2)}
 function applyZoom(){const s=$(".tree-scale");if(!s)return;s.style.zoom=state.zoom;const b=$('[data-zoom="0"]');if(b)b.textContent=Math.round(state.zoom*100)+"%"}
 function filterBar(extra=""){return `<div class="filter-row"><input type="search" id="filter-query" value="${esc(state.query)}" placeholder="Search names, spellings, places, notes…" aria-label="Filter people"><select id="filter-branch" aria-label="Family line">${options(branches(),state.branch,"All family lines")}</select><select id="filter-evidence" aria-label="Evidence status"><option value="">All evidence</option>${["supported","tentative","conflict","private"].map(s=>`<option value="${s}" ${s===state.evidence?"selected":""}>${evidence(s)}</option>`).join("")}</select>${extra}<button data-clear>Clear filters</button></div>`}
-function bindFilters(update){for(const [id,key] of [["filter-query","query"],["filter-branch","branch"],["filter-evidence","evidence"],["filter-from","from"],["filter-to","to"],["sort-people","sort"]]){const el=$("#"+id);if(el)el.addEventListener(el.type==="search"||el.type==="number"?"input":"change",()=>{state[key]=el.value;update()})}}
+function bindFilters(update){for(const [id,key] of [["filter-query","query"],["filter-branch","branch"],["filter-evidence","evidence"],["filter-from","from"],["filter-to","to"],["sort-people","sort"],["filter-scope","scope"]]){const el=$("#"+id);if(el)el.addEventListener(el.type==="search"||el.type==="number"?"input":"change",()=>{state[key]=el.value;update()})}}
 function renderPeople(){
- main.innerHTML=header("People","A searchable catalogue of everyone in the historical record.")+filterBar(`<label class="sr-only" for="filter-from">From year</label><input type="number" id="filter-from" placeholder="From year" min="1000" max="2100" value="${esc(state.from)}"><label class="sr-only" for="filter-to">To year</label><input type="number" id="filter-to" placeholder="To year" min="1000" max="2100" value="${esc(state.to)}"><select id="sort-people" aria-label="Sort results"><option value="relevance" ${state.sort==="relevance"?"selected":""}>Best match</option><option value="name" ${state.sort==="name"?"selected":""}>Name A–Z</option><option value="oldest" ${state.sort==="oldest"?"selected":""}>Oldest first</option><option value="newest" ${state.sort==="newest"?"selected":""}>Newest first</option></select>`)+`<div id="person-results"></div>`;
+ main.innerHTML=header("People","A searchable catalogue of everyone in the historical record.")+filterBar(`<label class="sr-only" for="filter-from">From year</label><input type="number" id="filter-from" placeholder="From year" min="1000" max="2100" value="${esc(state.from)}"><label class="sr-only" for="filter-to">To year</label><input type="number" id="filter-to" placeholder="To year" min="1000" max="2100" value="${esc(state.to)}"><select id="filter-scope" aria-label="Search scope"><option value="smart" ${state.scope==="smart"?"selected":""}>Smart search</option><option value="names" ${state.scope==="names"?"selected":""}>Names only</option><option value="all" ${state.scope==="all"?"selected":""}>All fields</option></select><select id="sort-people" aria-label="Sort results"><option value="relevance" ${state.sort==="relevance"?"selected":""}>Best match</option><option value="name" ${state.sort==="name"?"selected":""}>Name A–Z</option><option value="oldest" ${state.sort==="oldest"?"selected":""}>Oldest first</option><option value="newest" ${state.sort==="newest"?"selected":""}>Newest first</option></select>`)+`<div id="person-results"></div>`;
  bindFilters(updatePeople);updatePeople()
 }
 function updatePeople(){
- const result=data.people.filter(personFilter).sort((a,b)=>state.sort==="relevance"?searchScore(b,state.query)-searchScore(a,state.query)||a.name.localeCompare(b.name):state.sort==="name"?a.name.localeCompare(b.name):state.sort==="oldest"?(yr(a.birth)??9999)-(yr(b.birth)??9999)||a.name.localeCompare(b.name):(yr(b.birth)??0)-(yr(a.birth)??0)||a.name.localeCompare(b.name));
+ const result=limitSearch(data.people.filter(personFilter),state.query,state.scope).sort((a,b)=>state.sort==="relevance"?searchScore(b,state.query)-searchScore(a,state.query)||a.name.localeCompare(b.name):state.sort==="name"?a.name.localeCompare(b.name):state.sort==="oldest"?(yr(a.birth)??9999)-(yr(b.birth)??9999)||a.name.localeCompare(b.name):(yr(b.birth)??0)-(yr(a.birth)??0)||a.name.localeCompare(b.name));
  $("#person-results").innerHTML=`<p class="summary">${result.length} of ${data.people.length} people</p>${result.length?`<div class="table-scroll"><table><thead><tr><th>Person</th><th>Birth / death</th><th>Place</th><th>Evidence</th></tr></thead><tbody>${result.map(p=>`<tr data-person="${esc(p.id)}"><td><button data-person="${esc(p.id)}" class="table-name">${esc(p.name)}</button><div class="table-branch"><span class="branch-dot" style="--branch:${color(p.branch)};display:inline-block;margin-right:5px"></span>${esc(p.branch)}</div></td><td>${esc(p.private?"Private":lifesp(p))}</td><td>${esc(p.place||"—")}</td><td>${chip(p.private?"private":p.status)}</td></tr>`).join("")}</tbody></table></div>`:"<div class='empty'>No matching people. Try a different spelling or clear the filters.</div>"}`
 }
 function eventList(){
@@ -165,15 +166,15 @@ document.addEventListener("click",e=>{
  if(d.timeScroll){const s=$("#timeline-scroll");if(s)s.scrollBy({left:+d.timeScroll*s.clientWidth*.8,behavior:"smooth"});return}
  if(d.event){showEvent(d.event);return}
  if(d.person){showPerson(d.person);$("#suggestions").hidden=true;return}
- if("clear" in d){state.query=state.branch=state.evidence=state.from=state.to=state.sourceKind="";state.issueStatus="all";render();return}
- if("searchAll" in d){state.view="people";state.query=$("#global-search").value;state.sort="relevance";state.branch=state.evidence=state.from=state.to="";$("#suggestions").hidden=true;closeInspector();render();return}
+ if("clear" in d){state.query=state.branch=state.evidence=state.from=state.to=state.sourceKind="";state.issueStatus="all";state.scope="smart";render();return}
+ if("searchAll" in d||"searchContext" in d){state.view="people";state.query=$("#global-search").value;state.scope="searchContext" in d?"all":"smart";state.sort="relevance";state.branch=state.evidence=state.from=state.to="";$("#suggestions").hidden=true;closeInspector();render();return}
 });
 $("#global-search").addEventListener("input",e=>{
  const q=e.target.value.trim(),box=$("#suggestions");if(!q||!data){box.hidden=true;return}
- const list=data.people.filter(p=>matches(p,q)).sort((a,b)=>searchScore(b,q)-searchScore(a,q)||a.name.localeCompare(b.name));
- box.innerHTML=list.slice(0,8).map(p=>`<button class="suggestion" data-person="${esc(p.id)}"><b>${esc(p.name)}</b><span>${esc(p.branch)} · ${esc(p.place||lifesp(p))}</span></button>`).join("")+`<button class="suggestion" data-search-all><b>View all ${list.length} matches →</b></button>`;box.hidden=false
+ const all=limitSearch(data.people,q,"all");const list=limitSearch(data.people,q,"smart").sort((a,b)=>searchScore(b,q)-searchScore(a,q)||a.name.localeCompare(b.name));
+ box.innerHTML=list.slice(0,8).map(p=>`<button class="suggestion" data-person="${esc(p.id)}"><b>${esc(p.name)}</b><span>${esc(p.branch)} · ${esc(p.place||lifesp(p))}</span></button>`).join("")+`<button class="suggestion" data-search-all><b>View all ${list.length} matches →</b></button>`+(all.length>list.length?`<button class="suggestion context-search" data-search-context><span>Search notes and sources too · ${all.length} matches</span></button>`:"");box.hidden=false
 });
-$("#global-search").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();state.view="people";state.query=e.target.value;state.sort="relevance";state.branch=state.evidence=state.from=state.to="";$("#suggestions").hidden=true;closeInspector();render()}if(e.key==="Escape")$("#suggestions").hidden=true});
+$("#global-search").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();state.view="people";state.query=e.target.value;state.scope="smart";state.sort="relevance";state.branch=state.evidence=state.from=state.to="";$("#suggestions").hidden=true;closeInspector();render()}if(e.key==="Escape")$("#suggestions").hidden=true});
 document.addEventListener("keydown",e=>{if(e.key==="/"&&!["INPUT","TEXTAREA","SELECT"].includes(document.activeElement.tagName)){e.preventDefault();$("#global-search").focus()}if(e.key==="Escape"){if(!$("#suggestions").hidden)$("#suggestions").hidden=true;else closeInspector()}});
 $("#import-button").onclick=()=>$("#import-file").click();
 $("#import-file").onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const d=JSON.parse(await f.text());validate(d);init(d,true);notice("Local data opened. Nothing was uploaded.")}catch(err){notice("Cannot open data: "+err.message)}finally{e.target.value=""}};

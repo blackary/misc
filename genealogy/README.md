@@ -25,7 +25,7 @@ When the research document is updated:
    never publish living people's names, ages, precise birth dates, current addresses,
    contact details, health information, minor children, or identifying numbers.
    Do not put sensitive data anywhere in the Git history, even a branch or draft PR.
-4. Run `python genealogy/validate.py` and `node --check genealogy/app.js`.
+4. Run `python genealogy/validate.py`, `python genealogy/test_data.py`, and `node genealogy/test_search.js`.
    Review the diff, especially new or corrected links, and the rendered browser.
 5. Commit only the public-safe `tree.json` update and open a PR. Once merged,
    the existing Pages workflow publishes the update. Bump the `updated` date and record the Google Doc's actual modification timestamp as `sourceModified` (ISO UTC). Compare that value to the latest document revision at each refresh; the Sources view shows the precise revision included.
@@ -82,6 +82,7 @@ From the repo root:
 ```sh
 python genealogy/validate.py
 python genealogy/test_data.py
+node genealogy/test_search.js
 node --check genealogy/app.js
 python -m http.server 8000
 ```

@@ -2673,13 +2673,15 @@
       "birth": "1928-03-10",
       "death": "2019-05-04",
       "place": "Carroll County and Lafayette, Indiana",
-      "notes": "Married John Gordon Slack in 1947 and William Long in 1955. Participated in Bible teaching and outreach through the Reformed Presbyterian Church of Lafayette. Her obituary identifies her parents and stepmother.",
+      "notes": "Married John Gordon Slack in 1947 and William Lee Long on Christmas Day 1955. Participated in Bible teaching and outreach through the Reformed Presbyterian Church of Lafayette. Her obituary identifies her parents and stepmother.",
       "sources": [
         "lois-long-obit",
         "lois-jail-ministry",
         "lois-two-workers",
         "dean-sanderson-obit",
-        "mitchell-sanderson-obit"
+        "mitchell-sanderson-obit",
+        "long-profile",
+        "bill-memorial"
       ],
       "status": "supported",
       "private": false,
@@ -2696,34 +2698,50 @@
       "birth": "",
       "death": "1950",
       "place": "Indiana",
-      "notes": "First husband of Lois; married 1947. No biological parentage assigned to the anonymous connector.",
+      "notes": "Lois Ann Sanderson married John in 1947. His death in 1950 left her widowed at 21 or 22. His age at death and parentage remain open. See the research ledger for a northern Indiana lead.",
       "sources": [
-        "lois-long-obit"
+        "lois-long-obit",
+        "slack-candidate",
+        "slack-candidate-census"
       ],
       "status": "supported",
       "private": false,
       "aliases": [
-        "John Slack"
+        "John Slack",
+        "John G. Slack",
+        "Gordon Slack"
       ]
     },
     {
       "id": "william-long",
       "name": "William Lee Long",
       "branch": "Sanderson / Ward / Long",
-      "birth": "",
-      "death": "2000",
+      "birth": "1927-03-11",
+      "death": "2000-03-14",
       "place": "Lafayette, Indiana",
-      "notes": "Second husband of Lois, married 1955. Identified as father in a family account; biological or adoptive parentage unresolved. Represented Indiana House District 29 from 1972 to 1982.",
+      "notes": "Bill and Lois married on Christmas Day 1955. The West Lafayette pharmacist was a three-sport Purdue letterman and a Lafayette Reformed Presbyterian elder. He presided over the city council, won five Indiana House elections, chaired Ways and Means for six years and later led the state tax board. Governors Bowen and Orr each named him a Sagamore of the Wabash. He was buried at Tippecanoe Memory Gardens.",
       "sources": [
         "lois-long-obit",
         "long-election-account",
-        "long-legislator"
+        "long-legislator",
+        "long-profile",
+        "bill-memorial",
+        "long-comet",
+        "long-household",
+        "long-jeff",
+        "long-pharmacy",
+        "long-award",
+        "long-criterion",
+        "long-church",
+        "long-mentor"
       ],
       "status": "supported",
       "private": false,
       "aliases": [
         "Bill Long",
-        "William Long"
+        "William Long",
+        "William L. Long",
+        "William Lee “Bill” Long"
       ]
     },
     {
@@ -3205,6 +3223,62 @@
       "status": "supported",
       "private": false,
       "aliases": []
+    },
+    {
+      "id": "blackwood-current-spouse",
+      "name": "Current spouse · private",
+      "branch": "Blackwood",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "Current spouse, confirmed by the family.",
+      "sources": [
+        "research"
+      ],
+      "status": "supported",
+      "private": true,
+      "aliases": []
+    },
+    {
+      "id": "morton-benjamin-long",
+      "name": "Morton Benjamin Long",
+      "branch": "Sanderson / Ward / Long",
+      "birth": "1889",
+      "death": "1972",
+      "place": "Michigan and Lafayette, Indiana",
+      "notes": "Michigan-born construction plumber. The 1950 census shows him at 60 with his wife Lucy and son William. The years come from the memorial index.",
+      "sources": [
+        "long-household",
+        "long-profile",
+        "bill-memorial"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "Morton B. Long",
+        "Morton Benjamin Long Sr."
+      ]
+    },
+    {
+      "id": "lucy-frances-rooney",
+      "name": "Lucy Frances Rooney Long",
+      "branch": "Sanderson / Ward / Long",
+      "birth": "1890-12-31",
+      "death": "1972-10-03",
+      "place": "Illinois and Lafayette, Indiana",
+      "notes": "Born in Illinois and recorded as Lucy F. Long in the 1950 census. Her memorial places her burial at Rest Haven Memorial Park in Lafayette.",
+      "sources": [
+        "long-household",
+        "long-profile",
+        "lucy-rooney-memorial"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "Lucy Rooney",
+        "Lucy Long",
+        "Lucy Frances Rooney"
+      ]
     }
   ],
   "links": [
@@ -4082,7 +4156,7 @@
       "sources": [
         "barbara"
       ],
-      "note": "",
+      "note": "Earlier marriage.",
       "from": "blackwood-greatgrandparent"
     },
     {
@@ -5897,7 +5971,7 @@
       "sources": [
         "lois-long-obit"
       ],
-      "note": "1947."
+      "note": "Married in 1947. John died in 1950."
     },
     {
       "from": "lois-sanderson",
@@ -5905,9 +5979,11 @@
       "type": "spouse",
       "status": "supported",
       "sources": [
-        "lois-long-obit"
+        "lois-long-obit",
+        "long-profile",
+        "bill-memorial"
       ],
-      "note": "1955."
+      "note": "Married on Christmas Day 1955."
     },
     {
       "from": "evan-sanderson",
@@ -6364,6 +6440,48 @@
         "cook-v-cook1884"
       ],
       "note": "Biography and court opinion."
+    },
+    {
+      "from": "blackwood-greatgrandparent",
+      "to": "blackwood-current-spouse",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "research"
+      ],
+      "note": "Current marriage, confirmed by the family."
+    },
+    {
+      "from": "morton-benjamin-long",
+      "to": "william-long",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "long-household",
+        "long-profile"
+      ],
+      "note": ""
+    },
+    {
+      "from": "lucy-frances-rooney",
+      "to": "william-long",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "long-household",
+        "long-profile"
+      ],
+      "note": ""
+    },
+    {
+      "from": "morton-benjamin-long",
+      "to": "lucy-frances-rooney",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "long-household"
+      ],
+      "note": ""
     }
   ],
   "sources": [
@@ -6785,7 +6903,7 @@
       "title": "Capitol & Washington: William Lee Long",
       "kind": "Legislative reference",
       "url": "https://www.capitolandwashington.com/politicians/8730",
-      "detail": "Indiana House District 29, 1972–1982."
+      "detail": "Six general elections, including five District 29 victories and a 1982 contest in District 27."
     },
     {
       "id": "lois-jail-ministry",
@@ -7059,6 +7177,97 @@
       "kind": "Meeting record abstracts",
       "url": "https://indianahistory.org/files/legacy-uploads/9c6cee67ff3802b47f6a1c182395349d.pdf",
       "detail": "Springfield, North Carolina certificates mention Aaron and Mary Hodson in 1832, Jesse F. and Nancy in 1833; neither names John. Same-name wedding witness is not proof of identity."
+    },
+    {
+      "id": "long-profile",
+      "title": "FamilySearch · William Lee Long, G6FW-QZV",
+      "kind": "Compiled tree",
+      "url": "https://ancestors.familysearch.org/en/G6FW-QZV/william-lee-long-1927-2000",
+      "detail": "Full names of both parents, birth, Christmas Day marriage, death and burial. Check dates against certificates."
+    },
+    {
+      "id": "bill-memorial",
+      "title": "William Lee Long · memorial 159712673",
+      "kind": "Cemetery index",
+      "url": "https://www.findagrave.com/memorial/159712673/william_lee-long",
+      "detail": "Indexed family links and marriage date. The local newspaper supports 14 March as the death date."
+    },
+    {
+      "id": "lucy-rooney-memorial",
+      "title": "Lucy Frances Rooney Long · Rest Haven Memorial Park",
+      "kind": "Cemetery index",
+      "url": "https://www.findagrave.com/memorial/90110340/lucy_frances-long",
+      "detail": "Recorded dates and burial in Lafayette, Indiana."
+    },
+    {
+      "id": "long-household",
+      "title": "1950 US census · Lafayette, ED 79-21, sheet 10",
+      "kind": "Original census",
+      "url": "https://1950census.archives.gov/search/?scheduleId=1570467",
+      "detail": "Lines 16–18 show Morton B., Lucy F. and their son William L. Long. The census index mistranscribes the first names. The image shows all three."
+    },
+    {
+      "id": "long-comet",
+      "title": "Carroll County Comet · William Lee Long, 22 March 2000, p. 5",
+      "kind": "Obituary index",
+      "url": "https://newspaperarchive.com/delphi-carroll-county-comet-mar-22-2000-p-5/",
+      "detail": "Indexed text reports death at Home Hospital on 14 March and a pharmacy degree in 1951."
+    },
+    {
+      "id": "long-jeff",
+      "title": "Jefferson High School · William L. Long, class of 1945",
+      "kind": "School history",
+      "url": "https://jhs.lsc.k12.in.us/alumni",
+      "detail": "Athletics, pharmacy, local government, legislative committees, state tax board and honors."
+    },
+    {
+      "id": "long-pharmacy",
+      "title": "The Purdue Pharmacist · spring 1984, PDF p. 5",
+      "kind": "University publication",
+      "url": "https://earchives.lib.purdue.edu/digital/api/collection/ppharmacist/id/6478/download#page=5",
+      "detail": "The profile of Maurice Goodnight dates his West Lafayette partnership with Bill Long to 1958."
+    },
+    {
+      "id": "long-award",
+      "title": "American Pharmacists Association · Hubert H. Humphrey Award",
+      "kind": "Award register",
+      "url": "https://www.pharmacist.com/Membership/Awards/Professionwide-Awards/Hubert-H-Humphrey-Award",
+      "detail": "The association lists William L. Long as its 1979 recipient for public service."
+    },
+    {
+      "id": "long-criterion",
+      "title": "The Criterion · Calumet Township relief, 7 February 1986, p. 3",
+      "kind": "Newspaper",
+      "url": "https://www.criteriononline.com/files/1986/pdfs/19860207.pdf#page=3",
+      "detail": "Ann Wadelton reports the findings of the task force chaired by William Long."
+    },
+    {
+      "id": "long-church",
+      "title": "Reformed Presbyterian Witness · A Vision for Noplace",
+      "kind": "Church history",
+      "url": "https://rpwitness.org/article/a-vision-for-noplace",
+      "detail": "Describes the Lafayette elder’s role in government and a prayer fellowship of state officials."
+    },
+    {
+      "id": "long-mentor",
+      "title": "Reformed Presbyterian Witness · Remembering Dr. Roy Blackwood",
+      "kind": "Church history",
+      "url": "https://rpwitness.org/article/dr.-roy-blackwood",
+      "detail": "Describes a mentoring relationship with Bill Long. It makes no claim of kinship."
+    },
+    {
+      "id": "slack-candidate",
+      "title": "FamilySearch · Robert William Slack, LTS6-6PY",
+      "kind": "Compiled tree",
+      "url": "https://ancestors.familysearch.org/en/LTS6-6PY/robert-william-slack-1923-1994",
+      "detail": "Lists a brother named John Gordon Slack. His identity as the husband of Lois Sanderson remains unverified."
+    },
+    {
+      "id": "slack-candidate-census",
+      "title": "1950 US census · Marshall County, ED 50-16, sheet 14",
+      "kind": "Original census",
+      "url": "https://1950census.archives.gov/search/?scheduleId=1599331",
+      "detail": "Lines 17–21 show a Slack and Seneker household. The page does not connect it to Lois."
     }
   ],
   "events": [
@@ -7580,7 +7789,7 @@
     },
     {
       "year": 1955,
-      "date": "1955",
+      "date": "25 December 1955",
       "title": "Lois Slack marries William Long",
       "people": [
         "lois-sanderson",
@@ -7588,24 +7797,27 @@
       ],
       "place": "Indiana",
       "sources": [
-        "lois-long-obit"
+        "lois-long-obit",
+        "long-profile",
+        "bill-memorial"
       ],
-      "note": "",
+      "note": "The couple married on Christmas Day.",
       "kind": "Marriage"
     },
     {
       "year": 1972,
-      "date": "1972–1982",
-      "title": "William Long serves in Indiana House District 29",
+      "date": "7 November 1972",
+      "title": "Bill Long wins his first Indiana House election",
       "people": [
         "william-long"
       ],
       "place": "Indiana",
       "sources": [
         "long-legislator",
-        "long-election-account"
+        "long-election-account",
+        "long-jeff"
       ],
-      "note": "",
+      "note": "District 29 voters gave Long 13,790 votes (62.92%). He won again in 1974, 1976, 1978 and 1980, and served eight years on the State Budget Committee.",
       "kind": "Milestone"
     },
     {
@@ -7781,6 +7993,123 @@
       ],
       "note": "Will names George and Zaccariah; exact identification of them with the proposed descendants needs confirmation.",
       "kind": "Record"
+    },
+    {
+      "year": 1945,
+      "date": "1945",
+      "title": "Bill Long graduates from Jefferson High School",
+      "people": [
+        "william-long"
+      ],
+      "place": "Lafayette, Indiana",
+      "sources": [
+        "long-jeff"
+      ],
+      "note": "He earned eleven letters in football, basketball, track and baseball.",
+      "kind": "Milestone"
+    },
+    {
+      "year": 1950,
+      "date": "April 1950",
+      "title": "The Long household in Lafayette",
+      "people": [
+        "morton-benjamin-long",
+        "lucy-frances-rooney",
+        "william-long"
+      ],
+      "place": "Lafayette, Indiana",
+      "sources": [
+        "long-household"
+      ],
+      "note": "The census lists William, 23, with his parents Morton and Lucy.",
+      "kind": "Record"
+    },
+    {
+      "year": 1951,
+      "date": "1951",
+      "title": "Bill Long earns his pharmacy degree",
+      "people": [
+        "william-long"
+      ],
+      "place": "West Lafayette, Indiana",
+      "sources": [
+        "long-jeff",
+        "long-comet"
+      ],
+      "note": "He lettered in football, basketball and baseball at Purdue.",
+      "kind": "Milestone"
+    },
+    {
+      "year": 1958,
+      "date": "1958",
+      "title": "Bill Long and Bo Goodnight co-own a pharmacy",
+      "people": [
+        "william-long"
+      ],
+      "place": "West Lafayette, Indiana",
+      "sources": [
+        "long-pharmacy"
+      ],
+      "note": "The partners operated Goodnight’s W.L. Pharmacy.",
+      "kind": "Milestone"
+    },
+    {
+      "year": 1964,
+      "date": "1964–1971",
+      "title": "Bill Long serves on Lafayette City Council",
+      "people": [
+        "william-long"
+      ],
+      "place": "Lafayette, Indiana",
+      "sources": [
+        "long-jeff"
+      ],
+      "note": "He served as council president in 1970.",
+      "kind": "Milestone"
+    },
+    {
+      "year": 1979,
+      "date": "1979",
+      "title": "William Long receives the Hubert H. Humphrey Award",
+      "people": [
+        "william-long"
+      ],
+      "place": "Indiana",
+      "sources": [
+        "long-award",
+        "long-jeff"
+      ],
+      "note": "The American Pharmacists Association honored his government service.",
+      "kind": "Milestone"
+    },
+    {
+      "year": 1982,
+      "date": "2 November 1982",
+      "title": "Bill Long’s final Indiana House election",
+      "people": [
+        "william-long"
+      ],
+      "place": "Indiana",
+      "sources": [
+        "long-legislator"
+      ],
+      "note": "In District 27 he received 8,760 votes (47.55%), losing by 901 votes.",
+      "kind": "Milestone"
+    },
+    {
+      "year": 1984,
+      "date": "1984–1989",
+      "title": "Bill Long chairs Indiana’s State Board of Tax Commissioners",
+      "people": [
+        "william-long"
+      ],
+      "place": "Indiana",
+      "sources": [
+        "long-jeff",
+        "long-criterion"
+      ],
+      "note": "In 1986 he described how a study changed his view of Calumet Township. Reducing fraud alone could not meet the need for relief.",
+      "kind": "Milestone"
     }
   ],
   "issues": [
@@ -8219,6 +8548,21 @@
         "daniel-cook-fs"
       ],
       "status": "open"
+    },
+    {
+      "title": "Which John Gordon Slack married Lois Sanderson?",
+      "people": [
+        "john-gordon-slack",
+        "lois-sanderson"
+      ],
+      "detail": "A northern Indiana family tree lists a John Gordon Slack among the children of Arthur Rae Slack and Lura Annette Seneker. The Marshall County census supports the household but does not identify Lois or John. These parents remain unlinked.",
+      "next": "Compare the 1947 Slack–Sanderson marriage application with a 1950 obituary or death certificate naming John’s wife and parents.",
+      "sources": [
+        "lois-long-obit",
+        "slack-candidate",
+        "slack-candidate-census"
+      ],
+      "status": "open"
     }
   ],
   "branches": [
@@ -8275,6 +8619,6 @@
       "root": "angela-cook"
     }
   ],
-  "sourceModified": "2026-12-27T12:31:47.596Z",
-  "sourceSha256": "f0027603775ebeb981049984440117da8207ff41e2c9c00729fc24b2b0d86d1a"
+  "sourceModified": "2026-12-27T14:07:17.683Z",
+  "sourceSha256": "88018603540f64e5f307e453b65a3ad7cb0f56e70268f76882c29613a3003953"
 }

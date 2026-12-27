@@ -180,7 +180,8 @@
       "notes": "Farmer, Covenanter from youth. Emigrated with sister Margaret to Ohio, lived in Lawrence County, Pennsylvania for six years, then Harrison County, Ohio. Married 18 Dec 1844.",
       "sources": [
         "ohio",
-        "john"
+        "john",
+        "ohio-scan"
       ],
       "status": "supported",
       "private": false,
@@ -193,10 +194,11 @@
       "birth": "c. 1823",
       "death": "",
       "place": "Ohio",
-      "notes": "FamilySearch gives Martin; 1891 biography OCR gives Morgan. Examine original print and marriage register.",
+      "notes": "Original 1891 page explicitly prints Margaret Morgan (not OCR). FamilySearch calls her Martin; grandson Samuel Martin Blackwood provides circumstantial support. Original Dec 18, 1844 marriage record required.",
       "sources": [
         "ohio",
-        "john"
+        "john",
+        "ohio-scan"
       ],
       "status": "conflict",
       "private": false,
@@ -229,7 +231,8 @@
       "notes": "1912 genealogy gives birth 1847 and death at Idana, Kansas, burial Lincoln Cemetery. Earlier WikiTree dates 1850–1929 are superseded by stronger family-history evidence.",
       "sources": [
         "mcc",
-        "wiki"
+        "wiki",
+        "mcc-page92"
       ],
       "status": "supported",
       "private": false,
@@ -263,7 +266,8 @@
         "mcc",
         "ss",
         "kerr",
-        "wiki"
+        "wiki",
+        "mcc-page93"
       ],
       "status": "conflict",
       "private": false,
@@ -369,18 +373,22 @@
     },
     {
       "id": "jim-cole",
-      "name": "Jim Cole",
+      "name": "James Andrew Cole",
       "branch": "Cole / Scott",
-      "birth": "",
-      "death": "before 2012",
-      "place": "",
-      "notes": "Full legal name, dates and parents unknown. The Cole branch stops here.",
+      "birth": "1930-10-31",
+      "death": "2011-04-13",
+      "place": "Cadiz, Henry County, Indiana",
+      "notes": "James (Jim) Cole is conclusively identified in his original funeral-home obituary. Graduated Cadiz High School 1949; retired 1993 after 28 years at GM Delco Remy in Anderson; a founding member of New Life Wesleyan Church and Daybreak Community Church, led music and sang with the Cole quartet. Enjoyed camping, water sports, gardening and finding mushrooms. Buried Mechanicsburg Cemetery. Marriage c.1952 (59 years at death); exact date not yet documented.",
       "sources": [
+        "jamescole-obit",
+        "jackiecole-obit",
         "cole"
       ],
-      "status": "tentative",
+      "status": "supported",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Jim Cole"
+      ]
     },
     {
       "id": "howard-scott",
@@ -558,7 +566,7 @@
       "birth": "c. 1770–1772",
       "death": "1831 or 1837",
       "place": "North Carolina",
-      "notes": "Mary's recollection names him as grandfather. Migrated North Carolina to Ohio to Indiana. Possible Friends heritage, formal membership not established.",
+      "notes": "Mahala Hodson Reynolds's family-history recollection names him as her grandfather, raised with some Friends customs but not formally a member. His parents and grandparents were Quakers according to her recollection. Migrated NC → OH → IN; competing birth/death dates; parentage needs original evidence.",
       "sources": [
         "quaker"
       ],
@@ -997,11 +1005,12 @@
       "name": "Nancy Stewart",
       "branch": "McClenahan / Urie",
       "birth": "1805-07-22",
-      "death": "",
+      "death": "1877-07-10",
       "place": "Guernsey County, Ohio",
-      "notes": "Daughter of John and Mary Stewart, per family history.",
+      "notes": "Printed p.85 confirms death at DeWitt, Iowa, and parents John and Mary Stewart of Guernsey County, Ohio.",
       "sources": [
-        "mcc"
+        "mcc",
+        "mcc-page85"
       ],
       "status": "supported",
       "private": false,
@@ -1029,11 +1038,12 @@
       "birth": "c. 1779",
       "death": "1867-09-18",
       "place": "Ireland",
-      "notes": "Daughter of Robert Urie and a woman surnamed Gillespie. Arrived with family in 1812.",
+      "notes": "Original printed p.75 gives 1799, inconsistent with 1800 marriage and first child in 1801; narrative gives 1779, probably intended. Parents Robert Urie and woman surnamed Gillespie named on p.3.",
       "sources": [
-        "mcc"
+        "mcc",
+        "mcc-page75"
       ],
-      "status": "supported",
+      "status": "conflict",
       "private": false,
       "aliases": []
     },
@@ -1621,11 +1631,12 @@
       "name": "Samuel Martin Blackwood",
       "branch": "Blackwood",
       "birth": "1874",
-      "death": "1910",
+      "death": "1910-08-10",
       "place": "",
-      "notes": "Child of William and Nancy Ellen listed in the 1912 genealogy.",
+      "notes": "1912 family history reports his death in a freight-train collision while saving his son's life.",
       "sources": [
-        "mcc"
+        "mcc",
+        "mcc-page92"
       ],
       "status": "supported",
       "private": false,
@@ -1773,9 +1784,10 @@
       "birth": "1832",
       "death": "",
       "place": "",
-      "notes": "Child of Robert and Nancy listed in 1912 genealogy.",
+      "notes": "Served with 15th Ohio Infantry, rose to lieutenant colonel; later Kansas legislator, educator and university regent.",
       "sources": [
-        "mcc"
+        "mcc",
+        "mcc-page85"
       ],
       "status": "supported",
       "private": false,
@@ -1870,6 +1882,686 @@
       "status": "supported",
       "private": false,
       "aliases": []
+    },
+    {
+      "id": "thomas-child-john",
+      "name": "John Blackwood (Samuel's sibling)",
+      "branch": "Blackwood",
+      "birth": "",
+      "death": "",
+      "place": "County Tyrone, Ireland",
+      "notes": "Named in Thomas's eleven-child family in Samuel's 1891 biography. Reportedly emigrated to America and settled in Ohio.",
+      "sources": [
+        "ohio"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "thomas-child-rachel",
+      "name": "Rachel Blackwood (Samuel's sibling)",
+      "branch": "Blackwood",
+      "birth": "",
+      "death": "",
+      "place": "County Tyrone, Ireland",
+      "notes": "Named in Thomas's eleven-child family in Samuel's 1891 biography. Reportedly emigrated to America and settled in Ohio.",
+      "sources": [
+        "ohio"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "thomas-child-jane",
+      "name": "Jane Blackwood (Samuel's sibling)",
+      "branch": "Blackwood",
+      "birth": "",
+      "death": "",
+      "place": "County Tyrone, Ireland",
+      "notes": "Named in Thomas's eleven-child family in Samuel's 1891 biography. Reportedly emigrated to America and settled in Ohio.",
+      "sources": [
+        "ohio"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "thomas-child-thomas",
+      "name": "Thomas Blackwood (Samuel's sibling)",
+      "branch": "Blackwood",
+      "birth": "",
+      "death": "",
+      "place": "County Tyrone, Ireland",
+      "notes": "Named in Thomas's eleven-child family in Samuel's 1891 biography. Reportedly emigrated to America and settled in Ohio.",
+      "sources": [
+        "ohio"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "thomas-child-james",
+      "name": "James Blackwood (Samuel's sibling)",
+      "branch": "Blackwood",
+      "birth": "",
+      "death": "",
+      "place": "County Tyrone, Ireland",
+      "notes": "Named in Thomas's eleven-child family in Samuel's 1891 biography. Reportedly emigrated to America and settled in Ohio.",
+      "sources": [
+        "ohio"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "thomas-child-william",
+      "name": "William Blackwood (Samuel's sibling)",
+      "branch": "Blackwood",
+      "birth": "",
+      "death": "",
+      "place": "County Tyrone, Ireland",
+      "notes": "Named in Thomas's eleven-child family in Samuel's 1891 biography. Reportedly emigrated to America and settled in Ohio.",
+      "sources": [
+        "ohio"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "thomas-child-robert",
+      "name": "Robert Blackwood (Samuel's sibling)",
+      "branch": "Blackwood",
+      "birth": "",
+      "death": "",
+      "place": "County Tyrone, Ireland",
+      "notes": "Named in Thomas's eleven-child family in Samuel's 1891 biography. Reportedly emigrated to America and settled in Ohio.",
+      "sources": [
+        "ohio"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "thomas-child-eliza",
+      "name": "Eliza Blackwood (Samuel's sibling)",
+      "branch": "Blackwood",
+      "birth": "",
+      "death": "",
+      "place": "County Tyrone, Ireland",
+      "notes": "Named in Thomas's eleven-child family in Samuel's 1891 biography. Reportedly emigrated to America and settled in Ohio.",
+      "sources": [
+        "ohio"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "thomas-child-margaret",
+      "name": "Margaret Blackwood (Samuel's sibling)",
+      "branch": "Blackwood",
+      "birth": "",
+      "death": "",
+      "place": "County Tyrone, Ireland",
+      "notes": "Named in Thomas's eleven-child family in Samuel's 1891 biography. Reportedly emigrated to America and settled in Ohio.",
+      "sources": [
+        "ohio"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "thomas-child-andrew",
+      "name": "Andrew Blackwood (Samuel's sibling)",
+      "branch": "Blackwood",
+      "birth": "",
+      "death": "",
+      "place": "County Tyrone, Ireland",
+      "notes": "Named in Thomas's eleven-child family in Samuel's 1891 biography. Andrew reportedly remained in Ireland.",
+      "sources": [
+        "ohio"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "ellen-maria",
+      "name": "Ellen Maria Blackwood",
+      "branch": "Blackwood",
+      "birth": "1905-09-18",
+      "death": "",
+      "place": "Kansas",
+      "notes": "Named in the 1912 McClenahan family history and postscript.",
+      "sources": [
+        "mcc"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "william-james",
+      "name": "William James Blackwood",
+      "branch": "Blackwood",
+      "birth": "1911-07-19",
+      "death": "",
+      "place": "Kansas",
+      "notes": "Named in the 1912 McClenahan family history and postscript.",
+      "sources": [
+        "mcc",
+        "mcc-page120"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "john-w-blackwood",
+      "name": "John W. Blackwood",
+      "branch": "Blackwood",
+      "birth": "1920-05-29",
+      "death": "2012-03-08",
+      "place": "Denver, Colorado",
+      "notes": "Buried Fort Logan National Cemetery; possible later child of Robert Urie. Parentage from a weak aggregator remains unproved.",
+      "sources": [
+        "research"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "mary-belle-black",
+      "name": "Mary Belle Black",
+      "branch": "Blackwood",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "Reported mother of John W. in a weak aggregator; possible second wife of Robert Urie. Unverified.",
+      "sources": [
+        "research"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "isabel-reynolds",
+      "name": "Isabel Reynolds",
+      "branch": "Reynolds",
+      "birth": "1856",
+      "death": "",
+      "place": "",
+      "notes": "Named among Alexander and Fannie's eight children in the contemporary Henry County biography.",
+      "sources": [
+        "reynolds"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "richard-reynolds",
+      "name": "Richard Reynolds",
+      "branch": "Reynolds",
+      "birth": "1861-03-25",
+      "death": "",
+      "place": "",
+      "notes": "Named among Alexander and Fannie's eight children in the contemporary Henry County biography.",
+      "sources": [
+        "reynolds"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "alexander-reynolds-jr",
+      "name": "Alexander Reynolds Jr.",
+      "branch": "Reynolds",
+      "birth": "1864-05-05",
+      "death": "",
+      "place": "",
+      "notes": "Named among Alexander and Fannie's eight children in the contemporary Henry County biography.",
+      "sources": [
+        "reynolds"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "ann-reynolds",
+      "name": "Ann Reynolds",
+      "branch": "Reynolds",
+      "birth": "1870-01-30",
+      "death": "",
+      "place": "",
+      "notes": "Named among Alexander and Fannie's eight children in the contemporary Henry County biography.",
+      "sources": [
+        "reynolds"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "alice-reynolds",
+      "name": "Alice Reynolds",
+      "branch": "Reynolds",
+      "birth": "1872-05-12",
+      "death": "",
+      "place": "",
+      "notes": "Named among Alexander and Fannie's eight children in the contemporary Henry County biography.",
+      "sources": [
+        "reynolds"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "john-reynolds",
+      "name": "John Reynolds",
+      "branch": "Reynolds",
+      "birth": "1874-06-07",
+      "death": "",
+      "place": "",
+      "notes": "Named among Alexander and Fannie's eight children in the contemporary Henry County biography.",
+      "sources": [
+        "reynolds"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "maggie-reynolds",
+      "name": "Maggie Reynolds",
+      "branch": "Reynolds",
+      "birth": "1879-10-20",
+      "death": "",
+      "place": "",
+      "notes": "Named among Alexander and Fannie's eight children in the contemporary Henry County biography.",
+      "sources": [
+        "reynolds"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "sarah-jane-wisehart",
+      "name": "Sarah Jane Wisehart",
+      "branch": "Wisehart / McCarty",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "Named among Nelson and Nancy's six surviving children in the 1884 county biography.",
+      "sources": [
+        "wisehart"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "ben-wisehart",
+      "name": "Benjamin F. Wisehart",
+      "branch": "Wisehart / McCarty",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "Named among Nelson and Nancy's six surviving children in the 1884 county biography.",
+      "sources": [
+        "wisehart"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "john-wisehart",
+      "name": "John J. Wisehart",
+      "branch": "Wisehart / McCarty",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "Named among Nelson and Nancy's six surviving children in the 1884 county biography.",
+      "sources": [
+        "wisehart"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "laura-wisehart",
+      "name": "Laura Wisehart",
+      "branch": "Wisehart / McCarty",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "Named among Nelson and Nancy's six surviving children in the 1884 county biography.",
+      "sources": [
+        "wisehart"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "luella-wisehart",
+      "name": "Luella Wisehart",
+      "branch": "Wisehart / McCarty",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "Named among Nelson and Nancy's six surviving children in the 1884 county biography.",
+      "sources": [
+        "wisehart"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "daniel-faris",
+      "name": "Rev. Daniel Cargill Faris",
+      "branch": "Faris",
+      "birth": "1843",
+      "death": "1919",
+      "place": "",
+      "notes": "Son of Rev. James Faris and Nancy Smith, named in historical accounts.",
+      "sources": [
+        "jamesfaris"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "james-b-faris",
+      "name": "James B. Faris",
+      "branch": "Faris",
+      "birth": "1828-06-05",
+      "death": "",
+      "place": "",
+      "notes": "Son of Rev. James Faris and Nancy Smith, named in historical accounts.",
+      "sources": [
+        "jamesfaris"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "david-faris-son",
+      "name": "Rev. David Faris",
+      "branch": "Faris",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "Son of Rev. James Faris and Nancy Smith, named in historical accounts.",
+      "sources": [
+        "jamesfaris"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "luther-cole",
+      "name": "Luther Garrett Cole",
+      "branch": "Cole / Scott",
+      "birth": "1894-08-17",
+      "death": "1979-03-21",
+      "place": "Cadiz, Henry County, Indiana",
+      "notes": "Father of James; buried Mechanicsburg Cemetery. Indexed marriage 15 Mar 1920 to Rosa Etta Wisehart. Draft registration indexed as Luther Garriott Cole.",
+      "sources": [
+        "jamescole-obit",
+        "jackiecole-obit",
+        "luthercole-fs"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "Luther Garriott Cole"
+      ]
+    },
+    {
+      "id": "rosa-wisehart",
+      "name": "Rosa Etta Wisehart",
+      "branch": "Cole / Scott",
+      "birth": "1899-05-10",
+      "death": "1979-10-22",
+      "place": "near Mechanicsburg, Indiana",
+      "notes": "Mother of James, confirmed by obituary. Proposed parents remain provisional. Possible shared Wisehart ancestry with the Reynolds/Wisehart side not established.",
+      "sources": [
+        "jamescole-obit",
+        "jackiecole-obit",
+        "rosa-wisehart-tree"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "andrew-j-cole",
+      "name": "Andrew Jackson Cole",
+      "branch": "Cole / Scott",
+      "birth": "1865-04-01",
+      "death": "1940",
+      "place": "Rockingham County, North Carolina",
+      "notes": "Compiled profile identifies Andrew J. as Luther's father; died in Franklin County, Tennessee according to compiled tree. Parentage requires original records. Not the Andrew J. Cole born 1828.",
+      "sources": [
+        "luthercole-fs",
+        "andrew-cole-tree"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": [
+        "Andrew J. Cole"
+      ]
+    },
+    {
+      "id": "mariah-keesling",
+      "name": "Mariah Keesling",
+      "branch": "Cole / Scott",
+      "birth": "1869",
+      "death": "1894",
+      "place": "",
+      "notes": "Proposed mother of Luther from compiled FamilySearch tree; birth and marriage records needed.",
+      "sources": [
+        "luthercole-fs"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "theophilus-cole",
+      "name": "Theophilus M. Cole",
+      "branch": "Cole / Scott",
+      "birth": "1825",
+      "death": "1892",
+      "place": "Rockingham County, North Carolina",
+      "notes": "Marriage bond with Elmira J. Southard dated 11 May 1863. Earlier marriage to Willie J. Jerrill reported 27 Nov 1843. Link to Andrew (1865) needs verification.",
+      "sources": [
+        "cole-bond",
+        "theophilus-group",
+        "tunis-estate"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "elmira-southard",
+      "name": "Elmira J. Southard",
+      "branch": "Cole / Scott",
+      "birth": "1831",
+      "death": "1910",
+      "place": "Rockingham County, North Carolina",
+      "notes": "1863 marriage bond independently transcribed. Proposed mother of Andrew J.; check census and vital records.",
+      "sources": [
+        "cole-bond",
+        "andrew-cole-tree"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "tunis-cole",
+      "name": "Tunis Cole",
+      "branch": "Cole / Scott",
+      "birth": "c. 1783",
+      "death": "1867",
+      "place": "Rockingham County, North Carolina",
+      "notes": "1867 estate lead reportedly names widow Leah and son Theophilus; approximately 60 acres on Wolf Island Creek. Nancy Cunningham marriage bond 21 Dec 1804. Earlier same-name Tunis not established as father.",
+      "sources": [
+        "tunis-estate",
+        "tunis-bond"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "nancy-cunningham",
+      "name": "Nancy Cunningham",
+      "branch": "Cole / Scott",
+      "birth": "c. 1782",
+      "death": "1845–1846",
+      "place": "Virginia",
+      "notes": "Reported spouse of Tunis. Marriage consent names father Nathan; verify original bond. Proposed mother of Theophilus.",
+      "sources": [
+        "tunis-bond",
+        "nancy-cunningham"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "leah-cole",
+      "name": "Leah Cole",
+      "branch": "Cole / Scott",
+      "birth": "",
+      "death": "",
+      "place": "Rockingham County, North Carolina",
+      "notes": "Named widow of Tunis in 1867 estate research; later wife, not Theophilus's mother.",
+      "sources": [
+        "tunis-estate"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "nathan-cunningham",
+      "name": "Nathan Cunningham",
+      "branch": "Cole / Scott",
+      "birth": "",
+      "death": "1823-12-22",
+      "place": "Virginia",
+      "notes": "Possible Revolutionary War connection: reportedly named in widow's 1846 pension application R2581, rejected. Military service not verified; inspect original pension file and reason for rejection.",
+      "sources": [
+        "nathan-pension",
+        "nancy-cunningham",
+        "tunis-bond"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "agnes-cunningham",
+      "name": "Agnes Cunningham",
+      "branch": "Cole / Scott",
+      "birth": "c. 1757",
+      "death": "",
+      "place": "Virginia",
+      "notes": "Reported wife of Nathan, married about 1779 Mecklenburg County; widow's pension application was rejected. Maiden name not established.",
+      "sources": [
+        "agnes-cunningham",
+        "nathan-pension"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "george-m-wisehart",
+      "name": "George Matthew Wisehart",
+      "branch": "Cole / Scott",
+      "birth": "1860",
+      "death": "1936",
+      "place": "Indiana",
+      "notes": "Compiled tree proposes he was Rosa Etta's father. Cannot be George Wisehart born about 1840, reportedly deceased 1850. No shared ancestor between the Wisehart lines is established.",
+      "sources": [
+        "rosa-wisehart-tree"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "mary-carter",
+      "name": "Mary E. Carter",
+      "branch": "Cole / Scott",
+      "birth": "1871",
+      "death": "1920",
+      "place": "Indiana",
+      "notes": "Proposed mother of Rosa Etta from compiled profile; original record needed.",
+      "sources": [
+        "rosa-wisehart-tree"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "willie-jerrill",
+      "name": "Willie J. Jerrill",
+      "branch": "Cole / Scott",
+      "birth": "",
+      "death": "",
+      "place": "Caswell County, North Carolina",
+      "notes": "Reported first wife of Theophilus; married 27 Nov 1843.",
+      "sources": [
+        "theophilus-group"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "zachariah-hodson",
+      "name": "Zachariah (Zachary) Hodson",
+      "branch": "Hodson / Quaker",
+      "birth": "c. 1790",
+      "death": "",
+      "place": "North Carolina",
+      "notes": "Proposed brother of George Washington Hodson in Quaker research; possible name connection to a Quaker minister in wider Dicks family, not proved.",
+      "sources": [
+        "quaker"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": [
+        "Zachary Hodson"
+      ]
     }
   ],
   "links": [
@@ -1960,6 +2652,7 @@
       "type": "parent",
       "status": "supported",
       "sources": [
+        "jamescole-obit",
         "cole"
       ],
       "note": "",
@@ -3777,6 +4470,714 @@
       ],
       "note": "",
       "from": "nancy-stewart"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "ohio"
+      ],
+      "note": "",
+      "from": "thomas-blackwood",
+      "to": "thomas-child-john"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "ohio"
+      ],
+      "note": "",
+      "from": "thomas-blackwood",
+      "to": "thomas-child-rachel"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "ohio"
+      ],
+      "note": "",
+      "from": "thomas-blackwood",
+      "to": "thomas-child-jane"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "ohio"
+      ],
+      "note": "",
+      "from": "thomas-blackwood",
+      "to": "thomas-child-thomas"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "ohio"
+      ],
+      "note": "",
+      "from": "thomas-blackwood",
+      "to": "thomas-child-james"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "ohio"
+      ],
+      "note": "",
+      "from": "thomas-blackwood",
+      "to": "thomas-child-william"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "ohio"
+      ],
+      "note": "",
+      "from": "thomas-blackwood",
+      "to": "thomas-child-robert"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "ohio"
+      ],
+      "note": "",
+      "from": "thomas-blackwood",
+      "to": "thomas-child-eliza"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "ohio"
+      ],
+      "note": "",
+      "from": "thomas-blackwood",
+      "to": "thomas-child-margaret"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "ohio"
+      ],
+      "note": "",
+      "from": "thomas-blackwood",
+      "to": "thomas-child-andrew"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "robert-blackwood",
+      "to": "ellen-maria"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "rosetta-kerr",
+      "to": "ellen-maria"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "robert-blackwood",
+      "to": "william-james"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mcc"
+      ],
+      "note": "",
+      "from": "rosetta-kerr",
+      "to": "william-james"
+    },
+    {
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "research"
+      ],
+      "note": "Possible second marriage; no independent parentage confirmation.",
+      "from": "robert-blackwood",
+      "to": "john-w-blackwood"
+    },
+    {
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "research"
+      ],
+      "note": "",
+      "from": "mary-belle-black",
+      "to": "john-w-blackwood"
+    },
+    {
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "research"
+      ],
+      "note": "Possible second marriage.",
+      "from": "robert-blackwood",
+      "to": "mary-belle-black"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "reynolds"
+      ],
+      "note": "",
+      "from": "alex-reynolds",
+      "to": "isabel-reynolds"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "reynolds"
+      ],
+      "note": "",
+      "from": "fannie-cluggish",
+      "to": "isabel-reynolds"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "reynolds"
+      ],
+      "note": "",
+      "from": "alex-reynolds",
+      "to": "richard-reynolds"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "reynolds"
+      ],
+      "note": "",
+      "from": "fannie-cluggish",
+      "to": "richard-reynolds"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "reynolds"
+      ],
+      "note": "",
+      "from": "alex-reynolds",
+      "to": "alexander-reynolds-jr"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "reynolds"
+      ],
+      "note": "",
+      "from": "fannie-cluggish",
+      "to": "alexander-reynolds-jr"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "reynolds"
+      ],
+      "note": "",
+      "from": "alex-reynolds",
+      "to": "ann-reynolds"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "reynolds"
+      ],
+      "note": "",
+      "from": "fannie-cluggish",
+      "to": "ann-reynolds"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "reynolds"
+      ],
+      "note": "",
+      "from": "alex-reynolds",
+      "to": "alice-reynolds"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "reynolds"
+      ],
+      "note": "",
+      "from": "fannie-cluggish",
+      "to": "alice-reynolds"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "reynolds"
+      ],
+      "note": "",
+      "from": "alex-reynolds",
+      "to": "john-reynolds"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "reynolds"
+      ],
+      "note": "",
+      "from": "fannie-cluggish",
+      "to": "john-reynolds"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "reynolds"
+      ],
+      "note": "",
+      "from": "alex-reynolds",
+      "to": "maggie-reynolds"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "reynolds"
+      ],
+      "note": "",
+      "from": "fannie-cluggish",
+      "to": "maggie-reynolds"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "wisehart"
+      ],
+      "note": "",
+      "from": "nelson-wisehart",
+      "to": "sarah-jane-wisehart"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "wisehart"
+      ],
+      "note": "",
+      "from": "nancy-mccarty",
+      "to": "sarah-jane-wisehart"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "wisehart"
+      ],
+      "note": "",
+      "from": "nelson-wisehart",
+      "to": "ben-wisehart"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "wisehart"
+      ],
+      "note": "",
+      "from": "nancy-mccarty",
+      "to": "ben-wisehart"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "wisehart"
+      ],
+      "note": "",
+      "from": "nelson-wisehart",
+      "to": "john-wisehart"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "wisehart"
+      ],
+      "note": "",
+      "from": "nancy-mccarty",
+      "to": "john-wisehart"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "wisehart"
+      ],
+      "note": "",
+      "from": "nelson-wisehart",
+      "to": "laura-wisehart"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "wisehart"
+      ],
+      "note": "",
+      "from": "nancy-mccarty",
+      "to": "laura-wisehart"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "wisehart"
+      ],
+      "note": "",
+      "from": "nelson-wisehart",
+      "to": "luella-wisehart"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "wisehart"
+      ],
+      "note": "",
+      "from": "nancy-mccarty",
+      "to": "luella-wisehart"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "jamesfaris"
+      ],
+      "note": "",
+      "from": "james-faris-1791",
+      "to": "daniel-faris"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "jamesfaris"
+      ],
+      "note": "",
+      "from": "nancy-smith",
+      "to": "daniel-faris"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "jamesfaris"
+      ],
+      "note": "",
+      "from": "james-faris-1791",
+      "to": "james-b-faris"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "jamesfaris"
+      ],
+      "note": "",
+      "from": "nancy-smith",
+      "to": "james-b-faris"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "jamesfaris"
+      ],
+      "note": "",
+      "from": "james-faris-1791",
+      "to": "david-faris-son"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "jamesfaris"
+      ],
+      "note": "",
+      "from": "nancy-smith",
+      "to": "david-faris-son"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "jamescole-obit",
+        "jackiecole-obit"
+      ],
+      "note": "",
+      "from": "luther-cole",
+      "to": "jim-cole"
+    },
+    {
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "jamescole-obit",
+        "jackiecole-obit"
+      ],
+      "note": "",
+      "from": "rosa-wisehart",
+      "to": "jim-cole"
+    },
+    {
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "luthercole-fs"
+      ],
+      "note": "Compiled tree link; original record needed.",
+      "from": "andrew-j-cole",
+      "to": "luther-cole"
+    },
+    {
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "luthercole-fs"
+      ],
+      "note": "Compiled tree link; original record needed.",
+      "from": "mariah-keesling",
+      "to": "luther-cole"
+    },
+    {
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "andrew-cole-tree",
+        "cole-bond"
+      ],
+      "note": "Census household and vital records needed.",
+      "from": "theophilus-cole",
+      "to": "andrew-j-cole"
+    },
+    {
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "andrew-cole-tree",
+        "cole-bond"
+      ],
+      "note": "Census household and vital records needed.",
+      "from": "elmira-southard",
+      "to": "andrew-j-cole"
+    },
+    {
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "tunis-estate"
+      ],
+      "note": "1867 estate reportedly names son; original not yet inspected.",
+      "from": "tunis-cole",
+      "to": "theophilus-cole"
+    },
+    {
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "tunis-bond",
+        "tunis-estate"
+      ],
+      "note": "Proposed mother; original records needed.",
+      "from": "nancy-cunningham",
+      "to": "theophilus-cole"
+    },
+    {
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "tunis-bond"
+      ],
+      "note": "1804 marriage bond reportedly identifies consenting father.",
+      "from": "nathan-cunningham",
+      "to": "nancy-cunningham"
+    },
+    {
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "nancy-cunningham",
+        "agnes-cunningham"
+      ],
+      "note": "Compiled pedigree; original records needed.",
+      "from": "agnes-cunningham",
+      "to": "nancy-cunningham"
+    },
+    {
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "rosa-wisehart-tree"
+      ],
+      "note": "Compiled tree only.",
+      "from": "george-m-wisehart",
+      "to": "rosa-wisehart"
+    },
+    {
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "rosa-wisehart-tree"
+      ],
+      "note": "Compiled tree only.",
+      "from": "mary-carter",
+      "to": "rosa-wisehart"
+    },
+    {
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "luthercole-fs",
+        "jamescole-obit"
+      ],
+      "note": "Indexed marriage 15 Mar 1920.",
+      "from": "luther-cole",
+      "to": "rosa-wisehart"
+    },
+    {
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "jamescole-obit"
+      ],
+      "note": "About 1952, exact date unverified.",
+      "from": "jim-cole",
+      "to": "scott-greatgrandparent"
+    },
+    {
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "luthercole-fs"
+      ],
+      "note": "Compiled tree.",
+      "from": "andrew-j-cole",
+      "to": "mariah-keesling"
+    },
+    {
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "cole-bond"
+      ],
+      "note": "Transcribed marriage bond 11 May 1863.",
+      "from": "theophilus-cole",
+      "to": "elmira-southard"
+    },
+    {
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "theophilus-group"
+      ],
+      "note": "Reported earlier marriage.",
+      "from": "theophilus-cole",
+      "to": "willie-jerrill"
+    },
+    {
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "tunis-bond"
+      ],
+      "note": "1804 marriage bond lead.",
+      "from": "tunis-cole",
+      "to": "nancy-cunningham"
+    },
+    {
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "tunis-estate"
+      ],
+      "note": "Reported widow in 1867 estate.",
+      "from": "tunis-cole",
+      "to": "leah-cole"
+    },
+    {
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "nathan-pension",
+        "agnes-cunningham"
+      ],
+      "note": "Reported marriage c.1779.",
+      "from": "nathan-cunningham",
+      "to": "agnes-cunningham"
+    },
+    {
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "rosa-wisehart-tree"
+      ],
+      "note": "Compiled tree.",
+      "from": "george-m-wisehart",
+      "to": "mary-carter"
+    },
+    {
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "quaker"
+      ],
+      "note": "",
+      "from": "george-hodson-jr",
+      "to": "zachariah-hodson"
+    },
+    {
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "quaker"
+      ],
+      "note": "",
+      "from": "rachel-oldham",
+      "to": "zachariah-hodson"
     }
   ],
   "sources": [
@@ -3789,7 +5190,7 @@
     },
     {
       "id": "mcc",
-      "title": "Sarah J. Henderson, The John McClenahan Folk (1912)",
+      "title": "John McClenahan Henderson, The John McClenahan Folk (1912)",
       "kind": "Historical family history",
       "detail": "Pages 3, 12, 75, 85, 92–93, 120. Family Bible and recollections.",
       "url": "https://archive.org/details/johnmcclenahanfo00hend"
@@ -4024,6 +5425,139 @@
       "title": "Family research notes, December 2026",
       "kind": "Working notes",
       "detail": "Historical facts summarized from the research document; unresolved claims remain distinguished."
+    },
+    {
+      "id": "jamescole-obit",
+      "title": "Bozell Funeral Homes: James Andrew Cole obituary (2011)",
+      "url": "https://www.bozellfuneralhomes.com/obituaries/james-andrew-cole",
+      "kind": "Original obituary",
+      "detail": "Direct identity, birth, death, parents and biography."
+    },
+    {
+      "id": "jackiecole-obit",
+      "title": "Ballard and Sons: Jackie Cole obituary",
+      "url": "https://www.ballardandsons.com/obituaries/jackie-cole-2",
+      "kind": "Original obituary",
+      "detail": "Independently names Luther Garrett and Rosa Etta Wisehart as parents."
+    },
+    {
+      "id": "luthercole-fs",
+      "title": "FamilySearch: Luther Garrett Cole (1894–1979)",
+      "url": "https://ancestors.familysearch.org/en/L8S7-W2R/luther-garrett-cole-1894-1979",
+      "kind": "Indexed records / compiled tree",
+      "detail": "Marriage, census and draft citations; original images needed."
+    },
+    {
+      "id": "rosa-wisehart-tree",
+      "title": "Ancestry: Rosa Etta Wisehart",
+      "url": "https://www.ancestry.de/genealogy/records/rosa-etta-wisehart-24-dx4v8",
+      "kind": "Compiled tree",
+      "detail": "Proposed parents George Matthew Wisehart and Mary E. Carter; not independently verified."
+    },
+    {
+      "id": "andrew-cole-tree",
+      "title": "Ancestry: Andrew Jackson Cole",
+      "url": "https://www.ancestry.com/genealogy/records/andrew-jackson-cole-24-267pz4c",
+      "kind": "Compiled tree",
+      "detail": "Proposed dates and older line; original records needed."
+    },
+    {
+      "id": "cole-bond",
+      "title": "NCGenWeb, Rockingham County marriage bonds",
+      "url": "https://ncgenweb.us/rockingham/marriages-c/",
+      "kind": "Transcribed marriage bond",
+      "detail": "Theophilus M. Cole and Elmira J. Southard, 11 May 1863."
+    },
+    {
+      "id": "theophilus-group",
+      "title": "Bennett family history: Theophilus Cole family",
+      "url": "https://www.bennett-twins.com/familygroup.php?familyID=F1516&tree=Bennett",
+      "kind": "Compiled research",
+      "detail": "Earlier marriage to Willie J. Jerrill, 27 Nov 1843."
+    },
+    {
+      "id": "tunis-estate",
+      "title": "Bennett family history: Tunis Cole and the 1867 estate",
+      "url": "https://bennett-twins.com/getperson.php?personID=I3116&tree=Bennett_RM",
+      "kind": "Archival record lead",
+      "detail": "NC State Archives C.R. 084.508.9: estate names widow Leah and son Theophilus. Original not yet inspected."
+    },
+    {
+      "id": "tunis-bond",
+      "title": "Bennett family history: Tunis Cole marriage source",
+      "url": "https://www.bennett-twins.com/showsource.php?sourceID=S645&tree=Bennett",
+      "kind": "Archival record lead",
+      "detail": "1804 Pittsylvania marriage bond; Nancy's father Nathan consented. Original not yet inspected."
+    },
+    {
+      "id": "nancy-cunningham",
+      "title": "FamilySearch: Nancy Cunningham (1782–1846)",
+      "url": "https://ancestors.familysearch.org/en/KHF7-R4Z/nancy-cunningham-1782-1846",
+      "kind": "Compiled tree",
+      "detail": "Proposed parents Nathan Cunningham and Agnes."
+    },
+    {
+      "id": "nathan-pension",
+      "title": "Bennett family history: Nathan Cunningham, pension file R2581",
+      "url": "https://bennett-twins.com/getperson.php?personID=I7852&tree=Bennett",
+      "kind": "Archival record lead",
+      "detail": "Reported widow's pension application rejected; service claim remains unverified."
+    },
+    {
+      "id": "agnes-cunningham",
+      "title": "Bennett family history: Agnes Cunningham",
+      "url": "https://bennett-twins.com/getperson.php?personID=I7853&tree=Bennett",
+      "kind": "Compiled research",
+      "detail": "Reported widow's pension application, 1846."
+    },
+    {
+      "id": "ohio-scan",
+      "title": "1891 Samuel Blackwood biography, original printed page 751",
+      "url": "https://archive.org/download/commemorativebio00jhb/page/751.jpg",
+      "kind": "Original printed page",
+      "detail": "Printed page explicitly says Margaret Morgan; conflicts with Martin in other sources."
+    },
+    {
+      "id": "mcc-page75",
+      "title": "The John McClenahan Folk, original printed p.75",
+      "url": "https://archive.org/download/johnmcclenahanfo00hend/page/75.jpg",
+      "kind": "Original printed page",
+      "detail": "Mary Urie printed as born 1799, incompatible with marriage 1800; narrative gives 1779."
+    },
+    {
+      "id": "mcc-page85",
+      "title": "The John McClenahan Folk, original printed p.85",
+      "url": "https://archive.org/download/johnmcclenahanfo00hend/page/85.jpg",
+      "kind": "Original printed page",
+      "detail": "Nancy Stewart's death and parents confirmed by printed page."
+    },
+    {
+      "id": "mcc-page92",
+      "title": "The John McClenahan Folk, original printed pp.92–93",
+      "url": "https://archive.org/download/johnmcclenahanfo00hend/page/92.jpg",
+      "kind": "Original printed page",
+      "detail": "William, Nancy Ellen and children. Samuel Martin died August 10, 1910."
+    },
+    {
+      "id": "mcc-page93",
+      "title": "The John McClenahan Folk, original printed p.93",
+      "url": "https://archive.org/download/johnmcclenahanfo00hend/page/93.jpg",
+      "kind": "Original printed page",
+      "detail": "Robert Urie, Rosetta and Henry George."
+    },
+    {
+      "id": "mcc-page120",
+      "title": "The John McClenahan Folk, original printed p.120",
+      "url": "https://archive.org/download/johnmcclenahanfo00hend/page/120.jpg",
+      "kind": "Original printed page",
+      "detail": "William James born July 19, 1911."
+    },
+    {
+      "id": "mcc-bible",
+      "title": "The John McClenahan Folk, original printed p.12",
+      "url": "https://archive.org/download/johnmcclenahanfo00hend/page/12.jpg",
+      "kind": "Historical Bible transcription",
+      "detail": "1912 transcription of the family Bible account of 1812 voyage, not a photograph of the Bible itself."
     }
   ],
   "events": [
@@ -4417,6 +5951,96 @@
       ],
       "note": "",
       "kind": "Faith"
+    },
+    {
+      "year": 1804,
+      "date": "21 Dec 1804",
+      "title": "Tunis Cole and Nancy Cunningham marriage bond",
+      "people": [
+        "tunis-cole",
+        "nancy-cunningham"
+      ],
+      "place": "Pittsylvania County, Virginia",
+      "sources": [
+        "tunis-bond"
+      ],
+      "note": "Reported by compiled research; obtain original bond.",
+      "kind": "Marriage"
+    },
+    {
+      "year": 1863,
+      "date": "11 May 1863",
+      "title": "Theophilus Cole and Elmira Southard marriage bond",
+      "people": [
+        "theophilus-cole",
+        "elmira-southard"
+      ],
+      "place": "Rockingham County, North Carolina",
+      "sources": [
+        "cole-bond"
+      ],
+      "note": "Transcribed bond; proposed descent to Andrew remains tentative.",
+      "kind": "Marriage"
+    },
+    {
+      "year": 1867,
+      "date": "1867",
+      "title": "Tunis Cole estate petition",
+      "people": [
+        "tunis-cole",
+        "theophilus-cole",
+        "leah-cole"
+      ],
+      "place": "Rockingham County, North Carolina",
+      "sources": [
+        "tunis-estate"
+      ],
+      "note": "Reported archive locator C.R. 084.508.9; original not inspected.",
+      "kind": "Record"
+    },
+    {
+      "year": 1920,
+      "date": "15 Mar 1920",
+      "title": "Luther Cole marries Rosa Etta Wisehart",
+      "people": [
+        "luther-cole",
+        "rosa-wisehart"
+      ],
+      "place": "Henry County, Indiana",
+      "sources": [
+        "luthercole-fs",
+        "jamescole-obit"
+      ],
+      "note": "Indexed marriage citation; original image needed.",
+      "kind": "Marriage"
+    },
+    {
+      "year": 1949,
+      "date": "1949",
+      "title": "James Cole graduates Cadiz High School",
+      "people": [
+        "jim-cole"
+      ],
+      "place": "Cadiz, Indiana",
+      "sources": [
+        "jamescole-obit"
+      ],
+      "note": "Original obituary.",
+      "kind": "Milestone"
+    },
+    {
+      "year": 1993,
+      "date": "1993",
+      "title": "James Cole retires after 28 years at GM Delco Remy",
+      "people": [
+        "jim-cole"
+      ],
+      "place": "Anderson, Indiana",
+      "sources": [
+        "jamescole-obit"
+      ],
+      "note": "Original obituary.",
+      "kind": "Milestone"
     }
   ],
   "issues": [
@@ -4441,11 +6065,12 @@
         "margaret-martin",
         "samuel-blackwood"
       ],
-      "detail": "Ohio biography OCR and family tree disagree.",
+      "detail": "Printed 1891 page explicitly says Morgan; FamilySearch says Martin, and grandson Samuel Martin is circumstantial support.",
       "next": "Inspect original printed page and December 1844 marriage register.",
       "sources": [
-        "ohio",
-        "john"
+        "ohio-scan",
+        "john",
+        "mcc-page92"
       ],
       "status": "conflict"
     },
@@ -4520,16 +6145,19 @@
       "status": "open"
     },
     {
-      "title": "Cole and Scott brick walls",
+      "title": "James Andrew Cole identified; Howard Scott remains open",
       "people": [
         "jim-cole",
+        "luther-cole",
+        "rosa-wisehart",
         "howard-scott",
         "ruth-reynolds"
       ],
-      "detail": "Jim's full legal name and parents unknown; Howard's parents and exact death date unresolved. Ruth later called Thomas.",
-      "next": "Marriage/death records and original census households.",
+      "detail": "James's identity and parents confirmed by original obituary. Howard's parents and exact death date unresolved; Ruth later called Thomas.",
+      "next": "Obtain original 1952-era marriage license, Howard's vital records, and Ruth's second marriage/death record.",
       "sources": [
-        "cole",
+        "jamescole-obit",
+        "jackiecole-obit",
         "scott",
         "scottobits"
       ],
@@ -4639,6 +6267,106 @@
         "scottwiki"
       ],
       "status": "resolved"
+    },
+    {
+      "title": "Robert Urie's possible second marriage",
+      "people": [
+        "robert-blackwood",
+        "john-w-blackwood",
+        "mary-belle-black",
+        "rosetta-kerr"
+      ],
+      "detail": "John W. is historically documented but the proposed parentage and marriage rest on a weak aggregator. Rosetta's possible 1913 death is not yet confirmed.",
+      "next": "Obtain marriage and birth records and confirm Rosetta's death date.",
+      "sources": [
+        "research",
+        "kerr"
+      ],
+      "status": "open"
+    },
+    {
+      "title": "James Andrew Cole identity",
+      "people": [
+        "jim-cole",
+        "luther-cole",
+        "rosa-wisehart"
+      ],
+      "detail": "Original funeral-home obituary identifies James, parents and family; brother's obituary independently corroborates.",
+      "next": "Obtain 1940/1950 census, exact marriage license and parents' vital records.",
+      "sources": [
+        "jamescole-obit",
+        "jackiecole-obit"
+      ],
+      "status": "resolved"
+    },
+    {
+      "title": "Cole paternal pedigree",
+      "people": [
+        "luther-cole",
+        "andrew-j-cole",
+        "mariah-keesling",
+        "theophilus-cole",
+        "elmira-southard",
+        "tunis-cole",
+        "nancy-cunningham"
+      ],
+      "detail": "Proposed generation links above Luther rely on compiled trees and transcribed record leads. The 1867 Tunis estate is particularly promising.",
+      "next": "Check Luther's birth and Andrew/Mariah marriage, 1870/1880 census, complete Tunis estate and 1804 original bond.",
+      "sources": [
+        "luthercole-fs",
+        "andrew-cole-tree",
+        "cole-bond",
+        "tunis-estate",
+        "tunis-bond"
+      ],
+      "status": "open"
+    },
+    {
+      "title": "Wisehart branches on both sides",
+      "people": [
+        "rosa-wisehart",
+        "george-m-wisehart",
+        "mary-carter",
+        "charity-wisehart",
+        "nelson-wisehart"
+      ],
+      "detail": "Rosa's proposed father George Matthew (1860–1936) is not the earlier George born about 1840. Common Wisehart ancestor unestablished.",
+      "next": "Verify Rosa's parents and George Matthew's parents, then compare with Nelson's line.",
+      "sources": [
+        "rosa-wisehart-tree",
+        "wisehart"
+      ],
+      "status": "open"
+    },
+    {
+      "title": "Possible Revolutionary War connection",
+      "people": [
+        "nathan-cunningham",
+        "agnes-cunningham",
+        "nancy-cunningham",
+        "tunis-cole"
+      ],
+      "detail": "Widow's pension application R2581 was rejected; claimed service and descent are not independently proved.",
+      "next": "Retrieve complete NARA R2581 file, determine rejection reason and verify every intervening relationship.",
+      "sources": [
+        "nathan-pension",
+        "agnes-cunningham",
+        "tunis-bond"
+      ],
+      "status": "open"
+    },
+    {
+      "title": "Mary Urie's conflicting birth date",
+      "people": [
+        "mary-urie"
+      ],
+      "detail": "Printed page gives 1799, but 1800 marriage and 1801 child contradict that. Narrative gives 1779.",
+      "next": "Confirm using original marriage or church/burial record.",
+      "sources": [
+        "mcc-page75",
+        "mcc"
+      ],
+      "status": "conflict"
     }
   ],
   "branches": [
@@ -4664,7 +6392,11 @@
     },
     {
       "label": "Cole / Scott",
-      "root": "scott-greatgrandparent"
+      "root": "cole-grandparent"
+    },
+    {
+      "label": "Cole paternal",
+      "root": "jim-cole"
     },
     {
       "label": "Reynolds",
@@ -4682,5 +6414,6 @@
       "label": "Faris",
       "root": "paul-faris"
     }
-  ]
+  ],
+  "sourceModified": "2026-12-27T00:36:44.007Z"
 }

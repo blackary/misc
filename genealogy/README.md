@@ -28,7 +28,7 @@ When the research document is updated:
 4. Run `python genealogy/validate.py` and `node --check genealogy/app.js`.
    Review the diff, especially new or corrected links, and the rendered browser.
 5. Commit only the public-safe `tree.json` update and open a PR. Once merged,
-   the existing Pages workflow publishes the update. Bump the `updated` date.
+   the existing Pages workflow publishes the update. Bump the `updated` date and record the Google Doc's actual modification timestamp as `sourceModified` (ISO UTC). Compare that value to the latest document revision at each refresh; the Sources view shows the precise revision included.
 
 ### Prompt for an authorized research agent
 
@@ -68,7 +68,7 @@ file, even temporarily. To validate one locally use
 - `issues`: `title`, `people`, `detail`, `next`, `sources`,
   `status` (open/conflict/resolved).
 - `branches`: `label` and `root` person ID for navigation shortcuts.
-- `updated`: ISO date of the public projection. `schemaVersion`: 1.
+- `updated`: ISO date of the public projection; `sourceModified`: ISO UTC timestamp of the Google Doc revision included. `schemaVersion`: 1.
 
 Evidence label **supported** means the supplied research has affirmative evidence,
 not that every detail has been proven by an original record. **Tentative** denotes
@@ -81,6 +81,7 @@ From the repo root:
 
 ```sh
 python genealogy/validate.py
+python genealogy/test_data.py
 node --check genealogy/app.js
 python -m http.server 8000
 ```

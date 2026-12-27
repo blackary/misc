@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Blackwood family atlas",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "description": "Historical family research, with evidence and working hypotheses distinguished.",
   "people": [
     {
@@ -378,11 +378,14 @@
       "birth": "1930-10-31",
       "death": "2011-04-13",
       "place": "Cadiz, Henry County, Indiana",
-      "notes": "James (Jim) Cole is conclusively identified in his original funeral-home obituary. Graduated Cadiz High School 1949; retired 1993 after 28 years at GM Delco Remy in Anderson; a founding member of New Life Wesleyan Church and Daybreak Community Church, led music and sang with the Cole quartet. Enjoyed camping, water sports, gardening and finding mushrooms. Buried Mechanicsburg Cemetery. Marriage c.1952 (59 years at death); exact date not yet documented.",
+      "notes": "James (Jim) Cole is conclusively identified in his original funeral-home obituary. Graduated Cadiz High School 1949; retired 1993 after 28 years at GM Delco Remy in Anderson; a founding member of New Life Wesleyan Church and Daybreak Community Church, led music and sang with the Cole quartet. Enjoyed camping, water sports, gardening and finding mushrooms. Buried Mechanicsburg Cemetery. Marriage c.1952 (59 years at death); exact date not yet documented. The 1950 Cadiz census lists James, 19, an automobile manufacturing laborer; the middle initial appears to be M, but the obituary supplies Andrew. The household continues onto the next census sheet. A later family wedding at Cadiz Friends Church documents a connection to the meeting’s venue, not formal membership.",
       "sources": [
         "jamescole-obit",
         "jackiecole-obit",
-        "cole"
+        "cole",
+        "cole-census50a",
+        "cole-census50b",
+        "cole-friends1953"
       ],
       "status": "supported",
       "private": false,
@@ -397,11 +400,13 @@
       "birth": "c. 1902–1903",
       "death": "",
       "place": "Henry County, Indiana",
-      "notes": "1950 census: 47, Indiana-born, self-employed farmer. Earlier c.1906 birth and c.1960 death estimates should not be treated as established. Parents unknown.",
+      "notes": "1950 census: 47, Indiana-born, self-employed farmer. Earlier c.1906 birth and c.1960 death estimates should not be treated as established. Parents unknown. A January 1926 license notice names Howard B. Scott of Charlottesville and Ruth Reynolds of Cadiz. Wedding reported near Modoc in early February, probably 3 February; exact day needs marriage return.",
       "sources": [
         "scott",
         "scottobits",
-        "scottwiki"
+        "scottwiki",
+        "scott-license1926",
+        "scott-wedding1926"
       ],
       "status": "conflict",
       "private": false,
@@ -414,15 +419,21 @@
       "birth": "1906–1907",
       "death": "1992",
       "place": "Henry County, Indiana",
-      "notes": "1950 census confirms spouse and approximate age. Later surname Thomas may indicate remarriage; date and spouse not established.",
+      "notes": "1950 census confirms spouse and approximate age. Later surname Thomas may indicate remarriage; date and spouse not established. Marriage reported in early February 1926 near Modoc. WikiTree title dates 1906–1992 differ from its own approximate biography; verify death date.",
       "sources": [
         "scott",
         "scottobits",
-        "scottwiki"
+        "scottwiki",
+        "scott-license1926",
+        "scott-wedding1926"
       ],
       "status": "supported",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Ruth Scott",
+        "Ruth Thomas",
+        "Ruth Reynolds Thomas"
+      ]
     },
     {
       "id": "ben-reynolds",
@@ -431,10 +442,11 @@
       "birth": "1883-03-08",
       "death": "1942-10-23",
       "place": "Middletown, Indiana",
-      "notes": "Son of James and Mary; 1884 county history names him and gives birth date.",
+      "notes": "Son of James and Mary; 1884 county history names him and gives birth date. Charity’s obituary reports Benjamin died in October 1942.",
       "sources": [
         "reynolds",
-        "scottwiki"
+        "scottwiki",
+        "charity-wisehart-obit"
       ],
       "status": "supported",
       "private": false,
@@ -447,10 +459,12 @@
       "birth": "1879-08-11",
       "death": "1942-12-27",
       "place": "Henry County, Indiana",
-      "notes": "Named as daughter of Nelson and Nancy in Nelson's contemporary biography.",
+      "notes": "Named as daughter of Nelson and Nancy in Nelson's contemporary biography. Her December 1942 obituary names daughter Ruth Scott and five other children, as well as siblings; the 1884 printed biography places Charity E. in Nelson and Nancy’s family.",
       "sources": [
         "wisehart",
-        "scottwiki"
+        "scottwiki",
+        "charity-wisehart-obit",
+        "wisehart-history911"
       ],
       "status": "supported",
       "private": false,
@@ -533,15 +547,18 @@
       "birth": "1818-10-26",
       "death": "1883-12-20",
       "place": "Highland County, Ohio",
-      "notes": "John and Ann named as Mary's parents in 1884 biography; exact middle initial and dates derive from tree and census citations.",
+      "notes": "John and Ann named as Mary's parents in 1884 biography; exact middle initial and dates derive from tree and census citations. Duck Creek abstracts contain several Hodson households and a John as a wedding witness, but do not establish his parents.",
       "sources": [
         "reynolds",
         "hodsoncensus",
-        "quaker"
+        "quaker",
+        "duck-creek-friends"
       ],
       "status": "supported",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "John Hodgson"
+      ]
     },
     {
       "id": "ann-hodson",
@@ -566,13 +583,17 @@
       "birth": "c. 1770–1772",
       "death": "1831 or 1837",
       "place": "North Carolina",
-      "notes": "Mahala Hodson Reynolds's family-history recollection names him as her grandfather, raised with some Friends customs but not formally a member. His parents and grandparents were Quakers according to her recollection. Migrated NC → OH → IN; competing birth/death dates; parentage needs original evidence.",
+      "notes": "Mahala Hodson Reynolds's family-history recollection names him as her grandfather, raised with some Friends customs but not formally a member. His parents and grandparents were Quakers according to her recollection. Migrated NC → OH → IN; competing birth/death dates; parentage needs original evidence. A son named George appears in the later George’s will; the middle name and exact identities remain unproven.",
       "sources": [
-        "quaker"
+        "quaker",
+        "hodgson-wills-transcripts"
       ],
       "status": "tentative",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "George Washington Hodgson",
+        "George Hodson"
+      ]
     },
     {
       "id": "sarah-powell",
@@ -596,13 +617,17 @@
       "birth": "c. 1737",
       "death": "1813",
       "place": "North Carolina",
-      "notes": "Will dated 1808, probate 1813, needs inspection. Secondary research reports disownment for marriage c.1764, readmission 1797 and transfer 1798.",
+      "notes": "The 1808 will transcription names wife Rachel and sons George and Zaccariah; it does not establish the younger George’s middle name. Earlier George’s 1764 will names a son George. Secondary research reports disownment for marriage c.1764, readmission 1797 and transfer 1798. Identification of the exact individuals and original wills still needed.",
       "sources": [
-        "quaker"
+        "quaker",
+        "hodgson-wills-transcripts",
+        "hinshaw-new-garden"
       ],
       "status": "tentative",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "George Hodgson Jr."
+      ]
     },
     {
       "id": "rachel-oldham",
@@ -611,9 +636,10 @@
       "birth": "",
       "death": "",
       "place": "",
-      "notes": "Married George Jr. c.1764; surname and alternative identity need verification.",
+      "notes": "Married George Jr. c.1764; surname and alternative identity need verification. The 1808 will transcription names wife Rachel but does not establish her maiden name.",
       "sources": [
-        "quaker"
+        "quaker",
+        "hodgson-wills-transcripts"
       ],
       "status": "tentative",
       "private": false,
@@ -626,13 +652,19 @@
       "birth": "c. 1700–1701",
       "death": "1774",
       "place": "",
-      "notes": "Married Mary Thatcher 21 Feb 1729, Old Swedes Church, Wilmington. Will dated 5 Jun 1764 reportedly names George Jr. Moved to North Carolina from Pennsylvania/Delaware.",
+      "notes": "Reported marriage to Mary Thatcher 21 February 1729 at Old Swedes Church, Wilmington; printed register names George Hudson and Mary Tatcher, whose identity with the North Carolina couple needs confirmation. The 1764 will transcription names a son George; the New Garden meeting abstract records George and Robert Hodgson received by request, without proving all identities. Moved to North Carolina according to secondary research.",
       "sources": [
-        "quaker"
+        "quaker",
+        "hodgson-wills-transcripts",
+        "holy-trinity-marriage1729",
+        "hinshaw-new-garden"
       ],
       "status": "tentative",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "George Hodgson",
+        "George Hudson"
+      ]
     },
     {
       "id": "mary-thatcher",
@@ -641,13 +673,16 @@
       "birth": "",
       "death": "",
       "place": "Pennsylvania / Delaware",
-      "notes": "Reported disownment in 1729 for marriage outside Friends' prescribed procedure. Proposed parents Jonathan Thatcher and Hannah Dicks.",
+      "notes": "Reported disownment in 1729 for marriage outside Friends’ prescribed procedure. The Holy Trinity printed register names Mary Tatcher and George Hudson; whether they are the same North Carolina couple remains to be established. Proposed parents Jonathan Thatcher and Hannah Dicks.",
       "sources": [
-        "quaker"
+        "quaker",
+        "holy-trinity-marriage1729"
       ],
       "status": "tentative",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Mary Tatcher"
+      ]
     },
     {
       "id": "jonathan-thatcher",
@@ -705,7 +740,8 @@
       "notes": "County history says Fall Creek Township, prior tree says Frankfort. Farmer, Methodist Episcopal. Biography names parents, wife Nancy and six surviving children.",
       "sources": [
         "wisehart",
-        "scottwiki"
+        "scottwiki",
+        "wisehart-history911"
       ],
       "status": "conflict",
       "private": false,
@@ -716,31 +752,41 @@
       "name": "Nancy Ann McCarty",
       "branch": "Wisehart / McCarty",
       "birth": "1843-11-26",
-      "death": "1927-08-09",
+      "death": "1927-08-03 / 1927-08-08 / 1927-08-09",
       "place": "Hancock County, Indiana",
-      "notes": "Married Nelson in Hancock County. Proposed mother Angela Cook McCarty derives from a photo caption.",
+      "notes": "The obituary index names Benjamin McCarty and Angeline McCarty, corroborated by the 1895 Cook family letter. Competing obituary-index dates are 3 and 8 August 1927; FamilySearch gives 9 August. The marriage to Nelson is dated 12 October 1864 in the compiled record; Henry County there conflicts with Hancock County in the 1884 history.",
       "sources": [
         "wisehart",
-        "scottwiki"
+        "scottwiki",
+        "nancy-wisehart-obit",
+        "nancy-wisehart-index-a",
+        "nancy-wisehart-index-b",
+        "nancy-mccarty-fs",
+        "cook-letter324",
+        "wisehart-history911"
       ],
-      "status": "supported",
+      "status": "conflict",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Nancy Ann Wisehart",
+        "Nancy McCarty Wisehart"
+      ]
     },
     {
       "id": "james-wisehart",
       "name": "James F. Wisehart",
       "branch": "Wisehart / McCarty",
-      "birth": "1807-05-25",
-      "death": "1868-10-24",
+      "birth": "1807-03-25 or 1807-05-25",
+      "death": "1868-10-02 or 1868-10-24",
       "place": "Montgomery County, Virginia",
-      "notes": "Moved Virginia to Ohio to Fall Creek Township, Indiana. Proposed parents Thomas and Mary not independently proved.",
+      "notes": "Moved Virginia to Ohio to Fall Creek Township, Indiana. Proposed parents Thomas and Mary not independently proved. Hazzard’s 1906 history gives March 25 and October 2 rather than the earlier compilation’s May 25 and October 24, describes James as justice of the peace and host of Methodist ministers, and dates his marriage to 10 February 1831.",
       "sources": [
         "wisehart",
         "adair",
-        "scottwiki"
+        "scottwiki",
+        "james-wisehart-hazzard"
       ],
-      "status": "supported",
+      "status": "conflict",
       "private": false,
       "aliases": []
     },
@@ -749,12 +795,13 @@
       "name": "Sarah Fowler",
       "branch": "Wisehart / McCarty",
       "birth": "1812-03-07",
-      "death": "1890-06-30",
+      "death": "1890-06-29 or 1890-06-30",
       "place": "Virginia or New York",
-      "notes": "1884 biography reports Virginia native, online tree says New York; parents unproved.",
+      "notes": "1884 biography reports Virginia native, online tree says New York; parents unproved. Hazzard’s history gives 29 June 1890 rather than 30 June in the compilation.",
       "sources": [
         "wisehart",
-        "scottwiki"
+        "scottwiki",
+        "james-wisehart-hazzard"
       ],
       "status": "conflict",
       "private": false,
@@ -809,18 +856,28 @@
     },
     {
       "id": "angela-cook",
-      "name": "Angela Cook McCarty",
+      "name": "Angeline Cook McCarty",
       "branch": "Wisehart / McCarty",
-      "birth": "c. 1823",
+      "birth": "1823-10-15",
       "death": "c. 1890",
       "place": "Hancock County, Indiana",
-      "notes": "Proposed mother of Nancy from family photo caption; original records needed.",
+      "notes": "Previously called Angela in a photo caption; Angeline is named in the 1927 obituary index for Nancy, the 1895 Cook family letter by her nephew, and Richman’s 1916 biography of her half-brother Lorenzo. Dates from family research; exact death remains approximate. Daughter of Joel Cook and Nancy Farley.",
       "sources": [
-        "scottwiki"
+        "scottwiki",
+        "nancy-wisehart-obit",
+        "cook-letter324",
+        "cook-letter327",
+        "mccarty-pioneer90",
+        "hancock-richman881"
       ],
-      "status": "tentative",
+      "status": "supported",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Angeline Cook",
+        "Angeline McCarty",
+        "Angela Cook McCarty",
+        "Angela Cook"
+      ]
     },
     {
       "id": "earl-wright",
@@ -2326,11 +2383,14 @@
       "birth": "1894-08-17",
       "death": "1979-03-21",
       "place": "Cadiz, Henry County, Indiana",
-      "notes": "Father of James; buried Mechanicsburg Cemetery. Indexed marriage 15 Mar 1920 to Rosa Etta Wisehart. Draft registration indexed as Luther Garriott Cole.",
+      "notes": "Father of James; buried Mechanicsburg Cemetery. Indexed marriage 15 Mar 1920 to Rosa Etta Wisehart. Draft registration indexed as Luther Garriott Cole. On 1 May 1950 in Cadiz, he was a self-employed barber, age 55; supplemental answers give eight years of schooling, 52 weeks worked in 1949 and 30 years of marriage. The March 16, 1920 newspaper license notice corroborates the indexed marriage but does not prove the ceremony date.",
       "sources": [
         "jamescole-obit",
         "jackiecole-obit",
-        "luthercole-fs"
+        "luthercole-fs",
+        "cole-license1920",
+        "cole-census50a",
+        "cole-census50b"
       ],
       "status": "supported",
       "private": false,
@@ -2345,15 +2405,26 @@
       "birth": "1899-05-10",
       "death": "1979-10-22",
       "place": "near Mechanicsburg, Indiana",
-      "notes": "Mother of James, confirmed by obituary. Proposed parents remain provisional. Possible shared Wisehart ancestry with the Reynolds/Wisehart side not established.",
+      "notes": "Mother of James, confirmed by obituary. Proposed parents remain provisional. Possible shared Wisehart ancestry with the Reynolds/Wisehart side not established. The 1950 census lists Rosa E., age 50. The 1920 newspaper license notice spells her given name Risa (indexed Rise). George Wisehart’s obituary names his daughter Mrs. Rosie Cole; the 1920 notices for George’s wife corroborate the household but do not establish her maiden name.",
       "sources": [
         "jamescole-obit",
         "jackiecole-obit",
-        "rosa-wisehart-tree"
+        "rosa-wisehart-tree",
+        "cole-license1920",
+        "cole-census50a",
+        "cole-census50b",
+        "george-wisehart-obit",
+        "mrs-wisehart-obit-a",
+        "mrs-wisehart-obit-b"
       ],
       "status": "supported",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Rosie Cole",
+        "Rosa Cole",
+        "Risa Wisehart",
+        "Rise Wisehart"
+      ]
     },
     {
       "id": "andrew-j-cole",
@@ -2428,10 +2499,11 @@
       "birth": "c. 1783",
       "death": "1867",
       "place": "Rockingham County, North Carolina",
-      "notes": "1867 estate lead reportedly names widow Leah and son Theophilus; approximately 60 acres on Wolf Island Creek. Nancy Cunningham marriage bond 21 Dec 1804. Earlier same-name Tunis not established as father.",
+      "notes": "1867 estate lead reportedly names widow Leah and son Theophilus; approximately 60 acres on Wolf Island Creek. Nancy Cunningham marriage bond 21 Dec 1804. Earlier same-name Tunis not established as father. On 21 March 1846 Tunis, aged 63, testified that the Cunninghams’ eldest daughter Sarah would have been older than him. This supports acquaintance with the family, not Nancy’s parentage.",
       "sources": [
         "tunis-estate",
-        "tunis-bond"
+        "tunis-bond",
+        "cunningham-r2581-transcript"
       ],
       "status": "tentative",
       "private": false,
@@ -2475,11 +2547,12 @@
       "birth": "",
       "death": "1823-12-22",
       "place": "Virginia",
-      "notes": "Possible Revolutionary War connection: reportedly named in widow's 1846 pension application R2581, rejected. Military service not verified; inspect original pension file and reason for rejection.",
+      "notes": "Possible Revolutionary War connection: reportedly named in widow's 1846 pension application R2581, rejected. Military service not verified; inspect original pension file and reason for rejection. Widow Agness testified 12 February 1846 that they married in 1779 or 1780 in Mecklenburg County, Virginia and he died 22 December 1823. She relied on Nathan’s account of service, could not name a unit or service length, and said his discharge burned in a house fire. Claim rejected; service not established.",
       "sources": [
         "nathan-pension",
         "nancy-cunningham",
-        "tunis-bond"
+        "tunis-bond",
+        "cunningham-r2581-transcript"
       ],
       "status": "tentative",
       "private": false,
@@ -2492,27 +2565,34 @@
       "birth": "c. 1757",
       "death": "",
       "place": "Virginia",
-      "notes": "Reported wife of Nathan, married about 1779 Mecklenburg County; widow's pension application was rejected. Maiden name not established.",
+      "notes": "Reported wife of Nathan, married about 1779 Mecklenburg County; widow's pension application was rejected. Maiden name not established. Aged 89 at February 1846 testimony; gives marriage in 1779 or 1780 and Nathan’s death in 1823. The transcription does not explain rejection.",
       "sources": [
         "agnes-cunningham",
-        "nathan-pension"
+        "nathan-pension",
+        "cunningham-r2581-transcript"
       ],
       "status": "tentative",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Agness Cunningham"
+      ]
     },
     {
       "id": "george-m-wisehart",
       "name": "George Matthew Wisehart",
       "branch": "Cole / Scott",
-      "birth": "1860",
+      "birth": "c. 1860–1861",
       "death": "1936",
       "place": "Indiana",
-      "notes": "Compiled tree proposes he was Rosa Etta's father. Cannot be George Wisehart born about 1840, reportedly deceased 1850. No shared ancestor between the Wisehart lines is established.",
+      "notes": "Compiled tree proposes he was Rosa Etta's father. Cannot be George Wisehart born about 1840, reportedly deceased 1850. No shared ancestor between the Wisehart lines is established. The obituary published 25 May 1936 identifies his parents as Andrew and Dosie and daughter as Rosie Cole. Exact middle name remains from compilation; obituary age 75. Buried Mechanicsburg Cemetery after a Methodist Episcopal funeral.",
       "sources": [
-        "rosa-wisehart-tree"
+        "rosa-wisehart-tree",
+        "george-wisehart-obit",
+        "george-wisehart-funeral",
+        "mrs-wisehart-obit-a",
+        "mrs-wisehart-obit-b"
       ],
-      "status": "tentative",
+      "status": "supported",
       "private": false,
       "aliases": []
     },
@@ -2521,15 +2601,19 @@
       "name": "Mary E. Carter",
       "branch": "Cole / Scott",
       "birth": "1871",
-      "death": "1920",
+      "death": "1920-08-02",
       "place": "Indiana",
-      "notes": "Proposed mother of Rosa Etta from compiled profile; original record needed.",
+      "notes": "Proposed mother of Rosa Etta from compiled profile; original record needed. The two death notices identify the same household and children, including Rosie. The deceased wife’s maiden name is not stated; Mary E. Carter is still a compiled-profile identification.",
       "sources": [
-        "rosa-wisehart-tree"
+        "rosa-wisehart-tree",
+        "mrs-wisehart-obit-a",
+        "mrs-wisehart-obit-b"
       ],
       "status": "tentative",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Mrs. George Wisehart"
+      ]
     },
     {
       "id": "willie-jerrill",
@@ -2553,15 +2637,574 @@
       "birth": "c. 1790",
       "death": "",
       "place": "North Carolina",
-      "notes": "Proposed brother of George Washington Hodson in Quaker research; possible name connection to a Quaker minister in wider Dicks family, not proved.",
+      "notes": "Proposed brother of George Washington Hodson in Quaker research; possible name connection to a Quaker minister in wider Dicks family, not proved. Later George’s 1808 will transcription names son Zaccariah; exact identity remains to be checked.",
       "sources": [
-        "quaker"
+        "quaker",
+        "hodgson-wills-transcripts"
       ],
       "status": "tentative",
       "private": false,
       "aliases": [
-        "Zachary Hodson"
+        "Zachary Hodson",
+        "Zaccariah Hodgson"
       ]
+    },
+    {
+      "id": "faris-maternal-grandparent",
+      "name": "Maternal grandparent · private",
+      "branch": "Sanderson / Ward / Long",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "Anonymous connector. Biological or adoptive parentage on the paternal side remains open.",
+      "sources": [
+        "research",
+        "lois-long-obit",
+        "long-election-account"
+      ],
+      "status": "supported",
+      "private": true,
+      "aliases": []
+    },
+    {
+      "id": "lois-sanderson",
+      "name": "Lois Ann Sanderson Slack Long",
+      "branch": "Sanderson / Ward / Long",
+      "birth": "1928-03-10",
+      "death": "2019-05-04",
+      "place": "Carroll County and Lafayette, Indiana",
+      "notes": "Married John Gordon Slack in 1947 and William Long in 1955. Participated in Bible teaching and outreach through the Reformed Presbyterian Church of Lafayette. Her obituary identifies her parents and stepmother.",
+      "sources": [
+        "lois-long-obit",
+        "lois-jail-ministry",
+        "lois-two-workers",
+        "dean-sanderson-obit",
+        "mitchell-sanderson-obit"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "Lois Ann Sanderson",
+        "Lois Ann Slack",
+        "Lois Long"
+      ]
+    },
+    {
+      "id": "john-gordon-slack",
+      "name": "John Gordon Slack",
+      "branch": "Sanderson / Ward / Long",
+      "birth": "",
+      "death": "1950",
+      "place": "Indiana",
+      "notes": "First husband of Lois; married 1947. No biological parentage assigned to the anonymous connector.",
+      "sources": [
+        "lois-long-obit"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "John Slack"
+      ]
+    },
+    {
+      "id": "william-long",
+      "name": "William Lee Long",
+      "branch": "Sanderson / Ward / Long",
+      "birth": "",
+      "death": "2000",
+      "place": "Lafayette, Indiana",
+      "notes": "Second husband of Lois, married 1955. Identified as father in a family account; biological or adoptive parentage unresolved. Represented Indiana House District 29 from 1972 to 1982.",
+      "sources": [
+        "lois-long-obit",
+        "long-election-account",
+        "long-legislator"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "Bill Long",
+        "William Long"
+      ]
+    },
+    {
+      "id": "evan-sanderson",
+      "name": "Evan Sanderson",
+      "branch": "Sanderson / Ward / Long",
+      "birth": "c. 1899–1900",
+      "death": "",
+      "place": "Carroll County, Indiana",
+      "notes": "Farmer; the 1950 census gives age 50 and Indiana birthplace. Dean and Lois were children of Evan and Averle; Mitchell was a child of Evan and Ruby.",
+      "sources": [
+        "lois-long-obit",
+        "lois-long-nara50",
+        "dean-sanderson-obit",
+        "mitchell-sanderson-obit"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "averle-ward",
+      "name": "Averle Ward",
+      "branch": "Sanderson / Ward / Long",
+      "birth": "",
+      "death": "",
+      "place": "Carroll County, Indiana",
+      "notes": "Mother of Lois and Dean; named independently in their obituaries. Vital dates and own parents not established.",
+      "sources": [
+        "lois-long-obit",
+        "dean-sanderson-obit"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "ruby-larimore",
+      "name": "Ruby B. Larimore Sanderson",
+      "branch": "Sanderson / Ward / Long",
+      "birth": "c. 1901–1902",
+      "death": "",
+      "place": "Carroll County, Indiana",
+      "notes": "Stepmother of Lois and mother of Mitchell. The April 1950 census lists her as Evan’s wife, age 48, born Indiana.",
+      "sources": [
+        "lois-long-obit",
+        "lois-long-nara50",
+        "mitchell-sanderson-obit"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "Ruby Larimore",
+        "Ruby Sanderson"
+      ]
+    },
+    {
+      "id": "dean-sanderson",
+      "name": "Dean W. Sanderson",
+      "branch": "Sanderson / Ward / Long",
+      "birth": "1921",
+      "death": "2007",
+      "place": "Rockfield, Carroll County, Indiana",
+      "notes": "Brother of Lois; attended Carrollton High School.",
+      "sources": [
+        "dean-sanderson-obit"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "mitchell-sanderson",
+      "name": "Mitchell L. Sanderson",
+      "branch": "Sanderson / Ward / Long",
+      "birth": "1931",
+      "death": "2014",
+      "place": "Flora, Carroll County, Indiana",
+      "notes": "Half-brother of Lois; graduated from Flora High School in 1950. Census and obituary corroborate relationships.",
+      "sources": [
+        "lois-long-nara50",
+        "mitchell-sanderson-obit"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "david-slack-long",
+      "name": "David Slack Long",
+      "branch": "Sanderson / Ward / Long",
+      "birth": "",
+      "death": "before May 2019",
+      "place": "Indiana",
+      "notes": "Named among the deceased children of Lois in her obituary; paternal relationship not specified.",
+      "sources": [
+        "lois-long-obit"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "michael-long",
+      "name": "Michael Long",
+      "branch": "Sanderson / Ward / Long",
+      "birth": "",
+      "death": "before May 2019",
+      "place": "Indiana",
+      "notes": "Named among the deceased children of Lois in her obituary; paternal relationship not specified.",
+      "sources": [
+        "lois-long-obit"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "Gordo Long"
+      ]
+    },
+    {
+      "id": "marcia-scott-hale",
+      "name": "Marcia Mae Scott Hale",
+      "branch": "Cole / Scott",
+      "birth": "1928-10-25",
+      "death": "2026-06-11",
+      "place": "Henry County, Indiana",
+      "notes": "Daughter of Howard and Ruth; attended Middletown High School and Ball State, worked at GM Delco Remy. Married Eugene Hale in 1947.",
+      "sources": [
+        "scottobits",
+        "scott-birth1928",
+        "cole"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "Marcia Mae Scott",
+        "Marcia Hale"
+      ]
+    },
+    {
+      "id": "eugene-hale",
+      "name": "Eugene Hale",
+      "branch": "Cole / Scott",
+      "birth": "1926",
+      "death": "2012",
+      "place": "Henry County, Indiana",
+      "notes": "Husband of Marcia Mae Scott, married 4 September 1947. Buried Mechanicsburg Cemetery.",
+      "sources": [
+        "cole"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "margaret-scott-rose",
+      "name": "Margaret Boles Rose",
+      "branch": "Cole / Scott",
+      "birth": "1942",
+      "death": "2026",
+      "place": "Henry County, Indiana",
+      "notes": "Daughter of Howard and Ruth, corroborated by obituary and census; a 1942 newspaper notice records the birth of twin daughters.",
+      "sources": [
+        "scottobits",
+        "scott",
+        "scott-birth1942"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "Margaret Scott",
+        "Margaret Boles"
+      ]
+    },
+    {
+      "id": "elvin-scott",
+      "name": "Elvin P. Scott",
+      "branch": "Cole / Scott",
+      "birth": "",
+      "death": "before June 2026",
+      "place": "Henry County, Indiana",
+      "notes": "Named as a deceased sibling of Marcia in family obituary.",
+      "sources": [
+        "scottobits"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "andrew-wisehart-george",
+      "name": "Andrew Wisehart",
+      "branch": "Cole / Scott",
+      "birth": "c. 1814 (candidate)",
+      "death": "1903 (candidate)",
+      "place": "Hancock County, Indiana",
+      "notes": "Named as George Wisehart’s father in the 1936 obituary. A compilation proposes Andrew Jackson Wisehart who married Docia Finney in 1846; dates and exact identity remain tentative; distinct from Nelson’s younger brother Andrew.",
+      "sources": [
+        "george-wisehart-obit",
+        "wisehart-compilation",
+        "wisehart-james-fs"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": [
+        "Andrew Jackson Wisehart"
+      ]
+    },
+    {
+      "id": "dosie-wisehart",
+      "name": "Dosie Wisehart",
+      "branch": "Cole / Scott",
+      "birth": "",
+      "death": "",
+      "place": "Indiana",
+      "notes": "Named as George Wisehart’s mother in his obituary. The proposed identity as Docia Finney is a lead from the 1846 compiled marriage, not yet established.",
+      "sources": [
+        "george-wisehart-obit",
+        "wisehart-compilation"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": [
+        "Docia Finney",
+        "Docia Wisehart"
+      ]
+    },
+    {
+      "id": "andrew-wisehart-nelson",
+      "name": "Andrew Jackson Wisehart",
+      "branch": "Wisehart / McCarty",
+      "birth": "1831",
+      "death": "1904",
+      "place": "Indiana",
+      "notes": "Reported brother of Nelson. Distinct from the older Andrew proposed as George Wisehart’s father; do not infer a common ancestor.",
+      "sources": [
+        "wisehart-james-fs",
+        "scottwiki"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": [
+        "Andrew Wisehart"
+      ]
+    },
+    {
+      "id": "lee-reynolds",
+      "name": "Lee Francis Reynolds",
+      "branch": "Reynolds",
+      "birth": "1908",
+      "death": "1990",
+      "place": "Henry County, Indiana",
+      "notes": "Named among Charity Reynolds’s children in her obituary; life dates derive from compiled family records.",
+      "sources": [
+        "charity-wisehart-obit",
+        "scottwiki"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "Lee Reynolds"
+      ]
+    },
+    {
+      "id": "laura-reynolds",
+      "name": "Laura B. Reynolds Brennaman",
+      "branch": "Reynolds",
+      "birth": "1907",
+      "death": "c. 2003",
+      "place": "Henry County, Indiana",
+      "notes": "Named among Charity Reynolds’s children in her obituary; life dates derive from compiled family records.",
+      "sources": [
+        "charity-wisehart-obit",
+        "scottwiki"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "Laura Brenneman",
+        "Laura Reynolds"
+      ]
+    },
+    {
+      "id": "mary-reynolds-redding",
+      "name": "Mary E. Reynolds Redding",
+      "branch": "Reynolds",
+      "birth": "c. 1910",
+      "death": "c. 1949",
+      "place": "Henry County, Indiana",
+      "notes": "Named among Charity Reynolds’s children in her obituary; life dates derive from compiled family records.",
+      "sources": [
+        "charity-wisehart-obit",
+        "scottwiki"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "Mary Redding",
+        "Mary Reynolds"
+      ]
+    },
+    {
+      "id": "horace-reynolds",
+      "name": "Horace Reynolds",
+      "branch": "Reynolds",
+      "birth": "1912",
+      "death": "1998",
+      "place": "Henry County, Indiana",
+      "notes": "Named among Charity Reynolds’s children in her obituary; life dates derive from compiled family records.",
+      "sources": [
+        "charity-wisehart-obit",
+        "scottwiki"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "edith-reynolds",
+      "name": "Edith C. Reynolds Ashton",
+      "branch": "Reynolds",
+      "birth": "1914",
+      "death": "1958",
+      "place": "Henry County, Indiana",
+      "notes": "Named among Charity Reynolds’s children in her obituary; life dates derive from compiled family records.",
+      "sources": [
+        "charity-wisehart-obit",
+        "scottwiki"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "Edith Ashton",
+        "Edith Reynolds"
+      ]
+    },
+    {
+      "id": "benjamin-f-mccarty",
+      "name": "Benjamin F. McCarty",
+      "branch": "Wisehart / McCarty",
+      "birth": "",
+      "death": "",
+      "place": "Brown Township, Hancock County, Indiana",
+      "notes": "Husband of Angeline Cook and father of Nancy. Family letter says he lived near the Cook farm; his son Ithamer’s sketch says he came from Tennessee around 1840. Richman independently lists him as justice of the peace in 1858, 1862 and 1866.",
+      "sources": [
+        "nancy-wisehart-obit",
+        "cook-letter324",
+        "mccarty-pioneer90",
+        "hancock-richman531"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "Benjamin McCarty"
+      ]
+    },
+    {
+      "id": "joel-cook",
+      "name": "Joel Cook",
+      "branch": "Wisehart / McCarty",
+      "birth": "1795-10-05",
+      "death": "1870-03-12 or 1871",
+      "place": "Virginia; Hancock County, Indiana",
+      "notes": "Family letter gives marriage to Nancy Farley on 2 June 1820, move from Virginia to Rush County in 1833, and Sugar Creek farm in 1834. Richman gives 1830 migration and intervening residence north of Lewisville. The 1884 court opinion independently supports March 1870 death; another printed account says 1871. The complaint described 120 acres and fifteen children; will and partition papers could verify the heirs.",
+      "sources": [
+        "cook-letter324",
+        "cook-pioneer317",
+        "cook-v-cook1884",
+        "hancock-richman881",
+        "mccarty-pioneer90"
+      ],
+      "status": "conflict",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "nancy-farley",
+      "name": "Nancy Farley",
+      "branch": "Wisehart / McCarty",
+      "birth": "",
+      "death": "1835-06-02 or 1831",
+      "place": "Virginia; Indiana",
+      "notes": "First wife of Joel Cook and mother of Angeline. The 1895 letter and 1916 biography agree on 2 June 1835 death; a second 1895 account says 1831, inconsistent with the letter reporting daughter Jane’s 1832 birth. Guard Cemetery burial is reported. Her father is identified as Matt or Matthew Farley in family accounts.",
+      "sources": [
+        "cook-letter324",
+        "cook-pioneer317",
+        "hancock-richman881"
+      ],
+      "status": "conflict",
+      "private": false,
+      "aliases": [
+        "Nancy Cook"
+      ]
+    },
+    {
+      "id": "susan-rodgers-cook",
+      "name": "Susan Rodgers Cook",
+      "branch": "Wisehart / McCarty",
+      "birth": "",
+      "death": "1879 or 1878",
+      "place": "Hancock County, Indiana",
+      "notes": "Second wife of Joel Cook, reportedly married in 1838. The family letter gives 1879 death, another account gives 1878 and Harlan Cemetery burial.",
+      "sources": [
+        "cook-letter324",
+        "cook-pioneer317"
+      ],
+      "status": "conflict",
+      "private": false,
+      "aliases": [
+        "Susan Rodgers"
+      ]
+    },
+    {
+      "id": "daniel-cook",
+      "name": "Daniel Cook",
+      "branch": "Wisehart / McCarty",
+      "birth": "1763 (compiled)",
+      "death": "1823 (compiled)",
+      "place": "Virginia",
+      "notes": "Family letter identifies Daniel as Joel’s father and says he married Rosannah Wilhoit in 1792; compiled profile instead gives 30 September 1793. The letter’s claim of presence at Yorktown is family tradition, not established service. Earlier lineage to Adam is not adopted because its chronology is implausible.",
+      "sources": [
+        "cook-letter323",
+        "cook-letter324",
+        "daniel-cook-fs"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "rosannah-wilhoit",
+      "name": "Rosannah Wilhoit",
+      "branch": "Wisehart / McCarty",
+      "birth": "",
+      "death": "",
+      "place": "Virginia",
+      "notes": "Named as Joel’s mother in the family letter; marriage date to Daniel differs between letter and compiled profile.",
+      "sources": [
+        "cook-letter324",
+        "daniel-cook-fs"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": [
+        "Rosannah Cook"
+      ]
+    },
+    {
+      "id": "matthew-farley",
+      "name": "Matthew Farley",
+      "branch": "Wisehart / McCarty",
+      "birth": "",
+      "death": "",
+      "place": "Virginia",
+      "notes": "Named as Nancy Farley’s father in the Cook family letter and Richman’s 1916 biography (which calls him Captain Matthew); the title and parentage need contemporary documentation.",
+      "sources": [
+        "cook-letter324",
+        "hancock-richman881"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": [
+        "Matt Farley",
+        "Captain Matthew Farley"
+      ]
+    },
+    {
+      "id": "lorenzo-cook",
+      "name": "Lorenzo Cook",
+      "branch": "Wisehart / McCarty",
+      "birth": "",
+      "death": "",
+      "place": "Hancock County, Indiana",
+      "notes": "Half-brother of Angeline, son of Joel. Richman’s 1916 account describes Lorenzo and Elizabeth as Friends; this is evidence for the extended family, not Angeline’s own membership. Named in the 1884 court opinion.",
+      "sources": [
+        "cook-v-cook1884",
+        "hancock-richman881"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
     }
   ],
   "links": [
@@ -2839,7 +3482,8 @@
       "type": "parent",
       "status": "supported",
       "sources": [
-        "scottwiki"
+        "scottwiki",
+        "charity-wisehart-obit"
       ],
       "note": "",
       "from": "ben-reynolds"
@@ -2849,7 +3493,8 @@
       "type": "parent",
       "status": "supported",
       "sources": [
-        "scottwiki"
+        "scottwiki",
+        "charity-wisehart-obit"
       ],
       "note": "",
       "from": "charity-wisehart"
@@ -2939,9 +3584,10 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "quaker"
+        "quaker",
+        "hodgson-wills-transcripts"
       ],
-      "note": "Obtain 1808 will and meeting records.",
+      "note": "1808 will names a son George, but middle name and identity not established.",
       "from": "george-hodson-jr"
     },
     {
@@ -2959,9 +3605,10 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "quaker"
+        "quaker",
+        "hodgson-wills-transcripts"
       ],
-      "note": "",
+      "note": "1764 will names son George; match to later George needs confirmation.",
       "from": "george-hodson-sr"
     },
     {
@@ -3077,11 +3724,14 @@
     {
       "to": "nancy-mccarty",
       "type": "parent",
-      "status": "tentative",
+      "status": "supported",
       "sources": [
-        "scottwiki"
+        "scottwiki",
+        "nancy-wisehart-obit",
+        "cook-letter324",
+        "mccarty-pioneer90"
       ],
-      "note": "",
+      "note": "The obituary index and family letter agree; prior photo caption calls her Angela.",
       "from": "angela-cook"
     },
     {
@@ -3450,9 +4100,11 @@
       "type": "spouse",
       "status": "supported",
       "sources": [
-        "scott"
+        "scott",
+        "scott-license1926",
+        "scott-wedding1926"
       ],
-      "note": "",
+      "note": "License announced January 28; wedding reported February 4, probably February 3, 1926. Exact day needs marriage return.",
       "from": "howard-scott"
     },
     {
@@ -3460,7 +4112,8 @@
       "type": "spouse",
       "status": "supported",
       "sources": [
-        "scottwiki"
+        "scottwiki",
+        "charity-wisehart-obit"
       ],
       "note": "",
       "from": "ben-reynolds"
@@ -3510,9 +4163,10 @@
       "type": "spouse",
       "status": "tentative",
       "sources": [
-        "quaker"
+        "quaker",
+        "hodgson-wills-transcripts"
       ],
-      "note": "",
+      "note": "Will names wife Rachel; maiden name uncertain.",
       "from": "george-hodson-jr"
     },
     {
@@ -3520,9 +4174,10 @@
       "type": "spouse",
       "status": "tentative",
       "sources": [
-        "quaker"
+        "quaker",
+        "holy-trinity-marriage1729"
       ],
-      "note": "",
+      "note": "Printed register pairs George Hudson and Mary Tatcher, 21 Feb 1729; identity needs confirmation.",
       "from": "george-hodson-sr"
     },
     {
@@ -3540,9 +4195,11 @@
       "type": "spouse",
       "status": "supported",
       "sources": [
-        "wisehart"
+        "wisehart",
+        "nancy-mccarty-fs",
+        "wisehart-history911"
       ],
-      "note": "",
+      "note": "12 October 1864 reported; Henry versus Hancock County remains unresolved.",
       "from": "nelson-wisehart"
     },
     {
@@ -3550,9 +4207,10 @@
       "type": "spouse",
       "status": "supported",
       "sources": [
-        "wisehart"
+        "wisehart",
+        "james-wisehart-hazzard"
       ],
-      "note": "",
+      "note": "Hazzard’s 1906 history dates the marriage 10 February 1831.",
       "from": "james-wisehart"
     },
     {
@@ -5030,9 +5688,10 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "tunis-bond"
+        "tunis-bond",
+        "cunningham-r2581-transcript"
       ],
-      "note": "1804 marriage bond reportedly identifies consenting father.",
+      "note": "Reported 1804 marriage consent names her father; pension testimony connects Tunis to family but does not identify Nancy as Nathan’s daughter.",
       "from": "nathan-cunningham",
       "to": "nancy-cunningham"
     },
@@ -5049,11 +5708,12 @@
     },
     {
       "type": "parent",
-      "status": "tentative",
+      "status": "supported",
       "sources": [
-        "rosa-wisehart-tree"
+        "rosa-wisehart-tree",
+        "george-wisehart-obit"
       ],
-      "note": "Compiled tree only.",
+      "note": "George’s obituary names his daughter Mrs. Rosie Cole of Kennard.",
       "from": "george-m-wisehart",
       "to": "rosa-wisehart"
     },
@@ -5061,9 +5721,11 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "rosa-wisehart-tree"
+        "rosa-wisehart-tree",
+        "mrs-wisehart-obit-a",
+        "mrs-wisehart-obit-b"
       ],
-      "note": "Compiled tree only.",
+      "note": "The 1920 notices name Rosie among Mrs. George Wisehart’s children; identification of the wife as Mary E. Carter remains a compiled lead.",
       "from": "mary-carter",
       "to": "rosa-wisehart"
     },
@@ -5072,9 +5734,10 @@
       "status": "supported",
       "sources": [
         "luthercole-fs",
-        "jamescole-obit"
+        "jamescole-obit",
+        "cole-license1920"
       ],
-      "note": "Indexed marriage 15 Mar 1920.",
+      "note": "Indexed marriage 15 Mar 1920; newspaper license announcement 16 Mar; ceremony date not yet independently proved.",
       "from": "luther-cole",
       "to": "rosa-wisehart"
     },
@@ -5140,12 +5803,13 @@
     },
     {
       "type": "spouse",
-      "status": "tentative",
+      "status": "supported",
       "sources": [
         "nathan-pension",
-        "agnes-cunningham"
+        "agnes-cunningham",
+        "cunningham-r2581-transcript"
       ],
-      "note": "Reported marriage c.1779.",
+      "note": "Widow’s sworn account reports marriage 1779 or 1780 in Mecklenburg County, Virginia.",
       "from": "nathan-cunningham",
       "to": "agnes-cunningham"
     },
@@ -5153,9 +5817,11 @@
       "type": "spouse",
       "status": "tentative",
       "sources": [
-        "rosa-wisehart-tree"
+        "rosa-wisehart-tree",
+        "mrs-wisehart-obit-a",
+        "mrs-wisehart-obit-b"
       ],
-      "note": "Compiled tree.",
+      "note": "Household and spouse supported by contemporary notices; Mary E. Carter’s maiden name not established.",
       "from": "george-m-wisehart",
       "to": "mary-carter"
     },
@@ -5163,9 +5829,10 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "quaker"
+        "quaker",
+        "hodgson-wills-transcripts"
       ],
-      "note": "",
+      "note": "1808 will names a son Zaccariah; exact identity to be checked.",
       "from": "george-hodson-jr",
       "to": "zachariah-hodson"
     },
@@ -5178,6 +5845,525 @@
       "note": "",
       "from": "rachel-oldham",
       "to": "zachariah-hodson"
+    },
+    {
+      "from": "faris-maternal-grandparent",
+      "to": "faris-parent",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "research",
+        "lois-long-obit"
+      ],
+      "note": ""
+    },
+    {
+      "from": "lois-sanderson",
+      "to": "faris-maternal-grandparent",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "lois-long-obit"
+      ],
+      "note": ""
+    },
+    {
+      "from": "william-long",
+      "to": "faris-maternal-grandparent",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "long-election-account",
+        "lois-long-obit"
+      ],
+      "note": "Identified as father in a family account; biological or adoptive parentage remains unknown. This link is not proof of genetic descent."
+    },
+    {
+      "from": "faris-grandparent",
+      "to": "faris-maternal-grandparent",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "research",
+        "lois-long-obit"
+      ],
+      "note": ""
+    },
+    {
+      "from": "lois-sanderson",
+      "to": "john-gordon-slack",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "lois-long-obit"
+      ],
+      "note": "1947."
+    },
+    {
+      "from": "lois-sanderson",
+      "to": "william-long",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "lois-long-obit"
+      ],
+      "note": "1955."
+    },
+    {
+      "from": "evan-sanderson",
+      "to": "lois-sanderson",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "lois-long-obit",
+        "dean-sanderson-obit"
+      ],
+      "note": ""
+    },
+    {
+      "from": "averle-ward",
+      "to": "lois-sanderson",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "lois-long-obit",
+        "dean-sanderson-obit"
+      ],
+      "note": ""
+    },
+    {
+      "from": "evan-sanderson",
+      "to": "dean-sanderson",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "lois-long-obit",
+        "dean-sanderson-obit"
+      ],
+      "note": ""
+    },
+    {
+      "from": "averle-ward",
+      "to": "dean-sanderson",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "lois-long-obit",
+        "dean-sanderson-obit"
+      ],
+      "note": ""
+    },
+    {
+      "from": "evan-sanderson",
+      "to": "mitchell-sanderson",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "lois-long-nara50",
+        "mitchell-sanderson-obit"
+      ],
+      "note": ""
+    },
+    {
+      "from": "ruby-larimore",
+      "to": "mitchell-sanderson",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "lois-long-nara50",
+        "mitchell-sanderson-obit"
+      ],
+      "note": ""
+    },
+    {
+      "from": "evan-sanderson",
+      "to": "averle-ward",
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "lois-long-obit",
+        "dean-sanderson-obit"
+      ],
+      "note": "Parents named together; marriage record still needed."
+    },
+    {
+      "from": "evan-sanderson",
+      "to": "ruby-larimore",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "lois-long-nara50",
+        "mitchell-sanderson-obit"
+      ],
+      "note": ""
+    },
+    {
+      "from": "lois-sanderson",
+      "to": "david-slack-long",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "lois-long-obit"
+      ],
+      "note": ""
+    },
+    {
+      "from": "lois-sanderson",
+      "to": "michael-long",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "lois-long-obit"
+      ],
+      "note": ""
+    },
+    {
+      "from": "howard-scott",
+      "to": "marcia-scott-hale",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "scottobits"
+      ],
+      "note": ""
+    },
+    {
+      "from": "ruth-reynolds",
+      "to": "marcia-scott-hale",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "scottobits"
+      ],
+      "note": ""
+    },
+    {
+      "from": "howard-scott",
+      "to": "margaret-scott-rose",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "scottobits"
+      ],
+      "note": ""
+    },
+    {
+      "from": "ruth-reynolds",
+      "to": "margaret-scott-rose",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "scottobits"
+      ],
+      "note": ""
+    },
+    {
+      "from": "howard-scott",
+      "to": "elvin-scott",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "scottobits"
+      ],
+      "note": ""
+    },
+    {
+      "from": "ruth-reynolds",
+      "to": "elvin-scott",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "scottobits"
+      ],
+      "note": ""
+    },
+    {
+      "from": "marcia-scott-hale",
+      "to": "eugene-hale",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "cole",
+        "scottobits"
+      ],
+      "note": ""
+    },
+    {
+      "from": "andrew-wisehart-george",
+      "to": "george-m-wisehart",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "george-wisehart-obit"
+      ],
+      "note": "Obituary names Andrew as father; exact identity as the 1846 bridegroom is tentative."
+    },
+    {
+      "from": "dosie-wisehart",
+      "to": "george-m-wisehart",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "george-wisehart-obit"
+      ],
+      "note": "Obituary names Dosie as mother; maiden name remains tentative."
+    },
+    {
+      "from": "andrew-wisehart-george",
+      "to": "dosie-wisehart",
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "wisehart-compilation",
+        "george-wisehart-obit"
+      ],
+      "note": "Proposed May 11, 1846 marriage; original record needed."
+    },
+    {
+      "from": "james-wisehart",
+      "to": "andrew-wisehart-nelson",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "wisehart-james-fs",
+        "scottwiki"
+      ],
+      "note": "Compiled records."
+    },
+    {
+      "from": "sarah-fowler",
+      "to": "andrew-wisehart-nelson",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "wisehart-james-fs",
+        "scottwiki"
+      ],
+      "note": "Compiled records."
+    },
+    {
+      "from": "charity-wisehart",
+      "to": "lee-reynolds",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "charity-wisehart-obit"
+      ],
+      "note": ""
+    },
+    {
+      "from": "ben-reynolds",
+      "to": "lee-reynolds",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "scottwiki",
+        "charity-wisehart-obit"
+      ],
+      "note": "Family records and obituary identify the household; original vital records needed for exact dates."
+    },
+    {
+      "from": "charity-wisehart",
+      "to": "laura-reynolds",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "charity-wisehart-obit"
+      ],
+      "note": ""
+    },
+    {
+      "from": "ben-reynolds",
+      "to": "laura-reynolds",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "scottwiki",
+        "charity-wisehart-obit"
+      ],
+      "note": "Family records and obituary identify the household; original vital records needed for exact dates."
+    },
+    {
+      "from": "charity-wisehart",
+      "to": "mary-reynolds-redding",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "charity-wisehart-obit"
+      ],
+      "note": ""
+    },
+    {
+      "from": "ben-reynolds",
+      "to": "mary-reynolds-redding",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "scottwiki",
+        "charity-wisehart-obit"
+      ],
+      "note": "Family records and obituary identify the household; original vital records needed for exact dates."
+    },
+    {
+      "from": "charity-wisehart",
+      "to": "horace-reynolds",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "charity-wisehart-obit"
+      ],
+      "note": ""
+    },
+    {
+      "from": "ben-reynolds",
+      "to": "horace-reynolds",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "scottwiki",
+        "charity-wisehart-obit"
+      ],
+      "note": "Family records and obituary identify the household; original vital records needed for exact dates."
+    },
+    {
+      "from": "charity-wisehart",
+      "to": "edith-reynolds",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "charity-wisehart-obit"
+      ],
+      "note": ""
+    },
+    {
+      "from": "ben-reynolds",
+      "to": "edith-reynolds",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "scottwiki",
+        "charity-wisehart-obit"
+      ],
+      "note": "Family records and obituary identify the household; original vital records needed for exact dates."
+    },
+    {
+      "from": "benjamin-f-mccarty",
+      "to": "nancy-mccarty",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "nancy-wisehart-obit",
+        "cook-letter324"
+      ],
+      "note": ""
+    },
+    {
+      "from": "benjamin-f-mccarty",
+      "to": "angela-cook",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "cook-letter324",
+        "mccarty-pioneer90"
+      ],
+      "note": ""
+    },
+    {
+      "from": "joel-cook",
+      "to": "angela-cook",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "cook-letter324",
+        "hancock-richman881"
+      ],
+      "note": "Family letter and later Richman biography agree; accounts may share a source. Original will and partition still needed."
+    },
+    {
+      "from": "nancy-farley",
+      "to": "angela-cook",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "cook-letter324",
+        "hancock-richman881"
+      ],
+      "note": "Same family accounts; independent vital/estate evidence desired."
+    },
+    {
+      "from": "joel-cook",
+      "to": "nancy-farley",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "cook-letter324",
+        "hancock-richman881"
+      ],
+      "note": "Marriage dated 2 June 1820 in family letter."
+    },
+    {
+      "from": "joel-cook",
+      "to": "susan-rodgers-cook",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "cook-letter324",
+        "cook-pioneer317"
+      ],
+      "note": "Marriage reportedly 1838."
+    },
+    {
+      "from": "daniel-cook",
+      "to": "joel-cook",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "cook-letter324"
+      ],
+      "note": "Family letter; check estate or other contemporary records."
+    },
+    {
+      "from": "rosannah-wilhoit",
+      "to": "joel-cook",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "cook-letter324"
+      ],
+      "note": "Family letter; original records needed."
+    },
+    {
+      "from": "daniel-cook",
+      "to": "rosannah-wilhoit",
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "cook-letter324",
+        "daniel-cook-fs"
+      ],
+      "note": "1792 in family letter; September 30, 1793 in compiled tree."
+    },
+    {
+      "from": "matthew-farley",
+      "to": "nancy-farley",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "cook-letter324",
+        "hancock-richman881"
+      ],
+      "note": "Two family accounts may share a source; original records needed."
+    },
+    {
+      "from": "joel-cook",
+      "to": "lorenzo-cook",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "hancock-richman881",
+        "cook-v-cook1884"
+      ],
+      "note": "Biography and court opinion."
     }
   ],
   "sources": [
@@ -5558,6 +6744,321 @@
       "url": "https://archive.org/download/johnmcclenahanfo00hend/page/12.jpg",
       "kind": "Historical Bible transcription",
       "detail": "1912 transcription of the family Bible account of 1812 voyage, not a photograph of the Bible itself."
+    },
+    {
+      "id": "lois-long-obit",
+      "title": "Journal & Courier: Lois Ann Long obituary (2019)",
+      "kind": "Original obituary",
+      "url": "https://www.legacy.com/us/obituaries/jconline/name/lois-long-obituary?id=10693374",
+      "detail": "Names parents, stepmother, two spouses and family; May 8, 2019. Children are not assigned to individual marriages."
+    },
+    {
+      "id": "lois-long-nara50",
+      "title": "1950 U.S. census, Carroll County, Indiana, ED 8-3, sheet 3",
+      "kind": "Original census",
+      "url": "https://1950census.archives.gov/search/?scheduleId=1629867",
+      "detail": "Lines 14–16: Evan and Ruby Sanderson with their son Mitchell; farming household."
+    },
+    {
+      "id": "dean-sanderson-obit",
+      "title": "Carroll County Comet: Dean W. Sanderson obituary (2007)",
+      "kind": "Original obituary",
+      "url": "https://www.carrollcountycomet.com/articles/dean-w-sanderson/",
+      "detail": "Names Evan Sanderson and Averle Ward as his parents and Lois Long as his sister."
+    },
+    {
+      "id": "mitchell-sanderson-obit",
+      "title": "Carroll County Comet: Mitchell L. Sanderson obituary (2014)",
+      "kind": "Original obituary",
+      "url": "https://www.carrollcountycomet.com/articles/mitchell-l-sanderson/",
+      "detail": "Names Evan Sanderson and Ruby Larimore as his parents and Lois Long as his sister."
+    },
+    {
+      "id": "long-election-account",
+      "title": "Covenanter Witness, vol. 95 (1974 election account)",
+      "kind": "Contemporary periodical",
+      "url": "https://www.yumpu.com/en/document/view/35363839/covenanter-witness-vol-95-rparchivesorg",
+      "detail": "William Long was identified as father in a family account; biological or adoptive relationship is not established."
+    },
+    {
+      "id": "long-legislator",
+      "title": "Capitol & Washington: William Lee Long",
+      "kind": "Legislative reference",
+      "url": "https://www.capitolandwashington.com/politicians/8730",
+      "detail": "Indiana House District 29, 1972–1982."
+    },
+    {
+      "id": "lois-jail-ministry",
+      "title": "Reformed Presbyterian Witness: Souls Set Free",
+      "kind": "Church periodical",
+      "url": "https://rpwitness.org/article/souls-set-free",
+      "detail": "Describes Lois Long’s participation in Bible teaching and outreach in Tippecanoe County."
+    },
+    {
+      "id": "lois-two-workers",
+      "title": "Reformed Presbyterian Witness: Two Workers (2006)",
+      "kind": "Church periodical",
+      "url": "https://rpwitness.org/article/two-workers",
+      "detail": "Describes Lois Long’s encouragement of intergenerational ministry."
+    },
+    {
+      "id": "cole-license1920",
+      "title": "New Castle Courier, 16 March 1920, p. 8, col. 4",
+      "kind": "Contemporary newspaper",
+      "url": "https://newspaperdatabase.nchcpl.org/eventstable_view.php?SelectedID=33148",
+      "detail": "Marriage license notice for Luther Cole and Rosa Wisehart, printed as Risa and indexed as Rise. License notice alone cannot establish ceremony date."
+    },
+    {
+      "id": "cole-census50a",
+      "title": "1950 U.S. census, Henry County, Indiana, ED 33-14, sheet 6",
+      "kind": "Original census",
+      "url": "https://1950census.archives.gov/search/?scheduleId=1660935",
+      "detail": "Lines 27–30: Luther G. and Rosa E. Cole and two adult sons; barber and automobile manufacturing occupations."
+    },
+    {
+      "id": "cole-census50b",
+      "title": "1950 U.S. census, Henry County, Indiana, ED 33-14, sheet 7",
+      "kind": "Original census",
+      "url": "https://1950census.archives.gov/search/?scheduleId=1660939",
+      "detail": "Lines 1–4 continue the Cole household from sheet 6; household evidence corroborates identity."
+    },
+    {
+      "id": "cole-friends1953",
+      "title": "Courier-Times, 18 February 1953, p. 4, col. 1",
+      "kind": "Contemporary newspaper",
+      "url": "https://newspaperdatabase.nchcpl.org/eventstable_view.php?SelectedID=19948",
+      "detail": "Records a Cole family wedding held at Cadiz Friends Church; not evidence of formal meeting membership."
+    },
+    {
+      "id": "scott-license1926",
+      "title": "New Castle Courier, 28 January 1926, p. 8, col. 3",
+      "kind": "Contemporary newspaper",
+      "url": "https://newspaperdatabase.nchcpl.org/eventstable_view.php?SelectedID=40980",
+      "detail": "Names Howard B. Scott of Charlottesville and Ruth Reynolds of Cadiz in marriage license notices."
+    },
+    {
+      "id": "scott-wedding1926",
+      "title": "New Castle Courier, 4 February 1926, p. 4, col. 6",
+      "kind": "Contemporary newspaper",
+      "url": "https://newspaperdatabase.nchcpl.org/eventstable_view.php?SelectedID=41012",
+      "detail": "Fairview column reports a Wednesday afternoon wedding at a minister’s home near Modoc; the library dates the event February 3, subject to confirmation by marriage return."
+    },
+    {
+      "id": "scott-birth1928",
+      "title": "New Castle newspaper birth index, 1 November 1928",
+      "kind": "Newspaper index",
+      "url": "https://newspaperdatabase.nchcpl.org/eventstable_view.php?SelectedID=45578",
+      "detail": "Records the birth of a daughter to Howard and Ruth Reynolds Scott, consistent with Marcia Mae."
+    },
+    {
+      "id": "scott-birth1942",
+      "title": "Courier-Times, 26 September 1942, p. 6, col. 8",
+      "kind": "Contemporary newspaper",
+      "url": "https://newspaperdatabase.nchcpl.org/eventstable_view.php?SelectedID=71496",
+      "detail": "Records twin daughters born to the Howard Scott household; the 1950 census and a later obituary corroborate the event."
+    },
+    {
+      "id": "george-wisehart-obit",
+      "title": "Courier-Times, George Wisehart obituary, 25 May 1936, p. 1, col. 4",
+      "kind": "Contemporary newspaper",
+      "url": "https://newspaperdatabase.nchcpl.org/eventstable_view.php?SelectedID=60478",
+      "detail": "Identifies George’s parents as Andrew and Dosie Wisehart and daughter as Mrs. Rosie Cole of Kennard."
+    },
+    {
+      "id": "george-wisehart-funeral",
+      "title": "Courier-Times, George Wisehart funeral notice, 26 May 1936",
+      "kind": "Contemporary newspaper",
+      "url": "https://newspaperdatabase.nchcpl.org/eventstable_view.php?SelectedID=60483",
+      "detail": "Mechanicsburg Methodist Episcopal Church and Mechanicsburg Cemetery."
+    },
+    {
+      "id": "mrs-wisehart-obit-a",
+      "title": "New Castle newspaper, 3 August 1920, Mrs. George Wisehart death notice",
+      "kind": "Contemporary newspaper",
+      "url": "https://newspaperdatabase.nchcpl.org/eventstable_view.php?SelectedID=33819",
+      "detail": "Names children including Rosie; mother’s maiden name not supplied."
+    },
+    {
+      "id": "mrs-wisehart-obit-b",
+      "title": "New Castle newspaper, 4 August 1920, Mrs. George Wisehart death notice",
+      "kind": "Contemporary newspaper",
+      "url": "https://newspaperdatabase.nchcpl.org/eventstable_view.php?SelectedID=33824",
+      "detail": "Corroborates the same children; mother’s maiden name not supplied."
+    },
+    {
+      "id": "wisehart-compilation",
+      "title": "Wisehart family compilation",
+      "kind": "Compiled genealogy",
+      "url": "https://www.genealogyhomes.com/wisehart/wisehart-history.htm",
+      "detail": "Pairs Andrew Jackson Wisehart, c. 1814–1903, with Docia Finney in Hancock County on 11 May 1846; identity as George’s parents not yet confirmed."
+    },
+    {
+      "id": "wisehart-james-fs",
+      "title": "FamilySearch: James Wisehart (1807–1868)",
+      "kind": "Compiled genealogy",
+      "url": "https://ancestors.familysearch.org/en/29MG-8XZ/james-wisehart-1807-1868",
+      "detail": "Identifies a different Andrew Jackson Wisehart (1831–1904), brother of Nelson; do not conflate."
+    },
+    {
+      "id": "charity-wisehart-obit",
+      "title": "Courier-Times, Charity Reynolds obituary, 28 December 1942, p. 8, col. 5",
+      "kind": "Contemporary newspaper",
+      "url": "https://newspaperdatabase.nchcpl.org/eventstable_view.php?SelectedID=71824",
+      "detail": "Names Charity’s daughter Ruth Scott, other children and siblings; notes husband Benjamin died in October."
+    },
+    {
+      "id": "wisehart-history911",
+      "title": "History of Henry County, Indiana (1884), printed p. 911",
+      "kind": "Contemporary biography",
+      "url": "https://archive.org/download/historyofhenryco00unse/page/911.jpg",
+      "detail": "Printed biography identifies Charity E. among Nelson and Nancy’s children and the couple as Methodist Episcopal."
+    },
+    {
+      "id": "james-wisehart-hazzard",
+      "title": "Hazzard’s History of Henry County, vol. 1 (1906), pp. 256–257",
+      "kind": "Historical biography",
+      "url": "https://blockbefore.com/in/history-henry-county-1906-059-infantry-henry-in.html",
+      "detail": "Describes James as justice of the peace and host of Methodist preachers; gives birth 25 March 1807, death 2 October 1868, marriage 10 February 1831 and Sarah’s death 29 June 1890."
+    },
+    {
+      "id": "nancy-wisehart-obit",
+      "title": "New Castle Courier, Nancy Wisehart obituary index, 5 September 1927, p. 4, col. 5",
+      "kind": "Newspaper index",
+      "url": "https://newspaperdatabase.nchcpl.org/eventstable_view.php?SelectedID=43692",
+      "detail": "Names Nelson Wisehart, Benjamin McCarty and Angeline McCarty; event date August 3."
+    },
+    {
+      "id": "nancy-wisehart-index-a",
+      "title": "New Castle newspaper index, Nancy Wisehart, August 1927",
+      "kind": "Newspaper index",
+      "url": "https://newspaperdatabase.nchcpl.org/eventstable_view.php?SelectedID=43580",
+      "detail": "Event date August 8, differing from another index entry."
+    },
+    {
+      "id": "nancy-wisehart-index-b",
+      "title": "New Castle newspaper index, Nancy Wisehart, second August 1927 entry",
+      "kind": "Newspaper index",
+      "url": "https://newspaperdatabase.nchcpl.org/eventstable_view.php?SelectedID=43592",
+      "detail": "Second index entry gives August 8."
+    },
+    {
+      "id": "nancy-mccarty-fs",
+      "title": "FamilySearch: Nancy McCarty (1843–1927)",
+      "kind": "Compiled genealogy",
+      "url": "https://ancestors.familysearch.org/en/27SX-N8R/nancy-mccarty-1843-1927",
+      "detail": "Death date August 9 and marriage October 12, 1864, in Henry County; other evidence differs."
+    },
+    {
+      "id": "cook-letter323",
+      "title": "Samuel Harden, The Pioneer (1895), p. 323",
+      "kind": "Family history in print",
+      "url": "https://archive.org/download/pioneer00hard/page/323.jpg",
+      "detail": "Dr. Benjamin H. Cook’s family account, including tradition of Daniel Cook at Yorktown. Earlier Adam chronology is implausible."
+    },
+    {
+      "id": "cook-letter324",
+      "title": "Samuel Harden, The Pioneer (1895), p. 324",
+      "kind": "Family history in print",
+      "url": "https://archive.org/download/pioneer00hard/page/324.jpg",
+      "detail": "Family letter dated October 27, 1895, connects Angeline, Joel, Nancy Farley, Daniel and Rosannah; dates and earlier links need corroboration."
+    },
+    {
+      "id": "cook-letter326",
+      "title": "Samuel Harden, The Pioneer (1895), p. 326",
+      "kind": "Family history in print",
+      "url": "https://archive.org/download/pioneer00hard/page/326.jpg",
+      "detail": "Describes Cook family reunion on Joel’s birth centennial, October 5, 1895, and Baptist family tradition."
+    },
+    {
+      "id": "cook-letter327",
+      "title": "Samuel Harden, The Pioneer (1895), p. 327",
+      "kind": "Family history in print",
+      "url": "https://archive.org/download/pioneer00hard/page/327.jpg",
+      "detail": "Identifies author Benjamin as a son of Angeline’s brother Matt F. Cook."
+    },
+    {
+      "id": "mccarty-pioneer90",
+      "title": "Samuel Harden, The Pioneer (1895), p. 90",
+      "kind": "Historical biography",
+      "url": "https://archive.org/download/pioneer00hard/page/90.jpg",
+      "detail": "Rev. Ithamer V. McCarty biography names mother’s maiden name Cook and father’s move from Tennessee around 1840."
+    },
+    {
+      "id": "cook-pioneer317",
+      "title": "Samuel Harden, The Pioneer (1895), p. 317",
+      "kind": "Historical biography",
+      "url": "https://archive.org/download/pioneer00hard/page/317.jpg",
+      "detail": "Conflicting death years for Nancy, Joel and Susan; places Nancy at Guard Cemetery and Susan at Harlan."
+    },
+    {
+      "id": "daniel-cook-fs",
+      "title": "FamilySearch: Daniel Cook (1763–1823)",
+      "kind": "Compiled genealogy",
+      "url": "https://ancestors.familysearch.org/en/L6HN-RHF/daniel-cook-1763-1823",
+      "detail": "Compiled dates and marriage to Rosannah on September 30, 1793, differ from the family letter’s 1792."
+    },
+    {
+      "id": "cook-v-cook1884",
+      "title": "Cook v. Cook, 92 Ind. 398 (Indiana Supreme Court, 1884)",
+      "kind": "Court opinion",
+      "url": "https://openindianalaw.org/case/7138831",
+      "detail": "Complaint described Joel Cook’s death in March 1870, will, 120 acres and fifteen children; mentions 1881 partition, attached will, and several heirs, not Angeline."
+    },
+    {
+      "id": "hancock-research-guide",
+      "title": "Indiana State Library, Hancock County research guide",
+      "kind": "Archive guide",
+      "url": "https://www.in.gov/library/collections-and-services/genealogy/indiana-county-research-guides/hancock-county",
+      "detail": "Locators for court records; listed will volume begins in 1876, too late for Joel’s 1870 death."
+    },
+    {
+      "id": "hancock-richman531",
+      "title": "George J. Richman, History of Hancock County (1916), p. 531",
+      "kind": "Historical county history",
+      "url": "https://archive.org/download/historyofhancock00richrich/page/531.jpg",
+      "detail": "Lists Benjamin McCarty as Brown Township justice of the peace in 1858, 1862 and 1866."
+    },
+    {
+      "id": "hancock-richman881",
+      "title": "George J. Richman, History of Hancock County (1916), pp. 881–882",
+      "kind": "Historical biography",
+      "url": "https://www.rootsquest.com/indiana/hancock/1916/cookld.html",
+      "detail": "Lorenzo Cook biography identifies Angeline as child of Joel and Nancy Farley, names Nancy’s father as Captain Matthew Farley, provides migration and vital dates, and describes Lorenzo and Elizabeth as Friends. Some details may share the 1895 letter’s source."
+    },
+    {
+      "id": "cunningham-r2581-transcript",
+      "title": "C. Leon Harris, transcription of pension file R2581",
+      "kind": "Archival transcription",
+      "url": "https://www.revwarapps.com/r2581.pdf",
+      "detail": "Agness Cunningham’s 1846 testimony and Tunis Cole’s supporting testimony; claim rejected, no unit or length of service supplied. Does not identify Nancy as Nathan’s daughter."
+    },
+    {
+      "id": "hinshaw-new-garden",
+      "title": "Hinshaw, New Garden Friends meeting abstract",
+      "kind": "Meeting record abstract",
+      "url": "https://robbhaasfamily.com/Media/Documents/Doc0867-Quakers-Guilford-Hinshaw%20Extract.pdf",
+      "detail": "Records Robert and George Hodgson received by request; identify individuals before linking."
+    },
+    {
+      "id": "hodgson-wills-transcripts",
+      "title": "Transcriptions of George Hodgson wills (1764 and 1808)",
+      "kind": "Will transcriptions",
+      "url": "https://www.specificancestrallines.com/george-hodgson-and-mary.html",
+      "detail": "Earlier George names son George; later George names wife Rachel and sons George and Zaccariah. Middle name and descent to John not established."
+    },
+    {
+      "id": "holy-trinity-marriage1729",
+      "title": "Records of Holy Trinity (Old Swedes) Church, p. 309",
+      "kind": "Historical register transcription",
+      "url": "https://archive.org/download/recordsofholytri09holy/page/309.jpg",
+      "detail": "Entry 3 pairs George Hudson and Mary Tatcher on 21 February 1729; identity with North Carolina couple needs confirmation."
+    },
+    {
+      "id": "duck-creek-friends",
+      "title": "Indiana Historical Society, Duck Creek meeting abstracts, p. 52",
+      "kind": "Meeting record abstracts",
+      "url": "https://indianahistory.org/files/legacy-uploads/9c6cee67ff3802b47f6a1c182395349d.pdf",
+      "detail": "Springfield, North Carolina certificates mention Aaron and Mary Hodson in 1832, Jesse F. and Nancy in 1833; neither names John. Same-name wedding witness is not proof of identity."
     }
   ],
   "events": [
@@ -5592,16 +7093,17 @@
     {
       "year": 1729,
       "date": "21 Feb 1729",
-      "title": "George Hodson and Mary Thatcher marry",
+      "title": "George Hudson and Mary Tatcher marriage record (proposed identification)",
       "people": [
         "george-hodson-sr",
         "mary-thatcher"
       ],
       "place": "Wilmington, Delaware",
       "sources": [
-        "quaker"
+        "quaker",
+        "holy-trinity-marriage1729"
       ],
-      "note": "Meeting disownment reported; original records still needed.",
+      "note": "Printed register records these spellings; identity with the North Carolina couple remains tentative. Meeting disownment reported in secondary research.",
       "kind": "Marriage"
     },
     {
@@ -6001,7 +7503,7 @@
     {
       "year": 1920,
       "date": "15 Mar 1920",
-      "title": "Luther Cole marries Rosa Etta Wisehart",
+      "title": "Luther Cole and Rosa Etta Wisehart marriage license",
       "people": [
         "luther-cole",
         "rosa-wisehart"
@@ -6009,9 +7511,10 @@
       "place": "Henry County, Indiana",
       "sources": [
         "luthercole-fs",
-        "jamescole-obit"
+        "jamescole-obit",
+        "cole-license1920"
       ],
-      "note": "Indexed marriage citation; original image needed.",
+      "note": "Indexed marriage 15 March; next day’s newspaper license announcement corroborates couple, not exact ceremony date.",
       "kind": "Marriage"
     },
     {
@@ -6041,6 +7544,241 @@
       ],
       "note": "Original obituary.",
       "kind": "Milestone"
+    },
+    {
+      "year": 1947,
+      "date": "1947",
+      "title": "Lois Sanderson marries John Gordon Slack",
+      "people": [
+        "lois-sanderson",
+        "john-gordon-slack"
+      ],
+      "place": "Indiana",
+      "sources": [
+        "lois-long-obit"
+      ],
+      "note": "",
+      "kind": "Marriage"
+    },
+    {
+      "year": 1950,
+      "date": "April 1950",
+      "title": "Sanderson household recorded in original census",
+      "people": [
+        "evan-sanderson",
+        "ruby-larimore",
+        "mitchell-sanderson"
+      ],
+      "place": "Carrollton Township, Carroll County, Indiana",
+      "sources": [
+        "lois-long-nara50"
+      ],
+      "note": "Evan was a farmer; Lois had already married.",
+      "kind": "Record"
+    },
+    {
+      "year": 1955,
+      "date": "1955",
+      "title": "Lois Slack marries William Long",
+      "people": [
+        "lois-sanderson",
+        "william-long"
+      ],
+      "place": "Indiana",
+      "sources": [
+        "lois-long-obit"
+      ],
+      "note": "",
+      "kind": "Marriage"
+    },
+    {
+      "year": 1972,
+      "date": "1972–1982",
+      "title": "William Long serves in Indiana House District 29",
+      "people": [
+        "william-long"
+      ],
+      "place": "Indiana",
+      "sources": [
+        "long-legislator",
+        "long-election-account"
+      ],
+      "note": "",
+      "kind": "Milestone"
+    },
+    {
+      "year": 1950,
+      "date": "1 May 1950",
+      "title": "Cole household recorded across two census sheets",
+      "people": [
+        "luther-cole",
+        "rosa-wisehart",
+        "jim-cole"
+      ],
+      "place": "Cadiz, Henry County, Indiana",
+      "sources": [
+        "cole-census50a",
+        "cole-census50b"
+      ],
+      "note": "Luther worked as a barber; James worked in automobile manufacturing. Employer not named.",
+      "kind": "Record"
+    },
+    {
+      "year": 1926,
+      "date": "early February 1926 (probably 3 February)",
+      "title": "Howard Scott marries Ruth Reynolds",
+      "people": [
+        "howard-scott",
+        "ruth-reynolds"
+      ],
+      "place": "near Modoc, Indiana",
+      "sources": [
+        "scott-license1926",
+        "scott-wedding1926"
+      ],
+      "note": "License announced January 28; local column describes a Wednesday wedding. Marriage return still needed.",
+      "kind": "Marriage"
+    },
+    {
+      "year": 1947,
+      "date": "4 September 1947",
+      "title": "Marcia Scott marries Eugene Hale",
+      "people": [
+        "marcia-scott-hale",
+        "eugene-hale"
+      ],
+      "place": "Indiana",
+      "sources": [
+        "cole",
+        "scottobits"
+      ],
+      "note": "",
+      "kind": "Marriage"
+    },
+    {
+      "year": 1831,
+      "date": "10 February 1831",
+      "title": "James Wisehart marries Sarah Fowler",
+      "people": [
+        "james-wisehart",
+        "sarah-fowler"
+      ],
+      "place": "",
+      "sources": [
+        "james-wisehart-hazzard"
+      ],
+      "note": "Date from Hazzard’s historical biography; original marriage record desired.",
+      "kind": "Marriage"
+    },
+    {
+      "year": 1820,
+      "date": "2 June 1820",
+      "title": "Joel Cook marries Nancy Farley",
+      "people": [
+        "joel-cook",
+        "nancy-farley"
+      ],
+      "place": "",
+      "sources": [
+        "cook-letter324"
+      ],
+      "note": "Family letter; original record needed.",
+      "kind": "Marriage"
+    },
+    {
+      "year": 1833,
+      "date": "1830 or 1833–1834",
+      "title": "Cook family migrates from Virginia to Indiana",
+      "people": [
+        "joel-cook",
+        "nancy-farley",
+        "angela-cook"
+      ],
+      "place": "Rush and Hancock counties, Indiana",
+      "sources": [
+        "cook-letter324",
+        "mccarty-pioneer90",
+        "hancock-richman881"
+      ],
+      "note": "Family letter dates Rush County arrival 1833 and Sugar Creek farm 1834; other accounts date the arrival 1830.",
+      "kind": "Migration"
+    },
+    {
+      "year": 1884,
+      "date": "3 January 1884",
+      "title": "Indiana Supreme Court decides Cook v. Cook",
+      "people": [
+        "joel-cook",
+        "lorenzo-cook"
+      ],
+      "place": "Hancock County, Indiana",
+      "sources": [
+        "cook-v-cook1884"
+      ],
+      "note": "Dispute concerned expenses paid to preserve the family farm; court describes 1870 death, will, heirs, and 1881 partition. Not a complete list of heirs.",
+      "kind": "Record"
+    },
+    {
+      "year": 1895,
+      "date": "5 October 1895",
+      "title": "Cook family holds centennial reunion",
+      "people": [
+        "joel-cook"
+      ],
+      "place": "Hancock County, Indiana",
+      "sources": [
+        "cook-letter326"
+      ],
+      "note": "Celebrated Joel’s birth centennial; family letter estimates approximately 570 relatives gathered and describes the older generation as Baptist. Joel had already died.",
+      "kind": "Milestone"
+    },
+    {
+      "year": 1846,
+      "date": "12 February and 21 March 1846",
+      "title": "Cunningham pension testimony",
+      "people": [
+        "agnes-cunningham",
+        "nathan-cunningham",
+        "tunis-cole"
+      ],
+      "place": "Rockingham County, North Carolina",
+      "sources": [
+        "cunningham-r2581-transcript"
+      ],
+      "note": "Rejected pension claim; testimony does not establish military service or Nancy’s parentage.",
+      "kind": "Record"
+    },
+    {
+      "year": 1764,
+      "date": "1764",
+      "title": "Earlier George Hodgson’s will names his son George",
+      "people": [
+        "george-hodson-sr",
+        "george-hodson-jr"
+      ],
+      "place": "North Carolina",
+      "sources": [
+        "hodgson-wills-transcripts"
+      ],
+      "note": "Will transcription supplies names; exact identification remains tentative.",
+      "kind": "Record"
+    },
+    {
+      "year": 1808,
+      "date": "1808",
+      "title": "Later George Hodgson’s will names wife Rachel and sons",
+      "people": [
+        "george-hodson-jr",
+        "rachel-oldham",
+        "gw-hodson",
+        "zachariah-hodson"
+      ],
+      "place": "North Carolina",
+      "sources": [
+        "hodgson-wills-transcripts"
+      ],
+      "note": "Will names George and Zaccariah; exact identification of them with the proposed descendants needs confirmation.",
+      "kind": "Record"
     }
   ],
   "issues": [
@@ -6153,13 +7891,17 @@
         "howard-scott",
         "ruth-reynolds"
       ],
-      "detail": "James's identity and parents confirmed by original obituary. Howard's parents and exact death date unresolved; Ruth later called Thomas.",
-      "next": "Obtain original 1952-era marriage license, Howard's vital records, and Ruth's second marriage/death record.",
+      "detail": "James’s identity and parents confirmed by original obituary and 1950 census. January and February 1926 newspaper notices corroborate Howard and Ruth's marriage, likely February 3. Howard’s parents and exact death date unresolved; Ruth later called Thomas.",
+      "next": "Obtain the Scott–Reynolds marriage application and return, original Cole–Scott marriage record, Howard’s vital records, and evidence for Ruth’s later surname.",
       "sources": [
         "jamescole-obit",
         "jackiecole-obit",
         "scott",
-        "scottobits"
+        "scottobits",
+        "cole-census50a",
+        "cole-census50b",
+        "scott-license1926",
+        "scott-wedding1926"
       ],
       "status": "open"
     },
@@ -6173,12 +7915,18 @@
         "george-hodson-sr",
         "mary-thatcher"
       ],
-      "detail": "John and Ann → Mary supported by 1884 history; colonial generations are a researched hypothesis.",
-      "next": "Inspect original 1808/1813 and 1764/1774 wills, monthly meeting/removal records and John/Ann marriage.",
+      "detail": "John and Ann → Mary supported by 1884 history; colonial generations remain a researched hypothesis. Will transcriptions name George in both generations, Rachel and Zaccariah; the register names Hudson and Tatcher; Duck Creek abstracts do not identify John’s parents. Friends connections in the extended Cook family and a 1953 Cadiz wedding are not proof of a direct ancestor’s membership.",
+      "next": "Compare original wills and Old Swedes register with Hinshaw; seek a Friends birth/removal record naming John and parents together. Distinguish extended-family connections from membership.",
       "sources": [
         "reynolds",
         "quaker",
-        "hodsoncensus"
+        "hodsoncensus",
+        "hodgson-wills-transcripts",
+        "holy-trinity-marriage1729",
+        "duck-creek-friends",
+        "hinshaw-new-garden",
+        "hancock-richman881",
+        "cole-friends1953"
       ],
       "status": "open"
     },
@@ -6292,10 +8040,12 @@
         "rosa-wisehart"
       ],
       "detail": "Original funeral-home obituary identifies James, parents and family; brother's obituary independently corroborates.",
-      "next": "Obtain 1940/1950 census, exact marriage license and parents' vital records.",
+      "next": "1950 census now reviewed; obtain 1940 census, exact marriage return and parents’ vital records.",
       "sources": [
         "jamescole-obit",
-        "jackiecole-obit"
+        "jackiecole-obit",
+        "cole-census50a",
+        "cole-census50b"
       ],
       "status": "resolved"
     },
@@ -6327,14 +8077,22 @@
         "rosa-wisehart",
         "george-m-wisehart",
         "mary-carter",
+        "andrew-wisehart-george",
+        "dosie-wisehart",
         "charity-wisehart",
-        "nelson-wisehart"
+        "nelson-wisehart",
+        "andrew-wisehart-nelson"
       ],
-      "detail": "Rosa's proposed father George Matthew (1860–1936) is not the earlier George born about 1840. Common Wisehart ancestor unestablished.",
-      "next": "Verify Rosa's parents and George Matthew's parents, then compare with Nelson's line.",
+      "detail": "George’s 1936 obituary confirms his daughter Rosie Cole and names his parents Andrew and Dosie. Mrs. George Wisehart’s 1920 notices corroborate the household but not her maiden name. The proposed older Andrew Jackson and Docia Finney are not yet proven identities. Nelson's brother Andrew, born 1831, is a separate candidate and cannot be conflated.",
+      "next": "Compare George’s death certificate and the 1870/1880 households; check Rosa’s marriage application and 1846 marriage record. Common Wisehart ancestor unestablished.",
       "sources": [
         "rosa-wisehart-tree",
-        "wisehart"
+        "wisehart",
+        "george-wisehart-obit",
+        "mrs-wisehart-obit-a",
+        "mrs-wisehart-obit-b",
+        "wisehart-compilation",
+        "wisehart-james-fs"
       ],
       "status": "open"
     },
@@ -6346,12 +8104,13 @@
         "nancy-cunningham",
         "tunis-cole"
       ],
-      "detail": "Widow's pension application R2581 was rejected; claimed service and descent are not independently proved.",
-      "next": "Retrieve complete NARA R2581 file, determine rejection reason and verify every intervening relationship.",
+      "detail": "The transcribed pension file R2581 records Agness’s testimony and Tunis Cole’s supporting statement in 1846. Claim rejected; service details and Nancy’s parentage not established by the transcription.",
+      "next": "Inspect complete pension file, original 1804 marriage consent, and intervening relationships; do not infer service or descent.",
       "sources": [
         "nathan-pension",
         "agnes-cunningham",
-        "tunis-bond"
+        "tunis-bond",
+        "cunningham-r2581-transcript"
       ],
       "status": "open"
     },
@@ -6367,6 +8126,97 @@
         "mcc"
       ],
       "status": "conflict"
+    },
+    {
+      "title": "Sanderson and Ward earlier generations",
+      "people": [
+        "lois-sanderson",
+        "evan-sanderson",
+        "averle-ward",
+        "ruby-larimore"
+      ],
+      "detail": "Obituaries and the 1950 household establish the two Sanderson family groups; prior generations and timing of the changes in the household are unresolved.",
+      "next": "Locate Evan and Averle’s marriage application, earlier census households and vital records.",
+      "sources": [
+        "lois-long-obit",
+        "lois-long-nara50",
+        "dean-sanderson-obit",
+        "mitchell-sanderson-obit"
+      ],
+      "status": "open"
+    },
+    {
+      "title": "Slack and Long parentage",
+      "people": [
+        "lois-sanderson",
+        "john-gordon-slack",
+        "william-long",
+        "faris-maternal-grandparent"
+      ],
+      "detail": "Lois’s obituary identifies two marriages but does not assign children to each. A family account identifies William as father; that does not establish biological or adoptive parentage.",
+      "next": "Seek a family account or appropriate historical record; retain the anonymous connector and do not infer a genetic relationship.",
+      "sources": [
+        "lois-long-obit",
+        "long-election-account"
+      ],
+      "status": "open"
+    },
+    {
+      "title": "James and Sarah Wisehart: competing vital dates",
+      "people": [
+        "james-wisehart",
+        "sarah-fowler"
+      ],
+      "detail": "Hazzard’s 1906 biography disagrees with the prior compiled birth/death dates; both versions are preserved.",
+      "next": "Compare cemetery, probate, church and marriage records.",
+      "sources": [
+        "james-wisehart-hazzard",
+        "scottwiki",
+        "wisehart"
+      ],
+      "status": "conflict"
+    },
+    {
+      "title": "Nancy McCarty’s death and marriage records",
+      "people": [
+        "nancy-mccarty",
+        "nelson-wisehart",
+        "benjamin-f-mccarty",
+        "angela-cook"
+      ],
+      "detail": "Newspaper index and family letter establish Nancy’s parents; exact death date and marriage county conflict among indexes and biographies.",
+      "next": "Check August 1927 death certificate and Henry/Hancock County marriage books for the 1864 return.",
+      "sources": [
+        "nancy-wisehart-obit",
+        "nancy-wisehart-index-a",
+        "nancy-wisehart-index-b",
+        "nancy-mccarty-fs",
+        "wisehart-history911"
+      ],
+      "status": "conflict"
+    },
+    {
+      "title": "Cook and Farley pedigree: original wills and migration dates",
+      "people": [
+        "angela-cook",
+        "joel-cook",
+        "nancy-farley",
+        "daniel-cook",
+        "rosannah-wilhoit",
+        "matthew-farley",
+        "susan-rodgers-cook"
+      ],
+      "detail": "A 1895 family letter and 1916 biography support Angeline’s parents but may share a source. Older parent links remain hypotheses. The court opinion separately supports Joel’s March 1870 death and provides original-record leads, not Angeline’s identity. Conflicting death years and migration chronologies preserved.",
+      "next": "Locate Joel’s will and spring 1881 Hancock Circuit Court partition, cemetery inscriptions and Virginia marriage/estate records; determine whether Daniel’s estate names Joel.",
+      "sources": [
+        "cook-letter324",
+        "cook-pioneer317",
+        "cook-v-cook1884",
+        "hancock-research-guide",
+        "hancock-richman881",
+        "daniel-cook-fs"
+      ],
+      "status": "open"
     }
   ],
   "branches": [
@@ -6413,7 +8263,16 @@
     {
       "label": "Faris",
       "root": "paul-faris"
+    },
+    {
+      "label": "Sanderson / Ward / Long",
+      "root": "lois-sanderson"
+    },
+    {
+      "label": "Cook / Farley",
+      "root": "angela-cook"
     }
   ],
-  "sourceModified": "2026-12-27T00:36:44.007Z"
+  "sourceModified": "2026-12-27T12:31:47.596Z",
+  "sourceSha256": "f0027603775ebeb981049984440117da8207ff41e2c9c00729fc24b2b0d86d1a"
 }

@@ -1,40 +1,103 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Explore the historical Blackwood family tree, people, records and migrations.">
-<meta name="robots" content="noindex, nofollow">
-<title>Blackwood Family Atlas</title>
-<link rel="stylesheet" href="style.css?v=4">
-<script defer src="search.js?v=4"></script>
-<script defer src="app.js?v=4"></script>
-</head>
-<body>
-<header class="masthead">
-  <a class="wordmark" href="./"><span class="mark" aria-hidden="true">B</span><span>Blackwood<span class="smallcaps">Family atlas</span></span></a>
-  <div class="top-search"><label class="sr-only" for="global-search">Search the atlas</label><input id="global-search" type="search" placeholder="Search names, places, records…" autocomplete="off"><kbd>/</kbd><div id="suggestions" hidden></div></div>
-  <div class="head-actions"><button id="import-button" class="quiet">Open data file</button><input id="import-file" type="file" accept=".json,application/json" hidden><button id="reset-data" class="quiet" hidden>Use public data</button><span id="updated"></span></div>
-</header>
-<div class="app">
-  <aside class="sidebar">
-    <div class="section-label">Explore</div>
-    <nav id="nav" aria-label="Main navigation">
-      <button data-view="tree" class="active"><span class="nav-icon">⊞</span> Family tree</button>
-      <button data-view="people"><span class="nav-icon">≡</span> People <span class="count" id="people-count"></span></button>
-      <button data-view="timeline"><span class="nav-icon">↦</span> Timeline</button>
-      <button data-view="research"><span class="nav-icon">◇</span> Research <span class="count" id="issue-count"></span></button>
-      <button data-view="sources"><span class="nav-icon">▤</span> Sources</button>
-    </nav>
-    <div class="sidebar-rule"></div>
-    <div class="section-label">Family lines</div>
-    <div id="branch-menu"></div>
-    <div class="sidebar-footer"><strong>Evidence first</strong><p>Dashed relationships are working hypotheses, not established descent.</p><p>Recent generations are anonymized in the public edition.</p></div>
-  </aside>
-  <main class="main" id="main" aria-live="polite"><div class="loading">Opening the family records…</div></main>
-  <aside class="inspector" id="inspector" aria-label="Person details" hidden></aside>
-</div>
-<div id="notice" role="status" hidden></div>
-<noscript>This atlas requires JavaScript. The family records are available in <a href="tree.json">tree.json</a>.</noscript>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Explore the historical Blackwood family tree, people, records and migrations."
+    />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Blackwood Family Atlas</title>
+    <link rel="stylesheet" href="style.css?v=5" />
+    <script defer src="search.js?v=5"></script>
+    <script defer src="app.js?v=5"></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <a class="wordmark" href="./"
+        ><span class="mark" aria-hidden="true">B</span
+        ><span>Blackwood<span class="smallcaps">Family atlas</span></span></a
+      >
+      <div class="top-search">
+        <label class="sr-only" for="global-search">Search the atlas</label
+        ><input
+          id="global-search"
+          type="search"
+          placeholder="Search names, places, records…"
+          autocomplete="off"
+        /><kbd>/</kbd>
+        <div id="suggestions" hidden></div>
+      </div>
+      <div class="head-actions">
+        <button
+          id="import-button"
+          class="quiet"
+          title="Load an alternate tree.json from your computer. Processed entirely in memory."
+        >
+          Load local JSON</button
+        ><input
+          id="import-file"
+          type="file"
+          accept=".json,application/json"
+          hidden
+        /><button id="reset-data" class="quiet" hidden>Use public data</button
+        ><span id="updated"></span>
+      </div>
+    </header>
+    <div id="local-status" role="status" hidden></div>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="section-label">Explore</div>
+        <nav id="nav" aria-label="Main navigation">
+          <button data-view="tree" class="active">
+            <span class="nav-icon">⊞</span> Family tree
+          </button>
+          <button data-view="people">
+            <span class="nav-icon">≡</span> People
+            <span class="count" id="people-count"></span>
+          </button>
+          <button data-view="timeline">
+            <span class="nav-icon">↦</span> Timeline
+          </button>
+          <button data-view="research">
+            <span class="nav-icon">◇</span> Research
+            <span class="count" id="issue-count"></span>
+          </button>
+          <button data-view="sources">
+            <span class="nav-icon">▤</span> Sources
+          </button>
+        </nav>
+        <div class="sidebar-rule"></div>
+        <div class="section-label">Family lines</div>
+        <div id="branch-menu"></div>
+        <div class="sidebar-footer">
+          <strong>Evidence first</strong>
+          <p>
+            Dashed relationships are working hypotheses, not established
+            descent.
+          </p>
+          <p>Recent generations are anonymized in the public edition.</p>
+        </div>
+      </aside>
+      <main class="main" id="main" aria-live="polite">
+        <div class="loading">Opening the family records…</div>
+      </main>
+      <button id="backdrop" aria-label="Dismiss details" hidden></button>
+      <aside
+        class="inspector"
+        id="inspector"
+        aria-label="Person details"
+        hidden
+      ></aside>
+    </div>
+    <div id="notice" role="status" hidden></div>
+    <noscript
+      >This atlas requires JavaScript. The family records are available in
+      <a href="tree.json">tree.json</a>.</noscript
+    >
+  </body>
 </html>

@@ -1,29 +1,50 @@
-const assert=require("node:assert/strict");
-const {score,filterRanked}=require("./search.js");
-const d=require("./tree.json");
-const sources=new Map(d.sources.map(s=>[s.id,s.title]));
-function find(q){return d.people.map(p=>[p,score(p,q,p.sources.map(k=>sources.get(k)).join(" "))]).filter(([,s])=>s>0).sort((a,b)=>b[1]-a[1]||a[0].name.localeCompare(b[0].name)).map(([p])=>p.id)}
-for(const [query,id] of [
- ["Henry Blackwood","henry-blackwood"],
- ["Henry George Blackwood","henry-blackwood"],
- ["Henry Blakwood","henry-blackwood"],
- ["James Andrew Cole","jim-cole"],
- ["Jim Cole","jim-cole"],
- ["Eleseander","alex-reynolds"],
- ["Luther Garriott Cole","luther-cole"],
- ["Tunis Cole","tunis-cole"],
- ["Rosetta Kerr","rosetta-kerr"],
- ["George Washington Hodson","gw-hodson"],
- ["David Fairie","david-fairie"],
- ["Warrenpoint","john-mcc"]
-]) {
- const results=find(query);
- assert.equal(results[0],id,query+": "+results.slice(0,6).join(", "));
- console.log(query+" → "+results[0]);
+const assert = require("node:assert/strict");
+const { score, filterRanked } = require("./search.js");
+const d = require("./tree.json");
+const sources = new Map(d.sources.map((s) => [s.id, s.title]));
+function find(q) {
+  return d.people
+    .map((p) => [
+      p,
+      score(p, q, p.sources.map((k) => sources.get(k)).join(" ")),
+    ])
+    .filter(([, s]) => s > 0)
+    .sort((a, b) => b[1] - a[1] || a[0].name.localeCompare(b[0].name))
+    .map(([p]) => p.id);
 }
-assert.deepEqual(find("zzzznotaperson"),[]);
+for (const [query, id] of [
+  ["Henry Blackwood", "henry-blackwood"],
+  ["Henry George Blackwood", "henry-blackwood"],
+  ["Henry Blakwood", "henry-blackwood"],
+  ["James Andrew Cole", "jim-cole"],
+  ["Jim Cole", "jim-cole"],
+  ["Eleseander", "alex-reynolds"],
+  ["Luther Garriott Cole", "luther-cole"],
+  ["Tunis Cole", "tunis-cole"],
+  ["Rosetta Kerr", "rosetta-kerr"],
+  ["George Washington Hodson", "gw-hodson"],
+  ["David Fairie", "david-fairie"],
+  ["Warrenpoint", "john-mcc"],
+]) {
+  const results = find(query);
+  assert.equal(results[0], id, query + ": " + results.slice(0, 6).join(", "));
+  console.log(query + " → " + results[0]);
+}
+assert.deepEqual(find("zzzznotaperson"), []);
 
-const ranked=d.people.map(p=>({p,score:score(p,"Henry Blackwood",p.sources.map(k=>sources.get(k)).join(" "))}));
-assert.deepEqual(filterRanked(ranked,"Henry Blackwood","smart").map(x=>x.p.id).sort(),["henry-blackwood","junior"]);
-assert.ok(filterRanked(ranked,"Henry Blackwood","all").length>2);
+const ranked = d.people.map((p) => ({
+  p,
+  score: score(
+    p,
+    "Henry Blackwood",
+    p.sources.map((k) => sources.get(k)).join(" "),
+  ),
+}));
+assert.deepEqual(
+  filterRanked(ranked, "Henry Blackwood", "smart")
+    .map((x) => x.p.id)
+    .sort(),
+  ["henry-blackwood", "junior"],
+);
+assert.ok(filterRanked(ranked, "Henry Blackwood", "all").length > 2);
 console.log("Smart vs all fields: passed");

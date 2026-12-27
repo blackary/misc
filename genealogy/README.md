@@ -96,3 +96,16 @@ Open `http://localhost:8000/genealogy/`. Test the tree in both directions, turn
 hypotheses off, change generations and zoom, search aliases (e.g. Eleseander),
 filter by year/branch/evidence, compare Smart search against All fields, jump across the timeline, inspect a source and
 research question, and load the public JSON locally with the file picker.
+
+### Reviewing changes
+
+Use `python3 genealogy/atlas_cli.py diff-summary` to compare record counts
+with Git HEAD, or pass `--base path/to/baseline.json`. The summary omits
+record contents. Review the actual diff privately for evidence and privacy.
+
+Run `python3 genealogy/atlas_cli.py upsert-person patch.json` to dry-run a
+partial person object containing its stable id. Add `--write` to save locally.
+The public validator requires connected people, so add new people and their
+relationships together in the dataset before using the helper for refinements.
+The helper leaves dates and research checkpoints alone. The editor schema
+is in `tree.schema.json`. Run all release checks after any change.

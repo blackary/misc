@@ -41,22 +41,7 @@ const safeUrl = (x) => {
     return "";
   }
 };
-function dt(x) {
-  return String(x || "").replace(
-    /\b(\d{4})-(\d{2})(?:-(\d{2})(?:\/(\d{2}))?)?\b/g,
-    (raw, y, m, d, alt) => {
-      const date = new Date(Date.UTC(+y, +m - 1, +(d || 1)));
-      if (date.getUTCMonth() !== +m - 1) return raw;
-      const month = date.toLocaleDateString("en-US", {
-        timeZone: "UTC",
-        month: "short",
-      });
-      return d
-        ? month + " " + Number(d) + (alt ? "/" + Number(alt) : "") + ", " + y
-        : month + " " + y;
-    },
-  );
-}
+const dt = AtlasSearch.formatDate;
 const lifesp = (p) =>
   p.birth || p.death
     ? [p.birth ? dt(p.birth) : "?", p.death ? dt(p.death) : "?"].join(" – ")
@@ -403,6 +388,8 @@ const searchText = (p) =>
       p.branch,
       p.birth,
       p.death,
+      dt(p.birth),
+      dt(p.death),
       p.place,
       p.notes,
       ...(p.aliases || []),
@@ -659,7 +646,7 @@ function eventList() {
         if (y && p[field] && !/ or |before|after|\?|–/.test(p[field]))
           life.push({
             year: y,
-            date: dt(p[field]),
+            date: p[field],
             title: `${p.name} — ${label.toLowerCase()}`,
             people: [p.id],
             place: field === "birth" ? p.place : "",
@@ -704,6 +691,7 @@ function eventList() {
             e.place,
             e.note,
             e.date,
+            dt(e.date),
             e.kind,
             ...e.people.map((id) => searchText(P.get(id))),
           ].join(" "),

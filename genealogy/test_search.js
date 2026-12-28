@@ -58,6 +58,12 @@ for (const [input, expected] of [
   ["1880-08-05/06", "Aug 5/6, 1880"],
   ["3 Sep 1902", "Sep 3, 1902"],
   ["25 December 1955", "Dec 25, 1955"],
+  ["before june 1901", "before Jun 1901"],
+  ["8 or 10 February 1831", "Feb 8, 1831 or Feb 10, 1831"],
+  ["12 February and 21 March 1846", "Feb 12, 1846 and Mar 21, 1846"],
+  ["29 February and 1 March 1900", "29 February and 1 March 1900"],
+  ["30 or 31 April 1900", "30 or 31 April 1900"],
+  ["early February (year uncertain)", "early February (year uncertain)"],
   ["c. 1845", "c. 1845"],
   ["1900-02-29", "1900-02-29"],
   ["2000-02-29", "Feb 29, 2000"],
@@ -69,3 +75,6 @@ for (const [input, expected] of [
 const sample = { name: "Example", birth: "1885-02-07?" };
 assert(score(sample, "Feb 7, 1885") > 0);
 assert(score(sample, "1885-02-07") > 0);
+const sharedYear = { name: "Example", birth: "12 February and 21 March 1846" };
+assert(score(sharedYear, "Feb 12, 1846") > 0);
+assert(score(sharedYear, "Mar 21, 1846") > 0);

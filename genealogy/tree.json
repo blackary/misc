@@ -210,9 +210,9 @@
       "name": "William Blackwood",
       "branch": "Blackwood",
       "birth": "1847-09-22",
-      "death": "1921 or 1929",
+      "death": "1921-08-27",
       "place": "Glencoe, Ohio",
-      "notes": "Married Nancy Ellen on 4 April 1871 in DeWitt, Iowa. The 1912 book dates his birth to 1847 and lists twelve children. A compiled profile dates his death to 27 August 1921. The competing 1929 year requires a death record.",
+      "notes": "Married Nancy Ellen on 4 April 1871 in DeWitt, Iowa. The 1912 history gives a birth year of 1847 and names twelve children. FamilySearch gives a death date of 27 August 1921 at Clay Center, Kansas, and burial in Lincoln Cemetery. The alternate 29 March 1929 entry and 1846 birth year are retained as earlier leads.",
       "sources": [
         "mcc",
         "wiki",
@@ -288,14 +288,15 @@
       "birth": "1903-08-18",
       "death": "1996-12-17",
       "place": "Idana, Kansas",
-      "notes": "Married Florence Jane Wright 15 May 1925, Gove County, Kansas. Eleven children in full Beatty genealogy; one obituary says ten. FamilySearch suggests later marriage to Alice Ferne Weaver in 1950.",
+      "notes": "Married Florence Jane Wright on 15 May 1925 in Gove County, Kansas. The Beatty genealogy and the family memorial list account for eleven children. One obituary says ten. Alice Weaver Lucas was his later wife. A compiled marriage lead gives 22 October 1950 in Topeka.",
       "sources": [
         "mcc",
         "ss",
         "beatty",
         "obits",
         "henryfs",
-        "black50"
+        "black50",
+        "blackwood-directory-memorials"
       ],
       "status": "supported",
       "private": false,
@@ -306,14 +307,15 @@
       "name": "Florence Jane Wright",
       "branch": "Wright / Beatty",
       "birth": "1904-06-06",
-      "death": "1942",
+      "death": "1942-04-26",
       "place": "Greenville, Pennsylvania",
-      "notes": "Daughter of Earl and Ora; census abstracts corroborate. Death 26 April (Beatty) versus 26 May (earlier WikiTree assignment), unresolved.",
+      "notes": "Beatty, the family memorial list, and a compiled FamilySearch profile agree on 26 April 1942. WikiTree gives 26 May. An original death return would resolve the discrepancy.",
       "sources": [
         "beatty",
         "censuswright",
         "wiki",
-        "fs-lkqg-hkr"
+        "fs-lkqg-hkr",
+        "blackwood-directory-memorials"
       ],
       "status": "conflict",
       "private": false,
@@ -424,18 +426,22 @@
       "birth": "c. 1902–1903",
       "death": "",
       "place": "Henry County, Indiana",
-      "notes": "1950 census: 47, Indiana-born, self-employed farmer. Earlier c.1906 birth and c.1960 death estimates should not be treated as established. Parents unknown. A January 1926 license notice names Howard B. Scott of Charlottesville and Ruth Reynolds of Cadiz. Wedding reported near Modoc in early February, probably 3 February; exact day needs marriage return. A March 1956 Markleville death notice lead gives age 59, implying birth around 1896–97. That conflicts with the 1950 age if both records refer to the same man. A 1971 death-index candidate also remains unverified.",
+      "notes": "1950 census: 47, Indiana-born, self-employed farmer. Earlier c.1906 birth and c.1960 death estimates should not be treated as established. Parents unknown. A January 1926 license notice names Howard B. Scott of Charlottesville and Ruth Reynolds of Cadiz. Wedding reported near Modoc in early February, probably 3 February; exact day needs marriage return. A March 1956 Markleville death notice lead gives age 59, implying birth around 1896–97. That conflicts with the 1950 age if both records refer to the same man. A 1971 death-index candidate also remains unverified. A compiled FamilySearch profile for Ruth Reynolds’s husband instead gives the middle initial E. The 1926 newspaper keeps B as the record-based form pending original records.",
       "sources": [
         "scott",
         "scottobits",
         "scottwiki",
         "scott-license1926",
         "scott-wedding1926",
-        "anderson-herald-scott-1956"
+        "anderson-herald-scott-1956",
+        "research"
       ],
       "status": "conflict",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Howard E. Scott",
+        "Howard Scott"
+      ]
     },
     {
       "id": "ruth-reynolds",
@@ -842,7 +848,7 @@
       "birth": "1812-03-07",
       "death": "1890-06-29 or 1890-06-30",
       "place": "Virginia or New York",
-      "notes": "Two census entries in the same family, in 1850 and 1860, favor New York over Virginia as reported in Nelson’s 1884 biography. Parents unproved. Hazzard gives 29 June 1890 for her death, one day earlier than the compilation.",
+      "notes": "Two census entries in the same family, in 1850 and 1860, favor New York over Virginia as reported in Nelson’s 1884 biography. Parents unproved. Hazzard gives 29 June 1890 for her death, one day earlier than the compilation. The compiled lead names Joseph Fowler and Sarah Spencer and places their 1794 marriage in New York. The existing parent links remain tentative.",
       "sources": [
         "wisehart",
         "scottwiki",
@@ -860,10 +866,10 @@
       "id": "thomas-wisehart",
       "name": "Thomas Wisehart",
       "branch": "Wisehart / McCarty",
-      "birth": "",
-      "death": "",
+      "birth": "1770 or 1774",
+      "death": "1844-09-15 (compiled)",
       "place": "Virginia",
-      "notes": "Thomas married Mary Addair in Montgomery County in 1805. The Adair papers identify him as Mary’s husband and list her nine children. His middle name Jefferson comes from a compiled tree. The 1810 and 1820 schedules leave the children unnamed.",
+      "notes": "Thomas married Mary Addair in Montgomery County in 1805. The Adair papers identify him as Mary’s husband and list her nine children. His middle name Jefferson comes from a compiled tree. The 1810 and 1820 schedules leave the children unnamed. The compiled sources disagree on his birth year and give 15 September 1844 as his death. The marriage date is reported as 26 or 27 July 1805.",
       "sources": [
         "adair",
         "fs-2mq8-1rt",
@@ -873,7 +879,8 @@
         "wayne1820-index",
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "fs-lz2t-62k"
       ],
       "status": "supported",
       "private": false,
@@ -886,17 +893,18 @@
       "id": "mary-adair",
       "name": "Mary Adair / Addair",
       "branch": "Wisehart / McCarty",
-      "birth": "",
-      "death": "",
+      "birth": "1769 (compiled)",
+      "death": "1845 or earlier",
       "place": "Virginia",
-      "notes": "Mary, also called Polly, married Thomas Wisehart. She died before her half brother James Adair. His estate papers list nine children living in Indiana. The James Addair named as her father in the marriage abstract is a different man.",
+      "notes": "The estate file of Mary’s half brother names her nine children in Indiana. Her compiled profile gives 1769–1845. The marriage abstract names James Addair as her father. The half-sibling relationship casts doubt on the claim that Annis Harbison was Mary’s mother.",
       "sources": [
         "adair",
         "wisehart-va1810",
         "fs-2mq8-1rt",
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "fs-lz2t-62k"
       ],
       "status": "supported",
       "private": false,
@@ -913,17 +921,22 @@
       "id": "james-adair",
       "name": "James Addair",
       "branch": "Wisehart / McCarty",
-      "birth": "",
-      "death": "",
+      "birth": "1747 or c. 1750",
+      "death": "by 1823-06-13",
       "place": "Virginia",
-      "notes": "Named as Mary's father in derivative marriage abstract.",
+      "notes": "The marriage abstract names James as Mary’s father. James Addair Jr. administered the estate of the elder James. The Pulaski County case identifies the younger James as Mary’s half brother.",
       "sources": [
-        "adair"
+        "adair",
+        "fs-lzgp-7v1",
+        "addair-senior-probate",
+        "adair-heirs-3"
       ],
       "status": "tentative",
       "private": false,
       "aliases": [
-        "James Adair"
+        "James Adair",
+        "James Thomas Addair",
+        "James Thomas Adair"
       ]
     },
     {
@@ -1265,14 +1278,15 @@
       "id": "ruth-prosser",
       "name": "Ruth Ellen Prosser Faris",
       "branch": "Faris",
-      "birth": "1920",
+      "birth": "1920-02-05",
       "death": "1986",
       "place": "Beaver Falls, Pennsylvania",
-      "notes": "Married Paul on 14 September 1944. The census places them in Quinter in 1950. The cemetery index gives her middle name and burial at Maple Lawn Cemetery in Flora, Indiana.",
+      "notes": "Married Paul on 14 September 1944. The census places them in Quinter in 1950. The cemetery index gives her middle name and burial at Maple Lawn Cemetery in Flora, Indiana. The family account gives 5 February 1920 and names College Hill Reformed Presbyterian Church as the wedding venue.",
       "sources": [
         "faris",
         "paul50",
-        "ruth-grave"
+        "ruth-grave",
+        "prosser-graham-family-history"
       ],
       "status": "supported",
       "private": false,
@@ -1304,14 +1318,16 @@
       "id": "alice-mccrory",
       "name": "Alice Elizabeth McCrory Faris",
       "branch": "Faris",
-      "birth": "c. 1884–1885",
-      "death": "",
+      "birth": "1886 (cemetery) or c. 1884–1885 (census)",
+      "death": "1975",
       "place": "Kansas",
-      "notes": "Paul's mother, named in obituary.",
+      "notes": "Paul's mother, named in obituary. The family marker at Denison Cemetery gives 1886–1975. The family account names Simeon McCrory and Agnes Jane Stevenson as her parents.",
       "sources": [
         "faris",
         "faris50",
-        "henry-directory"
+        "henry-directory",
+        "denison-cemetery-faris",
+        "mccrory-stevenson-family"
       ],
       "status": "supported",
       "private": false,
@@ -1354,12 +1370,13 @@
       "id": "julia-mclaughlin",
       "name": "Julia McLaughlin",
       "branch": "Faris",
-      "birth": "",
-      "death": "",
+      "birth": "1857",
+      "death": "1935",
       "place": "Vernon, Wisconsin",
-      "notes": "Second wife of Isaiah, married 26 Oct 1880; not established as Henry's mother.",
+      "notes": "Second wife of Isaiah, married 26 Oct 1880; not established as Henry's mother. The Denison Cemetery transcription gives her vital years.",
       "sources": [
-        "isaiah"
+        "isaiah",
+        "denison-cemetery-faris"
       ],
       "status": "supported",
       "private": false,
@@ -1385,16 +1402,20 @@
       "id": "nancy-smith",
       "name": "Nancy Smith",
       "branch": "Faris",
-      "birth": "1800-11-02",
+      "birth": "1800-11-02 or 1806",
       "death": "1881-08-20",
       "place": "South Carolina",
-      "notes": "Wife of James, ten children. Agnes Smith was James's aunt, not another wife.",
+      "notes": "Wife of James, ten children. Agnes Smith was James's aunt, not another wife. A 2015 family history essay gives 1806, while the earlier account gives 2 November 1800. The grave marker remains the next check.",
       "sources": [
-        "jamesfaris"
+        "jamesfaris",
+        "research"
       ],
       "status": "supported",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Agnes Smith",
+        "Agnes Nancy Smith"
+      ]
     },
     {
       "id": "james-faris-1752",
@@ -1495,32 +1516,37 @@
       "id": "dewayne",
       "name": "DeWayne Edward Blackwood",
       "branch": "Blackwood",
-      "birth": "1925 or 1927",
-      "death": "1957",
+      "birth": "1927-06-26",
+      "death": "1957-12-31",
       "place": "Kansas",
-      "notes": "Child of Henry George Blackwood and Florence Jane Wright.",
+      "notes": "The family memorial list gives 26 June 1927 and 31 December 1957. The birth year agrees with the Beatty genealogy. A compiled FamilySearch entry gives 1925.",
       "sources": [
         "beatty",
-        "obits"
+        "obits",
+        "blackwood-directory-memorials"
       ],
-      "status": "conflict",
+      "status": "supported",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Dwayne Edward Blackwood"
+      ]
     },
     {
       "id": "dale",
       "name": "Dale Keith Blackwood",
       "branch": "Blackwood",
-      "birth": "1935 or 1936",
-      "death": "2010",
+      "birth": "1935-09-03",
+      "death": "2014-03-10",
       "place": "Kansas",
-      "notes": "Child of Henry George Blackwood and Florence Jane Wright.",
+      "notes": "The family memorial list and compiled profile agree on 3 September 1935 and 10 March 2014. The 2010 Ancestry index date is an earlier competing entry.",
       "sources": [
         "beatty",
         "obits",
-        "black50"
+        "black50",
+        "blackwood-directory-memorials",
+        "fs-l6yf-n9b"
       ],
-      "status": "conflict",
+      "status": "supported",
       "private": false,
       "aliases": []
     },
@@ -1544,13 +1570,14 @@
       "id": "lois",
       "name": "Lois Ellen Blackwood Wing",
       "branch": "Blackwood",
-      "birth": "c. 1930",
-      "death": "2015",
+      "birth": "1930-05-14",
+      "death": "2015-10-19",
       "place": "Kansas",
-      "notes": "Child of Henry George Blackwood and Florence Jane Wright.",
+      "notes": "The family memorial list gives her full dates and identifies Merlin Lee Wing as her husband.",
       "sources": [
         "beatty",
-        "obits"
+        "obits",
+        "blackwood-directory-memorials"
       ],
       "status": "supported",
       "private": false,
@@ -2161,12 +2188,14 @@
       "id": "thomas-child-robert",
       "name": "Robert Blackwood (Samuel's sibling)",
       "branch": "Blackwood",
-      "birth": "",
+      "birth": "c. 1795 (candidate)",
       "death": "",
       "place": "County Tyrone, Ireland",
-      "notes": "Named in Thomas's eleven-child family in Samuel's 1891 biography. Reportedly emigrated to America and settled in Ohio.",
+      "notes": "Named in Thomas's eleven-child family in Samuel's 1891 biography. Reportedly emigrated to America and settled in Ohio. The proposed match is the Freeport settler and husband of Eliza Jane Aiken, named as Eliza King Blackwood’s father in the compiled family group.",
       "sources": [
-        "ohio"
+        "ohio",
+        "fs-kdwx-fgt",
+        "prosser-graham-family-history"
       ],
       "status": "supported",
       "private": false,
@@ -2486,18 +2515,21 @@
     },
     {
       "id": "james-b-faris",
-      "name": "James B. Faris",
+      "name": "James Beckett Faris",
       "branch": "Faris",
       "birth": "1828-06-05",
-      "death": "",
+      "death": "1894",
       "place": "",
       "notes": "Son of Rev. James Faris and Nancy Smith, named in historical accounts.",
       "sources": [
-        "jamesfaris"
+        "jamesfaris",
+        "research"
       ],
       "status": "supported",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "James B. Faris"
+      ]
     },
     {
       "id": "david-faris-son",
@@ -2920,7 +2952,8 @@
       "private": false,
       "aliases": [
         "Evan Sanderson",
-        "Evan T. Sanderson"
+        "Evan T. Sanderson",
+        "Thomes Evan Sanderson"
       ]
     },
     {
@@ -2970,12 +3003,13 @@
       "id": "dean-sanderson",
       "name": "Dean W. Sanderson",
       "branch": "Sanderson / Ward / Long",
-      "birth": "1921",
-      "death": "2007",
+      "birth": "1921-12-30",
+      "death": "2007-02",
       "place": "Rockfield, Carroll County, Indiana",
-      "notes": "Brother of Lois; attended Carrollton High School.",
+      "notes": "Brother of Lois; attended Carrollton High School. The family account gives 30 December 1921 and February 2007.",
       "sources": [
-        "dean-sanderson-obit"
+        "dean-sanderson-obit",
+        "research"
       ],
       "status": "supported",
       "private": false,
@@ -2985,13 +3019,14 @@
       "id": "mitchell-sanderson",
       "name": "Mitchell L. Sanderson",
       "branch": "Sanderson / Ward / Long",
-      "birth": "1931",
-      "death": "2014",
+      "birth": "1931-12-05",
+      "death": "2014-10",
       "place": "Flora, Carroll County, Indiana",
-      "notes": "Half-brother of Lois; graduated from Flora High School in 1950. Census and obituary corroborate relationships.",
+      "notes": "Half-brother of Lois; graduated from Flora High School in 1950. Census and obituary corroborate relationships. The family account gives 5 December 1931 and October 2014.",
       "sources": [
         "lois-long-nara50",
-        "mitchell-sanderson-obit"
+        "mitchell-sanderson-obit",
+        "research"
       ],
       "status": "supported",
       "private": false,
@@ -3113,9 +3148,9 @@
       "name": "Andrew Wisehart",
       "branch": "Cole / Scott",
       "birth": "c. 1814 (candidate)",
-      "death": "1903 (candidate)",
+      "death": "1903-03-17 (compiled)",
       "place": "Hancock County, Indiana",
-      "notes": "George’s obituary names Andrew and Dosie. The 1860 Harrison Township household of Andrew Wiseheart, 46, born in Indiana, and Doria is a strong match. Nelson’s brother Jackson was only 14 at the time of the proposed 1846 marriage. Likely the Andrew in Mary Adair’s list of children. The papers omit his wife and township.",
+      "notes": "George’s obituary names Andrew and Dosie. The 1860 Harrison Township household of Andrew Wiseheart, 46, born in Indiana, and Doria is a strong match. Nelson’s brother Jackson was only 14 at the time of the proposed 1846 marriage. Likely the Andrew in Mary Adair’s list of children. The papers omit his wife and township. The compiled profile gives 17 March 1903 at Shirley and identifies Thomas and Mary as his parents. The court file, census household and obituary do not independently settle the identity match.",
       "sources": [
         "george-wisehart-obit",
         "wisehart-compilation",
@@ -3142,7 +3177,7 @@
       "birth": "",
       "death": "",
       "place": "Indiana",
-      "notes": "George’s obituary calls his mother Dosie. The 1860 entry appears to read Doria, 36, born in North Carolina. The proposed Theodosia Finney was reportedly born in 1832, about eight years later than that age implies. George’s marriage index gives Docia Rogers. Her maiden name remains unsettled.",
+      "notes": "George’s obituary calls his mother Dosie. The 1860 entry appears to read Doria, 36, born in North Carolina. The proposed Theodosia Finney was reportedly born in 1832, about eight years later than that age implies. George’s marriage index gives Docia Rogers. Her maiden name remains unsettled. Gathering of Wisehart History favors the Finney reading.",
       "sources": [
         "george-wisehart-obit",
         "wisehart-compilation",
@@ -4699,13 +4734,17 @@
       "birth": "1745-06-01",
       "death": "1807 or later",
       "place": "",
-      "notes": "Listed as a parent of Thomas Jefferson Wisehart in the linked family profile.",
+      "notes": "The compiled profile proposes John as Thomas’s father and places his birth in Orkney. The research cites Revolutionary War rolls as a lead. Confirm the identity, parentage and place of origin with original records.",
       "sources": [
-        "fs-2mq8-1rt"
+        "fs-2mq8-1rt",
+        "research"
       ],
       "status": "tentative",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "John W. Wisehart",
+        "John W. Wishart"
+      ]
     },
     {
       "id": "elizabeth-langely",
@@ -5052,13 +5091,16 @@
       "id": "james-welcome-mitchell",
       "name": "James Welcome Mitchell",
       "branch": "Mitchell / Allen",
-      "birth": "c. 1876",
+      "birth": "1876",
       "death": "1942",
       "place": "Oberlin, Kansas",
-      "notes": "Married Laura Iola Deibert on 29 December 1904.",
+      "notes": "The Selden Independent reports his 29 December 1904 marriage to Laura Iola Deibert. His FamilySearch profile identifies Riley Theodore Mitchell and Samantha Jane Cox as his parents and conflicts with the earlier James H. Mitchell and Elvira Gertrude Rice assignment.",
       "sources": [
         "selden-mitchell-deibert-1905",
-        "fs-93zj-vkc"
+        "fs-93zj-vkc",
+        "fs-kcm8-cfx",
+        "fs-kp4q-2zj",
+        "fs-l7gb-259"
       ],
       "status": "tentative"
     },
@@ -5437,8 +5479,8 @@
       "branch": "Mitchell / Allen",
       "birth": "1814-07-29",
       "death": "1892",
-      "place": "Howard Township, Pennsylvania",
-      "notes": "",
+      "place": "Centre County, Pennsylvania",
+      "notes": "The compiled family group identifies her as Nelson A. Reber’s mother. Her husband’s full name remains unverified.",
       "sources": [
         "fs-kfb5-qw5",
         "fs-ghz1-1hk"
@@ -5547,6 +5589,454 @@
         "barbara"
       ],
       "status": "tentative"
+    },
+    {
+      "id": "merlin-lee-wing",
+      "name": "Merlin Lee Wing",
+      "branch": "Blackwood",
+      "birth": "1925-11-19",
+      "death": "2007-02-19",
+      "place": "",
+      "notes": "",
+      "sources": [
+        "blackwood-directory-memorials"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "alice-weaver-lucas",
+      "name": "Alice Weaver Lucas Blackwood",
+      "branch": "Blackwood",
+      "birth": "1904-12-11",
+      "death": "1980-10-22",
+      "place": "Kansas",
+      "notes": "The family memorial list identifies Alice as Henry George Blackwood’s later wife. A compiled marriage lead places their wedding in Topeka on 22 October 1950.",
+      "sources": [
+        "blackwood-directory-memorials",
+        "research"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "Alice Ferne Weaver",
+        "Alice Weaver",
+        "Alice Lucas"
+      ]
+    },
+    {
+      "id": "riley-theodore-mitchell",
+      "name": "Riley Theodore Mitchell",
+      "branch": "Mitchell / Allen",
+      "birth": "1843",
+      "death": "1915",
+      "place": "Ringgold County, Iowa",
+      "notes": "",
+      "sources": [
+        "fs-kcm8-cfx",
+        "fs-kp4q-2zj",
+        "fs-l7gb-259"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "samantha-jane-cox",
+      "name": "Samantha Jane Cox",
+      "branch": "Mitchell / Allen",
+      "birth": "1847",
+      "death": "1904",
+      "place": "Ringgold County, Iowa",
+      "notes": "",
+      "sources": [
+        "fs-kcm8-cfx",
+        "fs-kp4q-2zj",
+        "fs-l7gb-259"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "albert-mitchell",
+      "name": "Albert Mitchell",
+      "branch": "Mitchell / Allen",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "",
+      "sources": [
+        "fs-kp4q-2zj"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "mary-e-riley",
+      "name": "Mary E. Riley",
+      "branch": "Mitchell / Allen",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "",
+      "sources": [
+        "fs-kp4q-2zj"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "william-cox-iowa",
+      "name": "William Cox",
+      "branch": "Mitchell / Allen",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "",
+      "sources": [
+        "fs-l7gb-259",
+        "fs-ldpn-wzk"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "angeline-bogart",
+      "name": "Angeline Bogart",
+      "branch": "Mitchell / Allen",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "",
+      "sources": [
+        "fs-l7gb-259"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "ralph-cox",
+      "name": "Ralph Cox",
+      "branch": "Mitchell / Allen",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "",
+      "sources": [
+        "fs-ldpn-wzk"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "loana-atkins",
+      "name": "Loana Atkins",
+      "branch": "Mitchell / Allen",
+      "birth": "c. 1806",
+      "death": "after 1870",
+      "place": "New York",
+      "notes": "",
+      "sources": [
+        "fs-ldpn-wzk"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "james-grissom-virginia",
+      "name": "James Grissom",
+      "branch": "Mitchell / Allen",
+      "birth": "c. 1803",
+      "death": "c. 1860",
+      "place": "Virginia",
+      "notes": "",
+      "sources": [
+        "fs-l7f9-f5g",
+        "wikitree-blythe-1611"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "elizabeth-blythe",
+      "name": "Elizabeth Blythe",
+      "branch": "Mitchell / Allen",
+      "birth": "1821-12",
+      "death": "1901-06-09",
+      "place": "Lawrence County, Tennessee",
+      "notes": "",
+      "sources": [
+        "fs-l7f9-f5g",
+        "wikitree-blythe-1611"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "lemuel-blythe",
+      "name": "Lemuel Absolam Blythe",
+      "branch": "Mitchell / Allen",
+      "birth": "1797 or c. 1800",
+      "death": "1859 or 1860",
+      "place": "South Carolina and Mississippi",
+      "notes": "The 1850 Tishomingo County census places Lemuel and Elender in one household. Jacob Blythe Sr.’s will names Lemuel as a son. The 1840 Marshall County entry remains unconfirmed.",
+      "sources": [
+        "fs-l7f9-f5g",
+        "wikitree-blythe-1611",
+        "blythe-tishomingo-1850",
+        "blythe-lawrence-1847"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": [
+        "Lemuel Blythe"
+      ]
+    },
+    {
+      "id": "eleanor-spencer-blythe",
+      "name": "Eleanor Spencer Blythe",
+      "branch": "Mitchell / Allen",
+      "birth": "c. 1800",
+      "death": "1869",
+      "place": "Kentucky, Tennessee and Arkansas",
+      "notes": "The 1850 Tishomingo County census lists Elender C. Blythe, 50, born in Kentucky.",
+      "sources": [
+        "fs-l7f9-f5g",
+        "wikitree-blythe-1611",
+        "blythe-tishomingo-1850"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": [
+        "Ellender Spencer",
+        "Nellie Spencer",
+        "Nelly C. Spencer",
+        "Elender C. Blythe"
+      ]
+    },
+    {
+      "id": "moses-spencer",
+      "name": "Rev. Moses Spencer Sr.",
+      "branch": "Mitchell / Allen",
+      "birth": "",
+      "death": "1826",
+      "place": "Virginia, Kentucky and Tennessee",
+      "notes": "The compiled family account names Moses as Eleanor’s father and reports Revolutionary War service.",
+      "sources": [
+        "fs-l7f9-f5g",
+        "research"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": [
+        "Moses Spencer"
+      ]
+    },
+    {
+      "id": "rosser-prosser-jr",
+      "name": "Rosser Prosser Jr.",
+      "branch": "Faris",
+      "birth": "7 February (year unverified)",
+      "death": "",
+      "place": "Beaver Falls, Pennsylvania",
+      "notes": "Operated a freight-delivery business serving Beaver Falls. His exact vital years and marriage return still need verification.",
+      "sources": [
+        "prosser-graham-family-history"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "prosser-graham",
+      "name": "Mrs. Rosser Prosser (née Graham)",
+      "branch": "Faris",
+      "birth": "",
+      "death": "1974-06-04",
+      "place": "Beaver County, Pennsylvania",
+      "notes": "Named in family accounts as the daughter of William Galloway Graham and Eliza King Blackwood and as the mother of Ruth Ellen Prosser. Her given name still needs confirmation.",
+      "sources": [
+        "prosser-graham-family-history"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "william-galloway-graham",
+      "name": "William Galloway Graham",
+      "branch": "Faris",
+      "birth": "",
+      "death": "",
+      "place": "Beaver Falls, Pennsylvania",
+      "notes": "",
+      "sources": [
+        "prosser-graham-family-history",
+        "eliza-graham-grave"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "eliza-king-blackwood-graham",
+      "name": "Eliza King Blackwood Graham",
+      "branch": "Faris",
+      "birth": "1851-09-15",
+      "death": "1918-06-11",
+      "place": "Harrison County, Ohio and Beaver Falls, Pennsylvania",
+      "notes": "",
+      "sources": [
+        "prosser-graham-family-history",
+        "eliza-graham-grave",
+        "fs-kdwx-fgt"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": [
+        "Elizabeth Graham",
+        "Eliza King Blackwood"
+      ]
+    },
+    {
+      "id": "eliza-jane-aiken",
+      "name": "Eliza Jane Aiken",
+      "branch": "Blackwood",
+      "birth": "c. 1814–1815",
+      "death": "",
+      "place": "Pennsylvania and Ohio",
+      "notes": "",
+      "sources": [
+        "fs-kdwx-fgt",
+        "prosser-graham-family-history"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": [
+        "Eliza Eakin",
+        "Eliza Jane Eakin"
+      ]
+    },
+    {
+      "id": "simeon-mccrory",
+      "name": "Simeon McCrory",
+      "branch": "Faris",
+      "birth": "1845",
+      "death": "1925",
+      "place": "Iowa and Jackson County, Kansas",
+      "notes": "",
+      "sources": [
+        "mccrory-stevenson-family"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "agnes-jane-stevenson",
+      "name": "Agnes Jane Stevenson",
+      "branch": "Faris",
+      "birth": "1852-07-04",
+      "death": "1924",
+      "place": "Iowa and Jackson County, Kansas",
+      "notes": "The family account reports burial at Denison Cemetery.",
+      "sources": [
+        "mccrory-stevenson-family"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "samuel-rutherford-faris",
+      "name": "Samuel Rutherford Faris",
+      "branch": "Faris",
+      "birth": "",
+      "death": "1923",
+      "place": "Evans, Colorado",
+      "notes": "",
+      "sources": [
+        "research"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "mary-ann-faris-mckelvy",
+      "name": "Mary Ann Faris McKelvy",
+      "branch": "Faris",
+      "birth": "",
+      "death": "1919",
+      "place": "",
+      "notes": "",
+      "sources": [
+        "research"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "elizabeth-tinsley-spencer",
+      "name": "Elizabeth Tinsley Spencer",
+      "branch": "Mitchell / Allen",
+      "birth": "",
+      "death": "1849-08",
+      "place": "",
+      "notes": "Identified in the compiled family account as Eleanor Spencer’s mother.",
+      "status": "tentative",
+      "private": false,
+      "aliases": [
+        "Betsey Tinsley"
+      ],
+      "sources": [
+        "research"
+      ]
+    },
+    {
+      "id": "jacob-blythe-sr",
+      "name": "Jacob Blythe Sr.",
+      "branch": "Mitchell / Allen",
+      "birth": "c. 1770",
+      "death": "by 1847-05",
+      "place": "South Carolina and Tennessee",
+      "notes": "His will was probated in May 1847 in Lawrence County, Tennessee. It names wife Nancy and son Lemuel.",
+      "status": "tentative",
+      "private": false,
+      "aliases": [],
+      "sources": [
+        "blythe-lawrence-1847",
+        "blythe-greenville-1800"
+      ]
+    },
+    {
+      "id": "nancy-rogers-blythe",
+      "name": "Nancy Rogers Blythe",
+      "branch": "Mitchell / Allen",
+      "birth": "",
+      "death": "",
+      "place": "Tennessee",
+      "notes": "Jacob Blythe’s will names his wife as Nancy. Rogers is the proposed maiden surname. Her parents have not been documented.",
+      "status": "tentative",
+      "private": false,
+      "aliases": [
+        "Nancy Blythe"
+      ],
+      "sources": [
+        "blythe-lawrence-1847",
+        "research"
+      ]
     }
   ],
   "links": [
@@ -10183,28 +10673,6 @@
     },
     {
       "from": "james-h-mitchell",
-      "to": "james-welcome-mitchell",
-      "type": "parent",
-      "status": "tentative",
-      "sources": [
-        "fs-2wff-2kg",
-        "fs-klxj-llj"
-      ],
-      "note": "Compiled pedigree. Confirm with original records."
-    },
-    {
-      "from": "elvira-gertrude-rice",
-      "to": "james-welcome-mitchell",
-      "type": "parent",
-      "status": "tentative",
-      "sources": [
-        "fs-2wff-2kg",
-        "fs-klxj-llj"
-      ],
-      "note": "Compiled pedigree. Confirm with original records."
-    },
-    {
-      "from": "james-h-mitchell",
       "to": "elvira-gertrude-rice",
       "type": "spouse",
       "status": "tentative",
@@ -10583,6 +11051,374 @@
         "fs-lrl8-vgs"
       ],
       "note": "Compiled family group."
+    },
+    {
+      "from": "lois",
+      "to": "merlin-lee-wing",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "blackwood-directory-memorials"
+      ],
+      "note": ""
+    },
+    {
+      "from": "henry-blackwood",
+      "to": "alice-weaver-lucas",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "blackwood-directory-memorials",
+        "research"
+      ],
+      "note": "The memorial list supports the marriage. The exact date and place are from a compiled lead."
+    },
+    {
+      "from": "riley-theodore-mitchell",
+      "to": "samantha-jane-cox",
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "fs-kcm8-cfx",
+        "fs-kp4q-2zj",
+        "fs-l7gb-259"
+      ],
+      "note": "Their compiled family group places the marriage in Ringgold County, Iowa, in 1866."
+    },
+    {
+      "from": "riley-theodore-mitchell",
+      "to": "james-welcome-mitchell",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kcm8-cfx",
+        "fs-kp4q-2zj",
+        "fs-l7gb-259"
+      ],
+      "note": "Named as a parent in the compiled family group. The original birth or household record remains to be checked."
+    },
+    {
+      "from": "samantha-jane-cox",
+      "to": "james-welcome-mitchell",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kcm8-cfx",
+        "fs-kp4q-2zj",
+        "fs-l7gb-259"
+      ],
+      "note": "Named as a parent in the compiled family group. The original birth or household record remains to be checked."
+    },
+    {
+      "from": "albert-mitchell",
+      "to": "riley-theodore-mitchell",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kp4q-2zj"
+      ],
+      "note": "Listed in the compiled family group."
+    },
+    {
+      "from": "mary-e-riley",
+      "to": "riley-theodore-mitchell",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kp4q-2zj"
+      ],
+      "note": "Listed in the compiled family group."
+    },
+    {
+      "from": "william-cox-iowa",
+      "to": "samantha-jane-cox",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-l7gb-259",
+        "fs-ldpn-wzk"
+      ],
+      "note": "Listed in the compiled family group."
+    },
+    {
+      "from": "angeline-bogart",
+      "to": "samantha-jane-cox",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-l7gb-259"
+      ],
+      "note": "Listed in the compiled family group."
+    },
+    {
+      "from": "ralph-cox",
+      "to": "william-cox-iowa",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-ldpn-wzk"
+      ],
+      "note": "Listed in the compiled family group."
+    },
+    {
+      "from": "loana-atkins",
+      "to": "william-cox-iowa",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-ldpn-wzk"
+      ],
+      "note": "Listed in the compiled family group."
+    },
+    {
+      "from": "moses-spencer",
+      "to": "eleanor-spencer-blythe",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-l7f9-f5g"
+      ],
+      "note": "Named in the compiled family group."
+    },
+    {
+      "from": "lemuel-blythe",
+      "to": "eleanor-spencer-blythe",
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "fs-l7f9-f5g"
+      ],
+      "note": "The compiled profile gives 5 August 1819 in Lawrence County, Tennessee."
+    },
+    {
+      "from": "james-grissom-virginia",
+      "to": "elizabeth-blythe",
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "fs-l7f9-f5g",
+        "wikitree-blythe-1611"
+      ],
+      "note": "The compiled profile gives 15 August 1838 in Lawrence County, Tennessee."
+    },
+    {
+      "from": "lemuel-blythe",
+      "to": "elizabeth-blythe",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-l7f9-f5g",
+        "wikitree-blythe-1611"
+      ],
+      "note": "Compiled family group; verify the original records."
+    },
+    {
+      "from": "eleanor-spencer-blythe",
+      "to": "elizabeth-blythe",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-l7f9-f5g",
+        "wikitree-blythe-1611"
+      ],
+      "note": "Compiled family group; verify the original records."
+    },
+    {
+      "from": "rosser-prosser-jr",
+      "to": "ruth-prosser",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "prosser-graham-family-history"
+      ],
+      "note": "Family accounts and compiled evidence. Check original records before treating the full bridge as established."
+    },
+    {
+      "from": "prosser-graham",
+      "to": "ruth-prosser",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "prosser-graham-family-history"
+      ],
+      "note": "Family accounts and compiled evidence. Check original records before treating the full bridge as established."
+    },
+    {
+      "from": "eliza-king-blackwood-graham",
+      "to": "prosser-graham",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "prosser-graham-family-history",
+        "eliza-graham-grave"
+      ],
+      "note": "Family accounts and compiled evidence. Check original records before treating the full bridge as established."
+    },
+    {
+      "from": "william-galloway-graham",
+      "to": "prosser-graham",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "prosser-graham-family-history"
+      ],
+      "note": "Family accounts and compiled evidence. Check original records before treating the full bridge as established."
+    },
+    {
+      "from": "eliza-jane-aiken",
+      "to": "eliza-king-blackwood-graham",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kdwx-fgt",
+        "prosser-graham-family-history"
+      ],
+      "note": "Family accounts and compiled evidence. Check original records before treating the full bridge as established."
+    },
+    {
+      "from": "thomas-child-robert",
+      "to": "eliza-king-blackwood-graham",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kdwx-fgt",
+        "prosser-graham-family-history",
+        "ohio"
+      ],
+      "note": "Family accounts and compiled evidence. Check original records before treating the full bridge as established."
+    },
+    {
+      "from": "rosser-prosser-jr",
+      "to": "prosser-graham",
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "prosser-graham-family-history"
+      ],
+      "note": "Reported wedding about 1908. Confirm the marriage return."
+    },
+    {
+      "from": "william-galloway-graham",
+      "to": "eliza-king-blackwood-graham",
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "prosser-graham-family-history",
+        "eliza-graham-grave"
+      ],
+      "note": ""
+    },
+    {
+      "from": "thomas-child-robert",
+      "to": "eliza-jane-aiken",
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "fs-kdwx-fgt",
+        "prosser-graham-family-history"
+      ],
+      "note": "The compiled family group pairs Robert and Eliza Jane. The identification of this Robert as Samuel’s brother remains a working lead."
+    },
+    {
+      "from": "simeon-mccrory",
+      "to": "agnes-jane-stevenson",
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "mccrory-stevenson-family"
+      ],
+      "note": "The family account cites a marriage in Page County, Iowa, on 13 October 1870."
+    },
+    {
+      "from": "simeon-mccrory",
+      "to": "alice-mccrory",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "mccrory-stevenson-family"
+      ],
+      "note": "Parentage reported in the family account. Verify against the original vital and census records."
+    },
+    {
+      "from": "agnes-jane-stevenson",
+      "to": "alice-mccrory",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "mccrory-stevenson-family"
+      ],
+      "note": "Parentage reported in the family account. Verify against the original vital and census records."
+    },
+    {
+      "from": "james-faris-1791",
+      "to": "samuel-rutherford-faris",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "research"
+      ],
+      "note": "Named in the compiled family account."
+    },
+    {
+      "from": "nancy-smith",
+      "to": "samuel-rutherford-faris",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "research"
+      ],
+      "note": "Named in the compiled family account."
+    },
+    {
+      "from": "james-faris-1791",
+      "to": "mary-ann-faris-mckelvy",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "research"
+      ],
+      "note": "Named in the compiled family account."
+    },
+    {
+      "from": "nancy-smith",
+      "to": "mary-ann-faris-mckelvy",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "research"
+      ],
+      "note": "Named in the compiled family account."
+    },
+    {
+      "from": "jacob-blythe-sr",
+      "to": "lemuel-blythe",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "blythe-lawrence-1847"
+      ],
+      "note": "Jacob’s will names Lemuel as his son."
+    },
+    {
+      "from": "jacob-blythe-sr",
+      "to": "nancy-rogers-blythe",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "blythe-lawrence-1847"
+      ],
+      "note": "Jacob’s will names his wife Nancy. Her proposed maiden surname remains a lead."
+    },
+    {
+      "from": "elizabeth-tinsley-spencer",
+      "to": "eleanor-spencer-blythe",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "research",
+        "fs-l7f9-f5g"
+      ],
+      "note": "The compiled family account names Elizabeth as Eleanor’s mother."
     }
   ],
   "sources": [
@@ -12118,6 +12954,131 @@
       "kind": "Compiled family tree",
       "detail": "Lists James Lee Mitchell in the same family group as Barbara Jo Mitchell and marks him deceased.",
       "url": "https://www.familysearch.org/tree/person/details/LRL8-VGS"
+    },
+    {
+      "id": "blackwood-directory-memorials",
+      "title": "Blackwood Family Directory (2026) · Memorials",
+      "kind": "Family directory",
+      "detail": "Historical dates in the memorial entries, compared with published genealogy and indexes."
+    },
+    {
+      "id": "fs-l6yf-n9b",
+      "title": "FamilySearch · Dale Keith Blackwood (L6YF-N9B)",
+      "kind": "Compiled family tree",
+      "detail": "Lists the 1935 birth and 2014 death, consistent with the family memorial list.",
+      "url": "https://www.familysearch.org/tree/person/details/L6YF-N9B"
+    },
+    {
+      "id": "fs-lz2t-62k",
+      "title": "FamilySearch · Mary Adair Wisehart (LZ2T-62K)",
+      "kind": "Compiled family tree",
+      "detail": "Compiled vital years and family group. The Pulaski County estate case provides independent evidence of her children and half brother.",
+      "url": "https://www.familysearch.org/tree/person/details/LZ2T-62K"
+    },
+    {
+      "id": "fs-lzgp-7v1",
+      "title": "FamilySearch · James Thomas Addair (LZGP-7V1)",
+      "kind": "Compiled family tree",
+      "detail": "Compiled family group and vital dates.",
+      "url": "https://www.familysearch.org/tree/person/details/LZGP-7V1"
+    },
+    {
+      "id": "addair-senior-probate",
+      "title": "Montgomery County, Virginia, Will Book 4, p. 44 · James Addair",
+      "kind": "Probate record",
+      "detail": "Estate appraised on 13 June 1823. James Addair Jr. administered the estate."
+    },
+    {
+      "id": "fs-kcm8-cfx",
+      "title": "FamilySearch · James Welcome Mitchell (KCM8-CFX)",
+      "kind": "Compiled family tree",
+      "detail": "Compiled profile identifies Riley Theodore Mitchell and Samantha Jane Cox as his parents.",
+      "url": "https://www.familysearch.org/tree/person/details/KCM8-CFX"
+    },
+    {
+      "id": "fs-kp4q-2zj",
+      "title": "FamilySearch · Riley Theodore Mitchell (KP4Q-2ZJ)",
+      "kind": "Compiled family tree",
+      "detail": "Compiled family group identifies his spouse, children and parents.",
+      "url": "https://www.familysearch.org/tree/person/details/KP4Q-2ZJ"
+    },
+    {
+      "id": "fs-l7gb-259",
+      "title": "FamilySearch · Samantha Jane Cox (L7GB-259)",
+      "kind": "Compiled family tree",
+      "detail": "Compiled family group identifies her spouse, children and parents.",
+      "url": "https://www.familysearch.org/tree/person/details/L7GB-259"
+    },
+    {
+      "id": "fs-ldpn-wzk",
+      "title": "FamilySearch · Loana Atkins (LDPN-WZK)",
+      "kind": "Compiled family tree",
+      "detail": "Compiled pedigree gives her birth, marriage year, and children.",
+      "url": "https://www.familysearch.org/tree/person/details/LDPN-WZK"
+    },
+    {
+      "id": "fs-l7f9-f5g",
+      "title": "FamilySearch · Eleanor Spencer Blythe (L7F9-F5G)",
+      "kind": "Compiled family tree",
+      "detail": "Compiled pedigree names her father, marriage and household.",
+      "url": "https://www.familysearch.org/tree/person/details/L7F9-F5G"
+    },
+    {
+      "id": "wikitree-blythe-1611",
+      "title": "WikiTree · Elizabeth Blythe (Blythe-1611)",
+      "kind": "Compiled family tree",
+      "detail": "Compiled profile records the 1838 marriage of Elizabeth Blythe and James Grissom.",
+      "url": "https://www.wikitree.com/wiki/Blythe-1611"
+    },
+    {
+      "id": "prosser-graham-family-history",
+      "title": "Prosser and Graham family accounts",
+      "kind": "Family history",
+      "detail": "Historical accounts describe Ruth’s parents, the Beaver Falls trucking business and the Graham branch. The older newspaper clipping has conflicting dates."
+    },
+    {
+      "id": "eliza-graham-grave",
+      "title": "Beaver Falls Cemetery · Eliza King Blackwood Graham",
+      "kind": "Cemetery index",
+      "detail": "Memorial 97997399 lists her 1851–1918 dates. The marker reads Elizabeth.",
+      "url": "https://www.findagrave.com/memorial/97997399"
+    },
+    {
+      "id": "fs-kdwx-fgt",
+      "title": "FamilySearch · William James Calderwood Blackwood (KDWX-FGT)",
+      "kind": "Compiled family tree",
+      "detail": "Compiled family group names Robert Blackwood and Eliza Jane Aiken as parents and lists the children.",
+      "url": "https://www.familysearch.org/tree/person/details/KDWX-FGT"
+    },
+    {
+      "id": "denison-cemetery-faris",
+      "title": "Denison Cemetery · Faris family markers",
+      "kind": "Cemetery transcription",
+      "detail": "The Faris family markers give the vital years of Henry, Alice Elizabeth, Isaiah, Julia and Willard."
+    },
+    {
+      "id": "mccrory-stevenson-family",
+      "title": "Page County, Iowa · McCrory and Stevenson marriage, 13 October 1870",
+      "kind": "Marriage record citation",
+      "detail": "The family account cites the 1870 marriage and identifies Alice Elizabeth McCrory as Simeon McCrory and Agnes Jane Stevenson’s daughter."
+    },
+    {
+      "id": "blythe-tishomingo-1850",
+      "title": "1850 U.S. census · Tishomingo County, Mississippi, household 49, line 41",
+      "kind": "Census",
+      "detail": "Lemuel and Elender C. Blythe appear in the same household. Elender is listed as 50 and born in Kentucky."
+    },
+    {
+      "id": "blythe-lawrence-1847",
+      "title": "Lawrence County, Tennessee, probate · Jacob Blythe Sr., May 1847",
+      "kind": "Probate record",
+      "detail": "The will names wife Nancy, son Lemuel, three daughters, and heirs of deceased son Jacob Jr."
+    },
+    {
+      "id": "blythe-greenville-1800",
+      "title": "1800 U.S. census · Greenville District, South Carolina",
+      "kind": "Census",
+      "detail": "The research identifies a Jacob Blythe household near Rogers households. Proximity alone does not establish kinship."
     }
   ],
   "events": [
@@ -13225,6 +14186,22 @@
       ],
       "note": "The county marriage record uses their full names, Edwin Orland Mitchell and Minnie Emma Grissom.",
       "kind": "Marriage"
+    },
+    {
+      "year": 1944,
+      "date": "1944-09-14",
+      "title": "Paul Faris and Ruth Prosser marry in Beaver Falls",
+      "people": [
+        "paul-faris",
+        "ruth-prosser"
+      ],
+      "place": "Beaver Falls, Pennsylvania",
+      "sources": [
+        "faris",
+        "prosser-graham-family-history"
+      ],
+      "note": "The family account identifies College Hill Reformed Presbyterian Church.",
+      "kind": "Marriage"
     }
   ],
   "issues": [
@@ -13265,11 +14242,12 @@
         "william-blackwood",
         "nancy-mcclenahan"
       ],
-      "detail": "1912 genealogy is stronger than modern trees, especially Nancy's 1847–1902 dates. William's death dates remain competing.",
-      "next": "Check cemetery, death certificate, and original Bible.",
+      "detail": "The 1912 genealogy gives William’s 1847 birth and Nancy’s 1847–1902 dates. William’s FamilySearch profile favors 27 August 1921 at Clay Center over the earlier WikiTree assignment of 29 March 1929. The 1846 birth lead remains unverified.",
+      "next": "Check the Lincoln Cemetery inscription, death certificate and original family Bible.",
       "sources": [
         "mcc",
-        "wiki"
+        "wiki",
+        "fs-lzdh-36r"
       ],
       "status": "conflict"
     },
@@ -13301,11 +14279,13 @@
       "people": [
         "florence-wright"
       ],
-      "detail": "Two sources differ by one month in 1942.",
-      "next": "Obtain death certificate or headstone.",
+      "detail": "The Beatty genealogy, the family memorial list and FamilySearch agree on 26 April 1942. The competing WikiTree date is 26 May 1942.",
+      "next": "Verify the date against the Kansas death certificate.",
       "sources": [
         "beatty",
-        "wiki"
+        "wiki",
+        "blackwood-directory-memorials",
+        "fs-lkqg-hkr"
       ],
       "status": "conflict"
     },
@@ -13351,8 +14331,8 @@
         "howard-scott",
         "ruth-reynolds"
       ],
-      "detail": "James’s identity and parents confirmed by original obituary and 1950 census. January and February 1926 newspaper notices corroborate Howard and Ruth's marriage, likely February 3. Howard’s parents and exact death date unresolved; Ruth later called Thomas. The March 1956 Markleville newspaper lead and the 1950 census imply different birth years. A 1971 death-index candidate remains unverified.",
-      "next": "Obtain the Scott–Reynolds marriage application and return, original Cole–Scott marriage record, Howard’s vital records, and evidence for Ruth’s later surname. Compare the full 1956 notice with the census and family records before assigning a death date.",
+      "detail": "The original obituary and 1950 census identify James and his parents. The 1926 license and wedding notices support Howard B. Scott and Ruth Reynolds’s marriage, likely 3 February. A compiled FamilySearch pedigree gives the initial E. The March 1956 Markleville notice names Howard B. Scott but implies a different birth year from the census. A 1971 index candidate remains unverified.",
+      "next": "Compare the original Scott–Reynolds application and return, the complete 1956 obituary, the 1950 census and the compiled Howard E. profile before assigning a death date. Confirm Ruth’s later surname and the Cole–Scott marriage from original records.",
       "sources": [
         "jamescole-obit",
         "jackiecole-obit",
@@ -13362,7 +14342,8 @@
         "cole-census50b",
         "scott-license1926",
         "scott-wedding1926",
-        "anderson-herald-scott-1956"
+        "anderson-herald-scott-1956",
+        "research"
       ],
       "status": "open"
     },
@@ -13894,12 +14875,16 @@
     {
       "title": "Native American ancestry tradition in the Mitchell line",
       "people": [
-        "barbara-mitchell"
+        "barbara-mitchell",
+        "eleanor-spencer-blythe",
+        "nancy-rogers-blythe"
       ],
-      "detail": "Family tradition reports Native American ancestry. The reviewed research establishes neither a documented ancestor for the tradition nor a tribal affiliation.",
-      "next": "Trace the documented Mitchell and Grissom branches generation by generation and seek records that identify a specific ancestor and community.",
+      "detail": "The research has not identified a direct Native American ancestor or verified a tribal affiliation. One lead concerns a possible collateral relationship between the Blythes and a Cherokee Blythe family. It depends on an unproved sibling relationship and does not establish direct descent. The 1850 census places Elender Blythe in Mississippi but does not establish a tribal connection.",
+      "next": "Prove each intervening generation before testing the proposed relationship between Jacob and Jonathan Blythe. Seek records naming Nancy Rogers Blythe’s parents, and use tribal records only after identifying a specific person and community.",
       "sources": [
-        "fs-lrlf-l8n"
+        "fs-lrlf-l8n",
+        "blythe-tishomingo-1850",
+        "blythe-lawrence-1847"
       ],
       "status": "open"
     },
@@ -13909,12 +14894,83 @@
         "averle-ward"
       ],
       "detail": "The compiled profile and library genealogy disagree on the day, giving 31 August and 8 August respectively.",
-      "next": "Check the original birth registration or a contemporary family record.",
+      "next": "Check the original birth registration or a contemporary family record. Compare the library genealogy with the original birth and marriage records before extending Mary Ann Mitchell’s line.",
       "sources": [
         "fs-gs3s-1l1",
         "plainfield-mitchell-genealogy"
       ],
       "status": "conflict"
+    },
+    {
+      "title": "Who was Mary Adair’s mother?",
+      "people": [
+        "mary-adair",
+        "james-adair"
+      ],
+      "detail": "The Pulaski County petition identifies James Addair Jr. as Mary’s half brother. The compiled family group makes him a son of Annis Harbison. Together they point toward a different mother for Mary, whose name remains unknown.",
+      "next": "Check the elder James’s probate, marriages and deeds for direct evidence of Mary’s mother.",
+      "sources": [
+        "fs-lzgp-7v1",
+        "addair-senior-probate",
+        "adair-heirs-3"
+      ],
+      "status": "open"
+    },
+    {
+      "title": "Competing parent assignments for James Welcome Mitchell",
+      "people": [
+        "james-welcome-mitchell",
+        "riley-theodore-mitchell",
+        "samantha-jane-cox",
+        "james-h-mitchell",
+        "elvira-gertrude-rice"
+      ],
+      "detail": "The FamilySearch family group places James Welcome with Riley Theodore Mitchell and Samantha Jane Cox. That conflicts with the earlier assignment to James H. Mitchell and Elvira Gertrude Rice. The earlier assignment is retained here as a superseded lead.",
+      "next": "Compare the original 1866 Ringgold County marriage and census households with James’s 1904 marriage application and vital records.",
+      "sources": [
+        "fs-kcm8-cfx",
+        "fs-kp4q-2zj",
+        "fs-l7gb-259",
+        "fs-2wff-2kg",
+        "fs-klxj-llj"
+      ],
+      "status": "conflict"
+    },
+    {
+      "title": "Can the earlier Grissom and Blythe families be connected?",
+      "people": [
+        "mack-grissom",
+        "james-grissom-virginia",
+        "elizabeth-blythe"
+      ],
+      "detail": "The compiled line identifies James Grissom and Elizabeth Blythe. The supplied summary omits the intervening parent–child steps linking them to Mack Grissom.",
+      "next": "Locate the household, marriage and probate records that name each intervening generation. Compare the cited Lawrence County will and the census households with the intervening Grissom records.",
+      "sources": [
+        "fs-l7f9-f5g",
+        "wikitree-blythe-1611",
+        "blythe-tishomingo-1850",
+        "blythe-lawrence-1847"
+      ],
+      "status": "open"
+    },
+    {
+      "title": "Does the Graham–Prosser line connect to Robert Blackwood?",
+      "people": [
+        "ruth-prosser",
+        "rosser-prosser-jr",
+        "prosser-graham",
+        "eliza-king-blackwood-graham",
+        "thomas-child-robert"
+      ],
+      "detail": "Family accounts and the compiled Blackwood family group suggest a bridge through Eliza King Blackwood Graham. Mrs. Prosser’s given name and the match between the Freeport Robert and Samuel’s brother need verification.",
+      "next": "Compare Beaver County censuses and the Prosser marriage return with Ohio marriage, land and probate records.",
+      "sources": [
+        "prosser-graham-family-history",
+        "eliza-graham-grave",
+        "fs-kdwx-fgt",
+        "ohio"
+      ],
+      "status": "open"
     }
   ],
   "branches": [
@@ -13991,5 +15047,5 @@
       "root": "minnie-allen"
     }
   ],
-  "sourceModified": "2026-12-28T10:49:05.148Z"
+  "sourceModified": "2026-12-28T11:49:19.530Z"
 }

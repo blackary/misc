@@ -421,6 +421,19 @@ nav button,
 .tree-toolbar {
   margin-bottom: 0;
 }
+#tree-options-toggle {
+  display: none;
+}
+.tree-options {
+  display: flex;
+  align-items: center;
+  flex: 1 1 auto;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.tree-options .zoom-group {
+  margin-left: auto;
+}
 .tree-legend {
   display: flex;
   align-items: center;
@@ -1226,10 +1239,6 @@ tbody tr:hover {
   .tree-toolbar .toggle button {
     padding: 7px 9px;
   }
-  .tree-toolbar .spacer {
-    min-width: 0;
-    flex: 1 1 0;
-  }
 }
 @media (max-width: 630px) {
   .tree-toolbar #branch-select {
@@ -1237,9 +1246,6 @@ tbody tr:hover {
   }
   .tree-toolbar .zoom-group button {
     padding: 6px 9px;
-  }
-  .tree-toolbar .zoom-group {
-    margin-left: auto;
   }
   .main:has(.tree-toolbar) .view-heading p {
     font-size: 12px;
@@ -1253,7 +1259,6 @@ tbody tr:hover {
   }
 }
 [hidden],
-.short-label,
 #backdrop {
   display: none !important;
 }
@@ -1440,59 +1445,41 @@ tbody tr:hover {
   }
   .tree-toolbar {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) auto auto;
-    gap: 6px 4px;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 6px 8px;
     padding: 0 0 8px;
   }
-  .tree-toolbar label {
-    margin: 0;
-    gap: 4px;
+  .tree-toolbar .tree-start {
     min-width: 0;
   }
-  .tree-toolbar label > span {
+  .tree-start > span {
     display: none;
-  }
-  .tree-toolbar .short-label {
-    display: inline !important;
-    font-weight: 500;
   }
   .tree-toolbar #branch-select {
     max-width: 100%;
     width: 100%;
   }
-  .tree-toolbar #depth {
-    width: 55px;
-    padding: 4px;
-  }
-  .tree-toolbar .toggle:not(.zoom-group) {
-    grid-column: 2/4;
-    grid-row: 1;
-  }
-  .tree-toolbar label:has(#depth) {
-    grid-column: 1;
-    grid-row: 2;
+  #tree-options-toggle {
+    display: block;
     justify-self: start;
   }
-  .tree-toolbar label:has(#hypotheses) {
-    grid-column: 1;
-    grid-row: 2;
-    margin-left: 59px;
-    justify-self: start;
+  .tree-options {
+    grid-column: 1 / -1;
+    column-gap: 12px;
   }
-  .tree-toolbar .toggle button,
-  .tree-toolbar .zoom-group button {
+  #tree-options-toggle[aria-expanded="false"] + .tree-options {
+    display: none;
+  }
+  .tree-toolbar .toggle button {
     padding: 4px 6px;
     font-size: 12px;
   }
-  .tree-toolbar .zoom-group {
-    grid-column: 2/4;
-    grid-row: 2;
+  .tree-options label:has(#hypotheses) {
+    cursor: pointer;
   }
-  .tree-toolbar .toggle button {
-    flex: 1;
-  }
-  .tree-toolbar .zoom-group button {
-    flex: 0 0 auto;
+  .tree-options #hypotheses {
+    width: 18px;
+    height: 18px;
   }
   .tree-viewport {
     height: 65vh;
@@ -1568,30 +1555,9 @@ tbody tr:hover {
     max-height: 50dvh;
   }
 }
-@media (max-width: 350px) {
-  .tree-toolbar .short-label {
-    font-size: 10px;
-  }
-  .tree-toolbar .toggle button {
-    padding: 3px;
-  }
-  .tree-toolbar label:has(#hypotheses) {
-    margin-left: 52px;
-  }
-  .tree-toolbar #depth {
-    width: 48px;
-  }
-}
 @media (max-width: 630px) {
   .inspector {
     width: min(370px, 92vw);
-  }
-  .tree-toolbar label:has(#hypotheses) {
-    cursor: pointer;
-  }
-  .tree-toolbar #hypotheses {
-    width: 18px;
-    height: 18px;
   }
   .tree-toolbar .toggle button {
     min-width: 44px;

@@ -83,6 +83,7 @@ const initialState = {
   scope: "smart",
   kind: "Milestone",
   span: 25,
+  timelineYear: null,
   issueStatus: "all",
   sourceKind: "",
 };
@@ -323,7 +324,7 @@ function restoreRoute(initial = false) {
   }
   $("#suggestions").hidden = true;
   $("#global-search").value = "";
-  render();
+  render(view === "timeline" ? key : undefined);
   if (view === "person" && P.has(key)) showPerson(key);
   else if (view === "timeline" && key && currentEvents.has(key)) showEvent(key);
   restoring = false;
@@ -354,7 +355,7 @@ function renderNav() {
     )
     .join("");
 }
-function render() {
+function render(timelineEventKey) {
   main.scrollTop = 0;
   renderNav();
   setHash();
@@ -364,7 +365,7 @@ function render() {
     timeline: renderTimeline,
     research: renderResearch,
     sources: renderSources,
-  })[state.view]();
+  })[state.view](timelineEventKey);
 }
 function switchView(v) {
   $("#global-search").value = "";
@@ -852,7 +853,7 @@ function eventList() {
     .sort((a, b) => a.year - b.year);
 }
 let currentEvents = new Map();
-function renderTimeline() {
+function renderTimeline(eventKey) {
   main.innerHTML =
     header(
       "Timeline",
@@ -869,7 +870,7 @@ function renderTimeline() {
     updateTimeline();
   };
   bindFilters(updateTimeline);
-  updateTimeline();
+  updateTimeline(eventKey);
 }
 // Keep controls on the current history entry without adding a Back step
 // for each edit or replacing the URL of an open inspector.
@@ -897,7 +898,7 @@ function updateClear() {
       (state.view === "sources" && state.sourceKind)
     );
 }
-function updateTimeline() {
+function updateTimeline(eventKey) {
   updateClear();
   const events = eventList();
   currentEvents = new Map(events.map((e) => [e.key, e]));
@@ -935,9 +936,16 @@ function updateTimeline() {
     sizeTail();
   });
   observer.observe(scroll);
-  const jump = (y) => {
-    scroll.scrollLeft = Math.max(0, ((+y - first) / state.span) * width());
-    $("#time-label").textContent = y;
+  const label = $("#time-label");
+  const selectYear = (year) => {
+    state.timelineYear = year;
+    slider.value = year;
+    label.textContent = year;
+  };
+  const jump = (year) => {
+    const era = Math.floor(year / state.span) * state.span;
+    selectYear(Math.max(first, Math.min(last, era)));
+    scroll.scrollLeft = ((state.timelineYear - first) / state.span) * width();
   };
   slider.oninput = () => jump(slider.value);
   $("#time-oldest").onclick = () => jump(first);
@@ -945,12 +953,12 @@ function updateTimeline() {
   scroll.addEventListener(
     "scroll",
     () => {
-      const index = Math.min(
-        eras.length - 1,
-        Math.round(scroll.scrollLeft / width()),
+      if (!scroll.isConnected) return;
+      const index = Math.max(
+        0,
+        Math.min(eras.length - 1, Math.round(scroll.scrollLeft / width())),
       );
-      slider.value = first + index * state.span;
-      $("#time-label").textContent = slider.value;
+      selectYear(first + index * state.span);
     },
     { passive: true },
   );
@@ -964,6 +972,7 @@ function updateTimeline() {
     },
     { passive: false },
   );
+  jump(state.timelineYear ?? currentEvents.get(eventKey)?.year ?? first);
 }
 function showEvent(key) {
   const e = currentEvents.get(key);
@@ -1141,6 +1150,7 @@ document.addEventListener("click", (e) => {
     state.sort = "relevance";
     state.kind = "Milestone";
     state.span = 25;
+    if (state.view === "timeline") state.timelineYear = null;
     render();
     return;
   }

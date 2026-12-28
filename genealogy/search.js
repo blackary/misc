@@ -12,24 +12,41 @@ const AtlasSearch = (() => {
     "January", "February", "March", "April", "May", "June",
     "July", "August", "September", "October", "November", "December",
   ];
-  // Replace complete tokens only. Keep uncertainty, alternatives and ranges intact.
+  function monthNumber(name) {
+    const normalized = name.toLowerCase();
+    return months.findIndex((month) =>
+      [month.toLowerCase(), month.slice(0, 3).toLowerCase()].includes(normalized),
+    ) + 1;
+  }
+
+  // Keep uncertainty, alternatives and ranges intact.
   function formatDate(value) {
-    function token(raw, year, month, day, alternate) {
+    function token(year, month, day, alternate) {
       const label = months[+month - 1]?.slice(0, 3);
-      if (!label) return raw;
+      if (!label) return null;
       if (!day) return label + " " + year;
       const last = new Date(Date.UTC(+year, +month, 0)).getUTCDate();
       if (+day < 1 || +day > last || (alternate && (+alternate < 1 || +alternate > last)))
-        return raw;
+        return null;
       const days = String(+day) + (alternate ? "/" + Number(alternate) : "");
       return label + " " + days + ", " + year;
     }
     return String(value ?? "")
-      .replace(/\b(\d{4})-(\d{2})(?:-(\d{2})(?:\/(\d{2}))?)?\b(?!-\d)/g, token)
-      .replace(/\b(\d{1,2}) ([A-Za-z]+) (\d{4})\b/g, (raw, day, name, year) => {
-        const index = months.findIndex((m) => m === name || m.slice(0, 3) === name);
-        return token(raw, year, index + 1, day);
-      });
+      .replace(
+        /\b(\d{4})-(\d{2})(?:-(\d{2})(?:\/(\d{2}))?)?\b(?!-\d)/g,
+        (raw, year, month, day, alternate) => token(year, month, day, alternate) ?? raw,
+      )
+      .replace(
+        /\b(?:(\d{1,2})(?: ([A-Za-z]+))? (and|or) )?(?:(\d{1,2}) )?([A-Za-z]+) (\d{4})\b/gi,
+        (raw, firstDay, firstMonth, join, day, name, year) => {
+          const month = monthNumber(name);
+          if (!join) return token(year, month, day) ?? raw;
+          if (!day) return raw;
+          const first = token(year, firstMonth ? monthNumber(firstMonth) : month, firstDay);
+          const second = token(year, month, day);
+          return first && second ? first + " " + join + " " + second : raw;
+        },
+      );
   }
 
   function near(a, b) {

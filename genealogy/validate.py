@@ -3,10 +3,17 @@ from __future__ import annotations
 
 import argparse
 from datetime import date, datetime
-from urllib.parse import urlsplit
+from urllib.parse import unquote, urlsplit
 import json
 import re
 from pathlib import Path
+
+
+GOOGLE_DOCUMENT_LINK = re.compile(
+    r"\b(?:docs\.google\.com/(?:document|spreadsheets|presentation|forms|drawings)/"
+    r"|drive\.google\.com/(?:file/|drive/|(?:open|uc)\?))",
+    re.IGNORECASE,
+)
 
 
 def validate(data: dict, public: bool = True) -> None:
@@ -23,14 +30,22 @@ def validate(data: dict, public: bool = True) -> None:
     require(len(people) == len(data["people"]), "Duplicate person IDs")
     require(len(sources) == len(data["sources"]), "Duplicate source IDs")
 
-    date.fromisoformat(data["updated"])
-    require(bool(re.fullmatch(r"\d{4}-\d{2}-\d{2}", data["updated"])), "Invalid updated date")
+    updated = data.get("updated")
+    require(isinstance(updated, str) and re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", updated),
+            "Invalid updated date")
+    try:
+        date.fromisoformat(updated)
+    except ValueError:
+        raise ValueError("Invalid updated date") from None
     if data.get("sourceModified"):
         stamp = data["sourceModified"]
         require(isinstance(stamp, str) and re.fullmatch(
             r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:\.[0-9]+)?Z", stamp
         ), "Expected UTC sourceModified")
-        datetime.fromisoformat(stamp[:-1] + "+00:00")
+        try:
+            datetime.fromisoformat(stamp[:-1] + "+00:00")
+        except ValueError:
+            raise ValueError("Invalid sourceModified date or time") from None
     if "sourceSha256" in data:
         require(bool(re.fullmatch("[0-9a-fA-F]{64}", data["sourceSha256"])), "Invalid source checksum")
     for source in sources.values():
@@ -52,24 +67,27 @@ def validate(data: dict, public: bool = True) -> None:
         used.update(item["sources"])
         require(set(item["sources"]) <= sources.keys(), "Unknown source")
 
-    for p in people.values():
-        require(p["name"] and p["branch"], f"Missing name/branch: {p['id']}")
-        require(p["status"] in statuses, f"Invalid status: {p['id']}")
+    # Use positions so rejected IDs cannot send record contents to CI logs.
+    for index, p in enumerate(data["people"]):
+        location = f"people[{index}]"
+        require(p["name"] and p["branch"], f"Missing name/branch: {location}")
+        require(p["status"] in statuses, f"Invalid status: {location}")
         source_refs(p)
         if public and p.get("private"):
-            require(not any(p.get(k) for k in ("birth", "death", "place", "aliases")), f"Private details in {p['id']}")
-            require("private" in p["name"].lower() or p["id"] == "family", f"Non-anonymous private name: {p['id']}")
+            require(not any(p.get(k) for k in ("birth", "death", "place", "aliases")), f"Private details in {location}")
+            require("private" in p["name"].lower() or p["id"] == "family", f"Non-anonymous private name: {location}")
         if public and not p.get("private"):
             birth = re.search(r"\b(19\d{2}|20\d{2})\b", p.get("birth", ""))
-            require(not birth or int(birth[0]) < 1920 or p.get("death"), f"Possibly living person: {p['id']}")
+            require(not birth or int(birth[0]) < 1920 or p.get("death"), f"Possibly living person: {location}")
     graph = {key: [] for key in people}
+    person_index = {p["id"]: index for index, p in enumerate(data["people"])}
     seen = set()
-    for l in data["links"]:
+    for index, l in enumerate(data["links"]):
         a, b, kind = l["from"], l["to"], l["type"]
         require(a in people and b in people and a != b, "Invalid relationship")
         require(kind in ("parent", "spouse") and l["status"] in statuses, "Invalid link")
         key = (a, b, kind) if kind == "parent" else (*sorted((a, b)), kind)
-        require(key not in seen, f"Duplicate link: {key}")
+        require(key not in seen, f"Duplicate link: links[{index}]")
         seen.add(key)
         source_refs(l)
         if kind == "parent":
@@ -77,7 +95,7 @@ def validate(data: dict, public: bool = True) -> None:
     visiting, done = set(), set()
 
     def visit(k: str) -> None:
-        require(k not in visiting, f"Parentage cycle involving {k}")
+        require(k not in visiting, f"Parentage cycle involving people[{person_index[k]}]")
         if k in done:
             return
         visiting.add(k)
@@ -111,6 +129,9 @@ def validate(data: dict, public: bool = True) -> None:
         require(connected == set(people), "Unconnected person")
         require(all(p["branch"] in branches for p in people.values()), "Unknown branch")
         serialized = json.dumps(data, ensure_ascii=False)
+        # The release gate cannot verify sharing settings for Google documents.
+        require(not GOOGLE_DOCUMENT_LINK.search(unquote(serialized)),
+                "Google document or Drive link in public data")
         phone = r"(?<!\d)(?:\+?1[-.\s]*)?(?:\(\d{3}\)[-.\s]*|\(?\d{3}\)?[-.\s]+)\d{3}[-.\s]+\d{4}\b"
         require(not re.search(phone, re.sub(r"\\[tnr]", " ", serialized)), "Possible phone number")
         require(not re.search(r"\b\d{3}-\d{2}-\d{4}\b", serialized), "Possible US Social Security number")

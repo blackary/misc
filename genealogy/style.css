@@ -1297,6 +1297,17 @@ tbody tr:hover {
   scrollbar-gutter: stable;
   overscroll-behavior-y: auto;
 }
+.source-people {
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 13px;
+}
+@media (pointer: coarse), (max-width: 630px) {
+  .source-people {
+    min-height: 44px;
+    align-content: center;
+  }
+}
 .source-meta {
   flex-wrap: wrap;
 }

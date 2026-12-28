@@ -116,10 +116,43 @@ class AtlasTests(unittest.TestCase):
                 d["sources"][0]["detail"] = f"Call {number} for details."
                 validate(d)
 
+    def test_google_document_links_are_rejected_in_public_data(self):
+        for section, field, value in (
+            ("sources", "url", "https://docs.google.com/document/d/example/edit"),
+            ("people", "notes", "See drive.google.com/open?id=example"),
+            ("links", "note", "https://DRIVE.GOOGLE.COM/file/d/example/view"),
+            ("issues", "detail", "docs.google.com%2Fdocument%2Fd%2Fexample"),
+        ):
+            with self.subTest(section=section, field=field):
+                d = copy.deepcopy(self.data)
+                d[section][0][field] = value
+                validate(d, public=False)
+                with self.assertRaisesRegex(ValueError, r"^Google document or Drive link in public data$"):
+                    validate(d)
+
     def test_checkpoint_format(self):
         for stamp in ("20261227T120000Z", "2026-12-27T12Z", "2026-12-27T12:00:00+01:00Z"):
             with self.subTest(stamp=stamp), self.assertRaises(ValueError):
                 validate(dict(self.data, sourceModified=stamp))
+
+    def test_release_errors_keep_rejected_values_out_of_logs(self):
+        with self.assertRaisesRegex(ValueError, r"^Invalid updated date$"):
+            validate(dict(self.data, updated="synthetic rejected value"))
+        with self.assertRaisesRegex(ValueError, r"^Invalid updated date$"):
+            validate(dict(self.data, updated="2026-02-30"))
+        with self.assertRaisesRegex(ValueError, r"^Invalid sourceModified date or time$"):
+            validate(dict(self.data, sourceModified="2026-02-30T00:00:00Z"))
+
+        data = copy.deepcopy(self.data)
+        data["people"][0].update(id="synthetic-rejected-id", status="invalid")
+        with self.assertRaisesRegex(ValueError, r"^Invalid status: people\[0\]$"):
+            validate(data)
+
+        data = copy.deepcopy(self.data)
+        index = len(data["links"])
+        data["links"].append(data["links"][0].copy())
+        with self.assertRaisesRegex(ValueError, rf"^Duplicate link: links\[{index}\]$"):
+            validate(data)
 
     def test_no_cycles(self):
         d = copy.deepcopy(self.data)

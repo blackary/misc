@@ -223,12 +223,7 @@ function init(d, local = false) {
     (i) => i.status !== "resolved",
   ).length;
   closeInspector();
-  sourceUsage = new Map(
-    d.sources.map((s) => [s.id, { people: 0, links: 0, events: 0, issues: 0 }]),
-  );
-  for (const section of ["people", "links", "events", "issues"])
-    for (const item of d[section])
-      for (const id of new Set(item.sources)) sourceUsage.get(id)[section]++;
+  sourceUsage = indexSourceUsage(d);
   $("#local-banner").hidden = !local;
   $("#reset-data").disabled = !publicData;
   $("#local-status").textContent = local
@@ -239,24 +234,41 @@ function init(d, local = false) {
 }
 let sourceUsage,
   restoring = false;
-function usage(id) {
-  const counts = Object.entries(sourceUsage.get(id)).filter(([, n]) => n);
-  const total = counts.reduce((sum, [, n]) => sum + n, 0);
-  return (
-    total +
-    " reference" +
-    (total === 1 ? "" : "s") +
-    " (" +
-    counts
-      .map(
-        ([key, n]) =>
-          n +
-          " " +
-          (n === 1 ? (key === "people" ? "person" : key.slice(0, -1)) : key),
-      )
-      .join(", ") +
-    ")"
+function indexSourceUsage(dataset) {
+  const index = new Map(
+    dataset.sources.map(({ id }) => [
+      id,
+      { counts: { people: 0, links: 0, events: 0, issues: 0 }, people: new Set() },
+    ]),
   );
+  const citedPeople = {
+    people: (person) => [person.id],
+    links: (link) => [link.from, link.to],
+    events: (event) => event.people,
+    issues: (issue) => issue.people,
+  };
+  for (const [section, personIds] of Object.entries(citedPeople)) {
+    for (const item of dataset[section]) {
+      const visiblePeople = personIds(item).filter((id) => !P.get(id).private);
+      for (const id of new Set(item.sources)) {
+        const entry = index.get(id);
+        entry.counts[section]++;
+        for (const person of visiblePeople) entry.people.add(person);
+      }
+    }
+  }
+  return index;
+}
+function usage(counts) {
+  const nonzero = Object.entries(counts).filter(([, n]) => n);
+  const total = nonzero.reduce((sum, [, n]) => sum + n, 0);
+  if (total === 0) return "0 references";
+  const breakdown = nonzero.map(([key, n]) => {
+    const label = n === 1 ? (key === "people" ? "person" : key.slice(0, -1)) : key;
+    return n + " " + label;
+  });
+  const label = total === 1 ? "reference" : "references";
+  return `${total} ${label} (${breakdown.join(", ")})`;
 }
 function route() {
   if (state.view !== "tree") return "#" + state.view;
@@ -1206,10 +1218,11 @@ function updateSources() {
       list.length
         ? `<div class="sources-list">${list
             .map((s) => {
-              const people = data.people.filter(
-                (p) => !p.private && p.sources.includes(s.id),
-              );
-              return `<article class="source-item"><div class="source-meta"><span class="source-type">${esc(s.kind)}</span><span class="source-type">${usage(s.id)}</span></div><h3>${safeUrl(s.url) ? `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${esc(s.title)} ↗</a>` : esc(s.title)}</h3><p>${esc(s.detail || "")}</p>${people.length ? `<details style="margin-top:10px"><summary style="cursor:pointer;color:var(--muted);font-size:12px">People connected to this source</summary><div class="tags">${people.map((p) => `<button data-person="${esc(p.id)}">${esc(p.name)}</button>`).join("")}</div></details>` : ""}</article>`;
+              const references = sourceUsage.get(s.id);
+              const people = [...references.people]
+                .map((id) => P.get(id))
+                .sort((a, b) => a.name.localeCompare(b.name));
+              return `<article class="source-item"><div class="source-meta"><span class="source-type">${esc(s.kind)}</span><span class="source-type">${usage(references.counts)}</span></div><h3>${safeUrl(s.url) ? `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${esc(s.title)} ↗</a>` : esc(s.title)}</h3><p>${esc(s.detail || "")}</p>${people.length ? `<details style="margin-top:10px"><summary class="source-people">People connected to this source (${people.length})</summary><div class="tags">${people.map((p) => `<button data-person="${esc(p.id)}">${esc(p.name)}</button>`).join("")}</div></details>` : ""}</article>`;
             })
             .join("")}</div>`
         : "<div class='empty'>No sources match.</div>"
@@ -1269,12 +1282,11 @@ document.addEventListener("click", (e) => {
     return;
   }
   if (d.timeScroll) {
-    const s = $("#timeline-scroll");
-    if (s)
-      s.scrollBy({
-        left: +d.timeScroll * s.clientWidth * 0.8,
-        behavior: "smooth",
-      });
+    const slider = $("#time-slider");
+    if (slider) {
+      slider.stepUp(Number(d.timeScroll));
+      slider.dispatchEvent(new Event("input"));
+    }
     return;
   }
   if (d.event) {

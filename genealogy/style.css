@@ -750,6 +750,13 @@ tbody tr {
 tbody tr:hover {
   background: #eaf0e6;
 }
+.person-field-label {
+  display: none;
+}
+.person-identity .branch-dot {
+  display: inline-block;
+  margin-right: 5px;
+}
 .table-name {
   font: 17px/1.2 var(--serif);
   color: var(--ink);
@@ -1516,10 +1523,15 @@ tbody tr:hover {
     width: 100%;
     min-width: 0;
   }
-  .table-scroll thead {
-    display: none;
+  /* Keep column headers in the accessibility tree when rows become cards. */
+  .people-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
   }
-  .table-scroll tr {
+  .people-table tbody tr {
     display: block;
     background: var(--panel);
     border: 1px solid var(--rule);
@@ -1527,10 +1539,21 @@ tbody tr:hover {
     padding: 6px 14px 12px;
     overflow-wrap: anywhere;
   }
-  .table-scroll tr td {
+  .people-table tbody td {
     border: 0;
     padding: 3px 0;
     white-space: normal;
+  }
+  .people-table .person-field {
+    display: grid;
+    grid-template-columns: 7rem minmax(0, 1fr);
+    align-items: baseline;
+    gap: 8px;
+  }
+  .people-table .person-field-label {
+    display: block;
+    color: var(--muted);
+    font-weight: 600;
   }
   .table-scroll .table-name {
     font-size: 19px;

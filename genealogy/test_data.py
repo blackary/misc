@@ -135,6 +135,25 @@ class AtlasTests(unittest.TestCase):
             with self.subTest(stamp=stamp), self.assertRaises(ValueError):
                 validate(dict(self.data, sourceModified=stamp))
 
+    def test_release_errors_keep_rejected_values_out_of_logs(self):
+        with self.assertRaisesRegex(ValueError, r"^Invalid updated date$"):
+            validate(dict(self.data, updated="synthetic rejected value"))
+        with self.assertRaisesRegex(ValueError, r"^Invalid updated date$"):
+            validate(dict(self.data, updated="2026-02-30"))
+        with self.assertRaisesRegex(ValueError, r"^Invalid sourceModified date or time$"):
+            validate(dict(self.data, sourceModified="2026-02-30T00:00:00Z"))
+
+        data = copy.deepcopy(self.data)
+        data["people"][0].update(id="synthetic-rejected-id", status="invalid")
+        with self.assertRaisesRegex(ValueError, r"^Invalid status: people\[0\]$"):
+            validate(data)
+
+        data = copy.deepcopy(self.data)
+        index = len(data["links"])
+        data["links"].append(data["links"][0].copy())
+        with self.assertRaisesRegex(ValueError, rf"^Duplicate link: links\[{index}\]$"):
+            validate(data)
+
     def test_no_cycles(self):
         d = copy.deepcopy(self.data)
         d["links"].append(dict(**{"from": "family", "to": "blackwood-parent"}, type="parent",

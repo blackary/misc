@@ -821,7 +821,7 @@
       "birth": "1807-03-25 or 1807-05-25",
       "death": "1868-10-02 or 1868-10-24",
       "place": "Montgomery County, Virginia",
-      "notes": "Moved Virginia to Ohio to Fall Creek Township, Indiana. Likely the James in Mary Adair’s list of Indiana children. The papers omit his wife and township. Hazzard’s 1906 history gives March 25 and October 2 rather than the earlier compilation’s May 25 and October 24, describes James as justice of the peace and host of Methodist ministers, and dates his marriage to 10 February 1831.",
+      "notes": "Moved Virginia to Ohio to Fall Creek Township, Indiana. Likely the James in Mary Adair’s list of Indiana children. The papers omit his wife and township. Hazzard’s 1906 history gives March 25 and October 2 rather than the earlier compilation’s May 25 and October 24, describes James as justice of the peace and host of Methodist ministers, and dates his marriage to 10 February 1831. The linked FamilySearch profiles explicitly group James and the older Andrew as full brothers. A reported Wayne County marriage record gives 8 February 1831.",
       "sources": [
         "wisehart",
         "adair",
@@ -833,7 +833,10 @@
         "fs-2mq8-1rt",
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "fs-lz2t-62k",
+        "fs-gwhx-ynf",
+        "wisehart-wayne-marriage-1831"
       ],
       "status": "conflict",
       "private": false,
@@ -856,7 +859,8 @@
         "fs-l2wr-1s1",
         "fowler-wiki",
         "wisehart-fall1850",
-        "wisehart-fall1860"
+        "wisehart-fall1860",
+        "wisehart-wayne-marriage-1831"
       ],
       "status": "conflict",
       "private": false,
@@ -3150,7 +3154,7 @@
       "birth": "c. 1814 (candidate)",
       "death": "1903-03-17 (compiled)",
       "place": "Hancock County, Indiana",
-      "notes": "George’s obituary names Andrew and Dosie. The 1860 Harrison Township household of Andrew Wiseheart, 46, born in Indiana, and Doria is a strong match. Nelson’s brother Jackson was only 14 at the time of the proposed 1846 marriage. Likely the Andrew in Mary Adair’s list of children. The papers omit his wife and township. The compiled profile gives 17 March 1903 at Shirley and identifies Thomas and Mary as his parents. The court file, census household and obituary do not independently settle the identity match.",
+      "notes": "George’s obituary names Andrew and Dosie. The 1860 Harrison Township household of Andrew Wiseheart, 46, born in Indiana, and Doria is a strong match. Nelson’s brother Jackson was only 14 at the time of the proposed 1846 marriage. Likely the Andrew in Mary Adair’s list of children. The papers omit his wife and township. The compiled profile gives 17 March 1903 at Shirley and identifies Thomas and Mary as his parents. The court file, census household and obituary do not independently settle the identity match. The linked FamilySearch profiles explicitly group James and the older Andrew as full brothers.",
       "sources": [
         "george-wisehart-obit",
         "wisehart-compilation",
@@ -3161,7 +3165,8 @@
         "fs-2mq8-1rt",
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "fs-lz2t-62k"
       ],
       "status": "tentative",
       "private": false,
@@ -4734,10 +4739,11 @@
       "birth": "1745-06-01",
       "death": "1807 or later",
       "place": "",
-      "notes": "The compiled profile proposes John as Thomas’s father and places his birth in Orkney. The research cites Revolutionary War rolls as a lead. Confirm the identity, parentage and place of origin with original records.",
+      "notes": "The compiled profile proposes John as Thomas’s father and places his birth in Orkney. The research cites Revolutionary War rolls as a lead. Confirm the identity, parentage and place of origin with original records. The compiled group reports 1778 military registration and a marriage to Elizabeth Langley on 7 November 1768. Neither claim has been independently verified.",
       "sources": [
         "fs-2mq8-1rt",
-        "research"
+        "research",
+        "fs-gzw7-61d"
       ],
       "status": "tentative",
       "private": false,
@@ -4753,13 +4759,16 @@
       "birth": "1751",
       "death": "1800",
       "place": "",
-      "notes": "Listed as a parent of Thomas Jefferson Wisehart in the linked family profile.",
+      "notes": "Listed as a parent of Thomas Jefferson Wisehart in the linked family profile. The compiled group gives a marriage date of 7 November 1768 to John W. Wisehart; the identity and date are not independently verified.",
       "sources": [
-        "fs-2mq8-1rt"
+        "fs-2mq8-1rt",
+        "fs-gzw7-61d"
       ],
       "status": "tentative",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Elizabeth Langley"
+      ]
     },
     {
       "id": "moses-mccarty",
@@ -4936,14 +4945,15 @@
       "id": "willis-wisehart-adair",
       "name": "Willis Wisehart",
       "branch": "Wisehart / McCarty",
-      "birth": "",
-      "death": "",
+      "birth": "1812 (compiled)",
+      "death": "1890 (compiled)",
       "place": "Indiana",
-      "notes": "Named among the nine children of Mary Adair in the estate of her half brother James. The heir list reports that all nine sold their shares to William Miller.",
+      "notes": "Named among the nine children of Mary Adair in the estate of her half brother James. The heir list reports that all nine sold their shares to William Miller. A compiled family group proposes this heir’s individual profile and vital years. The identity and biographical details remain provisional.",
       "sources": [
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "fs-k4jf-lx6"
       ],
       "status": "supported",
       "private": false,
@@ -4955,58 +4965,64 @@
       "id": "reuben-wisehart-adair",
       "name": "Reuben Wisehart",
       "branch": "Wisehart / McCarty",
-      "birth": "",
-      "death": "",
+      "birth": "1818 (compiled)",
+      "death": "1891 (compiled)",
       "place": "Indiana",
-      "notes": "Named among the nine children of Mary Adair in the estate of her half brother James. The heir list reports that all nine sold their shares to William Miller.",
+      "notes": "Named among the nine children of Mary Adair in the estate of her half brother James. The heir list reports that all nine sold their shares to William Miller. A compiled family group proposes this heir’s individual profile and vital years. The identity and biographical details remain provisional.",
       "sources": [
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "fs-kvjy-6rn"
       ],
       "status": "supported",
       "private": false,
       "aliases": [
         "Reuben Wiseheart",
-        "Reubin Wisehart"
+        "Reubin Wisehart",
+        "Elliot Reuben Wisehart"
       ]
     },
     {
       "id": "samuel-wisehart-adair",
       "name": "Samuel Wisehart",
       "branch": "Wisehart / McCarty",
-      "birth": "",
-      "death": "",
+      "birth": "1810 (compiled)",
+      "death": "1884 (compiled)",
       "place": "Indiana",
-      "notes": "Named among the nine children of Mary Adair in the estate of her half brother James. The heir list reports that all nine sold their shares to William Miller.",
+      "notes": "Named among the nine children of Mary Adair in the estate of her half brother James. The heir list reports that all nine sold their shares to William Miller. A compiled family group proposes this heir’s individual profile and vital years. The identity and biographical details remain provisional.",
       "sources": [
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "fs-lhc4-3vn"
       ],
       "status": "supported",
       "private": false,
       "aliases": [
-        "Samuel Wiseheart"
+        "Samuel Wiseheart",
+        "Samuel D. Wisehart"
       ]
     },
     {
       "id": "elizabeth-wisehart-adair",
       "name": "Elizabeth Wisehart",
       "branch": "Wisehart / McCarty",
-      "birth": "",
-      "death": "",
+      "birth": "1807 (compiled)",
+      "death": "1890 (compiled)",
       "place": "Indiana",
-      "notes": "Named among the nine children of Mary Adair in the estate of her half brother James. The heir list reports that all nine sold their shares to William Miller.",
+      "notes": "Named among the nine children of Mary Adair in the estate of her half brother James. The heir list reports that all nine sold their shares to William Miller. A compiled family group proposes this heir’s individual profile and vital years. Elizabeth’s proposed married surname is Lawson. The identity and biographical details remain provisional.",
       "sources": [
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "fs-k2d5-fbv"
       ],
       "status": "supported",
       "private": false,
       "aliases": [
-        "Elizabeth Wiseheart"
+        "Elizabeth Wiseheart",
+        "Elizabeth Lawson"
       ]
     },
     {
@@ -5016,11 +5032,12 @@
       "birth": "",
       "death": "",
       "place": "Indiana",
-      "notes": "Named among the nine children of Mary Adair in the estate of her half brother James. The heir list reports that all nine sold their shares to William Miller.",
+      "notes": "Named among the nine children of Mary Adair in the estate of her half brother James. The heir list reports that all nine sold their shares to William Miller. A compiled family group proposes this heir’s individual profile. The identity and biographical details remain provisional.",
       "sources": [
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "fs-phj8-323"
       ],
       "status": "supported",
       "private": false,
@@ -5032,14 +5049,15 @@
       "id": "john-wisehart-adair",
       "name": "John Wisehart",
       "branch": "Wisehart / McCarty",
-      "birth": "",
-      "death": "",
+      "birth": "1809 (compiled)",
+      "death": "1848 (compiled)",
       "place": "Indiana",
-      "notes": "Named among the nine children of Mary Adair in the estate of her half brother James. The heir list reports that all nine sold their shares to William Miller.",
+      "notes": "Named among the nine children of Mary Adair in the estate of her half brother James. The heir list reports that all nine sold their shares to William Miller. A compiled family group proposes this heir’s individual profile and vital years. The identity and biographical details remain provisional.",
       "sources": [
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "fs-l5tr-pwp"
       ],
       "status": "supported",
       "private": false,
@@ -5054,11 +5072,12 @@
       "birth": "",
       "death": "",
       "place": "Indiana",
-      "notes": "Named among the nine children of Mary Adair in the estate of her half brother James. The heir list reports that all nine sold their shares to William Miller.",
+      "notes": "Named among the nine children of Mary Adair in the estate of her half brother James. The heir list reports that all nine sold their shares to William Miller. A compiled family group proposes this heir’s individual profile. The identity and biographical details remain provisional.",
       "sources": [
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "fs-phj8-2q5"
       ],
       "status": "supported",
       "private": false,
@@ -6541,9 +6560,11 @@
         "wisehart-james-fs",
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "fs-lz2t-62k",
+        "fs-gwhx-ynf"
       ],
-      "note": "The papers identify Thomas as Mary’s husband. His paternity is inferred. Matching this Indiana heir to the Henry County man still depends on age, place and the compiled pedigree.",
+      "note": "The papers identify Thomas as Mary’s husband. His paternity is inferred. Matching this Indiana heir to the Henry County man still depends on age, place and the compiled pedigree. The compiled family group identifies them as full brothers, but does not independently establish the record match.",
       "from": "thomas-wisehart"
     },
     {
@@ -6556,9 +6577,11 @@
         "wisehart-james-fs",
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "fs-lz2t-62k",
+        "fs-gwhx-ynf"
       ],
-      "note": "The court names Mary’s child. Matching this Indiana heir to the Henry County man still depends on age, place and the compiled pedigree.",
+      "note": "The court names Mary’s child. Matching this Indiana heir to the Henry County man still depends on age, place and the compiled pedigree. The compiled family group identifies them as full brothers, but does not independently establish the record match.",
       "from": "mary-adair"
     },
     {
@@ -10283,7 +10306,8 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "fs-2mq8-1rt"
+        "fs-2mq8-1rt",
+        "fs-gzw7-61d"
       ],
       "note": "Proposed by the compiled pedigree."
     },
@@ -10293,7 +10317,8 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "fs-2mq8-1rt"
+        "fs-2mq8-1rt",
+        "fs-gzw7-61d"
       ],
       "note": "Proposed by the compiled pedigree."
     },
@@ -10327,9 +10352,11 @@
         "fs-2mq8-1rt",
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "fs-lz2t-62k",
+        "wisehart-james-fs"
       ],
-      "note": "The papers identify Thomas as Mary’s husband. His paternity is inferred. Matching this Indiana heir to the Henry County man still depends on age, place and the compiled pedigree."
+      "note": "The papers identify Thomas as Mary’s husband. His paternity is inferred. Matching this Indiana heir to the Henry County man still depends on age, place and the compiled pedigree. The compiled family group identifies them as full brothers, but does not independently establish the record match."
     },
     {
       "from": "mary-adair",
@@ -10341,9 +10368,11 @@
         "fs-2mq8-1rt",
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "fs-lz2t-62k",
+        "wisehart-james-fs"
       ],
-      "note": "The court names Mary’s child. Matching this Indiana heir to the Henry County man still depends on age, place and the compiled pedigree."
+      "note": "The court names Mary’s child. Matching this Indiana heir to the Henry County man still depends on age, place and the compiled pedigree. The compiled family group identifies them as full brothers, but does not independently establish the record match."
     },
     {
       "from": "adam-cook",
@@ -10445,7 +10474,9 @@
       "sources": [
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "fs-k4jf-lx6",
+        "fs-lz2t-62k"
       ],
       "note": "The petition and heir list name this child of Mary."
     },
@@ -10457,9 +10488,11 @@
       "sources": [
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "fs-k4jf-lx6",
+        "fs-lz2t-62k"
       ],
-      "note": "The papers identify Thomas as Mary’s husband. His paternity is inferred."
+      "note": "The papers identify Thomas as Mary’s husband. His paternity is inferred. The compiled family group also proposes Thomas as the father."
     },
     {
       "from": "mary-adair",
@@ -10469,7 +10502,9 @@
       "sources": [
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "fs-kvjy-6rn",
+        "fs-lz2t-62k"
       ],
       "note": "The petition and heir list name this child of Mary."
     },
@@ -10481,9 +10516,11 @@
       "sources": [
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "fs-kvjy-6rn",
+        "fs-lz2t-62k"
       ],
-      "note": "The papers identify Thomas as Mary’s husband. His paternity is inferred."
+      "note": "The papers identify Thomas as Mary’s husband. His paternity is inferred. The compiled family group also proposes Thomas as the father."
     },
     {
       "from": "mary-adair",
@@ -10493,7 +10530,9 @@
       "sources": [
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "fs-lhc4-3vn",
+        "fs-lz2t-62k"
       ],
       "note": "The petition and heir list name this child of Mary."
     },
@@ -10505,9 +10544,11 @@
       "sources": [
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "fs-lhc4-3vn",
+        "fs-lz2t-62k"
       ],
-      "note": "The papers identify Thomas as Mary’s husband. His paternity is inferred."
+      "note": "The papers identify Thomas as Mary’s husband. His paternity is inferred. The compiled family group also proposes Thomas as the father."
     },
     {
       "from": "mary-adair",
@@ -10517,7 +10558,9 @@
       "sources": [
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "fs-k2d5-fbv",
+        "fs-lz2t-62k"
       ],
       "note": "The petition and heir list name this child of Mary."
     },
@@ -10529,9 +10572,11 @@
       "sources": [
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "fs-k2d5-fbv",
+        "fs-lz2t-62k"
       ],
-      "note": "The papers identify Thomas as Mary’s husband. His paternity is inferred."
+      "note": "The papers identify Thomas as Mary’s husband. His paternity is inferred. The compiled family group also proposes Thomas as the father."
     },
     {
       "from": "mary-adair",
@@ -10541,7 +10586,9 @@
       "sources": [
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "fs-phj8-323",
+        "fs-lz2t-62k"
       ],
       "note": "The petition and heir list name this child of Mary."
     },
@@ -10553,9 +10600,11 @@
       "sources": [
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "fs-phj8-323",
+        "fs-lz2t-62k"
       ],
-      "note": "The papers identify Thomas as Mary’s husband. His paternity is inferred."
+      "note": "The papers identify Thomas as Mary’s husband. His paternity is inferred. The compiled family group also proposes Thomas as the father."
     },
     {
       "from": "mary-adair",
@@ -10565,7 +10614,9 @@
       "sources": [
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "fs-l5tr-pwp",
+        "fs-lz2t-62k"
       ],
       "note": "The petition and heir list name this child of Mary."
     },
@@ -10577,9 +10628,11 @@
       "sources": [
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "fs-l5tr-pwp",
+        "fs-lz2t-62k"
       ],
-      "note": "The papers identify Thomas as Mary’s husband. His paternity is inferred."
+      "note": "The papers identify Thomas as Mary’s husband. His paternity is inferred. The compiled family group also proposes Thomas as the father."
     },
     {
       "from": "mary-adair",
@@ -10589,7 +10642,9 @@
       "sources": [
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "fs-phj8-2q5",
+        "fs-lz2t-62k"
       ],
       "note": "The petition and heir list name this child of Mary."
     },
@@ -10601,9 +10656,11 @@
       "sources": [
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "fs-phj8-2q5",
+        "fs-lz2t-62k"
       ],
-      "note": "The papers identify Thomas as Mary’s husband. His paternity is inferred."
+      "note": "The papers identify Thomas as Mary’s husband. His paternity is inferred. The compiled family group also proposes Thomas as the father."
     },
     {
       "from": "george-m-wisehart",
@@ -11419,6 +11476,16 @@
         "fs-l7f9-f5g"
       ],
       "note": "The compiled family account names Elizabeth as Eleanor’s mother."
+    },
+    {
+      "from": "john-w-wisehart",
+      "to": "elizabeth-langely",
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "fs-gzw7-61d"
+      ],
+      "note": "Compiled family group reports marriage on 7 November 1768; original record needed."
     }
   ],
   "sources": [
@@ -11954,7 +12021,7 @@
       "title": "FamilySearch: James Wisehart (1807–1868)",
       "kind": "Compiled genealogy",
       "url": "https://ancestors.familysearch.org/en/29MG-8XZ/james-wisehart-1807-1868",
-      "detail": "Identifies a different Andrew Jackson Wisehart (1831–1904), brother of Nelson; do not conflate."
+      "detail": "Identifies a different Andrew Jackson Wisehart (1831–1904), brother of Nelson; do not conflate. The compiled family group identifies James as the full brother of the older Andrew (GWHX-YNF), with Thomas Wisehart and Mary Adair as their parents. This corroborates the reconstruction but is not independent proof."
     },
     {
       "id": "charity-wisehart-obit",
@@ -12619,7 +12686,7 @@
       "title": "FamilySearch · Thomas Jefferson Wisehart (2MQ8-1RT)",
       "kind": "Compiled tree",
       "url": "https://ancestors.familysearch.org/en/2MQ8-1RT",
-      "detail": "The profile lists John W Wisehart and Elizabeth Langely as parents. This is a lead for original records."
+      "detail": "The profile lists John W Wisehart and Elizabeth Langely as parents. This is a lead for original records. The compiled family group also lists nine children matching the names in the Pulaski County case, including James and the older Andrew."
     },
     {
       "id": "fs-27c7-ywq",
@@ -12647,7 +12714,7 @@
       "title": "FamilySearch · Andrew Wisehart (GWHX-YNF)",
       "kind": "Compiled tree",
       "url": "https://ancestors.familysearch.org/en/GWHX-YNF",
-      "detail": "Names Thomas and Mary, and places Andrew’s marriage to Theodosia in Hancock County in 1846."
+      "detail": "Names Thomas and Mary, and places Andrew’s marriage to Theodosia in Hancock County in 1846. The compiled family group identifies the older Andrew as James’s full brother; this is a proposed identification, not an original record."
     },
     {
       "id": "fs-l6hn-rhf",
@@ -13079,6 +13146,68 @@
       "title": "1800 U.S. census · Greenville District, South Carolina",
       "kind": "Census",
       "detail": "The research identifies a Jacob Blythe household near Rogers households. Proximity alone does not establish kinship."
+    },
+    {
+      "id": "fs-k2d5-fbv",
+      "title": "FamilySearch · Elizabeth Lawson (K2D5-FBV)",
+      "kind": "Compiled family tree",
+      "detail": "The compiled profile proposes an identity for the heir named in the Pulaski County case, grouped with Thomas Wisehart and Mary Adair. The identification and any vital dates still need independent verification.",
+      "url": "https://www.familysearch.org/tree/person/details/K2D5-FBV"
+    },
+    {
+      "id": "fs-l5tr-pwp",
+      "title": "FamilySearch · John Wisehart (L5TR-PWP)",
+      "kind": "Compiled family tree",
+      "detail": "The compiled profile proposes an identity for the heir named in the Pulaski County case, grouped with Thomas Wisehart and Mary Adair. The identification and any vital dates still need independent verification.",
+      "url": "https://www.familysearch.org/tree/person/details/L5TR-PWP"
+    },
+    {
+      "id": "fs-lhc4-3vn",
+      "title": "FamilySearch · Samuel D. Wisehart (LHC4-3VN)",
+      "kind": "Compiled family tree",
+      "detail": "The compiled profile proposes an identity for the heir named in the Pulaski County case, grouped with Thomas Wisehart and Mary Adair. The identification and any vital dates still need independent verification.",
+      "url": "https://www.familysearch.org/tree/person/details/LHC4-3VN"
+    },
+    {
+      "id": "fs-k4jf-lx6",
+      "title": "FamilySearch · Willis Wisehart (K4JF-LX6)",
+      "kind": "Compiled family tree",
+      "detail": "The compiled profile proposes an identity for the heir named in the Pulaski County case, grouped with Thomas Wisehart and Mary Adair. The identification and any vital dates still need independent verification.",
+      "url": "https://www.familysearch.org/tree/person/details/K4JF-LX6"
+    },
+    {
+      "id": "fs-kvjy-6rn",
+      "title": "FamilySearch · Elliot Reuben Wisehart (KVJY-6RN)",
+      "kind": "Compiled family tree",
+      "detail": "The compiled profile proposes an identity for the heir named in the Pulaski County case, grouped with Thomas Wisehart and Mary Adair. The identification and any vital dates still need independent verification.",
+      "url": "https://www.familysearch.org/tree/person/details/KVJY-6RN"
+    },
+    {
+      "id": "fs-phj8-323",
+      "title": "FamilySearch · Benjamin Wisehart (PHJ8-323)",
+      "kind": "Compiled family tree",
+      "detail": "The compiled profile proposes an identity for the heir named in the Pulaski County case, grouped with Thomas Wisehart and Mary Adair. The identification and any vital dates still need independent verification.",
+      "url": "https://www.familysearch.org/tree/person/details/PHJ8-323"
+    },
+    {
+      "id": "fs-phj8-2q5",
+      "title": "FamilySearch · William Wisehart (PHJ8-2Q5)",
+      "kind": "Compiled family tree",
+      "detail": "The compiled profile proposes an identity for the heir named in the Pulaski County case, grouped with Thomas Wisehart and Mary Adair. The identification and any vital dates still need independent verification.",
+      "url": "https://www.familysearch.org/tree/person/details/PHJ8-2Q5"
+    },
+    {
+      "id": "fs-gzw7-61d",
+      "title": "FamilySearch · John W. Wisehart (GZW7-61D)",
+      "kind": "Compiled family tree",
+      "detail": "Compiled profile proposes a birth in Orkney, a marriage to Elizabeth Langley in 1768, and a Revolutionary War service lead. These claims require original records.",
+      "url": "https://www.familysearch.org/tree/person/details/GZW7-61D"
+    },
+    {
+      "id": "wisehart-wayne-marriage-1831",
+      "title": "Wayne County, Indiana · James Wisehart and Sarah Fowler marriage (1831)",
+      "kind": "Reported marriage record",
+      "detail": "The marriage record is cited as 8 February 1831, in contrast to the 10 February date in Hazzard’s 1906 history. The original record should be checked."
     }
   ],
   "events": [
@@ -13328,17 +13457,18 @@
     },
     {
       "year": 1831,
-      "date": "10 February 1831",
+      "date": "8 or 10 February 1831",
       "title": "James Wisehart marries Sarah Fowler",
       "people": [
         "james-wisehart",
         "sarah-fowler"
       ],
-      "place": "",
+      "place": "Wayne County, Indiana (reported)",
       "sources": [
-        "james-wisehart-hazzard"
+        "james-wisehart-hazzard",
+        "wisehart-wayne-marriage-1831"
       ],
-      "note": "Date from Hazzard’s historical biography; original marriage record desired.",
+      "note": "The reported county marriage record gives 8 February; Hazzard’s biography gives 10 February. Obtain the original record.",
       "kind": "Marriage"
     },
     {
@@ -14387,14 +14517,22 @@
         "john-wisehart-adair",
         "william-wisehart-adair"
       ],
-      "detail": "Yes. The petition calls her Polly and the heir list calls her Mary. Both identify Thomas as her husband and name the same nine children. Her half brother James Adair was distinct from the father in the marriage abstract.",
+      "detail": "Yes. The petition calls her Polly and the heir list calls her Mary. Both identify Thomas as her husband and name the same nine children. Her half brother James Adair was distinct from the father in the marriage abstract. A compiled family group lists the same nine names and supplies individual profile leads. The exact identities and vital years are not all independently verified.",
       "next": "See “Wisehart branches on both sides” for the separate question of which Indiana men these were.",
       "sources": [
         "wisehart",
         "adair",
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "fs-lz2t-62k",
+        "fs-k2d5-fbv",
+        "fs-l5tr-pwp",
+        "fs-lhc4-3vn",
+        "fs-k4jf-lx6",
+        "fs-kvjy-6rn",
+        "fs-phj8-323",
+        "fs-phj8-2q5"
       ],
       "status": "resolved"
     },
@@ -14548,7 +14686,7 @@
         "thomas-wisehart",
         "mary-adair"
       ],
-      "detail": "The Cole and Scott spouses were likely third cousins once removed. The Adair estate papers name James and Andrew as sons of Mary Adair. If they were the two Henry County men and Thomas fathered both, Nelson and George were first cousins. One line runs four generations to Mary and the other five. The court file gives Indiana but omits spouses and counties. The two 1820 Wayne County entries could describe different households or duplicate counts. Both leave the boys unnamed and place the adult couple in age brackets younger than the ages implied by one compiled reconstruction.",
+      "detail": "The Cole and Scott spouses were likely third cousins once removed: one line runs four generations to Mary Adair, the other five. The 1848 Pulaski County estate papers establish that Mary had sons named James and Andrew among her nine children. The linked FamilySearch profiles group James (29MG-8XZ) and the older Andrew (GWHX-YNF) as full brothers, consistent with the heir list. George’s obituary names Andrew and Dosie. If the heirs were the two Henry County men and Thomas fathered both, Nelson and George were first cousins. This is a strong working reconstruction, but the court file names Indiana without spouses or counties, and the compiled profiles do not independently prove the identities or paternity. Two 1820 Wayne County entries may represent distinct households or duplicate counts; neither names the boys, and both give adult ages younger than one compiled reconstruction.",
       "next": "Look for the reported sale to William Miller in Pulaski County assignments and Henry County deeds around 1845–48, starting with the Henry County grantor indexes. A residence or a signature with Sarah or Dosie could identify each heir.",
       "sources": [
         "rosa-wisehart-tree",
@@ -14574,7 +14712,8 @@
         "adair-heirs-12",
         "adair-heirs-3",
         "adair-heirs-44",
-        "henry-county-deed-indexes"
+        "henry-county-deed-indexes",
+        "fs-lz2t-62k"
       ],
       "status": "open"
     },
@@ -14659,12 +14798,13 @@
         "james-wisehart",
         "sarah-fowler"
       ],
-      "detail": "Hazzard’s 1906 biography disagrees with the prior compiled birth/death dates; both versions are preserved.",
+      "detail": "Hazzard’s 1906 biography disagrees with the prior compiled birth/death dates; both versions are preserved. The reported Wayne County marriage record dates their marriage to 8 February 1831, versus 10 February in Hazzard.",
       "next": "Compare cemetery, probate, church and marriage records.",
       "sources": [
         "james-wisehart-hazzard",
         "scottwiki",
-        "wisehart"
+        "wisehart",
+        "wisehart-wayne-marriage-1831"
       ],
       "status": "conflict"
     },

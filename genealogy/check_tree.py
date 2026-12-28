@@ -31,7 +31,9 @@ def check(browser, base, width, height):
     errors = []
     page.on("pageerror", lambda error: errors.append(str(error)))
     page.set_default_timeout(6000)
-    page.goto(base + "#tree/mary-adair/descendants")
+    page.goto(base + "#tree/mary-adair?dir=descendants")
+    expect(page.locator("[data-dir=descendants]")).to_have_attribute("aria-pressed", "true")
+    assert "/descendants" in page.url
     options_toggle = page.locator("#tree-options-toggle")
     depth = page.locator("#depth")
     if narrow:
@@ -90,6 +92,14 @@ def check(browser, base, width, height):
     assert page.locator("#tree-viewport").evaluate(
         "v => v.scrollWidth <= v.clientWidth && v.scrollHeight <= v.clientHeight"
     )
+    smaller = {"width": 320, "height": 568} if narrow else {"width": 1000, "height": 500}
+    page.set_viewport_size(smaller)
+    page.wait_for_function("""() => {
+        const v = document.querySelector('#tree-viewport');
+        return v.scrollWidth <= v.clientWidth && v.scrollHeight <= v.clientHeight;
+    }""")
+    assert "zoom=fit" in page.url
+    page.set_viewport_size({"width": width, "height": height})
     assert export(page) == normal
     saved = page.url
     page.click("[data-dir=ancestors]")
@@ -131,3 +141,4 @@ if __name__ == "__main__":
             check(browser, f"http://127.0.0.1:{server.server_port}/", width, height)
         browser.close()
         server.shutdown()
+

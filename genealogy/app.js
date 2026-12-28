@@ -328,8 +328,11 @@ function restoreRoute(initial = false) {
       : P.has("family")
         ? "family"
         : data.branches[0].root;
-    state.direction = direction === "descendants" ? "descendants" : "ancestors";
-    if (view === "tree") readTreeOptions(query);
+    if (view === "tree") {
+      const dir = direction || new URLSearchParams(query).get("dir");
+      state.direction = dir === "descendants" ? "descendants" : "ancestors";
+      readTreeOptions(query);
+    }
   }
   $("#suggestions").hidden = true;
   $("#global-search").value = "";
@@ -404,6 +407,7 @@ function renderNav() {
     .join("");
 }
 function render(timelineEventKey) {
+  if (state.view !== "tree") treeFitObserver.disconnect();
   main.scrollTop = 0;
   renderNav();
   setHash();
@@ -551,7 +555,11 @@ function treeNode(id, level, path = []) {
   return `<div class="pedigree"><div class="family-node"><button class="tree-card ${st} ${state.selected === id ? "active" : ""}" data-person="${esc(id)}" style="--branch:${color(p.branch)}" title="${esc(p.name)}: view record">${st === "conflict" ? '<span class="node-status" title="Conflicting evidence">!</span>' : st === "tentative" ? '<span class="node-status" title="Tentative">?</span>' : ""}<span class="person-name">${esc(p.name)}</span><span class="person-years">${esc(p.private ? "Recent generation" : lifesp(p))}</span>${p.place ? `<span class="person-place">${esc(p.place)}</span>` : ""}</button>${level >= state.depth && valid.length ? `<button class="more-node" data-focus="${esc(id)}" data-direction="${state.direction}" title="Continue from this person">+${valid.length} ›</button>` : ""}</div>${descendants.length ? `<div class="offspring">${descendants.map((l) => `<div class="link-branch ${l.status === "supported" ? "" : "tentative"}" title="${esc(l.note || evidence(l.status))}">${treeNode(l.id, level + 1, [...path, id])}</div>`).join("")}</div>` : ""}</div>`;
 }
 let treeOptionsOpen = false;
+const treeFitObserver = new ResizeObserver(([{ target }]) => {
+  if (state.fit && target.isConnected) fitTree(target);
+});
 function renderTree() {
+  treeFitObserver.disconnect();
   const p = P.get(state.focus);
   const historical = data.people.filter((x) => !x.private).length;
   const actions = `<div class="tree-actions">
@@ -608,7 +616,7 @@ function renderTree() {
   $("#tree-count").textContent =
     `${$$(".tree-card").length} visible positions · ${state.direction === "ancestors" ? "earlier generations extend to the right" : "later generations extend to the right"}`;
   function positionTree() {
-    if (state.fit) fitTree();
+    if (state.fit) fitTree(v);
     else {
       applyZoom();
       if (state.pan) {
@@ -624,6 +632,8 @@ function renderTree() {
   // and debounce continuous drags to avoid flooding the browser history API.
   let lastX, lastY, pending;
   positionTree();
+  // The desktop inspector changes the available width without a window resize.
+  treeFitObserver.observe(v, { box: "border-box" });
   function savePan() {
     clearTimeout(pending);
     if (
@@ -776,17 +786,17 @@ function centerTree() {
     v.scrollTop + rr.top - vr.top - (v.clientHeight - rr.height) / 2,
   );
 }
-function fitTree() {
-  const v = $("#tree-viewport"),
-    s = $(".tree-scale"),
+function fitTree(v) {
+  const s = v.querySelector(".tree-scale"),
     pad = getComputedStyle(s.parentElement);
+  const width =
+    v.clientWidth - parseFloat(pad.paddingLeft) - parseFloat(pad.paddingRight) - 2;
+  const height =
+    v.clientHeight - parseFloat(pad.paddingTop) - parseFloat(pad.paddingBottom) - 2;
+  if (width <= 0 || height <= 0) return;
   s.style.zoom = 1;
   const box = s.getBoundingClientRect();
-  state.zoom = Math.min(
-    1,
-    (v.clientWidth - 2 * parseFloat(pad.paddingLeft) - 2) / box.width,
-    (v.clientHeight - 2 * parseFloat(pad.paddingTop) - 2) / box.height,
-  );
+  state.zoom = Math.min(1, width / box.width, height / box.height);
   applyZoom();
   // Remeasure after text wraps and borders round at the new zoom.
   for (

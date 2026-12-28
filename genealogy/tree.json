@@ -757,11 +757,16 @@
       "sources": [
         "wisehart",
         "scottwiki",
-        "wisehart-history911"
+        "wisehart-history911",
+        "wisehart-fall1850",
+        "wisehart-fall1860",
+        "james-wisehart-hazzard"
       ],
       "status": "conflict",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Nelson Wiseheart"
+      ]
     },
     {
       "id": "nancy-mccarty",
@@ -800,11 +805,17 @@
         "wisehart",
         "adair",
         "scottwiki",
-        "james-wisehart-hazzard"
+        "james-wisehart-hazzard",
+        "wisehart-fall1850",
+        "wisehart-fall1860",
+        "wisehart-james-fs",
+        "fs-2mq8-1rt"
       ],
       "status": "conflict",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "James Wiseheart"
+      ]
     },
     {
       "id": "sarah-fowler",
@@ -813,13 +824,15 @@
       "birth": "1812-03-07",
       "death": "1890-06-29 or 1890-06-30",
       "place": "Virginia or New York",
-      "notes": "1884 biography reports Virginia native, online tree says New York; parents unproved. Hazzard’s history gives 29 June 1890 rather than 30 June in the compilation.",
+      "notes": "Two census entries in the same family, in 1850 and 1860, favor New York over Virginia as reported in Nelson’s 1884 biography. Parents unproved. Hazzard gives 29 June 1890 for her death, one day earlier than the compilation.",
       "sources": [
         "wisehart",
         "scottwiki",
         "james-wisehart-hazzard",
         "fs-l2wr-1s1",
-        "fowler-wiki"
+        "fowler-wiki",
+        "wisehart-fall1850",
+        "wisehart-fall1860"
       ],
       "status": "conflict",
       "private": false,
@@ -832,14 +845,20 @@
       "birth": "",
       "death": "",
       "place": "Virginia",
-      "notes": "Marriage abstract records Thomas and Mary 27 Jul 1805. Link to James F. is a working hypothesis.",
+      "notes": "Thomas married Mary Addair in Montgomery County, Virginia, in 1805. An 1810 household near two James Adair entries has three unnamed boys under ten. The 1820 Wayne County schedules have two possible entries with different counts. Neither proves James or Andrew was his son.",
       "sources": [
         "adair",
-        "fs-2mq8-1rt"
+        "fs-2mq8-1rt",
+        "wisehart-va1810",
+        "wisehart-in1820a",
+        "wisehart-in1820b",
+        "wayne1820-index"
       ],
       "status": "tentative",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Thomas Wiseheart"
+      ]
     },
     {
       "id": "mary-adair",
@@ -848,9 +867,11 @@
       "birth": "",
       "death": "",
       "place": "Virginia",
-      "notes": "Marriage abstract names father James Addair, but link to James F. Wisehart is not yet proved.",
+      "notes": "The marriage abstract names her father James Addair. James Adair Sr. and Jr. both appear near Thomas in 1810. The page does not identify her father or her children.",
       "sources": [
-        "adair"
+        "adair",
+        "wisehart-va1810",
+        "fs-2mq8-1rt"
       ],
       "status": "tentative",
       "private": false,
@@ -2490,7 +2511,7 @@
       "birth": "1899-05-10",
       "death": "1979-10-22",
       "place": "near Mechanicsburg, Indiana",
-      "notes": "Mother of James, confirmed by obituary. Proposed parents remain provisional. Possible shared Wisehart ancestry with the Reynolds/Wisehart side not established. The 1950 census lists Rosa E., age 50. The 1920 newspaper license notice spells her given name Risa (indexed Rise). George Wisehart’s obituary names his daughter Mrs. Rosie Cole; the 1920 notices for George’s wife corroborate the household but do not establish her maiden name.",
+      "notes": "Mother of James, confirmed by obituary. Her mother’s maiden name remains provisional. Possible shared Wisehart ancestry with the Reynolds/Wisehart side not established. The 1950 census lists Rosa E., age 50. The 1920 newspaper license notice spells her given name Risa (indexed Rise). George Wisehart’s obituary names his daughter Mrs. Rosie Cole; the 1920 notices for George’s wife corroborate the household but do not establish her maiden name.",
       "sources": [
         "jamescole-obit",
         "jackiecole-obit",
@@ -2675,17 +2696,21 @@
       "birth": "c. 1860–1861",
       "death": "1936",
       "place": "Indiana",
-      "notes": "Compiled tree proposes he was Rosa Etta's father. Cannot be George Wisehart born about 1840, reportedly deceased 1850. No shared ancestor between the Wisehart lines is established. The obituary published 25 May 1936 identifies his parents as Andrew and Dosie and daughter as Rosie Cole. Exact middle name remains from compilation; obituary age 75. Buried Mechanicsburg Cemetery after a Methodist Episcopal funeral.",
+      "notes": "His 1936 obituary names his parents Andrew and Dosie and his daughter Rosie Cole. The compiled profile links George to an infant Matthew in July 1860 but gives a September 1860 birth. The two claims cannot both be right. His exact birth date and identification as Matthew remain open.",
       "sources": [
         "rosa-wisehart-tree",
         "george-wisehart-obit",
         "george-wisehart-funeral",
         "mrs-wisehart-obit-a",
-        "mrs-wisehart-obit-b"
+        "mrs-wisehart-obit-b",
+        "wisehart-harrison1860",
+        "fs-gwhg-9kq"
       ],
       "status": "supported",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "George Matthew Wiseheart"
+      ]
     },
     {
       "id": "mary-carter",
@@ -3052,17 +3077,21 @@
       "birth": "c. 1814 (candidate)",
       "death": "1903 (candidate)",
       "place": "Hancock County, Indiana",
-      "notes": "Named as George Wisehart’s father in the 1936 obituary. A compilation proposes Andrew Jackson Wisehart who married Docia Finney in 1846; dates and exact identity remain tentative; distinct from Nelson’s younger brother Andrew.",
+      "notes": "George’s obituary names Andrew and Dosie. The 1860 Harrison Township household of Andrew Wiseheart, 46, born in Indiana, and Doria is a strong match. Nelson’s brother Jackson was only 14 at the time of the proposed 1846 marriage. The link from this older Andrew to Thomas and Mary remains unproved.",
       "sources": [
         "george-wisehart-obit",
         "wisehart-compilation",
         "wisehart-james-fs",
-        "fs-gwhx-ynf"
+        "fs-gwhx-ynf",
+        "wisehart-harrison1860",
+        "fs-kc1j-pm9",
+        "fs-2mq8-1rt"
       ],
       "status": "tentative",
       "private": false,
       "aliases": [
-        "Andrew Jackson Wisehart"
+        "Andrew Jackson Wisehart",
+        "Andrew Wiseheart"
       ]
     },
     {
@@ -3072,11 +3101,12 @@
       "birth": "",
       "death": "",
       "place": "Indiana",
-      "notes": "Dosie in the obituary. A compiled profile proposes Theodosia Finney, while a linked marriage index calls George’s mother Docia Rogers. Verify the original records.",
+      "notes": "George’s obituary calls his mother Dosie. The 1860 entry appears to read Doria, 36, born in North Carolina. The proposed Theodosia Finney was reportedly born in 1832, about eight years later than that age implies. George’s marriage index gives Docia Rogers. Her maiden name remains unsettled.",
       "sources": [
         "george-wisehart-obit",
         "wisehart-compilation",
-        "fs-gwhx-ysw"
+        "fs-gwhx-ysw",
+        "wisehart-harrison1860"
       ],
       "status": "tentative",
       "private": false,
@@ -3085,7 +3115,9 @@
         "Dosia Finney",
         "Docia Finney",
         "Docia Rogers",
-        "Docia Wisehart"
+        "Docia Wisehart",
+        "Doria Wiseheart",
+        "Doria Wisehart"
       ]
     },
     {
@@ -3095,15 +3127,20 @@
       "birth": "1831",
       "death": "1904",
       "place": "Indiana",
-      "notes": "Reported brother of Nelson. Distinct from the older Andrew proposed as George Wisehart’s father; do not infer a common ancestor.",
+      "notes": "Jackson, 18, appears with Nelson, 11, in 1850. Hazzard names both as sons of James and Sarah. The compiled profile identifies Jackson as Andrew Jackson, born 4 November 1831, who married Christina Brattain in 1853. He is distinct from the older Andrew in Harrison Township.",
       "sources": [
         "wisehart-james-fs",
-        "scottwiki"
+        "scottwiki",
+        "wisehart-fall1850",
+        "fs-kc1j-pm9",
+        "james-wisehart-hazzard"
       ],
       "status": "tentative",
       "private": false,
       "aliases": [
-        "Andrew Wisehart"
+        "Andrew Wisehart",
+        "Jackson Wiseheart",
+        "Jackson Wisehart"
       ]
     },
     {
@@ -5285,7 +5322,10 @@
       "type": "parent",
       "status": "supported",
       "sources": [
-        "wisehart"
+        "wisehart",
+        "wisehart-fall1850",
+        "james-wisehart-hazzard",
+        "wisehart-fall1860"
       ],
       "note": "",
       "from": "james-wisehart"
@@ -5295,7 +5335,10 @@
       "type": "parent",
       "status": "supported",
       "sources": [
-        "wisehart"
+        "wisehart",
+        "wisehart-fall1850",
+        "james-wisehart-hazzard",
+        "wisehart-fall1860"
       ],
       "note": "",
       "from": "sarah-fowler"
@@ -5305,9 +5348,11 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "adair"
+        "adair",
+        "fs-2mq8-1rt",
+        "wisehart-james-fs"
       ],
-      "note": "Marriage abstract does not prove James's parentage.",
+      "note": "The compiled tree proposes this parent. The marriage and early censuses do not name this son.",
       "from": "thomas-wisehart"
     },
     {
@@ -5315,9 +5360,11 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "adair"
+        "adair",
+        "fs-2mq8-1rt",
+        "wisehart-james-fs"
       ],
-      "note": "Marriage abstract does not prove James's parentage.",
+      "note": "The compiled tree proposes this parent. The marriage and early censuses do not name this son.",
       "from": "mary-adair"
     },
     {
@@ -7749,9 +7796,12 @@
       "status": "tentative",
       "sources": [
         "wisehart-james-fs",
-        "scottwiki"
+        "scottwiki",
+        "wisehart-fall1850",
+        "james-wisehart-hazzard",
+        "fs-kc1j-pm9"
       ],
-      "note": "Compiled records."
+      "note": "Hazzard names Jackson as a son. The identification as Andrew Jackson relies on a compiled profile."
     },
     {
       "from": "sarah-fowler",
@@ -7760,9 +7810,12 @@
       "status": "tentative",
       "sources": [
         "wisehart-james-fs",
-        "scottwiki"
+        "scottwiki",
+        "wisehart-fall1850",
+        "james-wisehart-hazzard",
+        "fs-kc1j-pm9"
       ],
-      "note": "Compiled records."
+      "note": "Hazzard names Jackson as a son. The identification as Andrew Jackson relies on a compiled profile."
     },
     {
       "from": "charity-wisehart",
@@ -9070,9 +9123,10 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "fs-gwhx-ynf"
+        "fs-gwhx-ynf",
+        "fs-2mq8-1rt"
       ],
-      "note": "Possible shared ancestors on both sides of the Cole family. The identification of Andrew is uncertain."
+      "note": "The compiled tree proposes this parent. The marriage and early censuses do not name this son."
     },
     {
       "from": "mary-adair",
@@ -9080,9 +9134,10 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "fs-gwhx-ynf"
+        "fs-gwhx-ynf",
+        "fs-2mq8-1rt"
       ],
-      "note": "Possible shared ancestors on both sides of the Cole family. The identification of Andrew is uncertain."
+      "note": "The compiled tree proposes this parent. The marriage and early censuses do not name this son."
     },
     {
       "from": "adam-cook",
@@ -9416,7 +9471,8 @@
       "id": "adair",
       "title": "Montgomery County, VA marriage abstract, FHL film 32633, p.108",
       "kind": "Derivative marriage abstract",
-      "detail": "Thomas Wisehart and Mary Addair, 27 July 1805; Mary's father James. Their parentage of James F. still unproved."
+      "detail": "Thomas Wisehart and Mary Addair, 27 July 1805; Mary's father James. Their parentage of James F. still unproved.",
+      "url": "https://www.werelate.org/wiki/Family%3AThomas_Wisehart_and_Mary_Adair_%281%29"
     },
     {
       "id": "research",
@@ -9730,7 +9786,7 @@
       "title": "Hazzard’s History of Henry County, vol. 1 (1906), pp. 256–257",
       "kind": "Historical biography",
       "url": "https://blockbefore.com/in/history-henry-county-1906-059-infantry-henry-in.html",
-      "detail": "Describes James as justice of the peace and host of Methodist preachers; gives birth 25 March 1807, death 2 October 1868, marriage 10 February 1831 and Sarah’s death 29 June 1890."
+      "detail": "Describes James as justice of the peace and host of Methodist preachers; gives birth 25 March 1807, death 2 October 1868, marriage 10 February 1831 and Sarah’s death 29 June 1890. Lists both Jackson and Nelson as sons and notes Jackson lived in Iowa and Georgia."
     },
     {
       "id": "nancy-wisehart-obit",
@@ -10438,6 +10494,69 @@
       "kind": "Compiled tree",
       "url": "https://ancestors.familysearch.org/en/LHWK-7KQ",
       "detail": "The profile lists Edward McMullin and Sarah Jane Robinson as parents. This is a lead for original records."
+    },
+    {
+      "id": "wisehart-va1810",
+      "title": "1810 · Montgomery County, Virginia, p. 611",
+      "kind": "Federal census image",
+      "url": "https://archive.org/details/populationschedu0070unix/page/n57/mode/1up",
+      "detail": "Thomas Wisehart appears two entries below James Adair Sr. James Adair Jr. and Benjamin Wisehart appear on the page. The three boys under ten are unnamed."
+    },
+    {
+      "id": "wisehart-in1820a",
+      "title": "1820 · Wayne County, Indiana, p. 173",
+      "kind": "Federal census image",
+      "url": "https://archive.org/details/populationsc18200015unit/page/n102/mode/1up",
+      "detail": "Thomas Wisehart entry. The transcription counts 5 boys under ten and two aged 10–15. Neither child can be identified by name."
+    },
+    {
+      "id": "wisehart-in1820b",
+      "title": "1820 · Wayne County, Indiana, p. 225",
+      "kind": "Federal census image",
+      "url": "https://archive.org/details/populationsc18200015unit/page/n128/mode/1up",
+      "detail": "Thomas Wisehart entry. The transcription counts 3 boys under ten and two aged 10–15. Neither child can be identified by name."
+    },
+    {
+      "id": "wisehart-fall1850",
+      "title": "1850 · Fall Creek Township, Henry County, Indiana, p. 309A",
+      "kind": "Federal census image",
+      "url": "https://archive.org/details/7thcensus0151unit/page/n280/mode/1up",
+      "detail": "8 August, lines 32–42. James and Sarah Wiseheart with Jackson, 18, and Nelson, 11. James was born in Virginia and Sarah in New York."
+    },
+    {
+      "id": "wisehart-fall1860",
+      "title": "1860 · Fall Creek Township, Henry County, Indiana, family 76",
+      "kind": "Federal census image",
+      "url": "https://archive.org/details/populationschedu266unit/page/n340/mode/1up",
+      "detail": "16 July, lines 28–37. James and Sarah with Nelson, 21. Birthplaces agree with 1850."
+    },
+    {
+      "id": "wisehart-harrison1860",
+      "title": "1860 · Harrison Township, Henry County, Indiana, family 178",
+      "kind": "Federal census image",
+      "url": "https://archive.org/details/populationschedu266unit/page/n400/mode/1up",
+      "detail": "31 July, dwelling 1318, lines 14–21. Andrew Wiseheart, 46, Doria, 36, Nancy, Thomas, Mary, James, Lucinda and an infant Matthew."
+    },
+    {
+      "id": "fs-kc1j-pm9",
+      "title": "FamilySearch · Andrew Jackson Wisehart (1831–1904)",
+      "kind": "Compiled genealogy",
+      "url": "https://ancestors.familysearch.org/en/KC1J-PM9",
+      "detail": "Reports a birth on 4 November 1831 and marriage to Christina Brattain on 10 March 1853. The Iowa census lead fits Hazzard’s account of Jackson."
+    },
+    {
+      "id": "fs-gwhg-9kq",
+      "title": "FamilySearch · George Matthew Wisehart",
+      "kind": "Compiled genealogy",
+      "url": "https://ancestors.familysearch.org/en/GWHG-9KQ",
+      "detail": "Links the infant Matthew to George while dating George’s birth after the 1860 census visit."
+    },
+    {
+      "id": "wayne1820-index",
+      "title": "Wayne County, Indiana, 1820 household transcription",
+      "kind": "Census transcription",
+      "url": "https://genealogytrails.com/ind/wayne/1820census.html",
+      "detail": "Two Thomas Wisehart entries on pages 173 and 225. The under-ten male counts differ."
     }
   ],
   "events": [
@@ -10779,6 +10898,23 @@
       "kind": "Migration"
     },
     {
+      "year": 1850,
+      "date": "8 Aug 1850",
+      "title": "Jackson and Nelson in James and Sarah’s household",
+      "place": "Fall Creek Township, Henry County, Indiana",
+      "people": [
+        "james-wisehart",
+        "sarah-fowler",
+        "andrew-wisehart-nelson",
+        "nelson-wisehart"
+      ],
+      "sources": [
+        "wisehart-fall1850"
+      ],
+      "kind": "Census",
+      "note": "8 August, lines 32–42. James and Sarah Wiseheart with Jackson, 18, and Nelson, 11. James was born in Virginia and Sarah in New York."
+    },
+    {
       "year": 1858,
       "date": "26 Aug 1858",
       "title": "David Nelson marries Lilah Rodgers",
@@ -10792,6 +10928,36 @@
       ],
       "note": "",
       "kind": "Marriage"
+    },
+    {
+      "year": 1860,
+      "date": "16 Jul 1860",
+      "title": "Nelson is still in James and Sarah’s household",
+      "place": "Fall Creek Township, Henry County, Indiana",
+      "people": [
+        "james-wisehart",
+        "sarah-fowler",
+        "nelson-wisehart"
+      ],
+      "sources": [
+        "wisehart-fall1860"
+      ],
+      "kind": "Census",
+      "note": "16 July, lines 28–37. James and Sarah with Nelson, 21. Birthplaces agree with 1850."
+    },
+    {
+      "year": 1860,
+      "date": "31 Jul 1860",
+      "title": "Andrew Wiseheart’s household includes an infant Matthew",
+      "place": "Harrison Township, Henry County, Indiana",
+      "people": [
+        "andrew-wisehart-george"
+      ],
+      "sources": [
+        "wisehart-harrison1860"
+      ],
+      "kind": "Census",
+      "note": "31 July, dwelling 1318, lines 14–21. Andrew Wiseheart, 46, Doria, 36, Nancy, Thomas, Mary, James, Lucinda and an infant Matthew."
     },
     {
       "year": 1863,
@@ -11761,10 +11927,12 @@
         "charity-wisehart",
         "nelson-wisehart",
         "andrew-wisehart-nelson",
-        "james-wisehart"
+        "james-wisehart",
+        "thomas-wisehart",
+        "mary-adair"
       ],
-      "detail": "The older Andrew and James may have been brothers. If so, George Matthew Wisehart and Nelson Wisehart were first cousins. The marriage index also reports Docia Rogers.",
-      "next": "Check the two Andrew households separately. Compare the 1846 marriage return, George’s marriage and the Thomas Wisehart estate before treating the link as proved.",
+      "detail": "If the older Andrew and James were full brothers, George Matthew and Nelson were first cousins. The Cole and Scott spouses would be third cousins once removed, four and five generations from the proposed common couple. The 1850 and 1860 households distinguish the older Andrew from Nelson’s brother Jackson. The 1810 and 1820 censuses do not name the boys.",
+      "next": "Check Henry County estate distributions and deeds for Thomas (about 1844) and Mary (about 1845) identifying James and Andrew as children. Search Wiseheart, Wisehart, Wisheart and Wishart.",
       "sources": [
         "rosa-wisehart-tree",
         "wisehart",
@@ -11774,7 +11942,18 @@
         "wisehart-compilation",
         "wisehart-james-fs",
         "fs-gwhx-ynf",
-        "fs-gwhx-ysw"
+        "fs-gwhx-ysw",
+        "fs-2mq8-1rt",
+        "wisehart-va1810",
+        "wisehart-in1820a",
+        "wisehart-in1820b",
+        "wayne1820-index",
+        "wisehart-fall1850",
+        "wisehart-fall1860",
+        "wisehart-harrison1860",
+        "fs-kc1j-pm9",
+        "james-wisehart-hazzard",
+        "adair"
       ],
       "status": "open"
     },
@@ -12007,6 +12186,23 @@
       "detail": "The profile matches the 1912 birth and wedding information. Its proposed parents lead to the Kansas state census.",
       "next": "Inspect the 1895 Clay County schedule under Rossetta Kerr, J L Kerr and Maria Kerr, then the 1902 county marriage.",
       "status": "open"
+    },
+    {
+      "title": "Was the infant Matthew the later George Matthew Wisehart?",
+      "people": [
+        "andrew-wisehart-george",
+        "dosie-wisehart",
+        "george-m-wisehart"
+      ],
+      "detail": "Matthew appears in July 1860. The compiled September 1860 birth falls after that census. Doria’s reported age also differs from the proposed 1832 birth for Theodosia.",
+      "next": "Compare the 1870 and 1880 households with George’s marriage and death records. Check the original Finney and Rogers entries.",
+      "sources": [
+        "wisehart-harrison1860",
+        "fs-gwhg-9kq",
+        "george-wisehart-obit",
+        "fs-gwhx-ysw"
+      ],
+      "status": "conflict"
     }
   ],
   "branches": [
@@ -12079,6 +12275,6 @@
       "label": "Keesling / Olinger"
     }
   ],
-  "sourceModified": "2026-12-27T18:23:19.658Z",
-  "sourceSha256": "f37692c9cfedcbe9f17fd782a2e4884269d736b430ab6835a4932f064d158f34"
+  "sourceModified": "2026-12-28T00:43:58.754Z",
+  "sourceSha256": "f879083d52b04c6b51525c91f6284eca5f40d39b670ab0b696ceae73f78f7a46"
 }

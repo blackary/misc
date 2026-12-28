@@ -44,17 +44,36 @@ def main():
             print(f"- {section}: +{len(b.keys()-a.keys())} / ~{changed} / -{len(a.keys()-b.keys())}")
         return
     patch = json.loads(args.patch.read_bytes())
-    if not isinstance(patch, dict) or not patch.get("id"):
+    if (
+        not isinstance(patch, dict)
+        or not isinstance(patch.get("id"), str)
+        or not patch["id"]
+    ):
         parser.error("Expected a person object with id")
-    if patch.keys() - set().union(*(p.keys() for p in data["people"])):
+    try:
+        from check_schema import validate_schema
+    except ModuleNotFoundError as error:
+        if error.name != "jsonschema":
+            raise
+        parser.error(
+            'Install the Atlas schema validator with python -m pip install "jsonschema==4.26.0"'
+        )
+    schema = json.loads(TREE.with_name("tree.schema.json").read_text(encoding="utf-8"))
+    allowed_fields = schema["properties"]["people"]["items"]["properties"]
+    if patch.keys() - allowed_fields.keys():
         parser.error("Unexpected person fields")
     person = next((p for p in data["people"] if p["id"] == patch["id"]), None)
     if person is None:
         person = {}
         data["people"].append(person)
+    original = person.copy()
     person.update(sorted(patch.items()))
-    validate(data)
-    if args.write:
+    try:
+        validate_schema(schema, data)
+        validate(data)
+    except ValueError as error:
+        parser.exit(1, f"{error}\n")
+    if args.write and person != original:
         if TREE.read_bytes() != raw:
             parser.error("Atlas changed during validation")
         tmp = TREE.with_suffix(".json.tmp")

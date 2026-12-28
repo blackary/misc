@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Blackwood family atlas",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "description": "Historical family research, with evidence and working hypotheses distinguished.",
   "people": [
     {
@@ -10975,6 +10975,34 @@
       "kind": "Federal census",
       "detail": "22 June, family 153, lines 45–48. George, Mary, Goldie and Rosie Wiseheart. NARA T623, roll 377.",
       "url": "https://archive.org/details/12thcensusofpopu377unit/page/n219/mode/1up"
+    },
+    {
+      "id": "clay-kansas-marriage-registers",
+      "title": "Kansas Historical Society · Clay County marriage registers",
+      "kind": "Archive catalog",
+      "url": "https://www.kansashistory.gov/archives/197428",
+      "detail": "Series 197428 covers 1885–1911, including the year of Robert and Rosetta’s reported wedding."
+    },
+    {
+      "id": "kansas-county-marriages-1855-1911",
+      "title": "FamilySearch · Kansas County Marriages, 1855–1911",
+      "kind": "Record collection",
+      "url": "https://www.familysearch.org/en/search/collection/1851040",
+      "detail": "Includes Clay County registers. Search both Kerr and Blackwood for the reported 1902 wedding."
+    },
+    {
+      "id": "kansas-death-registration",
+      "title": "Kansas Historical Society · state death registration",
+      "kind": "Archive guide",
+      "url": "https://www.kansashistory.gov/p/research-faq/14165",
+      "detail": "Kansas began state death registration on July 1, 1911. The guide points to a way to check the reported April 1913 death."
+    },
+    {
+      "id": "henry-county-deed-indexes",
+      "title": "Indiana Archives · Henry County deed and probate finding aid",
+      "kind": "Archive guide",
+      "url": "https://www.in.gov/dA/62d7388651/Henry-microfilm-final.pdf?language_id=1",
+      "detail": "The grantor indexes on films 1901909 (item 2) and 1901910 may help locate the reported sale of the Wisehart heirs’ interests."
     }
   ],
   "events": [
@@ -12123,7 +12151,7 @@
         "earl-wright"
       ],
       "detail": "The dates of 27 March 1879 and 5 May 1957 match Earl Wright’s profile exactly. A mix-up is likely. The 1912 book identifies Rosetta by name, giving Idana and 28 January 1879. Her memorial and compiled profile give 20 April 1913.",
-      "next": "Confirm with a Clay County marriage entry and a 1913 death return.",
+      "next": "Check the Clay County registers for the reported September 3, 1902 marriage. Look for a Kansas death certificate and a late April 1913 Clay Center newspaper notice that may name relatives.",
       "sources": [
         "mcc",
         "kerr",
@@ -12131,7 +12159,10 @@
         "rosetta-memorial",
         "fs-lvp5-y17",
         "fs-l6yf-fnk",
-        "mcc-page93"
+        "mcc-page93",
+        "clay-kansas-marriage-registers",
+        "kansas-county-marriages-1855-1911",
+        "kansas-death-registration"
       ],
       "status": "conflict"
     },
@@ -12402,8 +12433,8 @@
         "thomas-wisehart",
         "mary-adair"
       ],
-      "detail": "The Cole and Scott spouses were likely third cousins once removed. The Adair estate papers name James and Andrew as sons of Mary Adair. If they were the two Henry County men and Thomas fathered both, Nelson and George were first cousins. One line runs four generations to Mary and the other five. The court file gives Indiana but omits spouses and counties.",
-      "next": "Look for the reported sale to William Miller in Pulaski County assignments and Henry County deeds around 1845–48. A residence or a signature with Sarah or Dosie could identify each heir.",
+      "detail": "The Cole and Scott spouses were likely third cousins once removed. The Adair estate papers name James and Andrew as sons of Mary Adair. If they were the two Henry County men and Thomas fathered both, Nelson and George were first cousins. One line runs four generations to Mary and the other five. The court file gives Indiana but omits spouses and counties. The two 1820 Wayne County entries could describe different households or duplicate counts. Both leave the boys unnamed and place the adult couple in age brackets younger than the ages implied by one compiled reconstruction.",
+      "next": "Look for the reported sale to William Miller in Pulaski County assignments and Henry County deeds around 1845–48, starting with the Henry County grantor indexes. A residence or a signature with Sarah or Dosie could identify each heir.",
       "sources": [
         "rosa-wisehart-tree",
         "wisehart",
@@ -12427,7 +12458,8 @@
         "adair",
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "henry-county-deed-indexes"
       ],
       "status": "open"
     },
@@ -12767,6 +12799,5 @@
       "label": "Keesling / Olinger"
     }
   ],
-  "sourceModified": "2026-12-28T01:39:18.610Z",
-  "sourceSha256": "df7c94b852508bce8d54e8c0e037bd95f4ba40e4093dead475de413b461968c6"
+  "sourceModified": "2026-12-28T04:40:41.136Z"
 }

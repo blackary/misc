@@ -1197,10 +1197,6 @@ tbody tr:hover {
   .statline {
     margin-top: 8px;
   }
-  .head-actions #reset-data {
-    max-width: 95px;
-    white-space: normal;
-  }
 }
 /* Keep branching stems continuous across sibling rows and zoom controls together. */
 .link-branch::before {
@@ -1269,10 +1265,18 @@ tbody tr:hover {
 #backdrop {
   display: none !important;
 }
-#local-status {
-  padding: 8px 16px;
+#local-banner {
+  display: flex;
+  flex: none;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 12px;
+  padding: 6px 12px;
   background: #f8ebc7;
-  text-align: center;
+}
+#local-status {
+  min-width: 0;
   overflow-wrap: anywhere;
 }
 .inspector-top button[data-copy] {

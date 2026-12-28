@@ -120,13 +120,38 @@ def check(browser, base, width, height):
     assert source.first.get_attribute("href").endswith("Faris.htm")
     page.click("#inspector [data-close]")
     before = page.url
-    page.set_input_files("#import-file", str(Path(__file__).with_name("tree.json")))
-    page.wait_for_selector("#local-status")
+    pending_data = []
+    page.route("**/tree.json", pending_data.append)
+    page.reload(wait_until="domcontentloaded")
+    name = "local-" + "family" * 32 + ".json"
+    tree_data = Path(__file__).with_name("tree.json")
+    page.set_input_files(
+        "#import-file",
+        {
+            "name": name,
+            "mimeType": "application/json",
+            "buffer": tree_data.read_bytes(),
+        },
+    )
+    banner = page.locator("#local-banner")
+    expect(banner).to_be_visible()
+    expect(banner.get_by_role("status")).to_contain_text(name)
+    reset = banner.get_by_role("button", name="Use public data")
+    expect(reset).to_be_disabled()
+    pending_data[0].fulfill(path=tree_data)
+    expect(reset).to_be_enabled()
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
     if narrow and not depth.is_visible():
         options_toggle.click()
     page.select_option("#depth", "2")
     assert page.url == before and not page.locator("#copy-tree").count()
     export(page)
+    if narrow:
+        assert reset.bounding_box()["height"] >= 44
+    reset.click()
+    expect(banner).to_be_hidden()
+    expect(page.locator("#import-button")).to_be_focused()
+    expect(page.locator("#copy-tree")).to_be_visible()
     assert not errors, errors
     context.close()
     print("Tree sharing and PNG checks passed at", width)

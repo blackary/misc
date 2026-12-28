@@ -95,7 +95,7 @@ let state = { ...initialState };
 const main = $("#main"),
   inspector = $("#inspector");
 const drawerMedia = matchMedia("(max-width: 920px)");
-const drawerBackground = [$(".masthead"), $(".sidebar"), main];
+const drawerBackground = [$(".masthead"), $("#local-banner"), $(".sidebar"), main];
 let panelTrigger = null;
 function validate(d) {
   if (
@@ -209,13 +209,15 @@ function init(d, local = false) {
     focus: P.has("family") ? "family" : d.branches[0].root,
   };
   $("#global-search").value = "";
+  $("#suggestions").hidden = true;
+  $("#suggestions").replaceChildren();
+  inspector.replaceChildren();
   $("#updated").textContent = local
-    ? "Local file · not uploaded"
+    ? ""
     : `Updated ${data.updated || "—"}`;
-  $("#updated").title = data.sourceModified
+  $("#updated").title = !local && data.sourceModified
     ? "Google Doc revision: " + new Date(data.sourceModified).toLocaleString()
     : "";
-  $("#reset-data").hidden = !local;
   $("#people-count").textContent = d.people.filter((p) => !p.private).length;
   $("#issue-count").textContent = d.issues.filter(
     (i) => i.status !== "resolved",
@@ -227,9 +229,10 @@ function init(d, local = false) {
   for (const section of ["people", "links", "events", "issues"])
     for (const item of d[section])
       for (const id of new Set(item.sources)) sourceUsage.get(id)[section]++;
-  $("#local-status").hidden = !local;
+  $("#local-banner").hidden = !local;
+  $("#reset-data").disabled = !publicData;
   $("#local-status").textContent = local
-    ? "Using local file: " + local + " · Reload to reset"
+    ? "Using local file: " + local + " · stays on this device"
     : "";
   if (!local) return restoreRoute(true);
   render();
@@ -1408,6 +1411,7 @@ $("#import-file").onchange = async (e) => {
 };
 $("#reset-data").onclick = () => {
   init(publicData, false);
+  if (inspector.hidden) $("#import-button").focus();
   notice("Public atlas restored.");
 };
 fetch("tree.json", { cache: "no-cache" })
@@ -1416,10 +1420,15 @@ fetch("tree.json", { cache: "no-cache" })
     return r.json();
   })
   .then((d) => {
+    if (localMode) validate(d);
+    else init(d);
     publicData = d;
-    init(d);
+    $("#reset-data").disabled = false;
   })
-  .catch(
-    (err) =>
-      (main.innerHTML = `<div class="empty"><h2>Could not open the atlas</h2><p>${esc(err.message)}</p><p>Try refreshing, or open a compatible data file.</p></div>`),
-  );
+  .catch((err) => {
+    if (localMode) {
+      notice("The public atlas could not be loaded. Your local file is still open.");
+      return;
+    }
+    main.innerHTML = `<div class="empty"><h2>Could not open the atlas</h2><p>${esc(err.message)}</p><p>Try refreshing, or open a compatible data file.</p></div>`;
+  });

@@ -12,10 +12,10 @@
     />
     <meta name="robots" content="noindex, nofollow" />
     <title>Blackwood Family Atlas</title>
-    <link rel="stylesheet" href="style.css?v=9" />
+    <link rel="stylesheet" href="style.css?v=10" />
     <script defer src="search.js?v=6"></script>
     <script defer src="tree-png.js?v=1"></script>
-    <script defer src="app.js?v=13"></script>
+    <script defer src="app.js?v=14"></script>
   </head>
   <body>
     <header class="masthead">
@@ -45,11 +45,13 @@
           type="file"
           accept=".json,application/json"
           hidden
-        /><button id="reset-data" class="quiet" hidden>Use public data</button
-        ><span id="updated"></span>
+        /><span id="updated"></span>
       </div>
     </header>
-    <div id="local-status" role="status" hidden></div>
+    <div id="local-banner" hidden>
+      <span id="local-status" role="status"></span>
+      <button id="reset-data" class="quiet">Use public data</button>
+    </div>
     <div class="app">
       <aside class="sidebar">
         <div class="section-label">Explore</div>

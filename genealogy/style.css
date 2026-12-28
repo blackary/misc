@@ -1419,11 +1419,17 @@ tbody tr:hover {
   .top-search input {
     padding-right: 10px;
   }
+  .sidebar nav {
+    flex-wrap: wrap;
+  }
   .sidebar nav button {
-    padding: 8px;
+    padding: 8px 4px;
   }
   .sidebar .count {
     display: inline;
+    border-radius: 10px;
+    padding-inline: 4px;
+    background: var(--panel);
     font-size: 11px;
   }
   .sidebar .sidebar-footer {

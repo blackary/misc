@@ -32,14 +32,19 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - name: Install Atlas schema validator
+        run: |
+          python3 -m venv "$RUNNER_TEMP/atlas-schema"
+          "$RUNNER_TEMP/atlas-schema/bin/python" -m pip install "jsonschema==4.26.0"
       - name: Validate public atlas and run regression checks
         run: |
+          "$RUNNER_TEMP/atlas-schema/bin/python" genealogy/check_schema.py
           python3 genealogy/validate.py
           python3 genealogy/test_data.py
           node --check genealogy/app.js
           node --check genealogy/search.js
+          node --check genealogy/tree-png.js
           node genealogy/test_search.js
-          python3 -m json.tool genealogy/tree.schema.json > /dev/null
           python3 genealogy/atlas_cli.py --help > /dev/null
 
   deploy:

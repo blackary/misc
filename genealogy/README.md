@@ -104,6 +104,9 @@ python genealogy/test_data.py
 node genealogy/test_search.js
 node --check genealogy/app.js
 node --check genealogy/tree-png.js
+# Reproduce the CI schema check in a local Python environment
+python -m pip install "jsonschema==4.26.0"
+python genealogy/check_schema.py
 # Optional, with Python Playwright and Chromium installed
 python genealogy/check_tree.py
 python -m http.server 8000

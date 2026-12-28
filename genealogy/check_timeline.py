@@ -22,8 +22,24 @@ def check(browser, base, width, height):
         slider = page.locator("#time-slider")
         first = int(slider.get_attribute("min"))
         last = int(slider.get_attribute("max"))
+        step = int(slider.get_attribute("step"))
         assert last > first
+
+        earlier = page.get_by_role("button", name="← Earlier", exact=True)
+        later = page.get_by_role("button", name="Later →", exact=True)
+        earlier.click()
+        expect(slider).to_have_value(str(first))
+        later.click()
+        expect(slider).to_have_value(str(first + step))
+        expect(page.locator("#time-label")).to_have_text(str(first + step))
+        assert page.locator("#timeline-scroll").evaluate(
+            "scroll => scroll.scrollLeft === scroll.querySelector('.era').offsetWidth"
+        )
+        earlier.click()
+        expect(slider).to_have_value(str(first))
+
         page.get_by_role("button", name="End", exact=True).click()
+        later.click()
         expect(slider).to_have_value(str(last))
         assert page.evaluate("document.documentElement.scrollWidth === innerWidth")
 

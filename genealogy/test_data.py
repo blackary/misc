@@ -4,6 +4,7 @@ import json
 import unittest
 from pathlib import Path
 
+from atlas_cli import diff_counts
 from validate import validate
 
 
@@ -36,6 +37,41 @@ class AtlasTests(unittest.TestCase):
         d["people"][0]["sources"].append("does-not-exist")
         with self.assertRaises(ValueError):
             validate(d)
+
+    def test_public_timeline_accepts_omitted_private_flag(self):
+        data = copy.deepcopy(self.data)
+        event = next(event for event in data["events"] if event["people"])
+        person_id = event["people"][0]
+        person = next(person for person in data["people"] if person["id"] == person_id)
+        person.pop("private", None)
+        validate(data)
+
+    def test_public_timeline_rejects_private_connector(self):
+        data = copy.deepcopy(self.data)
+        connector = next(person for person in data["people"] if person.get("private"))
+        data["events"][0]["people"].append(connector["id"])
+        with self.assertRaisesRegex(ValueError, "Private connector in public timeline"):
+            validate(data)
+
+    def test_duplicate_branch_label_fails(self):
+        data = copy.deepcopy(self.data)
+        data["branches"].append(data["branches"][0].copy())
+        with self.assertRaisesRegex(ValueError, "Duplicate branch label"):
+            validate(data)
+
+    def test_diff_summary_counts_records_sharing_a_key(self):
+        for section, common in (
+            ("issues", {"title": "Record to review"}),
+            ("events", {"title": "Record found", "year": 1850, "people": ["example"]}),
+        ):
+            before = dict(common, sources=["a"])
+            other = dict(common, sources=["b"])
+            revised = dict(common, sources=["c"])
+            with self.subTest(section=section):
+                self.assertEqual(diff_counts(section, [before, other], [other, before]), (0, 0, 0))
+                self.assertEqual(diff_counts(section, [before, other], [revised, other]), (0, 1, 0))
+                self.assertEqual(diff_counts(section, [before], [other, before]), (1, 0, 0))
+                self.assertEqual(diff_counts(section, [before, other], [other]), (0, 0, 1))
 
     def test_release_guards(self):
         for section, field, value in [

@@ -2,6 +2,7 @@
 import argparse
 import json
 import subprocess
+from collections import Counter, defaultdict
 from pathlib import Path
 
 from validate import validate
@@ -20,7 +21,25 @@ def index(section, rows):
             return row["title"], row["year"], tuple(row["people"])
         return row.get("id") or row.get("label") or row["title"]
 
-    return {key(row): row for row in rows}
+    groups = defaultdict(Counter)
+    for row in rows:
+        groups[key(row)][json.dumps(row, sort_keys=True)] += 1
+    return groups
+
+
+def diff_counts(section, old_rows, new_rows):
+    old, new = index(section, old_rows), index(section, new_rows)
+    added = changed = removed = 0
+    for key in old.keys() | new.keys():
+        # Match identical records first. Several events or issues can share a key.
+        before, after = old[key], new[key]
+        unmatched_before = sum((before - after).values())
+        unmatched_after = sum((after - before).values())
+        paired = min(unmatched_before, unmatched_after)
+        changed += paired
+        added += unmatched_after - paired
+        removed += unmatched_before - paired
+    return added, changed, removed
 
 
 def main():
@@ -39,9 +58,8 @@ def main():
             ["git", "show", "HEAD:genealogy/tree.json"], cwd=TREE.parent
         ))
         for section in ("people", "links", "sources", "events", "issues", "branches"):
-            a, b = index(section, old[section]), index(section, data[section])
-            changed = sum(a[k] != b[k] for k in a.keys() & b.keys())
-            print(f"- {section}: +{len(b.keys()-a.keys())} / ~{changed} / -{len(a.keys()-b.keys())}")
+            added, changed, removed = diff_counts(section, old[section], data[section])
+            print(f"- {section}: +{added} / ~{changed} / -{removed}")
         return
     patch = json.loads(args.patch.read_bytes())
     if (

@@ -617,16 +617,20 @@
       "birth": "c. 1770–1772",
       "death": "1831 or 1837",
       "place": "North Carolina",
-      "notes": "Mahala Hodson Reynolds's family-history recollection names him as her grandfather, raised with some Friends customs but not formally a member. His parents and grandparents were Quakers according to her recollection. Migrated NC → OH → IN; competing birth/death dates; parentage needs original evidence. A son named George appears in the later George’s will; the middle name and exact identities remain unproven.",
+      "notes": "Mahala Hodson Reynolds's family-history recollection names him as her grandfather, raised with some Friends customs but not formally a member. His parents and grandparents were Quakers according to her recollection. Migrated NC → OH → IN; competing birth/death dates; parentage needs original evidence. A son named George appears in the later George’s will; the middle name and exact identities remain unproven. Published histories document a George Hodson who married Sarah Powell and moved from Ohio to Madison County, Indiana, around 1828. This is collateral evidence for the proposed household. A direct record identifying John T. as their son is still needed.",
       "sources": [
         "quaker",
-        "hodgson-wills-transcripts"
+        "hodgson-wills-transcripts",
+        "blanchard-howard-hodson-386",
+        "harden-pioneer-hodson-178",
+        "forkner-dyson-hodson-669"
       ],
       "status": "tentative",
       "private": false,
       "aliases": [
         "George Washington Hodgson",
-        "George Hodson"
+        "George Hodson",
+        "George Hudson Sr."
       ]
     },
     {
@@ -634,15 +638,19 @@
       "name": "Sarah Elizabeth Powell",
       "branch": "Hodson / Quaker",
       "birth": "",
-      "death": "",
+      "death": "c. 1834–1835",
       "place": "",
-      "notes": "Proposed spouse of George Washington; reported marriage 1798. Original records needed.",
+      "notes": "Two county histories support Sarah Powell as George Hodson’s wife. David’s biography says his mother died when he was about ten. Eli’s biography gives Tucker Cemetery in Madison County as the parents’ burial place. The given middle name and exact marriage date come from the proposed pedigree.",
       "sources": [
-        "quaker"
+        "quaker",
+        "blanchard-howard-hodson-386",
+        "harden-pioneer-hodson-178"
       ],
       "status": "tentative",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Sarah Powel"
+      ]
     },
     {
       "id": "george-hodson-jr",
@@ -4098,7 +4106,8 @@
       "place": "",
       "notes": "Listed as a parent of Maria Jane Copeland in the linked family profile.",
       "sources": [
-        "fs-l6rq-fm5"
+        "fs-l6rq-fm5",
+        "fs-l6rq-x51"
       ],
       "status": "tentative",
       "private": false,
@@ -4113,7 +4122,8 @@
       "place": "",
       "notes": "Listed as a parent of Maria Jane Copeland in the linked family profile.",
       "sources": [
-        "fs-l6rq-fm5"
+        "fs-l6rq-fm5",
+        "fs-l6rq-x51"
       ],
       "status": "tentative",
       "private": false,
@@ -6056,6 +6066,153 @@
         "blythe-lawrence-1847",
         "research"
       ]
+    },
+    {
+      "id": "david-hodson-1824",
+      "name": "David Hodson Sr.",
+      "branch": "Hodson / Quaker",
+      "birth": "1824-10-09",
+      "death": "",
+      "place": "Highland County, Ohio; Madison County, Indiana",
+      "notes": "The county biography identifies him as the youngest of thirteen children. He married Delilah Hart in 1845 and worked as a teacher, minister and Civil War chaplain.",
+      "sources": [
+        "blanchard-howard-hodson-386",
+        "forkner-dyson-hodson-669"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "eli-hodson-1805",
+      "name": "Eli Hodson",
+      "branch": "Hodson / Quaker",
+      "birth": "1805",
+      "death": "",
+      "place": "North Carolina; Madison County, Indiana",
+      "notes": "Judge Eli Hodson’s biography reports that his father George married a woman surnamed Powell in North Carolina. David’s biography also names Eli as his brother.",
+      "sources": [
+        "blanchard-howard-hodson-386",
+        "harden-pioneer-hodson-178",
+        "forkner-dyson-hodson-669"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "james-copeland-1756",
+      "name": "James Copeland",
+      "branch": "Kerr / Copeland",
+      "birth": "1756",
+      "death": "1828-08-22",
+      "place": "Adams County, Ohio",
+      "notes": "The cited profile reports burial in Locust Grove, Adams County.",
+      "sources": [
+        "fs-lhjl-7sm"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "mary-margaret-chambers",
+      "name": "Mary Margaret Chambers",
+      "branch": "Kerr / Copeland",
+      "birth": "c. 1774",
+      "death": "",
+      "place": "Ohio",
+      "notes": "",
+      "sources": [
+        "fs-lhjl-7sm"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "corwin-theodore-mitchell",
+      "name": "Corwin Theodore Mitchell",
+      "branch": "Mitchell / Allen",
+      "birth": "1909",
+      "death": "1975",
+      "place": "California",
+      "notes": "The Nebraska marriage index records his 1936 marriage to Hazel Belle Allen.",
+      "sources": [
+        "fs-93zj-vkc",
+        "nebraska-corwin-mitchell-1936"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "vera-iola-mitchell",
+      "name": "Vera Iola Mitchell Reagan",
+      "branch": "Mitchell / Allen",
+      "birth": "1915",
+      "death": "1972",
+      "place": "",
+      "notes": "",
+      "sources": [
+        "fs-93zj-vkc"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "mary-emily-mitchell",
+      "name": "Mary Emily Mitchell",
+      "branch": "Mitchell / Allen",
+      "birth": "1868",
+      "death": "1963",
+      "place": "",
+      "notes": "",
+      "sources": [
+        "fs-lz28-dyq"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "william-mitchell-1870",
+      "name": "William Mitchell",
+      "branch": "Mitchell / Allen",
+      "birth": "1870",
+      "death": "1872",
+      "place": "",
+      "notes": "",
+      "sources": [
+        "fs-k8gy-8r6"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "laura-alvarettie-mitchell",
+      "name": "Laura Alvarettie Mitchell",
+      "branch": "Mitchell / Allen",
+      "birth": "1872",
+      "death": "1957",
+      "place": "",
+      "notes": "",
+      "sources": [
+        "fs-kfyd-dm5"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "josephine-mitchell-1874",
+      "name": "Josephine Mitchell",
+      "branch": "Mitchell / Allen",
+      "birth": "1874",
+      "death": "1888",
+      "place": "",
+      "notes": "",
+      "sources": [
+        "fs-mckp-36y"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "edward-theodore-mitchell",
+      "name": "Edward Theodore Mitchell",
+      "branch": "Mitchell / Allen",
+      "birth": "1878",
+      "death": "1976",
+      "place": "",
+      "notes": "",
+      "sources": [
+        "fs-k8hd-w7y"
+      ],
+      "status": "tentative"
     }
   ],
   "links": [
@@ -6417,9 +6574,12 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "quaker"
+        "quaker",
+        "blanchard-howard-hodson-386",
+        "harden-pioneer-hodson-178",
+        "forkner-dyson-hodson-669"
       ],
-      "note": "Working pedigree, not original-record proof.",
+      "note": "Neither county biography identifies John T. as their child. The migration account names six accompanying sons and is not a complete list of children.",
       "from": "gw-hodson"
     },
     {
@@ -6427,9 +6587,12 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "quaker"
+        "quaker",
+        "blanchard-howard-hodson-386",
+        "harden-pioneer-hodson-178",
+        "forkner-dyson-hodson-669"
       ],
-      "note": "Working pedigree, not original-record proof.",
+      "note": "Neither county biography identifies John T. as their child. The migration account names six accompanying sons and is not a complete list of children.",
       "from": "sarah-powell"
     },
     {
@@ -7026,9 +7189,11 @@
       "type": "spouse",
       "status": "tentative",
       "sources": [
-        "quaker"
+        "quaker",
+        "blanchard-howard-hodson-386",
+        "harden-pioneer-hodson-178"
       ],
-      "note": "",
+      "note": "Independent county histories support the George Hodson and Sarah Powell marriage. The reported 1798 date and the compiled full names remain unverified.",
       "from": "gw-hodson"
     },
     {
@@ -11486,6 +11651,231 @@
         "fs-gzw7-61d"
       ],
       "note": "Compiled family group reports marriage on 7 November 1768; original record needed."
+    },
+    {
+      "from": "gw-hodson",
+      "to": "david-hodson-1824",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "blanchard-howard-hodson-386",
+        "forkner-dyson-hodson-669"
+      ],
+      "note": "Published histories support the George and Sarah Powell household. Their identification with the full names in the compiled pedigree remains provisional."
+    },
+    {
+      "from": "gw-hodson",
+      "to": "eli-hodson-1805",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "blanchard-howard-hodson-386",
+        "harden-pioneer-hodson-178",
+        "forkner-dyson-hodson-669"
+      ],
+      "note": "Published histories support the George and Sarah Powell household. Their identification with the full names in the compiled pedigree remains provisional."
+    },
+    {
+      "from": "sarah-powell",
+      "to": "david-hodson-1824",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "blanchard-howard-hodson-386",
+        "harden-pioneer-hodson-178"
+      ],
+      "note": "Published histories support the George and Sarah Powell household. Their identification with the full names in the compiled pedigree remains provisional."
+    },
+    {
+      "from": "sarah-powell",
+      "to": "eli-hodson-1805",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "blanchard-howard-hodson-386",
+        "harden-pioneer-hodson-178"
+      ],
+      "note": "Published histories support the George and Sarah Powell household. Their identification with the full names in the compiled pedigree remains provisional."
+    },
+    {
+      "from": "james-copeland-1756",
+      "to": "william-copeland",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-lhjl-7sm"
+      ],
+      "note": "Parentage reported by the compiled family group."
+    },
+    {
+      "from": "mary-margaret-chambers",
+      "to": "william-copeland",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-lhjl-7sm"
+      ],
+      "note": "Parentage reported by the compiled family group."
+    },
+    {
+      "from": "william-copeland",
+      "to": "margaret-george",
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "fs-l6rq-x51"
+      ],
+      "note": "Reported marriage on 17 January 1847."
+    },
+    {
+      "from": "james-welcome-mitchell",
+      "to": "corwin-theodore-mitchell",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-93zj-vkc"
+      ],
+      "note": "Listed with Edwin Orland Mitchell in the compiled family group."
+    },
+    {
+      "from": "laura-iola-deibert",
+      "to": "corwin-theodore-mitchell",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-93zj-vkc"
+      ],
+      "note": "Listed with Edwin Orland Mitchell in the compiled family group."
+    },
+    {
+      "from": "james-welcome-mitchell",
+      "to": "vera-iola-mitchell",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-93zj-vkc"
+      ],
+      "note": "Listed with Edwin Orland Mitchell in the compiled family group."
+    },
+    {
+      "from": "laura-iola-deibert",
+      "to": "vera-iola-mitchell",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-93zj-vkc"
+      ],
+      "note": "Listed with Edwin Orland Mitchell in the compiled family group."
+    },
+    {
+      "from": "riley-theodore-mitchell",
+      "to": "mary-emily-mitchell",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-lz28-dyq",
+        "fs-l7gb-259"
+      ],
+      "note": "Listed as a child in the compiled family group."
+    },
+    {
+      "from": "samantha-jane-cox",
+      "to": "mary-emily-mitchell",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-lz28-dyq",
+        "fs-l7gb-259"
+      ],
+      "note": "Listed as a child in the compiled family group."
+    },
+    {
+      "from": "riley-theodore-mitchell",
+      "to": "william-mitchell-1870",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-k8gy-8r6",
+        "fs-l7gb-259"
+      ],
+      "note": "Listed as a child in the compiled family group."
+    },
+    {
+      "from": "samantha-jane-cox",
+      "to": "william-mitchell-1870",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-k8gy-8r6",
+        "fs-l7gb-259"
+      ],
+      "note": "Listed as a child in the compiled family group."
+    },
+    {
+      "from": "riley-theodore-mitchell",
+      "to": "laura-alvarettie-mitchell",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kfyd-dm5",
+        "fs-l7gb-259"
+      ],
+      "note": "Listed as a child in the compiled family group."
+    },
+    {
+      "from": "samantha-jane-cox",
+      "to": "laura-alvarettie-mitchell",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kfyd-dm5",
+        "fs-l7gb-259"
+      ],
+      "note": "Listed as a child in the compiled family group."
+    },
+    {
+      "from": "riley-theodore-mitchell",
+      "to": "josephine-mitchell-1874",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-mckp-36y",
+        "fs-l7gb-259"
+      ],
+      "note": "Listed as a child in the compiled family group."
+    },
+    {
+      "from": "samantha-jane-cox",
+      "to": "josephine-mitchell-1874",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-mckp-36y",
+        "fs-l7gb-259"
+      ],
+      "note": "Listed as a child in the compiled family group."
+    },
+    {
+      "from": "riley-theodore-mitchell",
+      "to": "edward-theodore-mitchell",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-k8hd-w7y",
+        "fs-l7gb-259"
+      ],
+      "note": "Listed as a child in the compiled family group."
+    },
+    {
+      "from": "samantha-jane-cox",
+      "to": "edward-theodore-mitchell",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-k8hd-w7y",
+        "fs-l7gb-259"
+      ],
+      "note": "Listed as a child in the compiled family group."
     }
   ],
   "sources": [
@@ -13208,6 +13598,99 @@
       "title": "Wayne County, Indiana · James Wisehart and Sarah Fowler marriage (1831)",
       "kind": "Reported marriage record",
       "detail": "The marriage record is cited as 8 February 1831, in contrast to the 10 February date in Hazzard’s 1906 history. The original record should be checked."
+    },
+    {
+      "id": "blanchard-howard-hodson-386",
+      "title": "Charles Blanchard, Counties of Howard and Tipton, Indiana (1883), Howard County, pp. 386–387",
+      "kind": "Published county history",
+      "detail": "The biography identifies David Hodson as the youngest child of George and Sarah Powel Hodson and describes the family’s move from Highland County, Ohio, to Madison County, Indiana, in 1828."
+    },
+    {
+      "id": "harden-pioneer-hodson-178",
+      "title": "Samuel Harden, The Pioneer (1895), p. 178",
+      "kind": "Published county history",
+      "detail": "Judge Eli Hodson’s biography identifies George as his father, gives Powell as George’s wife’s maiden name, and reports that both parents were buried at Tucker Cemetery in Madison County."
+    },
+    {
+      "id": "forkner-dyson-hodson-669",
+      "title": "Forkner and Dyson, Historical Sketches and Reminiscences of Madison County (1897), p. 669",
+      "kind": "Published county history",
+      "detail": "The Adams Township account names six sons who came with George Hudson Sr. from Ohio in 1828–29: Isaiah, Eli, George, William, Jonathan and David. It does not enumerate all of the couple’s children."
+    },
+    {
+      "id": "fs-l6rq-x51",
+      "title": "FamilySearch · William John Copeland (L6RQ-X51)",
+      "kind": "Compiled tree",
+      "detail": "Gives William’s Adams County birthplace and his 17 January 1847 marriage to Margaret George.",
+      "url": "https://www.familysearch.org/tree/person/details/L6RQ-X51"
+    },
+    {
+      "id": "fs-lhjl-7sm",
+      "title": "FamilySearch · James Copeland (LHJL-7SM)",
+      "kind": "Compiled tree",
+      "detail": "Names James Copeland and Mary Margaret Chambers as parents of William John Copeland and cites the 1820 census and a cemetery memorial.",
+      "url": "https://www.familysearch.org/tree/person/details/LHJL-7SM"
+    },
+    {
+      "id": "nebraska-corwin-mitchell-1936",
+      "title": "Nebraska Marriages · Corwin Theodore Mitchell and Hazel Belle Allen, 4 May 1936",
+      "kind": "Marriage index",
+      "detail": "Identifies the bride and groom and the date of marriage."
+    },
+    {
+      "id": "fs-lz28-dyq",
+      "title": "FamilySearch · Mary Emily Mitchell (LZ28-DYQ)",
+      "kind": "Compiled tree",
+      "detail": "Included in the family group of Riley Theodore Mitchell and Samantha Jane Cox.",
+      "url": "https://www.familysearch.org/tree/person/details/LZ28-DYQ"
+    },
+    {
+      "id": "fs-k8gy-8r6",
+      "title": "FamilySearch · William Mitchell (K8GY-8R6)",
+      "kind": "Compiled tree",
+      "detail": "Included in the family group of Riley Theodore Mitchell and Samantha Jane Cox.",
+      "url": "https://www.familysearch.org/tree/person/details/K8GY-8R6"
+    },
+    {
+      "id": "fs-kfyd-dm5",
+      "title": "FamilySearch · Laura Alvarettie Mitchell (KFYD-DM5)",
+      "kind": "Compiled tree",
+      "detail": "Included in the family group of Riley Theodore Mitchell and Samantha Jane Cox.",
+      "url": "https://www.familysearch.org/tree/person/details/KFYD-DM5"
+    },
+    {
+      "id": "fs-mckp-36y",
+      "title": "FamilySearch · Josephine Mitchell (MCKP-36Y)",
+      "kind": "Compiled tree",
+      "detail": "Included in the family group of Riley Theodore Mitchell and Samantha Jane Cox.",
+      "url": "https://www.familysearch.org/tree/person/details/MCKP-36Y"
+    },
+    {
+      "id": "fs-k8hd-w7y",
+      "title": "FamilySearch · Edward Theodore Mitchell (K8HD-W7Y)",
+      "kind": "Compiled tree",
+      "detail": "Included in the family group of Riley Theodore Mitchell and Samantha Jane Cox.",
+      "url": "https://www.familysearch.org/tree/person/details/K8HD-W7Y"
+    },
+    {
+      "id": "fs-ldmx-tkj",
+      "title": "FamilySearch · William Blythe II (LDMX-TKJ)",
+      "kind": "Compiled tree",
+      "detail": "Proposes a Blythe family group in Greenville District, South Carolina. Original records are needed for the link to Jacob Blythe Sr.",
+      "url": "https://www.familysearch.org/tree/person/details/LDMX-TKJ"
+    },
+    {
+      "id": "fs-lhv1-dcp",
+      "title": "FamilySearch · Sarah Murphree (LHV1-DCP)",
+      "kind": "Compiled tree",
+      "detail": "Proposed wife of William Blythe II and mother of Jacob Blythe Sr.",
+      "url": "https://www.familysearch.org/tree/person/details/LHV1-DCP"
+    },
+    {
+      "id": "blythe-marshall-1840-candidate",
+      "title": "1840 U.S. census · Marshall County, Tennessee, image group 005154903, image 233",
+      "kind": "Census candidate",
+      "detail": "The indexed entry may be a Belew household. Inspect the original handwriting before attributing this census entry to Lemuel Blythe."
     }
   ],
   "events": [
@@ -14485,10 +14968,13 @@
         "gw-hodson",
         "george-hodson-jr",
         "george-hodson-sr",
-        "mary-thatcher"
+        "mary-thatcher",
+        "sarah-powell",
+        "david-hodson-1824",
+        "eli-hodson-1805"
       ],
-      "detail": "John and Ann → Mary supported by 1884 history; colonial generations remain a researched hypothesis. Will transcriptions name George in both generations, Rachel and Zaccariah; the register names Hudson and Tatcher; Duck Creek abstracts do not identify John’s parents. Friends connections in the extended Cook family and a 1953 Cadiz wedding are not proof of a direct ancestor’s membership.",
-      "next": "Compare original wills and Old Swedes register with Hinshaw; seek a Friends birth/removal record naming John and parents together. Distinguish extended-family connections from membership.",
+      "detail": "John and Ann → Mary supported by 1884 history; colonial generations remain a researched hypothesis. Will transcriptions name George in both generations, Rachel and Zaccariah; the register names Hudson and Tatcher; Duck Creek abstracts do not identify John’s parents. Friends connections in the extended Cook family and a 1953 Cadiz wedding are not proof of a direct ancestor’s membership. The county biographies corroborate the George and Sarah Powell household. The migration history omits John T. from its list of six accompanying sons, which is not a complete list of children.",
+      "next": "Compare original wills and Old Swedes register with Hinshaw; seek a Friends birth/removal record naming John and parents together. Distinguish extended-family connections from membership. Check the 1831–1837 Madison County estate and guardianship records, early deeds under Hodson, Hudson and Hodgson, and the Tucker Cemetery burials.",
       "sources": [
         "reynolds",
         "quaker",
@@ -14498,7 +14984,10 @@
         "duck-creek-friends",
         "hinshaw-new-garden",
         "hancock-richman881",
-        "cole-friends1953"
+        "cole-friends1953",
+        "blanchard-howard-hodson-386",
+        "harden-pioneer-hodson-178",
+        "forkner-dyson-hodson-669"
       ],
       "status": "open"
     },
@@ -14937,15 +15426,21 @@
       "people": [
         "rosetta-kerr",
         "james-kerr",
-        "maria-copeland"
+        "maria-copeland",
+        "william-copeland",
+        "margaret-george",
+        "james-copeland-1756",
+        "mary-margaret-chambers"
       ],
       "sources": [
         "fs-l6yf-fnk",
         "fs-lt49-d8g",
-        "fs-l6rq-fm5"
+        "fs-l6rq-fm5",
+        "fs-l6rq-x51",
+        "fs-lhjl-7sm"
       ],
-      "detail": "The profile matches the 1912 birth and wedding information. Its proposed parents lead to the Kansas state census.",
-      "next": "Inspect the 1895 Clay County schedule under Rossetta Kerr, J L Kerr and Maria Kerr, then the 1902 county marriage.",
+      "detail": "The profile matches the 1912 birth and wedding information. Its proposed parents lead to the Kansas state census. The compiled Copeland profiles also propose a preceding generation in Adams County, Ohio.",
+      "next": "Inspect the 1895 Clay County schedule under Rossetta Kerr, J L Kerr and Maria Kerr, then the 1902 county marriage. Compare the 1847 Copeland–George marriage and the 1820 Adams County household and burial evidence with the compiled parentage.",
       "status": "open"
     },
     {
@@ -15083,13 +15578,16 @@
         "james-grissom-virginia",
         "elizabeth-blythe"
       ],
-      "detail": "The compiled line identifies James Grissom and Elizabeth Blythe. The supplied summary omits the intervening parent–child steps linking them to Mack Grissom.",
-      "next": "Locate the household, marriage and probate records that name each intervening generation. Compare the cited Lawrence County will and the census households with the intervening Grissom records.",
+      "detail": "The compiled line identifies James Grissom and Elizabeth Blythe. The supplied summary omits the intervening parent–child steps linking them to Mack Grissom. The proposed parents of Jacob Blythe Sr. are William Blythe II and Sarah Murphree. This additional generation is unverified.",
+      "next": "Locate the household, marriage and probate records that name each intervening generation. Compare the cited Lawrence County will and the census households with the intervening Grissom records. Look for South Carolina or Tennessee deeds or probate that directly name Jacob as their son. Verify the candidate 1840 census entry against the original handwriting.",
       "sources": [
         "fs-l7f9-f5g",
         "wikitree-blythe-1611",
         "blythe-tishomingo-1850",
-        "blythe-lawrence-1847"
+        "blythe-lawrence-1847",
+        "fs-ldmx-tkj",
+        "fs-lhv1-dcp",
+        "blythe-marshall-1840-candidate"
       ],
       "status": "open"
     },
@@ -15187,5 +15685,5 @@
       "root": "minnie-allen"
     }
   ],
-  "sourceModified": "2026-12-28T11:49:19.530Z"
+  "sourceModified": "2026-12-28T14:52:45.074Z"
 }

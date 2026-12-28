@@ -780,8 +780,51 @@ function updatePeople() {
           : (yr(b.birth) ?? 0) - (yr(a.birth) ?? 0) ||
             a.name.localeCompare(b.name),
   );
+  const summary =
+    state.evidence === "private"
+      ? `${result.length} of ${privateCount} private connectors`
+      : `${result.length} of ${historical} historical people · ${privateCount} private connectors omitted`;
   $("#person-results").innerHTML =
-    `<p class="summary">${state.evidence === "private" ? result.length + " of " + privateCount + " private connectors" : result.length + " of " + historical + " historical people · " + privateCount + " private connectors omitted"}</p>${result.length ? `<div class="table-scroll"><table><thead><tr><th>Person</th><th>Birth / death</th><th>Place</th><th>Evidence</th></tr></thead><tbody>${result.map((p) => `<tr data-person="${esc(p.id)}"><td><button data-person="${esc(p.id)}" class="table-name">${esc(p.name)}</button><div class="table-branch"><span class="branch-dot" style="--branch:${color(p.branch)};display:inline-block;margin-right:5px"></span>${esc(p.branch)}</div></td><td>${esc(p.private ? "Private" : lifesp(p))}</td><td>${esc(p.place || "—")}</td><td>${chip(p.private ? "private" : p.status)}</td></tr>`).join("")}</tbody></table></div>` : "<div class='empty'>No matching people. Try a different spelling or clear the filters.</div>"}`;
+    `<p class="summary">${summary}</p>` +
+    (result.length
+      ? `<div class="table-scroll">
+          <table class="people-table" role="table" aria-label="People results">
+            <thead role="rowgroup">
+              <tr role="row">
+                <th role="columnheader" scope="col">Person</th>
+                <th role="columnheader" scope="col">Birth / death</th>
+                <th role="columnheader" scope="col">Place</th>
+                <th role="columnheader" scope="col">Evidence</th>
+              </tr>
+            </thead>
+            <tbody role="rowgroup">${result.map(renderPersonRow).join("")}</tbody>
+          </table>
+        </div>`
+      : '<div class="empty">No matching people. Try a different spelling or clear the filters.</div>');
+}
+
+function renderPersonRow(p) {
+  const id = esc(p.id);
+  return `<tr role="row" data-person="${id}">
+    <td role="cell" class="person-identity">
+      <button data-person="${id}" class="table-name">${esc(p.name)}</button>
+      <div class="table-branch">
+        <span class="branch-dot" style="--branch:${color(p.branch)}"></span>${esc(p.branch)}
+      </div>
+    </td>
+    <td role="cell" class="person-field">
+      <span class="person-field-label" aria-hidden="true">Birth / death</span>
+      <span>${esc(p.private ? "Private" : lifesp(p))}</span>
+    </td>
+    <td role="cell" class="person-field">
+      <span class="person-field-label" aria-hidden="true">Place</span>
+      <span>${esc(p.place || "—")}</span>
+    </td>
+    <td role="cell" class="person-field">
+      <span class="person-field-label" aria-hidden="true">Evidence</span>
+      <span>${chip(p.private ? "private" : p.status)}</span>
+    </td>
+  </tr>`;
 }
 function eventList() {
   let events = data.events.map((e, i) => ({ ...e, key: "e" + i }));

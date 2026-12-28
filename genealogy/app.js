@@ -93,6 +93,9 @@ const initialState = {
 let state = { ...initialState };
 const main = $("#main"),
   inspector = $("#inspector");
+const drawerMedia = matchMedia("(max-width: 920px)");
+const drawerBackground = [$(".masthead"), $(".sidebar"), main];
+let panelTrigger = null;
 function validate(d) {
   if (
     !d ||
@@ -297,6 +300,8 @@ function restoreRoute(initial = false) {
     return;
   }
   restoring = true;
+  const previousTrigger = panelTrigger;
+  const wasOpen = !inspector.hidden;
   closeInspector();
   const [path, query] = location.hash.slice(1).split("?");
   let [view, key, direction] = path.split("/");
@@ -331,18 +336,57 @@ function restoreRoute(initial = false) {
   if (view === "person" && P.has(key)) showPerson(key);
   else if (view === "timeline" && key && currentEvents.has(key)) showEvent(key);
   restoring = false;
-  if (inspector.hidden) setHash(route(), true);
+  if (inspector.hidden) {
+    setHash(route(), true);
+    if (wasOpen) restorePanelFocus(previousTrigger);
+  }
 }
 window.addEventListener("hashchange", () => restoreRoute());
-function openPanel(hash) {
-  if (inspector.hidden && !restoring) setHash(route(), true);
+function syncDrawer() {
+  const modal = drawerMedia.matches && !inspector.hidden;
+  for (const element of drawerBackground) element.inert = modal;
+  if (modal) inspector.setAttribute("aria-modal", "true");
+  else inspector.removeAttribute("aria-modal");
+  $("#backdrop").hidden = !modal;
+}
+drawerMedia.addEventListener("change", () => {
+  syncDrawer();
+  if (
+    drawerMedia.matches && !inspector.hidden &&
+    !inspector.contains(document.activeElement)
+  )
+    inspector.querySelector("[data-close]").focus({ preventScroll: true });
+});
+function openPanel(hash, trigger) {
+  if (inspector.hidden) {
+    panelTrigger = trigger || null;
+    if (!restoring) setHash(route(), true);
+  }
   inspector.hidden = false;
-  $("#backdrop").hidden = false;
   setHash(hash);
 }
+function focusPanel() {
+  inspector.querySelector("h2").id = "inspector-title";
+  inspector.scrollTop = 0;
+  inspector.querySelector("[data-close]").focus({ preventScroll: true });
+  syncDrawer();
+}
+function restorePanelFocus(trigger) {
+  let button = trigger;
+  if (trigger && (!trigger.isConnected || !trigger.getClientRects().length)) {
+    const key = trigger.dataset.person ? "person" : "event";
+    button = main.querySelector(
+      `button[data-${key}="${CSS.escape(trigger.dataset[key])}"]`,
+    );
+  }
+  (button || main).focus({ preventScroll: true });
+}
 function dismiss() {
+  if (inspector.hidden) return;
+  const trigger = panelTrigger;
   closeInspector();
   setHash(route(), true);
+  restorePanelFocus(trigger);
 }
 $("#backdrop").onclick = dismiss;
 function renderNav() {
@@ -462,10 +506,10 @@ function sourcesHtml(ids) {
     })
     .join("");
 }
-function showPerson(id) {
+function showPerson(id, trigger) {
   const p = P.get(id);
   if (!p) return;
-  openPanel("#person/" + encodeURIComponent(id));
+  openPanel("#person/" + encodeURIComponent(id), trigger);
   state.selected = id;
   const groups = [
     ["Parents", parents.get(id)],
@@ -486,11 +530,12 @@ function showPerson(id) {
   $$(".tree-card").forEach((b) =>
     b.classList.toggle("active", b.dataset.person === id),
   );
-  inspector.scrollTop = 0;
+  focusPanel();
 }
 function closeInspector() {
-  $("#backdrop").hidden = true;
   inspector.hidden = true;
+  panelTrigger = null;
+  syncDrawer();
   state.selected = null;
   $$(".tree-card.active").forEach((b) => b.classList.remove("active"));
 }
@@ -1005,13 +1050,13 @@ function updateTimeline() {
     { passive: false },
   );
 }
-function showEvent(key) {
+function showEvent(key, trigger) {
   const e = currentEvents.get(key);
   if (!e) return;
   state.selected = null;
-  openPanel("#timeline/" + encodeURIComponent(key));
+  openPanel("#timeline/" + encodeURIComponent(key), trigger);
   inspector.innerHTML = `<div class="inspector-top"><span class="eyebrow">Timeline event</span><button data-close aria-label="Close details">×</button></div><div class="detail-years">${esc(dt(e.date))}</div><h2>${esc(e.title)}</h2><div class="event-details"><p class="detail-place">${esc(e.place)}</p><p>${esc(e.note || "")}</p></div><div class="section-label">People</div>${e.people.map((id) => `<button class="relation" data-person="${esc(id)}">${esc(P.get(id).name)} <span class="arrow">›</span></button>`).join("")}<div class="section-label">Sources</div>${sourcesHtml(e.sources)}`;
-  inspector.scrollTop = 0;
+  focusPanel();
 }
 function renderResearch() {
   main.innerHTML =
@@ -1140,7 +1185,9 @@ document.addEventListener("click", (e) => {
     return;
   }
   if (d.focus) {
+    const fromPanel = inspector.contains(target);
     focus(d.focus, d.direction);
+    if (fromPanel) main.focus({ preventScroll: true });
     return;
   }
   if (d.dir) {
@@ -1160,11 +1207,14 @@ document.addEventListener("click", (e) => {
     return;
   }
   if (d.event) {
-    showEvent(d.event);
+    showEvent(d.event, target);
     return;
   }
   if (d.person) {
-    showPerson(d.person);
+    showPerson(
+      d.person,
+      target.matches("button") ? target : target.querySelector("button"),
+    );
     $("#suggestions").hidden = true;
     return;
   }
@@ -1245,16 +1295,31 @@ $("#global-search").addEventListener("keydown", (e) => {
   if (e.key === "Escape") $("#suggestions").hidden = true;
 });
 document.addEventListener("keydown", (e) => {
+  if (e.key === "Tab" && inspector.hasAttribute("aria-modal")) {
+    const stops = Array.from(
+      inspector.querySelectorAll("button, a[href], summary"),
+    ).filter((element) => {
+      const closed = element.closest("details:not([open])");
+      return !element.disabled && (!closed || element === closed.firstElementChild);
+    });
+    const start = e.shiftKey ? stops.at(-1) : stops[0];
+    const end = e.shiftKey ? stops[0] : stops.at(-1);
+    if (document.activeElement === end) {
+      e.preventDefault();
+      start.focus();
+    }
+  }
   if (
     e.key === "/" &&
+    !inspector.hasAttribute("aria-modal") &&
     !["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)
   ) {
     e.preventDefault();
     $("#global-search").focus();
   }
   if (e.key === "Escape") {
-    if (!$("#suggestions").hidden) $("#suggestions").hidden = true;
-    else dismiss();
+    if (!inspector.hidden) dismiss();
+    else if (!$("#suggestions").hidden) $("#suggestions").hidden = true;
   }
 });
 $("#import-button").onclick = () => $("#import-file").click();

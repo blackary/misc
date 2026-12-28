@@ -3,10 +3,17 @@ from __future__ import annotations
 
 import argparse
 from datetime import date, datetime
-from urllib.parse import urlsplit
+from urllib.parse import unquote, urlsplit
 import json
 import re
 from pathlib import Path
+
+
+GOOGLE_DOCUMENT_LINK = re.compile(
+    r"\b(?:docs\.google\.com/(?:document|spreadsheets|presentation|forms|drawings)/"
+    r"|drive\.google\.com/(?:file/|drive/|(?:open|uc)\?))",
+    re.IGNORECASE,
+)
 
 
 def validate(data: dict, public: bool = True) -> None:
@@ -111,6 +118,9 @@ def validate(data: dict, public: bool = True) -> None:
         require(connected == set(people), "Unconnected person")
         require(all(p["branch"] in branches for p in people.values()), "Unknown branch")
         serialized = json.dumps(data, ensure_ascii=False)
+        # The release gate cannot verify sharing settings for Google documents.
+        require(not GOOGLE_DOCUMENT_LINK.search(unquote(serialized)),
+                "Google document or Drive link in public data")
         phone = r"(?<!\d)(?:\+?1[-.\s]*)?(?:\(\d{3}\)[-.\s]*|\(?\d{3}\)?[-.\s]+)\d{3}[-.\s]+\d{4}\b"
         require(not re.search(phone, re.sub(r"\\[tnr]", " ", serialized)), "Possible phone number")
         require(not re.search(r"\b\d{3}-\d{2}-\d{4}\b", serialized), "Possible US Social Security number")

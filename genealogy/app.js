@@ -31,6 +31,10 @@ const branchColors = {
   "Hodson / Quaker": "#9d863f",
   "Wisehart / McCarty": "#7e7751",
   Faris: "#68754b",
+  "Kerr / Copeland": "#345a8a",
+  "Keesling / Olinger": "#884865",
+  "Slack / Seneker": "#a05135",
+  "Long / Rooney": "#246762",
 };
 const color = (b) => branchColors[b] || "#64796d";
 const safeUrl = (x) => {
@@ -90,6 +94,9 @@ const initialState = {
 let state = { ...initialState };
 const main = $("#main"),
   inspector = $("#inspector");
+const drawerMedia = matchMedia("(max-width: 920px)");
+const drawerBackground = [$(".masthead"), $(".sidebar"), main];
+let panelTrigger = null;
 function validate(d) {
   if (
     !d ||
@@ -294,6 +301,8 @@ function restoreRoute(initial = false) {
     return;
   }
   restoring = true;
+  const previousTrigger = panelTrigger;
+  const wasOpen = !inspector.hidden;
   closeInspector();
   const [path, query] = location.hash.slice(1).split("?");
   let [view, key, direction] = path.split("/");
@@ -328,18 +337,57 @@ function restoreRoute(initial = false) {
   if (view === "person" && P.has(key)) showPerson(key);
   else if (view === "timeline" && key && currentEvents.has(key)) showEvent(key);
   restoring = false;
-  if (inspector.hidden) setHash(route(), true);
+  if (inspector.hidden) {
+    setHash(route(), true);
+    if (wasOpen) restorePanelFocus(previousTrigger);
+  }
 }
 window.addEventListener("hashchange", () => restoreRoute());
-function openPanel(hash) {
-  if (inspector.hidden && !restoring) setHash(route(), true);
+function syncDrawer() {
+  const modal = drawerMedia.matches && !inspector.hidden;
+  for (const element of drawerBackground) element.inert = modal;
+  if (modal) inspector.setAttribute("aria-modal", "true");
+  else inspector.removeAttribute("aria-modal");
+  $("#backdrop").hidden = !modal;
+}
+drawerMedia.addEventListener("change", () => {
+  syncDrawer();
+  if (
+    drawerMedia.matches && !inspector.hidden &&
+    !inspector.contains(document.activeElement)
+  )
+    inspector.querySelector("[data-close]").focus({ preventScroll: true });
+});
+function openPanel(hash, trigger) {
+  if (inspector.hidden) {
+    panelTrigger = trigger || null;
+    if (!restoring) setHash(route(), true);
+  }
   inspector.hidden = false;
-  $("#backdrop").hidden = false;
   setHash(hash);
 }
+function focusPanel() {
+  inspector.querySelector("h2").id = "inspector-title";
+  inspector.scrollTop = 0;
+  inspector.querySelector("[data-close]").focus({ preventScroll: true });
+  syncDrawer();
+}
+function restorePanelFocus(trigger) {
+  let button = trigger;
+  if (trigger && (!trigger.isConnected || !trigger.getClientRects().length)) {
+    const key = trigger.dataset.person ? "person" : "event";
+    button = main.querySelector(
+      `button[data-${key}="${CSS.escape(trigger.dataset[key])}"]`,
+    );
+  }
+  (button || main).focus({ preventScroll: true });
+}
 function dismiss() {
+  if (inspector.hidden) return;
+  const trigger = panelTrigger;
   closeInspector();
   setHash(route(), true);
+  restorePanelFocus(trigger);
 }
 $("#backdrop").onclick = dismiss;
 function renderNav() {
@@ -459,10 +507,10 @@ function sourcesHtml(ids) {
     })
     .join("");
 }
-function showPerson(id) {
+function showPerson(id, trigger) {
   const p = P.get(id);
   if (!p) return;
-  openPanel("#person/" + encodeURIComponent(id));
+  openPanel("#person/" + encodeURIComponent(id), trigger);
   state.selected = id;
   const groups = [
     ["Parents", parents.get(id)],
@@ -483,11 +531,12 @@ function showPerson(id) {
   $$(".tree-card").forEach((b) =>
     b.classList.toggle("active", b.dataset.person === id),
   );
-  inspector.scrollTop = 0;
+  focusPanel();
 }
 function closeInspector() {
-  $("#backdrop").hidden = true;
   inspector.hidden = true;
+  panelTrigger = null;
+  syncDrawer();
   state.selected = null;
   $$(".tree-card.active").forEach((b) => b.classList.remove("active"));
 }
@@ -501,6 +550,7 @@ function treeNode(id, level, path = []) {
   let st = p.private ? "private" : p.status;
   return `<div class="pedigree"><div class="family-node"><button class="tree-card ${st} ${state.selected === id ? "active" : ""}" data-person="${esc(id)}" style="--branch:${color(p.branch)}" title="${esc(p.name)}: view record">${st === "conflict" ? '<span class="node-status" title="Conflicting evidence">!</span>' : st === "tentative" ? '<span class="node-status" title="Tentative">?</span>' : ""}<span class="person-name">${esc(p.name)}</span><span class="person-years">${esc(p.private ? "Recent generation" : lifesp(p))}</span>${p.place ? `<span class="person-place">${esc(p.place)}</span>` : ""}</button>${level >= state.depth && valid.length ? `<button class="more-node" data-focus="${esc(id)}" data-direction="${state.direction}" title="Continue from this person">+${valid.length} ›</button>` : ""}</div>${descendants.length ? `<div class="offspring">${descendants.map((l) => `<div class="link-branch ${l.status === "supported" ? "" : "tentative"}" title="${esc(l.note || evidence(l.status))}">${treeNode(l.id, level + 1, [...path, id])}</div>`).join("")}</div>` : ""}</div>`;
 }
+let treeOptionsOpen = false;
 function renderTree() {
   const p = P.get(state.focus);
   const historical = data.people.filter((x) => !x.private).length;
@@ -514,14 +564,47 @@ function renderTree() {
       "Choose a branch or any individual to trace connections. Select a name to inspect its evidence.",
       `<div class="tree-tools">${actions}<div class="statline"><span><strong>${historical}</strong> historical people</span><span><strong>${data.sources.length}</strong> sources</span></div></div>`,
     ) +
-    `<div class="toolbar tree-toolbar"><label><span>Starting point</span><select id="branch-select" aria-label="Select family line"><option value="${esc(p.id)}">${esc(p.name)}</option>${data.branches
-      .filter((b) => b.root !== p.id)
-      .map((b) => `<option value="${esc(b.root)}">${esc(b.label)}</option>`)
-      .join(
-        "",
-      )}</select></label><div class="toggle" aria-label="Tree direction"><button data-dir="ancestors" class="${state.direction === "ancestors" ? "selected" : ""}">Ancestors</button><button data-dir="descendants" class="${state.direction === "descendants" ? "selected" : ""}">Descendants</button></div><label><span>Generations</span><select aria-label="Generations" id="depth">${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((n) => `<option ${n === state.depth ? "selected" : ""}>${n}</option>`).join("")}</select></label><label><input type="checkbox" aria-label="Include hypotheses" id="hypotheses" ${state.hypotheses ? "checked" : ""}> <span>Include hypotheses</span><b class="short-label">Leads</b></label><span class="spacer"></span><div class="toggle zoom-group" aria-label="Tree zoom"><button class="zoom-btn" data-zoom="-1" aria-label="Zoom out">−</button><button class="zoom-btn" data-zoom="0" aria-label="Reset zoom">100%</button><button class="zoom-btn" data-zoom="1" aria-label="Zoom in">+</button><button class="zoom-btn" data-fit aria-label="Fit entire tree">Fit</button></div></div><div class="tree-legend"><span><i class="line-sample"></i>Supported relationship</span><span><i class="line-sample dashed"></i>Tentative relationship</span><span><strong style="color:var(--rust)">!</strong> Conflicting record</span><span><strong style="color:var(--rust)">?</strong> Working lead</span></div><div class="tree-viewport" id="tree-viewport" tabindex="0" aria-label="Family tree, scroll to explore"><div class="tree-inner"><div class="tree-scale">${treeNode(p.id, 0)}</div></div></div><div class="tree-footer"><span id="tree-count"></span><span>Drag or scroll to explore. <button id="center-tree">Find starting person</button></span></div>`;
+    `<div class="toolbar tree-toolbar">
+      <label class="tree-start">
+        <span>Starting point</span>
+        <select id="branch-select" aria-label="Select family line">
+          <option value="${esc(p.id)}">${esc(p.name)}</option>
+          ${data.branches
+            .filter((b) => b.root !== p.id)
+            .map((b) => `<option value="${esc(b.root)}">${esc(b.label)}</option>`)
+            .join("")}
+        </select>
+      </label>
+      <div class="toggle tree-direction" role="group" aria-label="Tree direction">
+        <button data-dir="ancestors" aria-pressed="${state.direction === "ancestors"}" class="${state.direction === "ancestors" ? "selected" : ""}">Ancestors</button>
+        <button data-dir="descendants" aria-pressed="${state.direction === "descendants"}" class="${state.direction === "descendants" ? "selected" : ""}">Descendants</button>
+      </div>
+      <button id="tree-options-toggle" type="button" aria-controls="tree-options" aria-expanded="${treeOptionsOpen}">
+        Tree options
+      </button>
+      <div class="tree-options" id="tree-options">
+        <label>
+          Generations
+          <select id="depth">
+            ${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((n) => `<option ${n === state.depth ? "selected" : ""}>${n}</option>`).join("")}
+          </select>
+        </label>
+        <label><input type="checkbox" id="hypotheses" ${state.hypotheses ? "checked" : ""}> Include hypotheses</label>
+        <div class="toggle zoom-group" role="group" aria-label="Tree zoom">
+          <button class="zoom-btn" data-zoom="-1" aria-label="Zoom out">−</button>
+          <button class="zoom-btn" data-zoom="0" aria-label="Reset zoom">100%</button>
+          <button class="zoom-btn" data-zoom="1" aria-label="Zoom in">+</button>
+          <button class="zoom-btn" data-fit aria-label="Fit entire tree">Fit</button>
+        </div>
+      </div>
+    </div><div class="tree-legend"><span><i class="line-sample"></i>Supported relationship</span><span><i class="line-sample dashed"></i>Tentative relationship</span><span><strong style="color:var(--rust)">!</strong> Conflicting record</span><span><strong style="color:var(--rust)">?</strong> Working lead</span></div><div class="tree-viewport" id="tree-viewport" tabindex="0" aria-label="Family tree, scroll to explore"><div class="tree-inner"><div class="tree-scale">${treeNode(p.id, 0)}</div></div></div><div class="tree-footer"><span id="tree-count"></span><span>Drag or scroll to explore. <button id="center-tree">Find starting person</button></span></div>`;
   const v = $("#tree-viewport"),
     scale = $(".tree-scale");
+  const optionsToggle = $("#tree-options-toggle");
+  optionsToggle.onclick = () => {
+    treeOptionsOpen = !treeOptionsOpen;
+    optionsToggle.setAttribute("aria-expanded", String(treeOptionsOpen));
+  };
   $("#tree-count").textContent =
     `${$$(".tree-card").length} visible positions · ${state.direction === "ancestors" ? "earlier generations extend to the right" : "later generations extend to the right"}`;
   function positionTree() {
@@ -622,12 +705,14 @@ function renderTree() {
     state.pan = "";
     rememberControls();
     renderTree();
+    $("#depth").focus({ preventScroll: true });
   };
   $("#hypotheses").onchange = (e) => {
     state.hypotheses = e.target.checked;
     state.pan = "";
     rememberControls();
     renderTree();
+    $("#hypotheses").focus({ preventScroll: true });
   };
   $("#center-tree").onclick = () => {
     state.pan = "";
@@ -974,13 +1059,13 @@ function updateTimeline(eventKey) {
   );
   jump(state.timelineYear ?? currentEvents.get(eventKey)?.year ?? first);
 }
-function showEvent(key) {
+function showEvent(key, trigger) {
   const e = currentEvents.get(key);
   if (!e) return;
   state.selected = null;
-  openPanel("#timeline/" + encodeURIComponent(key));
+  openPanel("#timeline/" + encodeURIComponent(key), trigger);
   inspector.innerHTML = `<div class="inspector-top"><span class="eyebrow">Timeline event</span><button data-close aria-label="Close details">×</button></div><div class="detail-years">${esc(dt(e.date))}</div><h2>${esc(e.title)}</h2><div class="event-details"><p class="detail-place">${esc(e.place)}</p><p>${esc(e.note || "")}</p></div><div class="section-label">People</div>${e.people.map((id) => `<button class="relation" data-person="${esc(id)}">${esc(P.get(id).name)} <span class="arrow">›</span></button>`).join("")}<div class="section-label">Sources</div>${sourcesHtml(e.sources)}`;
-  inspector.scrollTop = 0;
+  focusPanel();
 }
 function renderResearch() {
   main.innerHTML =
@@ -1109,7 +1194,9 @@ document.addEventListener("click", (e) => {
     return;
   }
   if (d.focus) {
+    const fromPanel = inspector.contains(target);
     focus(d.focus, d.direction);
+    if (fromPanel) main.focus({ preventScroll: true });
     return;
   }
   if (d.dir) {
@@ -1129,11 +1216,14 @@ document.addEventListener("click", (e) => {
     return;
   }
   if (d.event) {
-    showEvent(d.event);
+    showEvent(d.event, target);
     return;
   }
   if (d.person) {
-    showPerson(d.person);
+    showPerson(
+      d.person,
+      target.matches("button") ? target : target.querySelector("button"),
+    );
     $("#suggestions").hidden = true;
     return;
   }
@@ -1215,16 +1305,31 @@ $("#global-search").addEventListener("keydown", (e) => {
   if (e.key === "Escape") $("#suggestions").hidden = true;
 });
 document.addEventListener("keydown", (e) => {
+  if (e.key === "Tab" && inspector.hasAttribute("aria-modal")) {
+    const stops = Array.from(
+      inspector.querySelectorAll("button, a[href], summary"),
+    ).filter((element) => {
+      const closed = element.closest("details:not([open])");
+      return !element.disabled && (!closed || element === closed.firstElementChild);
+    });
+    const start = e.shiftKey ? stops.at(-1) : stops[0];
+    const end = e.shiftKey ? stops[0] : stops.at(-1);
+    if (document.activeElement === end) {
+      e.preventDefault();
+      start.focus();
+    }
+  }
   if (
     e.key === "/" &&
+    !inspector.hasAttribute("aria-modal") &&
     !["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)
   ) {
     e.preventDefault();
     $("#global-search").focus();
   }
   if (e.key === "Escape") {
-    if (!$("#suggestions").hidden) $("#suggestions").hidden = true;
-    else dismiss();
+    if (!inspector.hidden) dismiss();
+    else if (!$("#suggestions").hidden) $("#suggestions").hidden = true;
   }
 });
 $("#import-button").onclick = () => $("#import-file").click();

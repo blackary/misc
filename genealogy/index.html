@@ -12,7 +12,7 @@
     />
     <meta name="robots" content="noindex, nofollow" />
     <title>Blackwood Family Atlas</title>
-    <link rel="stylesheet" href="style.css?v=6" />
+    <link rel="stylesheet" href="style.css?v=7" />
     <script defer src="search.js?v=6"></script>
     <script defer src="tree-png.js?v=1"></script>
     <script defer src="app.js?v=10"></script>
@@ -84,14 +84,15 @@
           <p>Recent generations are anonymized in the public edition.</p>
         </div>
       </aside>
-      <main class="main" id="main" aria-live="polite">
+      <main class="main" id="main" aria-live="polite" tabindex="-1">
         <div class="loading">Opening the family records…</div>
       </main>
-      <button id="backdrop" aria-label="Dismiss details" hidden></button>
+      <button id="backdrop" aria-hidden="true" tabindex="-1" hidden></button>
       <aside
         class="inspector"
         id="inspector"
-        aria-label="Person details"
+        role="dialog"
+        aria-labelledby="inspector-title"
         hidden
       ></aside>
     </div>

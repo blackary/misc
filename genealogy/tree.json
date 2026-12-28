@@ -326,10 +326,12 @@
       "birth": "1939-04-11",
       "death": "2014-05-08",
       "place": "Topeka, Kansas",
-      "notes": "Obituary identifies parents as Edwin Mitchell and Minnie Allen. Later married Jack Wallace.",
+      "notes": "Her obituary names her parents as Edwin Mitchell and Minnie Allen. Her compiled pedigree uses Edwin Orland Mitchell and Minnie Emma Grissom, the names in their 1937 marriage record. She later married Jack Wallace.",
       "sources": [
         "barbara",
-        "wallace"
+        "wallace",
+        "fs-lrlf-l8n",
+        "mitchell-grissom-marriage-1937"
       ],
       "status": "supported",
       "private": false,
@@ -337,34 +339,46 @@
     },
     {
       "id": "edwin-mitchell",
-      "name": "Edwin Mitchell",
+      "name": "Edwin Orland Mitchell",
       "branch": "Mitchell / Allen",
-      "birth": "",
-      "death": "",
-      "place": "Topeka, Kansas",
-      "notes": "Father named in Barbara's obituary. Candidate Edwin Orland Mitchell (1906–1978) is not yet established as the same man.",
+      "birth": "1906-08-10",
+      "death": "1978-06-29",
+      "place": "Hoxie, Kansas · Topeka, Kansas",
+      "notes": "Barbara Jo Wallace’s obituary names Edwin Mitchell as her father. Her compiled FamilySearch pedigree gives his full name. The 1937 Jackson County marriage record names Edwin Orland Mitchell and Minnie Emma Grissom. His burial is indexed at Mount Hope Cemetery, Topeka.",
       "sources": [
         "barbara",
-        "mitchell"
+        "mitchell",
+        "fs-lrlf-l8n",
+        "fs-93zj-vkc",
+        "mitchell-grissom-marriage-1937"
       ],
-      "status": "tentative",
+      "status": "supported",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Edwin Mitchell"
+      ]
     },
     {
       "id": "minnie-allen",
-      "name": "Minnie Allen",
+      "name": "Minnie Emma Grissom",
       "branch": "Mitchell / Allen",
-      "birth": "",
-      "death": "",
+      "birth": "1916",
+      "death": "1988",
       "place": "Topeka, Kansas",
-      "notes": "Mother named in Barbara's obituary; no confirmed dates or parents. Same-name burial records do not establish identity.",
+      "notes": "The 1937 marriage record gives her name as Minnie Emma Grissom. Barbara Jo Wallace’s obituary calls her mother Minnie Allen. A FamilySearch profile identifies Raymond John Allen as a later husband. The date of that marriage remains unknown.",
       "sources": [
-        "barbara"
+        "barbara",
+        "fs-lrlf-l8n",
+        "fs-l8b4-g9c",
+        "mitchell-grissom-marriage-1937",
+        "fs-lccp-r6q"
       ],
-      "status": "tentative",
+      "status": "supported",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Minnie Allen",
+        "Minnie Grissom"
+      ]
     },
     {
       "id": "jack-wallace",
@@ -410,13 +424,14 @@
       "birth": "c. 1902–1903",
       "death": "",
       "place": "Henry County, Indiana",
-      "notes": "1950 census: 47, Indiana-born, self-employed farmer. Earlier c.1906 birth and c.1960 death estimates should not be treated as established. Parents unknown. A January 1926 license notice names Howard B. Scott of Charlottesville and Ruth Reynolds of Cadiz. Wedding reported near Modoc in early February, probably 3 February; exact day needs marriage return.",
+      "notes": "1950 census: 47, Indiana-born, self-employed farmer. Earlier c.1906 birth and c.1960 death estimates should not be treated as established. Parents unknown. A January 1926 license notice names Howard B. Scott of Charlottesville and Ruth Reynolds of Cadiz. Wedding reported near Modoc in early February, probably 3 February; exact day needs marriage return. A March 1956 Markleville death notice lead gives age 59, implying birth around 1896–97. That conflicts with the 1950 age if both records refer to the same man. A 1971 death-index candidate also remains unverified.",
       "sources": [
         "scott",
         "scottobits",
         "scottwiki",
         "scott-license1926",
-        "scott-wedding1926"
+        "scott-wedding1926",
+        "anderson-herald-scott-1956"
       ],
       "status": "conflict",
       "private": false,
@@ -2898,7 +2913,8 @@
         "lois-long-nara50",
         "dean-sanderson-obit",
         "mitchell-sanderson-obit",
-        "fs-m7pn-fp2"
+        "fs-m7pn-fp2",
+        "plainfield-mitchell-genealogy"
       ],
       "status": "supported",
       "private": false,
@@ -2911,20 +2927,22 @@
       "id": "averle-ward",
       "name": "Averle Emma Ward",
       "branch": "Sanderson / Ward / Long",
-      "birth": "1899-08-31",
+      "birth": "1899-08-31 or 1899-08-08",
       "death": "1930-02-11",
       "place": "Carroll County and Kokomo, Indiana",
-      "notes": "Lois and Dean’s obituaries name their mother. Her profile lists the 1900 household as Averl M Ward with Guy O Ward, and reports burial in Camden Cemetery.",
+      "notes": "Lois and Dean’s obituaries name their mother. Her profile lists the 1900 household as Averl M Ward with Guy O Ward, and reports burial in Camden Cemetery. The library genealogy gives 8 August, while the compiled profile gives 31 August. Both precede the reported 11 February 1930 death.",
       "sources": [
         "lois-long-obit",
         "dean-sanderson-obit",
-        "fs-gs3s-1l1"
+        "fs-gs3s-1l1",
+        "plainfield-mitchell-genealogy"
       ],
-      "status": "supported",
+      "status": "conflict",
       "private": false,
       "aliases": [
         "Averle Ward",
-        "Averl M Ward"
+        "Averl M Ward",
+        "A Verle Ward"
       ]
     },
     {
@@ -5029,6 +5047,506 @@
         "Goldie Wiseheart",
         "Goldie Keesling"
       ]
+    },
+    {
+      "id": "james-welcome-mitchell",
+      "name": "James Welcome Mitchell",
+      "branch": "Mitchell / Allen",
+      "birth": "c. 1876",
+      "death": "1942",
+      "place": "Oberlin, Kansas",
+      "notes": "Married Laura Iola Deibert on 29 December 1904.",
+      "sources": [
+        "selden-mitchell-deibert-1905",
+        "fs-93zj-vkc"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "laura-iola-deibert",
+      "name": "Laura Iola Deibert",
+      "branch": "Mitchell / Allen",
+      "birth": "1888-01-11",
+      "death": "1974-11-17",
+      "place": "Mount Ayr, Iowa · Topeka, Kansas",
+      "notes": "Married James Welcome Mitchell on 29 December 1904.",
+      "sources": [
+        "selden-mitchell-deibert-1905",
+        "wikitree-deibert-156",
+        "fs-93zj-vkc"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "james-h-mitchell",
+      "name": "James H. Mitchell",
+      "branch": "Mitchell / Allen",
+      "birth": "1849-10-03",
+      "death": "1925-02-09",
+      "place": "Iowa · Lewiston, Idaho",
+      "notes": "",
+      "sources": [
+        "fs-2wff-2kg",
+        "fs-klxj-llj"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "elvira-gertrude-rice",
+      "name": "Elvira Gertrude Rice",
+      "branch": "Mitchell / Allen",
+      "birth": "1851",
+      "death": "1921",
+      "place": "Stites, Idaho",
+      "notes": "Burial reported at Stites IOOF Cemetery.",
+      "sources": [
+        "fs-klxj-llj",
+        "fs-2wff-2kg"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "ira-mitchell",
+      "name": "Ira Mitchell",
+      "branch": "Mitchell / Allen",
+      "birth": "1820-05-25",
+      "death": "1892-02-14",
+      "place": "Warren, Indiana",
+      "notes": "",
+      "sources": [
+        "fs-2wff-2kg"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "elizabeth-jane-taggart",
+      "name": "Elizabeth Jane Taggart",
+      "branch": "Mitchell / Allen",
+      "birth": "c. 1832",
+      "death": "c. 1859",
+      "place": "Ireland",
+      "notes": "",
+      "sources": [
+        "fs-2wff-2kg"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "martin-dell-rice",
+      "name": "Martin Dell Rice",
+      "branch": "Mitchell / Allen",
+      "birth": "1814-11-22",
+      "death": "1903-12-05",
+      "place": "Lost Creek, Tennessee · Pleasant Hill, Missouri",
+      "notes": "Teacher, surveyor, and poet known as the Bard of Lone Jack. Wrote eyewitness accounts of the Battle of Lone Jack and General Order No. 11.",
+      "sources": [
+        "fs-kzfd-kfx",
+        "wikitree-rice-10254"
+      ],
+      "status": "tentative",
+      "aliases": [
+        "Bard of Lone Jack"
+      ]
+    },
+    {
+      "id": "nancy-mary-lynch",
+      "name": "Nancy Mary Lynch",
+      "branch": "Mitchell / Allen",
+      "birth": "1820-03-28",
+      "death": "1855-12-11",
+      "place": "Claiborne County, Tennessee",
+      "notes": "",
+      "sources": [
+        "fs-kzfd-kfx",
+        "wikitree-rice-10254"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "enoch-rice",
+      "name": "Enoch Rice",
+      "branch": "Mitchell / Allen",
+      "birth": "1791-01-23",
+      "death": "1851-07-25",
+      "place": "Pendleton District, South Carolina",
+      "notes": "",
+      "sources": [
+        "wikitree-rice-10254"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "mary-young-rice",
+      "name": "Mary Young",
+      "branch": "Mitchell / Allen",
+      "birth": "1792-03-16",
+      "death": "1881-03-11",
+      "place": "Frederick County, Virginia",
+      "notes": "",
+      "sources": [
+        "wikitree-rice-10254"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "corwin-bruce-deibert",
+      "name": "Corwin Bruce Diebert",
+      "branch": "Mitchell / Allen",
+      "birth": "1860",
+      "death": "1954",
+      "place": "Macon County, Illinois",
+      "notes": "",
+      "sources": [
+        "wikitree-deibert-156"
+      ],
+      "status": "tentative",
+      "aliases": [
+        "Corwin Bruce Deibert"
+      ]
+    },
+    {
+      "id": "anna-belle-zike",
+      "name": "Anna Belle Zike",
+      "branch": "Mitchell / Allen",
+      "birth": "1862",
+      "death": "1934",
+      "place": "Clear Spring, Indiana",
+      "notes": "",
+      "sources": [
+        "wikitree-deibert-156"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "william-d-diebert",
+      "name": "William D. Diebert",
+      "branch": "Mitchell / Allen",
+      "birth": "1837",
+      "death": "1917",
+      "place": "Monroe County, Ohio",
+      "notes": "",
+      "sources": [
+        "wikitree-deibert-156"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "charlotte-annette-hart",
+      "name": "Charlotte Annette Hart",
+      "branch": "Mitchell / Allen",
+      "birth": "1838",
+      "death": "1909",
+      "place": "Marion County, Ohio",
+      "notes": "",
+      "sources": [
+        "wikitree-deibert-156"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "william-m-zike",
+      "name": "William M. Zike",
+      "branch": "Mitchell / Allen",
+      "birth": "1834",
+      "death": "1914",
+      "place": "",
+      "notes": "",
+      "sources": [
+        "wikitree-deibert-156"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "harriet-may-poor",
+      "name": "Harriet May Poor",
+      "branch": "Mitchell / Allen",
+      "birth": "1845",
+      "death": "1918",
+      "place": "Freetown, Indiana",
+      "notes": "",
+      "sources": [
+        "wikitree-deibert-156"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "john-c-hart",
+      "name": "John C. Hart",
+      "branch": "Mitchell / Allen",
+      "birth": "1796",
+      "death": "1882",
+      "place": "Bedford, Pennsylvania",
+      "notes": "",
+      "sources": [
+        "wikitree-deibert-156"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "rebecca-fell",
+      "name": "Rebecca Fell",
+      "branch": "Mitchell / Allen",
+      "birth": "1803",
+      "death": "1842",
+      "place": "",
+      "notes": "",
+      "sources": [
+        "wikitree-deibert-156"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "samuel-m-poore",
+      "name": "Samuel M. Poore",
+      "branch": "Mitchell / Allen",
+      "birth": "1822",
+      "death": "1897",
+      "place": "Jackson County, Indiana",
+      "notes": "",
+      "sources": [
+        "wikitree-deibert-156"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "julia-ann-wineinger",
+      "name": "Julia Ann Wineinger",
+      "branch": "Mitchell / Allen",
+      "birth": "1824",
+      "death": "1910",
+      "place": "Hawkins County, Tennessee",
+      "notes": "",
+      "sources": [
+        "wikitree-deibert-156"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "leroy-william-grissom",
+      "name": "Leroy William Grissom",
+      "branch": "Mitchell / Allen",
+      "birth": "",
+      "death": "",
+      "place": "Wright County, Missouri",
+      "notes": "Married Orpha Orma Young in 1911.",
+      "sources": [
+        "grissom-young-marriage-1911",
+        "fs-l8b4-g9c"
+      ],
+      "status": "tentative",
+      "aliases": [
+        "Leroy Grissom"
+      ]
+    },
+    {
+      "id": "orpha-orma-young",
+      "name": "Orpha Orma Young",
+      "branch": "Mitchell / Allen",
+      "birth": "1892-09-18",
+      "death": "1918-10-24",
+      "place": "Wright County, Missouri",
+      "notes": "Buried at Mount Olive Cemetery in Wright County.",
+      "sources": [
+        "grissom-young-marriage-1911",
+        "wikitree-young-59497",
+        "fs-l8b4-g9c"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "thomas-wesley-young",
+      "name": "Thomas Wesley Young",
+      "branch": "Mitchell / Allen",
+      "birth": "1874-11-04",
+      "death": "1958-11-06",
+      "place": "Wright County, Missouri",
+      "notes": "Dates follow the Mount Olive Cemetery index. A FamilySearch gravestone thumbnail appears to show different dates.",
+      "sources": [
+        "wikitree-young-59497",
+        "young-fs-pedigree-lead",
+        "mount-olive-young"
+      ],
+      "status": "conflict"
+    },
+    {
+      "id": "mack-grissom",
+      "name": "Mack Grissom",
+      "branch": "Mitchell / Allen",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "The reported given-name fragment is Mack Fount… in the compiled pedigree.",
+      "sources": [
+        "fs-l8b4-g9c"
+      ],
+      "status": "tentative",
+      "aliases": [
+        "Mack Fountain Grissom"
+      ]
+    },
+    {
+      "id": "mary-reber-grissom",
+      "name": "Mary Reber",
+      "branch": "Mitchell / Allen",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "The reported given-name fragment is Mary Marg… in the compiled pedigree.",
+      "sources": [
+        "fs-l8b4-g9c",
+        "reber-staats-wi-marriage-index"
+      ],
+      "status": "tentative",
+      "aliases": [
+        "Mary Margaret Reber"
+      ]
+    },
+    {
+      "id": "nelson-a-reber",
+      "name": "Nelson A. Reber",
+      "branch": "Mitchell / Allen",
+      "birth": "1836",
+      "death": "1902",
+      "place": "",
+      "notes": "",
+      "sources": [
+        "reber-staats-wi-marriage-index",
+        "fs-kfb5-qw5"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "betsy-maria-staats",
+      "name": "Betsy Maria Staats",
+      "branch": "Mitchell / Allen",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "The marriage index gives the surname Steets.",
+      "sources": [
+        "reber-staats-wi-marriage-index"
+      ],
+      "status": "tentative",
+      "aliases": [
+        "Betsy Maria Steets"
+      ]
+    },
+    {
+      "id": "mary-ann-askey-reber",
+      "name": "Mary Ann Askey Reber",
+      "branch": "Mitchell / Allen",
+      "birth": "1814-07-29",
+      "death": "1892",
+      "place": "Howard Township, Pennsylvania",
+      "notes": "",
+      "sources": [
+        "fs-kfb5-qw5",
+        "fs-ghz1-1hk"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "john-ellis-askey",
+      "name": "John Ellis Askey",
+      "branch": "Mitchell / Allen",
+      "birth": "1772",
+      "death": "1840-09-20",
+      "place": "Cumberland County · Centre County, Pennsylvania",
+      "notes": "",
+      "sources": [
+        "fs-ghz1-1hk"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "elizabeth-anna-evans",
+      "name": "Elizabeth Anna Evans",
+      "branch": "Mitchell / Allen",
+      "birth": "c. 1784",
+      "death": "",
+      "place": "",
+      "notes": "",
+      "sources": [
+        "fs-ghz1-1hk"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "thomas-erskine-askey",
+      "name": "Thomas Erskine / Askey",
+      "branch": "Mitchell / Allen",
+      "birth": "1727-07-25",
+      "death": "1807-11-24",
+      "place": "County Antrim, Ireland · Centre County, Pennsylvania",
+      "notes": "The county history describes a shift from Erskine to Askey and reports his French and Indian War and Revolutionary War service.",
+      "sources": [
+        "fs-l7nt-1xb",
+        "linn-centre-clinton-askey"
+      ],
+      "status": "tentative",
+      "aliases": [
+        "Captain Thomas Askey",
+        "Thomas Erskine"
+      ]
+    },
+    {
+      "id": "elizabeth-betsey-baker",
+      "name": "Elizabeth Baker",
+      "branch": "Mitchell / Allen",
+      "birth": "",
+      "death": "",
+      "place": "Carlisle, Pennsylvania",
+      "notes": "Reported marriage to Thomas on 12 June 1764.",
+      "sources": [
+        "fs-l7nt-1xb"
+      ],
+      "status": "tentative",
+      "aliases": [
+        "Betsey Baker"
+      ]
+    },
+    {
+      "id": "john-robert-baker",
+      "name": "John Robert Baker",
+      "branch": "Mitchell / Allen",
+      "birth": "1709-12-24",
+      "death": "1769-08-04",
+      "place": "Carlisle, Pennsylvania",
+      "notes": "",
+      "sources": [
+        "fs-l7nt-1xb"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "raymond-john-allen",
+      "name": "Raymond John Allen",
+      "branch": "Mitchell / Allen",
+      "birth": "1895",
+      "death": "1993",
+      "place": "",
+      "notes": "A compiled family profile lists Minnie Emma Grissom as his spouse. The marriage date remains unknown.",
+      "sources": [
+        "fs-lccp-r6q"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": "james-lee-mitchell",
+      "name": "James Lee Mitchell",
+      "branch": "Mitchell / Allen",
+      "birth": "1938",
+      "death": "Deceased",
+      "place": "",
+      "notes": "The compiled pedigree places him in Barbara Jo Mitchell’s family. Her 2014 obituary names a brother called Jim Mitchell.",
+      "aliases": [
+        "Jim Mitchell"
+      ],
+      "sources": [
+        "fs-lrl8-vgs",
+        "barbara"
+      ],
+      "status": "tentative"
     }
   ],
   "links": [
@@ -5286,9 +5804,10 @@
       "type": "parent",
       "status": "supported",
       "sources": [
-        "barbara"
+        "barbara",
+        "fs-lrlf-l8n"
       ],
-      "note": "",
+      "note": "Parent named in Barbara's obituary and identified in her compiled FamilySearch pedigree.",
       "from": "edwin-mitchell"
     },
     {
@@ -5296,9 +5815,10 @@
       "type": "parent",
       "status": "supported",
       "sources": [
-        "barbara"
+        "barbara",
+        "fs-lrlf-l8n"
       ],
-      "note": "",
+      "note": "Parent named in Barbara's obituary and identified in her compiled FamilySearch pedigree.",
       "from": "minnie-allen"
     },
     {
@@ -9620,6 +10140,449 @@
         "mrs-wisehart-obit-b"
       ],
       "note": "Goldie appears as George’s daughter. His wife Mary’s maiden name needs verification."
+    },
+    {
+      "from": "edwin-mitchell",
+      "to": "minnie-allen",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "mitchell-grissom-marriage-1937"
+      ],
+      "note": ""
+    },
+    {
+      "from": "james-welcome-mitchell",
+      "to": "edwin-mitchell",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-93zj-vkc"
+      ],
+      "note": "Compiled pedigree. Confirm with original records."
+    },
+    {
+      "from": "laura-iola-deibert",
+      "to": "edwin-mitchell",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-93zj-vkc"
+      ],
+      "note": "Compiled pedigree. Confirm with original records."
+    },
+    {
+      "from": "james-welcome-mitchell",
+      "to": "laura-iola-deibert",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "selden-mitchell-deibert-1905"
+      ],
+      "note": ""
+    },
+    {
+      "from": "james-h-mitchell",
+      "to": "james-welcome-mitchell",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-2wff-2kg",
+        "fs-klxj-llj"
+      ],
+      "note": "Compiled pedigree. Confirm with original records."
+    },
+    {
+      "from": "elvira-gertrude-rice",
+      "to": "james-welcome-mitchell",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-2wff-2kg",
+        "fs-klxj-llj"
+      ],
+      "note": "Compiled pedigree. Confirm with original records."
+    },
+    {
+      "from": "james-h-mitchell",
+      "to": "elvira-gertrude-rice",
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "fs-2wff-2kg",
+        "fs-klxj-llj"
+      ],
+      "note": "Reported marriage on 24 March 1873."
+    },
+    {
+      "from": "ira-mitchell",
+      "to": "james-h-mitchell",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-2wff-2kg"
+      ],
+      "note": "Compiled pedigree. Confirm with original records."
+    },
+    {
+      "from": "elizabeth-jane-taggart",
+      "to": "james-h-mitchell",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-2wff-2kg"
+      ],
+      "note": "Compiled pedigree. Confirm with original records."
+    },
+    {
+      "from": "martin-dell-rice",
+      "to": "elvira-gertrude-rice",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kzfd-kfx",
+        "wikitree-rice-10254"
+      ],
+      "note": "Compiled pedigree. Confirm with original records."
+    },
+    {
+      "from": "nancy-mary-lynch",
+      "to": "elvira-gertrude-rice",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kzfd-kfx",
+        "wikitree-rice-10254"
+      ],
+      "note": "Compiled pedigree. Confirm with original records."
+    },
+    {
+      "from": "martin-dell-rice",
+      "to": "nancy-mary-lynch",
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "fs-kzfd-kfx",
+        "wikitree-rice-10254"
+      ],
+      "note": "Both profiles give April 1836 but disagree on the day."
+    },
+    {
+      "from": "enoch-rice",
+      "to": "martin-dell-rice",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "wikitree-rice-10254"
+      ],
+      "note": "Compiled pedigree. Confirm with original records."
+    },
+    {
+      "from": "mary-young-rice",
+      "to": "martin-dell-rice",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "wikitree-rice-10254"
+      ],
+      "note": "Compiled pedigree. Confirm with original records."
+    },
+    {
+      "from": "corwin-bruce-deibert",
+      "to": "laura-iola-deibert",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "wikitree-deibert-156"
+      ],
+      "note": "Compiled pedigree. Confirm with original records."
+    },
+    {
+      "from": "anna-belle-zike",
+      "to": "laura-iola-deibert",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "wikitree-deibert-156"
+      ],
+      "note": "Compiled pedigree. Confirm with original records."
+    },
+    {
+      "from": "william-d-diebert",
+      "to": "corwin-bruce-deibert",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "wikitree-deibert-156"
+      ],
+      "note": "Compiled pedigree. Confirm with original records."
+    },
+    {
+      "from": "charlotte-annette-hart",
+      "to": "corwin-bruce-deibert",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "wikitree-deibert-156"
+      ],
+      "note": "Compiled pedigree. Confirm with original records."
+    },
+    {
+      "from": "william-m-zike",
+      "to": "anna-belle-zike",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "wikitree-deibert-156"
+      ],
+      "note": "Compiled pedigree. Confirm with original records."
+    },
+    {
+      "from": "harriet-may-poor",
+      "to": "anna-belle-zike",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "wikitree-deibert-156"
+      ],
+      "note": "Compiled pedigree. Confirm with original records."
+    },
+    {
+      "from": "john-c-hart",
+      "to": "charlotte-annette-hart",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "wikitree-deibert-156"
+      ],
+      "note": "Compiled pedigree. Confirm with original records."
+    },
+    {
+      "from": "rebecca-fell",
+      "to": "charlotte-annette-hart",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "wikitree-deibert-156"
+      ],
+      "note": "Compiled pedigree. Confirm with original records."
+    },
+    {
+      "from": "samuel-m-poore",
+      "to": "harriet-may-poor",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "wikitree-deibert-156"
+      ],
+      "note": "Compiled pedigree. Confirm with original records."
+    },
+    {
+      "from": "julia-ann-wineinger",
+      "to": "harriet-may-poor",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "wikitree-deibert-156"
+      ],
+      "note": "Compiled pedigree. Confirm with original records."
+    },
+    {
+      "from": "leroy-william-grissom",
+      "to": "minnie-allen",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-l8b4-g9c"
+      ],
+      "note": "Compiled pedigree. Confirm with original records."
+    },
+    {
+      "from": "orpha-orma-young",
+      "to": "minnie-allen",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-l8b4-g9c"
+      ],
+      "note": "Compiled pedigree. Confirm with original records."
+    },
+    {
+      "from": "leroy-william-grissom",
+      "to": "orpha-orma-young",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "grissom-young-marriage-1911"
+      ],
+      "note": ""
+    },
+    {
+      "from": "thomas-wesley-young",
+      "to": "orpha-orma-young",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "wikitree-young-59497",
+        "young-fs-pedigree-lead"
+      ],
+      "note": "Both pedigrees name Thomas Young. Verify whether the cited records refer to the same person."
+    },
+    {
+      "from": "mack-grissom",
+      "to": "leroy-william-grissom",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-l8b4-g9c"
+      ],
+      "note": "Compiled pedigree. Confirm with original records."
+    },
+    {
+      "from": "mary-reber-grissom",
+      "to": "leroy-william-grissom",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-l8b4-g9c"
+      ],
+      "note": "Compiled pedigree. Confirm with original records."
+    },
+    {
+      "from": "nelson-a-reber",
+      "to": "mary-reber-grissom",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-l8b4-g9c",
+        "reber-staats-wi-marriage-index"
+      ],
+      "note": "Working pedigree from the compiled research. The marriage index establishes the couple, and the link to Mary needs independent support."
+    },
+    {
+      "from": "betsy-maria-staats",
+      "to": "mary-reber-grissom",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-l8b4-g9c",
+        "reber-staats-wi-marriage-index"
+      ],
+      "note": "Working pedigree from the compiled research. The marriage index establishes the couple, and the link to Mary needs independent support."
+    },
+    {
+      "from": "nelson-a-reber",
+      "to": "betsy-maria-staats",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "reber-staats-wi-marriage-index"
+      ],
+      "note": ""
+    },
+    {
+      "from": "mary-ann-askey-reber",
+      "to": "nelson-a-reber",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kfb5-qw5"
+      ],
+      "note": "Compiled pedigree. Confirm with original records."
+    },
+    {
+      "from": "john-ellis-askey",
+      "to": "mary-ann-askey-reber",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kfb5-qw5",
+        "fs-ghz1-1hk"
+      ],
+      "note": "Compiled pedigree. Confirm with original records."
+    },
+    {
+      "from": "elizabeth-anna-evans",
+      "to": "mary-ann-askey-reber",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kfb5-qw5",
+        "fs-ghz1-1hk"
+      ],
+      "note": "Compiled pedigree. Confirm with original records."
+    },
+    {
+      "from": "thomas-erskine-askey",
+      "to": "john-ellis-askey",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-ghz1-1hk",
+        "fs-l7nt-1xb"
+      ],
+      "note": "Compiled pedigree. Confirm with original records."
+    },
+    {
+      "from": "elizabeth-betsey-baker",
+      "to": "john-ellis-askey",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-ghz1-1hk",
+        "fs-l7nt-1xb"
+      ],
+      "note": "Compiled pedigree. Confirm with original records."
+    },
+    {
+      "from": "thomas-erskine-askey",
+      "to": "elizabeth-betsey-baker",
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "fs-l7nt-1xb"
+      ],
+      "note": ""
+    },
+    {
+      "from": "john-robert-baker",
+      "to": "elizabeth-betsey-baker",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-l7nt-1xb"
+      ],
+      "note": "Compiled pedigree. Confirm with original records."
+    },
+    {
+      "from": "minnie-allen",
+      "to": "raymond-john-allen",
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "fs-lccp-r6q"
+      ],
+      "note": "FamilySearch identifies Raymond John Allen as a later husband. The original marriage return remains to be located."
+    },
+    {
+      "from": "edwin-mitchell",
+      "to": "james-lee-mitchell",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-lrl8-vgs"
+      ],
+      "note": "Compiled family group."
+    },
+    {
+      "from": "minnie-allen",
+      "to": "james-lee-mitchell",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-lrl8-vgs"
+      ],
+      "note": "Compiled family group."
     }
   ],
   "sources": [
@@ -9854,7 +10817,7 @@
       "id": "mitchell",
       "title": "Find a Grave memorial 121227930",
       "kind": "Cemetery index",
-      "detail": "Candidate Edwin Orland Mitchell; identity unproved.",
+      "detail": "Burial index for Edwin Orland Mitchell at Mount Hope Cemetery, Topeka.",
       "url": "https://www.findagrave.com/memorial/121227930"
     },
     {
@@ -11003,6 +11966,158 @@
       "kind": "Archive guide",
       "url": "https://www.in.gov/dA/62d7388651/Henry-microfilm-final.pdf?language_id=1",
       "detail": "The grantor indexes on films 1901909 (item 2) and 1901910 may help locate the reported sale of the Wisehart heirs’ interests."
+    },
+    {
+      "id": "fs-lrlf-l8n",
+      "title": "FamilySearch · Barbara Jo Mitchell (LRLF-L8N)",
+      "kind": "Compiled family tree",
+      "detail": "The compiled pedigree identifies her parents as Edwin Orland Mitchell and Minnie Emma Grissom.",
+      "url": "https://www.familysearch.org/tree/person/details/LRLF-L8N"
+    },
+    {
+      "id": "fs-93zj-vkc",
+      "title": "FamilySearch · Edwin Orland Mitchell (93ZJ-VKC)",
+      "kind": "Compiled family tree",
+      "detail": "Compiled profile identifies Edwin Orland Mitchell, his dates, and family.",
+      "url": "https://www.familysearch.org/tree/person/details/93ZJ-VKC"
+    },
+    {
+      "id": "fs-l8b4-g9c",
+      "title": "FamilySearch · Minnie Emma Grissom (L8B4-G9C)",
+      "kind": "Compiled family tree",
+      "detail": "Compiled profile gives her maiden name, dates, and family.",
+      "url": "https://www.familysearch.org/tree/person/details/L8B4-G9C"
+    },
+    {
+      "id": "mitchell-grissom-marriage-1937",
+      "title": "Jackson County, Missouri, marriage records · Mitchell and Grissom (1937)",
+      "kind": "Marriage record",
+      "detail": "Edwin Orland Mitchell and Minnie Emma Grissom married on 25 August 1937."
+    },
+    {
+      "id": "selden-mitchell-deibert-1905",
+      "title": "The Selden Independent · Mitchell–Deibert marriage (12 January 1905)",
+      "kind": "Newspaper",
+      "detail": "Reports that James Welcome Mitchell and Laura Iola Deibert married on 29 December 1904 in Oberlin, Kansas."
+    },
+    {
+      "id": "fs-2wff-2kg",
+      "title": "FamilySearch · James H. Mitchell (2WFF-2KG)",
+      "kind": "Compiled family tree",
+      "detail": "Compiled Mitchell pedigree and vital dates.",
+      "url": "https://www.familysearch.org/tree/person/details/2WFF-2KG"
+    },
+    {
+      "id": "fs-klxj-llj",
+      "title": "FamilySearch · Elvira Gertrude Rice (KLXJ-LLJ)",
+      "kind": "Compiled family tree",
+      "detail": "Compiled Rice pedigree and vital dates.",
+      "url": "https://www.familysearch.org/tree/person/details/KLXJ-LLJ"
+    },
+    {
+      "id": "fs-kzfd-kfx",
+      "title": "FamilySearch · Martin Dell Rice (KZFD-KFX)",
+      "kind": "Compiled family tree",
+      "detail": "Compiled Rice pedigree and vital dates. Lists a marriage date of 3 April 1836.",
+      "url": "https://www.familysearch.org/tree/person/details/KZFD-KFX"
+    },
+    {
+      "id": "wikitree-rice-10254",
+      "title": "WikiTree · Martin Dell Rice (Rice-10254)",
+      "kind": "Compiled family tree",
+      "detail": "Biography, pedigree, and an alternate marriage date of 11 April 1836.",
+      "url": "https://www.wikitree.com/wiki/Rice-10254"
+    },
+    {
+      "id": "wikitree-young-59497",
+      "title": "WikiTree · Orpha Orma Young (Young-59497)",
+      "kind": "Compiled family tree",
+      "detail": "Names Thomas Wesley Young as father and Dora Eaton as mother.",
+      "url": "https://www.wikitree.com/wiki/Young-59497"
+    },
+    {
+      "id": "grissom-young-marriage-1911",
+      "title": "Wright County, Missouri, marriage records · Grissom and Young (1911)",
+      "kind": "Marriage record",
+      "detail": "Leroy Grissom and Orpha Orma Young married on 11 July 1911."
+    },
+    {
+      "id": "wikitree-deibert-156",
+      "title": "WikiTree · Laura Iola Deibert (Deibert-156)",
+      "kind": "Compiled family tree",
+      "detail": "Deibert and Zike pedigree leads.",
+      "url": "https://www.wikitree.com/wiki/Deibert-156"
+    },
+    {
+      "id": "reber-staats-wi-marriage-index",
+      "title": "Wisconsin County Marriages, 1836–1911 · Reber and Staats",
+      "kind": "Marriage index",
+      "detail": "Indexes the spouse of Nelson A. Reber as Betsy Maria Steets."
+    },
+    {
+      "id": "fs-kfb5-qw5",
+      "title": "FamilySearch · Mary Ann Askey Reber (KFB5-QW5)",
+      "kind": "Compiled family tree",
+      "detail": "Compiled profile lists Nelson A. Reber among her children.",
+      "url": "https://www.familysearch.org/tree/person/details/KFB5-QW5"
+    },
+    {
+      "id": "fs-ghz1-1hk",
+      "title": "FamilySearch · John Ellis Askey (GHZ1-1HK)",
+      "kind": "Compiled family tree",
+      "detail": "Compiled Askey pedigree and vital dates.",
+      "url": "https://www.familysearch.org/tree/person/details/GHZ1-1HK"
+    },
+    {
+      "id": "fs-l7nt-1xb",
+      "title": "FamilySearch · Thomas Erskine / Askey (L7NT-1XB)",
+      "kind": "Compiled family tree",
+      "detail": "Compiled Askey pedigree and vital dates.",
+      "url": "https://www.familysearch.org/tree/person/details/L7NT-1XB"
+    },
+    {
+      "id": "linn-centre-clinton-askey",
+      "title": "John Blair Linn, History of Centre and Clinton Counties, Pennsylvania, p. 326",
+      "kind": "County history",
+      "detail": "Biographical account discusses Askey's surname and military service."
+    },
+    {
+      "id": "plainfield-mitchell-genealogy",
+      "title": "Plainfield-Guilford Township Public Library · Mitchell family genealogy, Mitchell.pdf",
+      "kind": "Compiled genealogy",
+      "detail": "Lists A Verle Ward with a birth date of 8 August 1899 and death date of 11 February 1930, and Evan Sanderson with a birth date of 2 May 1899."
+    },
+    {
+      "id": "anderson-herald-scott-1956",
+      "title": "Anderson Herald / Anderson Herald Bulletin · Howard B. Scott (10–11 March 1956)",
+      "kind": "Newspaper lead",
+      "detail": "Death notice lead for a Howard B. Scott of Markleville, reportedly aged 59. Identity remains unverified."
+    },
+    {
+      "id": "young-fs-pedigree-lead",
+      "title": "FamilySearch · Orpha Orma Young pedigree lead",
+      "kind": "Compiled family tree",
+      "detail": "Names Alice R. Morris as mother and identifies her father as Thomas Young. Confirm the profile and original records before relying on this parentage."
+    },
+    {
+      "id": "mount-olive-young",
+      "title": "Mount Olive Cemetery, Wright County, Missouri · Thomas Wesley Young",
+      "kind": "Cemetery index",
+      "detail": "Lists Thomas Wesley Young with dates of 4 November 1874 and 6 November 1958. A profile gravestone image appears to give different dates."
+    },
+    {
+      "id": "fs-lccp-r6q",
+      "title": "FamilySearch · Raymond John Allen (LCCP-R6Q)",
+      "kind": "Compiled family tree",
+      "detail": "Lists Minnie Emma Grissom as a spouse of Raymond John Allen. No marriage date is given.",
+      "url": "https://www.familysearch.org/tree/person/details/LCCP-R6Q"
+    },
+    {
+      "id": "fs-lrl8-vgs",
+      "title": "FamilySearch · James Lee Mitchell (LRL8-VGS)",
+      "kind": "Compiled family tree",
+      "detail": "Lists James Lee Mitchell in the same family group as Barbara Jo Mitchell and marks him deceased.",
+      "url": "https://www.familysearch.org/tree/person/details/LRL8-VGS"
     }
   ],
   "events": [
@@ -12095,6 +13210,21 @@
       ],
       "note": "Original obituary.",
       "kind": "Milestone"
+    },
+    {
+      "year": 1937,
+      "date": "1937-08-25",
+      "title": "Edwin Mitchell and Minnie Grissom married",
+      "people": [
+        "edwin-mitchell",
+        "minnie-allen"
+      ],
+      "place": "Jackson County, Missouri",
+      "sources": [
+        "mitchell-grissom-marriage-1937"
+      ],
+      "note": "The county marriage record uses their full names, Edwin Orland Mitchell and Minnie Emma Grissom.",
+      "kind": "Marriage"
     }
   ],
   "issues": [
@@ -12200,14 +13330,17 @@
         "minnie-allen",
         "barbara-mitchell"
       ],
-      "detail": "A Topeka census hit for Barbara J. Mitchell is a different child. She was 14 in 1950 and listed with Allen D. and Pauline V. Barbara Jo was born in 1939 to Edwin Mitchell and Minnie Allen.",
-      "next": "Check the 1939 birth return or 1940 household with both parents and compare the two brothers in the obituary. Keep Edwin Orland Mitchell unlinked.",
+      "detail": "A Topeka census hit for Barbara J. Mitchell is a different child. She was 14 in 1950 and listed with Allen D. and Pauline V. Barbara Jo was born in 1939 to Edwin Mitchell and Minnie Allen. Barbara’s compiled pedigree identifies Edwin Orland Mitchell and Minnie Emma Grissom. Their 1937 Missouri marriage record corroborates the couple’s names. The same-name Topeka cemetery lead for a different Minnie Allen remains excluded. A compiled profile names Raymond John Allen as Minnie's later husband.",
+      "next": "Find Minnie's later marriage to document the Allen surname and obtain Barbara’s birth return for independent confirmation.",
       "sources": [
         "barbara",
         "mitchell",
-        "mitchell50"
+        "mitchell50",
+        "fs-lrlf-l8n",
+        "mitchell-grissom-marriage-1937",
+        "fs-lccp-r6q"
       ],
-      "status": "open"
+      "status": "resolved"
     },
     {
       "title": "James Andrew Cole identified; Howard Scott remains open",
@@ -12218,8 +13351,8 @@
         "howard-scott",
         "ruth-reynolds"
       ],
-      "detail": "James’s identity and parents confirmed by original obituary and 1950 census. January and February 1926 newspaper notices corroborate Howard and Ruth's marriage, likely February 3. Howard’s parents and exact death date unresolved; Ruth later called Thomas.",
-      "next": "Obtain the Scott–Reynolds marriage application and return, original Cole–Scott marriage record, Howard’s vital records, and evidence for Ruth’s later surname.",
+      "detail": "James’s identity and parents confirmed by original obituary and 1950 census. January and February 1926 newspaper notices corroborate Howard and Ruth's marriage, likely February 3. Howard’s parents and exact death date unresolved; Ruth later called Thomas. The March 1956 Markleville newspaper lead and the 1950 census imply different birth years. A 1971 death-index candidate remains unverified.",
+      "next": "Obtain the Scott–Reynolds marriage application and return, original Cole–Scott marriage record, Howard’s vital records, and evidence for Ruth’s later surname. Compare the full 1956 notice with the census and family records before assigning a death date.",
       "sources": [
         "jamescole-obit",
         "jackiecole-obit",
@@ -12228,7 +13361,8 @@
         "cole-census50a",
         "cole-census50b",
         "scott-license1926",
-        "scott-wedding1926"
+        "scott-wedding1926",
+        "anderson-herald-scott-1956"
       ],
       "status": "open"
     },
@@ -12727,6 +13861,60 @@
         "mrs-wisehart-obit-b"
       ],
       "status": "conflict"
+    },
+    {
+      "title": "Martin Dell Rice and Nancy Mary Lynch marriage date",
+      "people": [
+        "martin-dell-rice",
+        "nancy-mary-lynch"
+      ],
+      "detail": "FamilySearch gives 3 April 1836. WikiTree gives 11 April 1836 and places the marriage in Lafayette County, Missouri.",
+      "next": "Check the original marriage register.",
+      "sources": [
+        "fs-kzfd-kfx",
+        "wikitree-rice-10254"
+      ],
+      "status": "conflict"
+    },
+    {
+      "title": "Orpha Orma Young’s mother and Thomas Young’s dates",
+      "people": [
+        "orpha-orma-young",
+        "thomas-wesley-young"
+      ],
+      "detail": "FamilySearch names Alice R. Morris as Orpha’s mother. WikiTree names Dora Eaton. The cemetery index gives dates for Thomas Wesley Young that differ from a gravestone thumbnail associated with the compiled profile.",
+      "next": "Find Orpha’s birth or marriage return and compare Thomas Young’s marriage records and gravestone.",
+      "sources": [
+        "wikitree-young-59497",
+        "young-fs-pedigree-lead",
+        "mount-olive-young"
+      ],
+      "status": "conflict"
+    },
+    {
+      "title": "Native American ancestry tradition in the Mitchell line",
+      "people": [
+        "barbara-mitchell"
+      ],
+      "detail": "Family tradition reports Native American ancestry. The reviewed research establishes neither a documented ancestor for the tradition nor a tribal affiliation.",
+      "next": "Trace the documented Mitchell and Grissom branches generation by generation and seek records that identify a specific ancestor and community.",
+      "sources": [
+        "fs-lrlf-l8n"
+      ],
+      "status": "open"
+    },
+    {
+      "title": "Averle Emma Ward’s August 1899 birth day",
+      "people": [
+        "averle-ward"
+      ],
+      "detail": "The compiled profile and library genealogy disagree on the day, giving 31 August and 8 August respectively.",
+      "next": "Check the original birth registration or a contemporary family record.",
+      "sources": [
+        "fs-gs3s-1l1",
+        "plainfield-mitchell-genealogy"
+      ],
+      "status": "conflict"
     }
   ],
   "branches": [
@@ -12797,7 +13985,11 @@
     {
       "root": "mariah-keesling",
       "label": "Keesling / Olinger"
+    },
+    {
+      "label": "Mitchell / Grissom",
+      "root": "minnie-allen"
     }
   ],
-  "sourceModified": "2026-12-28T04:40:41.136Z"
+  "sourceModified": "2026-12-28T10:49:05.148Z"
 }

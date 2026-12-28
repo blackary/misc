@@ -39,6 +39,8 @@ When the research document is updated:
    never publish living people's names, ages, precise birth dates, current addresses,
    contact details, health information, minor children, or identifying numbers.
    Do not put sensitive data anywhere in the Git history, even a branch or draft PR.
+   Public validation rejects Google Docs and Drive file links in citations and notes
+   because their sharing settings cannot be verified. Cite the underlying record.
 4. Run `python genealogy/validate.py`, `python genealogy/test_data.py`, and `node genealogy/test_search.js`.
    Review the diff, especially new or corrected links, and the rendered browser.
 5. The authorized scheduled sync may commit only the validated public-safe `tree.json`

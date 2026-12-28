@@ -64,7 +64,7 @@ let data,
   children,
   spouses,
   localMode = false;
-let state = {
+const initialState = {
   view: "tree",
   focus: "family",
   selected: null,
@@ -84,6 +84,7 @@ let state = {
   issueStatus: "all",
   sourceKind: "",
 };
+let state = { ...initialState };
 const main = $("#main"),
   inspector = $("#inspector");
 function validate(d) {
@@ -194,15 +195,8 @@ function init(d, local = false) {
     }
   }
   state = {
-    ...state,
+    ...initialState,
     focus: P.has("family") ? "family" : d.branches[0].root,
-    selected: null,
-    view: "tree",
-    query: "",
-    branch: "",
-    evidence: "",
-    from: "",
-    to: "",
   };
   $("#global-search").value = "";
   $("#updated").textContent = local
@@ -288,6 +282,10 @@ function restoreRoute(initial = false) {
   if (saved && P.has(saved.focus))
     Object.assign(state, saved, { selected: null });
   else {
+    // A pasted route should not inherit filters from the previous view.
+    state = { ...initialState };
+    if (view === "timeline" && key.startsWith("p"))
+      state.kind = "Life events";
     state.view = ["tree", "people", "timeline", "research", "sources"].includes(
       view,
     )
@@ -300,6 +298,8 @@ function restoreRoute(initial = false) {
         : data.branches[0].root;
     state.direction = direction === "descendants" ? "descendants" : "ancestors";
   }
+  $("#suggestions").hidden = true;
+  $("#global-search").value = "";
   render();
   if (view === "person" && P.has(key)) showPerson(key);
   else if (view === "timeline" && key && currentEvents.has(key)) showEvent(key);
@@ -500,10 +500,12 @@ function renderTree() {
   $("#branch-select").onchange = (e) => focus(e.target.value);
   $("#depth").onchange = (e) => {
     state.depth = +e.target.value;
+    rememberControls();
     renderTree();
   };
   $("#hypotheses").onchange = (e) => {
     state.hypotheses = e.target.checked;
+    rememberControls();
     renderTree();
   };
   $("#center-tree").onclick = centerTree;
@@ -720,7 +722,17 @@ function renderTimeline() {
   bindFilters(updateTimeline);
   updateTimeline();
 }
+// Keep controls on the current history entry without adding a Back step
+// for each edit or replacing the URL of an open inspector.
+function rememberControls() {
+  if (localMode || restoring || !inspector.hidden || location.hash !== route())
+    return;
+  const saved = history.state?.atlas;
+  if (!saved || Object.keys(state).some((key) => saved[key] !== state[key]))
+    setHash(route(), true);
+}
 function updateClear() {
+  rememberControls();
   const b = $("[data-clear]");
   if (b)
     b.hidden = !(
@@ -976,6 +988,7 @@ document.addEventListener("click", (e) => {
         );
       applyZoom();
     }
+    rememberControls();
     v.scrollTo(0, 0);
     return;
   }
@@ -991,6 +1004,7 @@ document.addEventListener("click", (e) => {
             ),
           );
     applyZoom();
+    rememberControls();
     return;
   }
   if (d.timeScroll) {

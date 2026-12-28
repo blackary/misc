@@ -31,6 +31,10 @@ const branchColors = {
   "Hodson / Quaker": "#9d863f",
   "Wisehart / McCarty": "#7e7751",
   Faris: "#68754b",
+  "Kerr / Copeland": "#345a8a",
+  "Keesling / Olinger": "#884865",
+  "Slack / Seneker": "#a05135",
+  "Long / Rooney": "#246762",
 };
 const color = (b) => branchColors[b] || "#64796d";
 const safeUrl = (x) => {

@@ -95,17 +95,20 @@ def validate(data: dict, public: bool = True) -> None:
             if section == "events":
                 require(type(x["year"]) is int and 1 <= x["year"] <= 2200, "Invalid event year")
                 if public:
-                    require(not any(people[k]["private"] for k in x["people"]), "Private connector in public timeline")
+                    require(not any(people[k].get("private", False) for k in x["people"]),
+                            "Private connector in public timeline")
             else:
                 require(x["status"] in ("open", "conflict", "resolved"), "Invalid research status")
     require(bool(data["branches"]), "No branches")
+    branches = set()
     for b in data["branches"]:
         require(b["root"] in people and b["label"], "Invalid branch")
+        require(b["label"] not in branches, "Duplicate branch label")
+        branches.add(b["label"])
     if public:
         require(used == set(sources), "Unused source")
         connected = {l[k] for l in data["links"] for k in ("from", "to")}
         require(connected == set(people), "Unconnected person")
-        branches = {b["label"] for b in data["branches"]}
         require(all(p["branch"] in branches for p in people.values()), "Unknown branch")
         serialized = json.dumps(data, ensure_ascii=False)
         phone = r"(?<!\d)(?:\+?1[-.\s]*)?(?:\(\d{3}\)[-.\s]*|\(?\d{3}\)?[-.\s]+)\d{3}[-.\s]+\d{4}\b"

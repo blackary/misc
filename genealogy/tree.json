@@ -800,7 +800,7 @@
       "birth": "1807-03-25 or 1807-05-25",
       "death": "1868-10-02 or 1868-10-24",
       "place": "Montgomery County, Virginia",
-      "notes": "Moved Virginia to Ohio to Fall Creek Township, Indiana. Proposed parents Thomas and Mary not independently proved. Hazzard’s 1906 history gives March 25 and October 2 rather than the earlier compilation’s May 25 and October 24, describes James as justice of the peace and host of Methodist ministers, and dates his marriage to 10 February 1831.",
+      "notes": "Moved Virginia to Ohio to Fall Creek Township, Indiana. Likely the James in Mary Adair’s list of Indiana children. The papers omit his wife and township. Hazzard’s 1906 history gives March 25 and October 2 rather than the earlier compilation’s May 25 and October 24, describes James as justice of the peace and host of Methodist ministers, and dates his marriage to 10 February 1831.",
       "sources": [
         "wisehart",
         "adair",
@@ -809,7 +809,10 @@
         "wisehart-fall1850",
         "wisehart-fall1860",
         "wisehart-james-fs",
-        "fs-2mq8-1rt"
+        "fs-2mq8-1rt",
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
       ],
       "status": "conflict",
       "private": false,
@@ -840,24 +843,28 @@
     },
     {
       "id": "thomas-wisehart",
-      "name": "Thomas Jefferson Wisehart",
+      "name": "Thomas Wisehart",
       "branch": "Wisehart / McCarty",
       "birth": "",
       "death": "",
       "place": "Virginia",
-      "notes": "Thomas married Mary Addair in Montgomery County, Virginia, in 1805. An 1810 household near two James Adair entries has three unnamed boys under ten. The 1820 Wayne County schedules have two possible entries with different counts. Neither proves James or Andrew was his son.",
+      "notes": "Thomas married Mary Addair in Montgomery County in 1805. The Adair papers identify him as Mary’s husband and list her nine children. His middle name Jefferson comes from a compiled tree. The 1810 and 1820 schedules leave the children unnamed.",
       "sources": [
         "adair",
         "fs-2mq8-1rt",
         "wisehart-va1810",
         "wisehart-in1820a",
         "wisehart-in1820b",
-        "wayne1820-index"
+        "wayne1820-index",
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
       ],
-      "status": "tentative",
+      "status": "supported",
       "private": false,
       "aliases": [
-        "Thomas Wiseheart"
+        "Thomas Wiseheart",
+        "Thomas Jefferson Wisehart"
       ]
     },
     {
@@ -867,15 +874,25 @@
       "birth": "",
       "death": "",
       "place": "Virginia",
-      "notes": "The marriage abstract names her father James Addair. James Adair Sr. and Jr. both appear near Thomas in 1810. The page does not identify her father or her children.",
+      "notes": "Mary, also called Polly, married Thomas Wisehart. She died before her half brother James Adair. His estate papers list nine children living in Indiana. The James Addair named as her father in the marriage abstract is a different man.",
       "sources": [
         "adair",
         "wisehart-va1810",
-        "fs-2mq8-1rt"
+        "fs-2mq8-1rt",
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
       ],
-      "status": "tentative",
+      "status": "supported",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Mary Adair",
+        "Mary Addair",
+        "Polly Adair",
+        "Polly Wisehart",
+        "Mary Wisehart",
+        "Mary Wiseheart"
+      ]
     },
     {
       "id": "james-adair",
@@ -2511,7 +2528,7 @@
       "birth": "1899-05-10",
       "death": "1979-10-22",
       "place": "near Mechanicsburg, Indiana",
-      "notes": "Mother of James, confirmed by obituary. Her mother’s maiden name remains provisional. Possible shared Wisehart ancestry with the Reynolds/Wisehart side not established. The 1950 census lists Rosa E., age 50. The 1920 newspaper license notice spells her given name Risa (indexed Rise). George Wisehart’s obituary names his daughter Mrs. Rosie Cole; the 1920 notices for George’s wife corroborate the household but do not establish her maiden name.",
+      "notes": "Mother of James, confirmed by obituary. Her mother’s maiden name remains provisional. The 1900 census lists Rosie, born May 1899, with George, Mary and Goldie. The Adair estate points to a likely connection with the Reynolds line. The 1950 census lists Rosa E., age 50. The 1920 newspaper license notice spells her given name Risa (indexed Rise). George Wisehart’s obituary names his daughter Mrs. Rosie Cole; the 1920 notices for George’s wife corroborate the household but do not establish her maiden name.",
       "sources": [
         "jamescole-obit",
         "jackiecole-obit",
@@ -2521,7 +2538,8 @@
         "cole-census50b",
         "george-wisehart-obit",
         "mrs-wisehart-obit-a",
-        "mrs-wisehart-obit-b"
+        "mrs-wisehart-obit-b",
+        "wiseheart-harrison1900"
       ],
       "status": "supported",
       "private": false,
@@ -2696,7 +2714,7 @@
       "birth": "c. 1860–1861",
       "death": "1936",
       "place": "Indiana",
-      "notes": "His 1936 obituary names his parents Andrew and Dosie and his daughter Rosie Cole. The compiled profile links George to an infant Matthew in July 1860 but gives a September 1860 birth. The two claims cannot both be right. His exact birth date and identification as Matthew remain open.",
+      "notes": "His 1936 obituary names his parents Andrew and Dosie and his daughter Rosie Cole. The compiled profile links George to an infant Matthew in July 1860 but gives a September 1860 birth. The two claims cannot both be right. His exact birth date and identification as Matthew remain open. In June 1900 the entry appears to say September 1860 and age 40. September 1859 would fit that age and the infant, but remains a hypothesis.",
       "sources": [
         "rosa-wisehart-tree",
         "george-wisehart-obit",
@@ -2704,7 +2722,8 @@
         "mrs-wisehart-obit-a",
         "mrs-wisehart-obit-b",
         "wisehart-harrison1860",
-        "fs-gwhg-9kq"
+        "fs-gwhg-9kq",
+        "wiseheart-harrison1900"
       ],
       "status": "supported",
       "private": false,
@@ -2716,16 +2735,17 @@
       "id": "mary-carter",
       "name": "Mary E. Carter",
       "branch": "Cole / Scott",
-      "birth": "1871",
+      "birth": "c. 1871–72 or May 1875",
       "death": "1920-08-02",
       "place": "Indiana",
-      "notes": "Proposed mother of Rosa Etta from compiled profile; original record needed. The two death notices identify the same household and children, including Rosie. The deceased wife’s maiden name is not stated; Mary E. Carter is still a compiled-profile identification.",
+      "notes": "The 1900 household names George’s wife Mary with daughters Goldie and Rosie. It gives May 1875 and reports three children, two living. Her death notices give age 48 in August 1920. The name Carter is still a compiled lead.",
       "sources": [
         "rosa-wisehart-tree",
         "mrs-wisehart-obit-a",
-        "mrs-wisehart-obit-b"
+        "mrs-wisehart-obit-b",
+        "wiseheart-harrison1900"
       ],
-      "status": "tentative",
+      "status": "conflict",
       "private": false,
       "aliases": [
         "Mrs. George Wisehart"
@@ -3077,7 +3097,7 @@
       "birth": "c. 1814 (candidate)",
       "death": "1903 (candidate)",
       "place": "Hancock County, Indiana",
-      "notes": "George’s obituary names Andrew and Dosie. The 1860 Harrison Township household of Andrew Wiseheart, 46, born in Indiana, and Doria is a strong match. Nelson’s brother Jackson was only 14 at the time of the proposed 1846 marriage. The link from this older Andrew to Thomas and Mary remains unproved.",
+      "notes": "George’s obituary names Andrew and Dosie. The 1860 Harrison Township household of Andrew Wiseheart, 46, born in Indiana, and Doria is a strong match. Nelson’s brother Jackson was only 14 at the time of the proposed 1846 marriage. Likely the Andrew in Mary Adair’s list of children. The papers omit his wife and township.",
       "sources": [
         "george-wisehart-obit",
         "wisehart-compilation",
@@ -3085,7 +3105,10 @@
         "fs-gwhx-ynf",
         "wisehart-harrison1860",
         "fs-kc1j-pm9",
-        "fs-2mq8-1rt"
+        "fs-2mq8-1rt",
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
       ],
       "status": "tentative",
       "private": false,
@@ -4851,6 +4874,161 @@
       "status": "tentative",
       "private": false,
       "aliases": []
+    },
+    {
+      "id": "willis-wisehart-adair",
+      "name": "Willis Wisehart",
+      "branch": "Wisehart / McCarty",
+      "birth": "",
+      "death": "",
+      "place": "Indiana",
+      "notes": "Named among the nine children of Mary Adair in the estate of her half brother James. The heir list reports that all nine sold their shares to William Miller.",
+      "sources": [
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "Willis Wiseheart"
+      ]
+    },
+    {
+      "id": "reuben-wisehart-adair",
+      "name": "Reuben Wisehart",
+      "branch": "Wisehart / McCarty",
+      "birth": "",
+      "death": "",
+      "place": "Indiana",
+      "notes": "Named among the nine children of Mary Adair in the estate of her half brother James. The heir list reports that all nine sold their shares to William Miller.",
+      "sources": [
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "Reuben Wiseheart",
+        "Reubin Wisehart"
+      ]
+    },
+    {
+      "id": "samuel-wisehart-adair",
+      "name": "Samuel Wisehart",
+      "branch": "Wisehart / McCarty",
+      "birth": "",
+      "death": "",
+      "place": "Indiana",
+      "notes": "Named among the nine children of Mary Adair in the estate of her half brother James. The heir list reports that all nine sold their shares to William Miller.",
+      "sources": [
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "Samuel Wiseheart"
+      ]
+    },
+    {
+      "id": "elizabeth-wisehart-adair",
+      "name": "Elizabeth Wisehart",
+      "branch": "Wisehart / McCarty",
+      "birth": "",
+      "death": "",
+      "place": "Indiana",
+      "notes": "Named among the nine children of Mary Adair in the estate of her half brother James. The heir list reports that all nine sold their shares to William Miller.",
+      "sources": [
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "Elizabeth Wiseheart"
+      ]
+    },
+    {
+      "id": "benjamin-wisehart-adair",
+      "name": "Benjamin Wisehart",
+      "branch": "Wisehart / McCarty",
+      "birth": "",
+      "death": "",
+      "place": "Indiana",
+      "notes": "Named among the nine children of Mary Adair in the estate of her half brother James. The heir list reports that all nine sold their shares to William Miller.",
+      "sources": [
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "Benjamin Wiseheart"
+      ]
+    },
+    {
+      "id": "john-wisehart-adair",
+      "name": "John Wisehart",
+      "branch": "Wisehart / McCarty",
+      "birth": "",
+      "death": "",
+      "place": "Indiana",
+      "notes": "Named among the nine children of Mary Adair in the estate of her half brother James. The heir list reports that all nine sold their shares to William Miller.",
+      "sources": [
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "John Wiseheart"
+      ]
+    },
+    {
+      "id": "william-wisehart-adair",
+      "name": "William Wisehart",
+      "branch": "Wisehart / McCarty",
+      "birth": "",
+      "death": "",
+      "place": "Indiana",
+      "notes": "Named among the nine children of Mary Adair in the estate of her half brother James. The heir list reports that all nine sold their shares to William Miller.",
+      "sources": [
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "William Wiseheart"
+      ]
+    },
+    {
+      "id": "goldie-wisehart",
+      "name": "Goldie Wisehart",
+      "branch": "Cole / Scott",
+      "birth": "c. 1898",
+      "death": "",
+      "place": "Harrison Township, Henry County, Indiana",
+      "notes": "Listed with Rosie in 1900. George’s obituary identifies her as Goldie Keesling of the Mechanicsburg area.",
+      "sources": [
+        "wiseheart-harrison1900",
+        "george-wisehart-obit",
+        "mrs-wisehart-obit-a",
+        "mrs-wisehart-obit-b"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "Goldie Wiseheart",
+        "Goldie Keesling"
+      ]
     }
   ],
   "links": [
@@ -5350,9 +5528,12 @@
       "sources": [
         "adair",
         "fs-2mq8-1rt",
-        "wisehart-james-fs"
+        "wisehart-james-fs",
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
       ],
-      "note": "The compiled tree proposes this parent. The marriage and early censuses do not name this son.",
+      "note": "The papers identify Thomas as Mary’s husband. His paternity is inferred. Matching this Indiana heir to the Henry County man still depends on age, place and the compiled pedigree.",
       "from": "thomas-wisehart"
     },
     {
@@ -5362,9 +5543,12 @@
       "sources": [
         "adair",
         "fs-2mq8-1rt",
-        "wisehart-james-fs"
+        "wisehart-james-fs",
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
       ],
-      "note": "The compiled tree proposes this parent. The marriage and early censuses do not name this son.",
+      "note": "The court names Mary’s child. Matching this Indiana heir to the Henry County man still depends on age, place and the compiled pedigree.",
       "from": "mary-adair"
     },
     {
@@ -5874,7 +6058,10 @@
       "type": "spouse",
       "status": "supported",
       "sources": [
-        "adair"
+        "adair",
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
       ],
       "note": "",
       "from": "thomas-wisehart"
@@ -7375,7 +7562,8 @@
       "status": "supported",
       "sources": [
         "rosa-wisehart-tree",
-        "george-wisehart-obit"
+        "george-wisehart-obit",
+        "wiseheart-harrison1900"
       ],
       "note": "George’s obituary names his daughter Mrs. Rosie Cole of Kennard.",
       "from": "george-m-wisehart",
@@ -7387,7 +7575,8 @@
       "sources": [
         "rosa-wisehart-tree",
         "mrs-wisehart-obit-a",
-        "mrs-wisehart-obit-b"
+        "mrs-wisehart-obit-b",
+        "wiseheart-harrison1900"
       ],
       "note": "The 1920 notices name Rosie among Mrs. George Wisehart’s children; identification of the wife as Mary E. Carter remains a compiled lead.",
       "from": "mary-carter",
@@ -7483,7 +7672,8 @@
       "sources": [
         "rosa-wisehart-tree",
         "mrs-wisehart-obit-a",
-        "mrs-wisehart-obit-b"
+        "mrs-wisehart-obit-b",
+        "wiseheart-harrison1900"
       ],
       "note": "Household and spouse supported by contemporary notices; Mary E. Carter’s maiden name not established.",
       "from": "george-m-wisehart",
@@ -9124,9 +9314,12 @@
       "status": "tentative",
       "sources": [
         "fs-gwhx-ynf",
-        "fs-2mq8-1rt"
+        "fs-2mq8-1rt",
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
       ],
-      "note": "The compiled tree proposes this parent. The marriage and early censuses do not name this son."
+      "note": "The papers identify Thomas as Mary’s husband. His paternity is inferred. Matching this Indiana heir to the Henry County man still depends on age, place and the compiled pedigree."
     },
     {
       "from": "mary-adair",
@@ -9135,9 +9328,12 @@
       "status": "tentative",
       "sources": [
         "fs-gwhx-ynf",
-        "fs-2mq8-1rt"
+        "fs-2mq8-1rt",
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
       ],
-      "note": "The compiled tree proposes this parent. The marriage and early censuses do not name this son."
+      "note": "The court names Mary’s child. Matching this Indiana heir to the Henry County man still depends on age, place and the compiled pedigree."
     },
     {
       "from": "adam-cook",
@@ -9230,6 +9426,200 @@
         "fs-lhwk-7kq"
       ],
       "note": "Proposed by the compiled pedigree."
+    },
+    {
+      "from": "mary-adair",
+      "to": "willis-wisehart-adair",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
+      ],
+      "note": "The petition and heir list name this child of Mary."
+    },
+    {
+      "from": "thomas-wisehart",
+      "to": "willis-wisehart-adair",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
+      ],
+      "note": "The papers identify Thomas as Mary’s husband. His paternity is inferred."
+    },
+    {
+      "from": "mary-adair",
+      "to": "reuben-wisehart-adair",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
+      ],
+      "note": "The petition and heir list name this child of Mary."
+    },
+    {
+      "from": "thomas-wisehart",
+      "to": "reuben-wisehart-adair",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
+      ],
+      "note": "The papers identify Thomas as Mary’s husband. His paternity is inferred."
+    },
+    {
+      "from": "mary-adair",
+      "to": "samuel-wisehart-adair",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
+      ],
+      "note": "The petition and heir list name this child of Mary."
+    },
+    {
+      "from": "thomas-wisehart",
+      "to": "samuel-wisehart-adair",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
+      ],
+      "note": "The papers identify Thomas as Mary’s husband. His paternity is inferred."
+    },
+    {
+      "from": "mary-adair",
+      "to": "elizabeth-wisehart-adair",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
+      ],
+      "note": "The petition and heir list name this child of Mary."
+    },
+    {
+      "from": "thomas-wisehart",
+      "to": "elizabeth-wisehart-adair",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
+      ],
+      "note": "The papers identify Thomas as Mary’s husband. His paternity is inferred."
+    },
+    {
+      "from": "mary-adair",
+      "to": "benjamin-wisehart-adair",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
+      ],
+      "note": "The petition and heir list name this child of Mary."
+    },
+    {
+      "from": "thomas-wisehart",
+      "to": "benjamin-wisehart-adair",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
+      ],
+      "note": "The papers identify Thomas as Mary’s husband. His paternity is inferred."
+    },
+    {
+      "from": "mary-adair",
+      "to": "john-wisehart-adair",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
+      ],
+      "note": "The petition and heir list name this child of Mary."
+    },
+    {
+      "from": "thomas-wisehart",
+      "to": "john-wisehart-adair",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
+      ],
+      "note": "The papers identify Thomas as Mary’s husband. His paternity is inferred."
+    },
+    {
+      "from": "mary-adair",
+      "to": "william-wisehart-adair",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
+      ],
+      "note": "The petition and heir list name this child of Mary."
+    },
+    {
+      "from": "thomas-wisehart",
+      "to": "william-wisehart-adair",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
+      ],
+      "note": "The papers identify Thomas as Mary’s husband. His paternity is inferred."
+    },
+    {
+      "from": "george-m-wisehart",
+      "to": "goldie-wisehart",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "wiseheart-harrison1900",
+        "george-wisehart-obit",
+        "mrs-wisehart-obit-a",
+        "mrs-wisehart-obit-b"
+      ],
+      "note": "Goldie appears as George’s daughter. His wife Mary’s maiden name needs verification."
+    },
+    {
+      "from": "mary-carter",
+      "to": "goldie-wisehart",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "wiseheart-harrison1900",
+        "george-wisehart-obit",
+        "mrs-wisehart-obit-a",
+        "mrs-wisehart-obit-b"
+      ],
+      "note": "Goldie appears as George’s daughter. His wife Mary’s maiden name needs verification."
     }
   ],
   "sources": [
@@ -10557,6 +10947,34 @@
       "kind": "Census transcription",
       "url": "https://genealogytrails.com/ind/wayne/1820census.html",
       "detail": "Two Thomas Wisehart entries on pages 173 and 225. The under-ten male counts differ."
+    },
+    {
+      "id": "adair-heirs-12",
+      "title": "Heirs of James Adair · Pulaski County, Virginia, 1848-001, image 12",
+      "kind": "Chancery record",
+      "detail": "Library of Virginia. Mary Adair married Thomas Wiseheart. Her nine children lived in Indiana and reportedly sold their interests to William Miller. See lower left.",
+      "url": "https://old.lva.virginia.gov/ChanceryImg/155-Pulaski/Box002/155_1848_001_0012.pdf"
+    },
+    {
+      "id": "adair-heirs-3",
+      "title": "Petition in the Adair estate · Pulaski County, Virginia, 1848-001, image 3",
+      "kind": "Chancery record",
+      "detail": "Library of Virginia. Polly Adair, wife of Thomas Wisehart, died before her half brother. James and Andrew are among her nine children on the left page.",
+      "url": "https://old.lva.virginia.gov/ChanceryImg/155-Pulaski/Box002/155_1848_001_0003.pdf"
+    },
+    {
+      "id": "adair-heirs-44",
+      "title": "Summons to the Adair heirs, May 1846 · Pulaski County, Virginia, 1848-001, image 44",
+      "kind": "Chancery record",
+      "detail": "Library of Virginia. Names nine Wisehart heirs of Polly Wisehart, formerly Polly Adair. All three scans belong to the same proceeding.",
+      "url": "https://old.lva.virginia.gov/ChanceryImg/155-Pulaski/Box002/155_1848_001_0044.pdf"
+    },
+    {
+      "id": "wiseheart-harrison1900",
+      "title": "1900 census, Harrison Township, Henry County, Indiana, ED 63, sheet 8A",
+      "kind": "Federal census",
+      "detail": "22 June, family 153, lines 45–48. George, Mary, Goldie and Rosie Wiseheart. NARA T623, roll 377.",
+      "url": "https://archive.org/details/12thcensusofpopu377unit/page/n219/mode/1up"
     }
   ],
   "events": [
@@ -10884,6 +11302,32 @@
       "kind": "Record"
     },
     {
+      "year": 1846,
+      "date": "May 1846",
+      "title": "A Virginia summons names nine Wisehart heirs",
+      "people": [
+        "mary-adair",
+        "thomas-wisehart",
+        "james-wisehart",
+        "andrew-wisehart-george",
+        "willis-wisehart-adair",
+        "reuben-wisehart-adair",
+        "samuel-wisehart-adair",
+        "elizabeth-wisehart-adair",
+        "benjamin-wisehart-adair",
+        "john-wisehart-adair",
+        "william-wisehart-adair"
+      ],
+      "place": "Pulaski County, Virginia",
+      "sources": [
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
+      ],
+      "note": "Mary’s children inherited through her half brother James Adair. The case lists them in Indiana and reports that they sold their shares to William Miller. The two Henry County identifications remain provisional.",
+      "kind": "Record"
+    },
+    {
       "year": 1849,
       "date": "c. 1849",
       "title": "Alexander Reynolds immigrates from Ireland",
@@ -11110,6 +11554,23 @@
       ],
       "note": "Celebrated Joel’s birth centennial; family letter estimates approximately 570 relatives gathered and describes the older generation as Baptist. Joel had already died.",
       "kind": "Milestone"
+    },
+    {
+      "year": 1900,
+      "date": "22 June 1900",
+      "title": "Goldie and Rosie appear together in the census",
+      "people": [
+        "george-m-wisehart",
+        "mary-carter",
+        "goldie-wisehart",
+        "rosa-wisehart"
+      ],
+      "place": "Harrison Township, Henry County, Indiana",
+      "sources": [
+        "wiseheart-harrison1900"
+      ],
+      "note": "George and Mary lived with daughters Goldie, two, and Rosie, one. Mary reported three children, two living.",
+      "kind": "Census"
     },
     {
       "year": 1902,
@@ -11766,20 +12227,30 @@
       "status": "open"
     },
     {
-      "title": "Wisehart–Adair connection",
+      "title": "Did Mary Adair have children named James and Andrew?",
       "people": [
-        "james-wisehart",
-        "thomas-wisehart",
         "mary-adair",
-        "james-adair"
+        "thomas-wisehart",
+        "james-wisehart",
+        "andrew-wisehart-george",
+        "willis-wisehart-adair",
+        "reuben-wisehart-adair",
+        "samuel-wisehart-adair",
+        "elizabeth-wisehart-adair",
+        "benjamin-wisehart-adair",
+        "john-wisehart-adair",
+        "william-wisehart-adair"
       ],
-      "detail": "Marriage abstract identifies Thomas, Mary and Mary's father, not their son James.",
-      "next": "Obtain Montgomery County probate/land and original marriage bond.",
+      "detail": "Yes. The petition calls her Polly and the heir list calls her Mary. Both identify Thomas as her husband and name the same nine children. Her half brother James Adair was distinct from the father in the marriage abstract.",
+      "next": "See “Wisehart branches on both sides” for the separate question of which Indiana men these were.",
       "sources": [
         "wisehart",
-        "adair"
+        "adair",
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
       ],
-      "status": "open"
+      "status": "resolved"
     },
     {
       "title": "Faris father-son link",
@@ -11931,8 +12402,8 @@
         "thomas-wisehart",
         "mary-adair"
       ],
-      "detail": "If the older Andrew and James were full brothers, George Matthew and Nelson were first cousins. The Cole and Scott spouses would be third cousins once removed, four and five generations from the proposed common couple. The 1850 and 1860 households distinguish the older Andrew from Nelson’s brother Jackson. The 1810 and 1820 censuses do not name the boys.",
-      "next": "Check Henry County estate distributions and deeds for Thomas (about 1844) and Mary (about 1845) identifying James and Andrew as children. Search Wiseheart, Wisehart, Wisheart and Wishart.",
+      "detail": "The Cole and Scott spouses were likely third cousins once removed. The Adair estate papers name James and Andrew as sons of Mary Adair. If they were the two Henry County men and Thomas fathered both, Nelson and George were first cousins. One line runs four generations to Mary and the other five. The court file gives Indiana but omits spouses and counties.",
+      "next": "Look for the reported sale to William Miller in Pulaski County assignments and Henry County deeds around 1845–48. A residence or a signature with Sarah or Dosie could identify each heir.",
       "sources": [
         "rosa-wisehart-tree",
         "wisehart",
@@ -11953,7 +12424,10 @@
         "wisehart-harrison1860",
         "fs-kc1j-pm9",
         "james-wisehart-hazzard",
-        "adair"
+        "adair",
+        "adair-heirs-12",
+        "adair-heirs-3",
+        "adair-heirs-44"
       ],
       "status": "open"
     },
@@ -12194,13 +12668,31 @@
         "dosie-wisehart",
         "george-m-wisehart"
       ],
-      "detail": "Matthew appears in July 1860. The compiled September 1860 birth falls after that census. Doria’s reported age also differs from the proposed 1832 birth for Theodosia.",
+      "detail": "Matthew appears in July 1860. The compiled September 1860 birth falls after that census. Doria’s reported age also differs from the proposed 1832 birth for Theodosia. In June 1900 George was recorded as 40, consistent with September 1859, though the year looks like 1860.",
       "next": "Compare the 1870 and 1880 households with George’s marriage and death records. Check the original Finney and Rogers entries.",
       "sources": [
         "wisehart-harrison1860",
         "fs-gwhg-9kq",
         "george-wisehart-obit",
-        "fs-gwhx-ysw"
+        "fs-gwhx-ysw",
+        "wiseheart-harrison1900"
+      ],
+      "status": "conflict"
+    },
+    {
+      "title": "When was Mary, wife of George Wisehart, born?",
+      "people": [
+        "mary-carter",
+        "george-m-wisehart",
+        "rosa-wisehart",
+        "goldie-wisehart"
+      ],
+      "detail": "The census gives May 1875. Her reported age of 48 at death in August 1920 suggests 1871–72. The daughters Goldie and Rosie match across the records.",
+      "next": "Check her marriage application and death certificate for her parents and maiden name.",
+      "sources": [
+        "wiseheart-harrison1900",
+        "mrs-wisehart-obit-a",
+        "mrs-wisehart-obit-b"
       ],
       "status": "conflict"
     }
@@ -12275,6 +12767,6 @@
       "label": "Keesling / Olinger"
     }
   ],
-  "sourceModified": "2026-12-28T00:43:58.754Z",
-  "sourceSha256": "f879083d52b04c6b51525c91f6284eca5f40d39b670ab0b696ceae73f78f7a46"
+  "sourceModified": "2026-12-28T01:39:18.610Z",
+  "sourceSha256": "df7c94b852508bce8d54e8c0e037bd95f4ba40e4093dead475de413b461968c6"
 }

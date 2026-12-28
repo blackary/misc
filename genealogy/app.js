@@ -72,6 +72,8 @@ const initialState = {
   depth: 4,
   hypotheses: true,
   zoom: 1,
+  fit: false,
+  pan: "",
   query: "",
   branch: "",
   evidence: "",
@@ -246,15 +248,35 @@ function usage(id) {
   );
 }
 function route() {
-  return (
-    "#" +
-    state.view +
-    (state.view === "tree"
-      ? "/" +
-        encodeURIComponent(state.focus) +
-        (state.direction === "descendants" ? "/descendants" : "")
-      : "")
-  );
+  if (state.view !== "tree") return "#" + state.view;
+  const path =
+    "#tree/" +
+    encodeURIComponent(state.focus) +
+    (state.direction === "descendants" ? "/descendants" : "");
+  const options = new URLSearchParams();
+  if (state.depth !== initialState.depth) options.set("depth", state.depth);
+  if (!state.hypotheses) options.set("hypotheses", "0");
+  if (state.fit) options.set("zoom", "fit");
+  else if (state.zoom !== 1) options.set("zoom", Math.round(state.zoom * 100));
+  if (state.pan && !state.fit) options.set("pan", state.pan);
+  return path + (options.toString() ? "?" + options : "");
+}
+function readTreeOptions(query) {
+  const options = new URLSearchParams(query);
+  const depth = Number(options.get("depth"));
+  if (Number.isInteger(depth) && depth >= 1 && depth <= 10) state.depth = depth;
+  state.hypotheses = options.get("hypotheses") !== "0";
+  const zoom = options.get("zoom");
+  state.fit = zoom === "fit";
+  if (Number.isInteger(+zoom) && +zoom >= 35 && +zoom <= 160)
+    state.zoom = +zoom / 100;
+  const pan = options.get("pan");
+  if (
+    !state.fit &&
+    /^\d{1,4}-\d{1,4}$/.test(pan) &&
+    pan.split("-").every((n) => Number(n) <= 1000)
+  )
+    state.pan = pan;
 }
 function setHash(hash = route(), replace = false) {
   if (localMode || restoring) return;
@@ -272,7 +294,8 @@ function restoreRoute(initial = false) {
   }
   restoring = true;
   closeInspector();
-  let [view, key, direction] = location.hash.slice(1).split("/");
+  const [path, query] = location.hash.slice(1).split("?");
+  let [view, key, direction] = path.split("/");
   try {
     key = decodeURIComponent(key || "");
   } catch {
@@ -284,8 +307,7 @@ function restoreRoute(initial = false) {
   else {
     // A pasted route should not inherit filters from the previous view.
     state = { ...initialState };
-    if (view === "timeline" && key.startsWith("p"))
-      state.kind = "Life events";
+    if (view === "timeline" && key.startsWith("p")) state.kind = "Life events";
     state.view = ["tree", "people", "timeline", "research", "sources"].includes(
       view,
     )
@@ -297,6 +319,7 @@ function restoreRoute(initial = false) {
         ? "family"
         : data.branches[0].root;
     state.direction = direction === "descendants" ? "descendants" : "ancestors";
+    if (view === "tree") readTreeOptions(query);
   }
   $("#suggestions").hidden = true;
   $("#global-search").value = "";
@@ -361,6 +384,7 @@ function focus(id, direction = "ancestors") {
   $("#global-search").value = "";
   $("#suggestions").hidden = true;
   state.focus = id;
+  state.pan = "";
   state.direction = direction;
   state.view = "tree";
   state.selected = null;
@@ -479,11 +503,15 @@ function treeNode(id, level, path = []) {
 function renderTree() {
   const p = P.get(state.focus);
   const historical = data.people.filter((x) => !x.private).length;
+  const actions = `<div class="tree-actions">
+    ${localMode ? "" : '<button id="copy-tree">Copy link</button>'}
+    <button class="primary" id="export-tree" title="Download the full tree at this generation depth">Save PNG</button>
+  </div>`;
   main.innerHTML =
     header(
       "Family tree",
       "Choose a branch or any individual to trace connections. Select a name to inspect its evidence.",
-      `<div class="statline"><span><strong>${historical}</strong> historical people</span><span><strong>${data.sources.length}</strong> sources</span></div>`,
+      `<div class="tree-tools">${actions}<div class="statline"><span><strong>${historical}</strong> historical people</span><span><strong>${data.sources.length}</strong> sources</span></div></div>`,
     ) +
     `<div class="toolbar tree-toolbar"><label><span>Starting point</span><select id="branch-select" aria-label="Select family line"><option value="${esc(p.id)}">${esc(p.name)}</option>${data.branches
       .filter((b) => b.root !== p.id)
@@ -495,20 +523,116 @@ function renderTree() {
     scale = $(".tree-scale");
   $("#tree-count").textContent =
     `${$$(".tree-card").length} visible positions · ${state.direction === "ancestors" ? "earlier generations extend to the right" : "later generations extend to the right"}`;
-  applyZoom();
-  requestAnimationFrame(centerTree);
+  function positionTree() {
+    if (state.fit) fitTree();
+    else {
+      applyZoom();
+      if (state.pan) {
+        const [x, y] = state.pan.split("-").map(Number);
+        v.scrollLeft = ((v.scrollWidth - v.clientWidth) * x) / 1000;
+        v.scrollTop = ((v.scrollHeight - v.clientHeight) * y) / 1000;
+      } else centerTree();
+    }
+    lastX = v.scrollLeft;
+    lastY = v.scrollTop;
+  }
+  // Relative offsets work across different screen sizes. Ignore initial layout
+  // and debounce continuous drags to avoid flooding the browser history API.
+  let lastX, lastY, pending;
+  positionTree();
+  function savePan() {
+    clearTimeout(pending);
+    if (
+      !v.isConnected ||
+      state.fit ||
+      !inspector.hidden ||
+      localMode ||
+      (v.scrollLeft === lastX && v.scrollTop === lastY)
+    )
+      return;
+    lastX = v.scrollLeft;
+    lastY = v.scrollTop;
+    const fraction = (value, range) =>
+      Math.round(1000 * Math.max(0, Math.min(1, value / (range || 1))));
+    state.pan =
+      fraction(lastX, v.scrollWidth - v.clientWidth) +
+      "-" +
+      fraction(lastY, v.scrollHeight - v.clientHeight);
+    rememberControls();
+  }
+  v.onscroll = () => {
+    clearTimeout(pending);
+    pending = setTimeout(savePan, 150);
+  };
+  $("[data-fit]").onclick = () => {
+    state.fit = true;
+    state.pan = "";
+    positionTree();
+    rememberControls();
+  };
+  for (const button of $$("[data-zoom]")) {
+    button.onclick = () => {
+      savePan();
+      const change = Number(button.dataset.zoom);
+      state.fit = false;
+      state.zoom =
+        change === 0
+          ? 1
+          : Math.max(
+              0.35,
+              Math.min(1.6, Math.round(state.zoom * 10 + change) / 10),
+            );
+      positionTree();
+      rememberControls();
+    };
+  }
+  if (!localMode)
+    $("#copy-tree").onclick = async () => {
+      savePan();
+      try {
+        await navigator.clipboard.writeText(
+          new URL(route(), location.href).href,
+        );
+        notice("Tree link copied");
+      } catch {
+        notice("Copy the address from your browser.");
+      }
+    };
+  $("#export-tree").onclick = async (event) => {
+    const button = event.currentTarget;
+    button.disabled = true;
+    try {
+      const name = localMode
+        ? "local"
+        : slug(p.name).trim().replaceAll(" ", "-").slice(0, 72) || "family";
+      await saveTreePng(
+        scale,
+        name + "-" + state.direction + "-" + state.depth + ".png",
+      );
+    } catch {
+      notice("Could not create this PNG. Try fewer generations.");
+    } finally {
+      button.disabled = false;
+    }
+  };
   $("#branch-select").onchange = (e) => focus(e.target.value);
   $("#depth").onchange = (e) => {
     state.depth = +e.target.value;
+    state.pan = "";
     rememberControls();
     renderTree();
   };
   $("#hypotheses").onchange = (e) => {
     state.hypotheses = e.target.checked;
+    state.pan = "";
     rememberControls();
     renderTree();
   };
-  $("#center-tree").onclick = centerTree;
+  $("#center-tree").onclick = () => {
+    state.pan = "";
+    positionTree();
+    rememberControls();
+  };
   let drag = null,
     suppress = false;
   v.addEventListener("pointerdown", (e) => {
@@ -565,6 +689,31 @@ function centerTree() {
     0,
     v.scrollTop + rr.top - vr.top - (v.clientHeight - rr.height) / 2,
   );
+}
+function fitTree() {
+  const v = $("#tree-viewport"),
+    s = $(".tree-scale"),
+    pad = getComputedStyle(s.parentElement);
+  s.style.zoom = 1;
+  const box = s.getBoundingClientRect();
+  state.zoom = Math.min(
+    1,
+    (v.clientWidth - 2 * parseFloat(pad.paddingLeft) - 2) / box.width,
+    (v.clientHeight - 2 * parseFloat(pad.paddingTop) - 2) / box.height,
+  );
+  applyZoom();
+  // Remeasure after text wraps and borders round at the new zoom.
+  for (
+    let i = 0;
+    i < 6 && (v.scrollWidth > v.clientWidth || v.scrollHeight > v.clientHeight);
+    i++
+  ) {
+    state.zoom *=
+      0.97 *
+      Math.min(v.clientWidth / v.scrollWidth, v.clientHeight / v.scrollHeight);
+    applyZoom();
+  }
+  v.scrollTo(0, 0);
 }
 function applyZoom() {
   const s = $(".tree-scale");
@@ -725,8 +874,7 @@ function renderTimeline() {
 // Keep controls on the current history entry without adding a Back step
 // for each edit or replacing the URL of an open inspector.
 function rememberControls() {
-  if (localMode || restoring || !inspector.hidden || location.hash !== route())
-    return;
+  if (localMode || restoring || !inspector.hidden) return;
   const saved = history.state?.atlas;
   if (!saved || Object.keys(state).some((key) => saved[key] !== state[key]))
     setHash(route(), true);
@@ -956,55 +1104,10 @@ document.addEventListener("click", (e) => {
     return;
   }
   if (d.dir) {
+    state.pan = "";
     state.direction = d.dir;
     closeInspector();
     render();
-    return;
-  }
-  if ("fit" in d) {
-    const v = $("#tree-viewport"),
-      s = $(".tree-scale"),
-      pad = getComputedStyle(s.parentElement);
-    s.style.zoom = 1;
-    const box = s.getBoundingClientRect();
-    state.zoom = Math.min(
-      1,
-      (v.clientWidth - 2 * parseFloat(pad.paddingLeft) - 2) / box.width,
-      (v.clientHeight - 2 * parseFloat(pad.paddingTop) - 2) / box.height,
-    );
-    applyZoom();
-    // Remeasure after text wraps and borders round at the new zoom.
-    for (
-      let i = 0;
-      i < 6 &&
-      (v.scrollWidth > v.clientWidth || v.scrollHeight > v.clientHeight);
-      i++
-    ) {
-      state.zoom *=
-        0.97 *
-        Math.min(
-          v.clientWidth / v.scrollWidth,
-          v.clientHeight / v.scrollHeight,
-        );
-      applyZoom();
-    }
-    rememberControls();
-    v.scrollTo(0, 0);
-    return;
-  }
-  if (d.zoom !== undefined) {
-    state.zoom =
-      d.zoom === "0"
-        ? 1
-        : Math.max(
-            0.35,
-            Math.min(
-              1.6,
-              Math.round((state.zoom + Number(d.zoom) * 0.1) * 10) / 10,
-            ),
-          );
-    applyZoom();
-    rememberControls();
     return;
   }
   if (d.timeScroll) {

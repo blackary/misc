@@ -121,7 +121,7 @@ def check(browser, base, width, height):
     page.click("#inspector [data-close]")
     before = page.url
     pending_data = []
-    page.route("**/tree.json", pending_data.append)
+    page.route("**/tree.json", lambda route: pending_data.append(route))
     page.reload(wait_until="domcontentloaded")
     name = "local-" + "family" * 32 + ".json"
     tree_data = Path(__file__).with_name("tree.json")

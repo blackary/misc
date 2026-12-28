@@ -1269,12 +1269,11 @@ document.addEventListener("click", (e) => {
     return;
   }
   if (d.timeScroll) {
-    const s = $("#timeline-scroll");
-    if (s)
-      s.scrollBy({
-        left: +d.timeScroll * s.clientWidth * 0.8,
-        behavior: "smooth",
-      });
+    const slider = $("#time-slider");
+    if (slider) {
+      slider.stepUp(Number(d.timeScroll));
+      slider.dispatchEvent(new Event("input"));
+    }
     return;
   }
   if (d.event) {

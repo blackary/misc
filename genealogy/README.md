@@ -3,6 +3,20 @@
 A static, responsive genealogy explorer hosted by GitHub Pages at `/misc/genealogy/`.
 There is no build step, external API, analytics, font service, or JavaScript dependency.
 
+## Sharing a tree
+
+Use **Copy link** or copy the address bar. For example,
+`#tree/mary-adair/descendants?depth=3&zoom=fit` fits three generations of
+descendants to the recipient’s screen. The tree URL also preserves the
+hypotheses toggle, manual zoom percentage and relative scroll position.
+Default settings are omitted so existing links still work. The copy button
+is hidden for local imports, which never put local IDs into the address.
+
+**Save PNG** draws the complete tree through the chosen depth, including
+offscreen branches, directly in the browser. Check for private details before
+sharing a PNG from a local import. Large trees automatically use a lower
+pixel density to fit mobile canvas limits.
+
 ## Updating the atlas
 
 The research document is the **source of truth**, and `tree.json` is its structured,
@@ -89,6 +103,9 @@ python genealogy/validate.py
 python genealogy/test_data.py
 node genealogy/test_search.js
 node --check genealogy/app.js
+node --check genealogy/tree-png.js
+# Optional, with Python Playwright and Chromium installed
+python genealogy/check_tree.py
 python -m http.server 8000
 ```
 

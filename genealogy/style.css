@@ -1574,3 +1574,62 @@ tbody tr:hover {
     min-height: max(200px, 65vh);
   }
 }
+
+.tree-tools {
+  flex: none;
+  display: grid;
+  justify-items: end;
+  gap: 7px;
+}
+.tree-actions {
+  display: flex;
+  gap: 6px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+@media (max-width: 630px) {
+  .view-heading:has(.tree-tools) {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .tree-tools .statline {
+    display: none;
+  }
+  .tree-actions button {
+    padding: 6px 9px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 370px) {
+  .view-heading:has(.tree-tools) h1 {
+    font-size: 24px;
+  }
+}
+
+/* Unzoomed print layout. Let names, dates and places wrap in the PNG. */
+.png-tree {
+  position: fixed;
+  left: 0;
+  top: 0;
+  visibility: hidden;
+  pointer-events: none;
+  width: max-content;
+}
+.png-tree .tree-card {
+  min-height: 76px;
+  width: 208px;
+  padding-right: 17px;
+  overflow-wrap: anywhere;
+}
+.png-tree .person-place {
+  white-space: normal;
+  overflow: visible;
+}
+.png-tree .person-name {
+  font-size: 17px;
+}
+.png-tree .offspring {
+  padding-left: 44px;
+}

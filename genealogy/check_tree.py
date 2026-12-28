@@ -1,0 +1,133 @@
+"""Optional browser regression check. Run with Playwright and Chromium installed."""
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+import os
+import struct
+from threading import Thread
+
+from playwright.sync_api import expect, sync_playwright
+
+
+def export(page):
+    with page.expect_download() as download:
+        page.click("#export-tree")
+        page.wait_for_function("!document.querySelector('#export-tree').disabled")
+    png = download.value.path().read_bytes()
+    assert png.startswith(b"\x89PNG\r\n\x1a\n")
+    assert not page.locator(".png-tree").count()
+    return struct.unpack(">II", png[16:24])
+
+
+def check(browser, base, width, height):
+    narrow = width <= 630
+    context = browser.new_context(
+        viewport={"width": width, "height": height},
+        is_mobile=narrow,
+        has_touch=narrow,
+        permissions=["clipboard-read", "clipboard-write"],
+    )
+    page = context.new_page()
+    errors = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    page.set_default_timeout(6000)
+    page.goto(base + "#tree/mary-adair/descendants")
+    options_toggle = page.locator("#tree-options-toggle")
+    depth = page.locator("#depth")
+    if narrow:
+        expect(options_toggle).to_be_visible()
+        expect(depth).to_be_hidden()
+        assert options_toggle.bounding_box()["height"] >= 44
+        assert page.locator("#tree-viewport").bounding_box()["height"] >= height * .65 - 1
+        options_toggle.click()
+    else:
+        expect(options_toggle).to_be_hidden()
+    expect(depth).to_be_visible()
+    assert page.input_value("#depth") == "4"
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    length = page.evaluate("history.length")
+    page.select_option("#depth", "3")
+    expect(depth).to_be_focused()
+    assert "depth=3" in page.url
+    count = page.locator(".tree-card").count()
+    page.uncheck("#hypotheses")
+    expect(page.locator("#hypotheses")).to_be_focused()
+    assert "hypotheses=0" in page.url
+    assert page.locator(".tree-card").count() < count
+    page.click("[data-zoom='1']")
+    assert "zoom=110" in page.url
+    assert page.evaluate("history.length") == length
+    page.click("#copy-tree")
+    page.get_by_text("Tree link copied").wait_for()
+    shared = page.evaluate("navigator.clipboard.readText()")
+    assert shared == page.url
+    fresh = context.new_page()
+    fresh.goto(shared)
+    if narrow:
+        fresh.click("#tree-options-toggle")
+    assert fresh.input_value("#depth") == "3"
+    assert not fresh.is_checked("#hypotheses")
+    assert fresh.inner_text("[data-zoom='0']") == "110%"
+    assert fresh.locator(".tree-card").count() == page.locator(".tree-card").count()
+    fresh.close()
+    page.bring_to_front()
+    page.check("#hypotheses")
+    page.locator("#tree-viewport").evaluate("v => v.scrollTo(v.scrollWidth, v.scrollHeight)")
+    page.wait_for_function("location.hash.includes('pan=')")
+    page.reload()
+    if narrow:
+        options_toggle.click()
+    expect(depth).to_be_visible()
+    assert page.locator("#tree-viewport").evaluate(
+        "v => Math.abs(v.scrollTop + v.clientHeight - v.scrollHeight) <= 2"
+    )
+    normal = export(page)
+    assert normal[1] > 840
+    page.click("[data-fit]")
+    assert "zoom=fit" in page.url and "pan=" not in page.url
+    page.reload()
+    page.wait_for_selector("#tree-viewport")
+    assert page.locator("#tree-viewport").evaluate(
+        "v => v.scrollWidth <= v.clientWidth && v.scrollHeight <= v.clientHeight"
+    )
+    assert export(page) == normal
+    saved = page.url
+    page.click("[data-dir=ancestors]")
+    assert "/descendants" not in page.url
+    page.go_back()
+    page.wait_for_url(saved)
+    page.wait_for_function("document.querySelectorAll('.tree-card').length === " + str(count))
+    page.goto(base + "#tree/family?depth=500&zoom=0&pan=bad")
+    page.wait_for_function("document.querySelector('#depth').value === '4'")
+    assert page.inner_text("[data-zoom='0']") == "100%"
+    if narrow:
+        options_toggle.click()
+    page.select_option("#depth", "10")
+    w, h = export(page)
+    assert w > 1000 and h > 1000 and w * h <= 16_000_000
+    page.goto(base + "#person/david-faris-1715")
+    source = page.locator('#inspector > .source-link a[href*="Descendants"]')
+    assert source.first.get_attribute("href").endswith("Faris.htm")
+    page.click("#inspector [data-close]")
+    before = page.url
+    page.set_input_files("#import-file", str(Path(__file__).with_name("tree.json")))
+    page.wait_for_selector("#local-status")
+    if narrow and not depth.is_visible():
+        options_toggle.click()
+    page.select_option("#depth", "2")
+    assert page.url == before and not page.locator("#copy-tree").count()
+    export(page)
+    assert not errors, errors
+    context.close()
+    print("Tree sharing and PNG checks passed at", width)
+
+
+if __name__ == "__main__":
+    handler = partial(SimpleHTTPRequestHandler, directory=str(Path(__file__).resolve().parent))
+    with ThreadingHTTPServer(("127.0.0.1", 0), handler) as server, sync_playwright() as pw:
+        Thread(target=server.serve_forever, daemon=True).start()
+        browser = pw.chromium.launch(executable_path=os.getenv("CHROMIUM_PATH"))
+        for width, height in ((1440, 900), (375, 667), (390, 844)):
+            check(browser, f"http://127.0.0.1:{server.server_port}/", width, height)
+        browser.close()
+        server.shutdown()

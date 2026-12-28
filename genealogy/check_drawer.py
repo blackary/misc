@@ -25,6 +25,24 @@ def check(browser, base, width, height):
     page.keyboard.press("Enter")
     expect(close).to_be_focused()
 
+    if width <= 630:
+        nav = page.get_by_role("navigation", name="Main navigation")
+        assert nav.evaluate(
+            """nav => {
+                const bounds = nav.getBoundingClientRect();
+                return nav.scrollWidth === nav.clientWidth &&
+                    [...nav.querySelectorAll("button")].every(button => {
+                        const box = button.getBoundingClientRect();
+                        return box.left >= bounds.left && box.right <= bounds.right &&
+                            box.width >= 44 && box.height >= 44 &&
+                            (innerWidth < 375 || box.top === nav.firstElementChild.getBoundingClientRect().top);
+                    });
+            }"""
+        )
+        expect(nav.locator("#people-count")).to_be_visible()
+        expect(nav.locator("#issue-count")).to_be_visible()
+        expect(page.locator(".evidence-note")).to_be_visible()
+
     if mobile:
         backdrop = page.locator("#backdrop")
         expect(backdrop).to_be_visible()
@@ -62,6 +80,8 @@ def check(browser, base, width, height):
     for view in ("tree", "people", "timeline", "sources", "research"):
         page.locator(f"#nav button[data-view={view}]").click()
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        if view in ("people", "sources"):
+            expect(page.locator(".evidence-note")).to_be_visible()
 
     page.locator("#nav button[data-view=timeline]").click()
     event = page.locator(".timeline-event").first
@@ -78,7 +98,7 @@ if __name__ == "__main__":
     with ThreadingHTTPServer(("127.0.0.1", 0), handler) as server, sync_playwright() as pw:
         Thread(target=server.serve_forever, daemon=True).start()
         browser = pw.chromium.launch(executable_path=os.getenv("CHROMIUM_PATH"))
-        for width, height in ((375, 667), (390, 844), (1280, 900), (1440, 900)):
+        for width, height in ((320, 568), (375, 667), (390, 844), (1280, 900), (1440, 900)):
             check(browser, f"http://127.0.0.1:{server.server_port}/", width, height)
         browser.close()
         server.shutdown()

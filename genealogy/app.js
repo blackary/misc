@@ -832,6 +832,9 @@ function bindFilters(update) {
       );
   }
 }
+const evidenceNote =
+  '<p class="summary evidence-note">Supported records have affirmative evidence. Tentative records are working hypotheses, and conflicts indicate competing evidence.</p>';
+
 function renderPeople() {
   main.innerHTML =
     header(
@@ -841,6 +844,7 @@ function renderPeople() {
     filterBar(
       `<label class="sr-only" for="filter-from">From year</label><input type="number" id="filter-from" placeholder="From" min="1000" max="2100" value="${esc(state.from)}"><label class="sr-only" for="filter-to">To year</label><input type="number" id="filter-to" placeholder="To" min="1000" max="2100" value="${esc(state.to)}"><select id="filter-scope" aria-label="Search scope"><option value="smart" ${state.scope === "smart" ? "selected" : ""}>Smart search</option><option value="names" ${state.scope === "names" ? "selected" : ""}>Names only</option><option value="all" ${state.scope === "all" ? "selected" : ""}>All fields</option></select><select id="sort-people" aria-label="Sort results"><option value="relevance" ${state.sort === "relevance" ? "selected" : ""}>Best match</option><option value="name" ${state.sort === "name" ? "selected" : ""}>Name A–Z</option><option value="oldest" ${state.sort === "oldest" ? "selected" : ""}>Oldest first</option><option value="newest" ${state.sort === "newest" ? "selected" : ""}>Newest first</option></select>`,
     ) +
+    evidenceNote +
     `<div id="person-results"></div>`;
   bindFilters(updatePeople);
   updatePeople();
@@ -1156,12 +1160,14 @@ function renderSources() {
   main.innerHTML =
     header(
       "Sources",
-      "Original records, historical publications, indexes and compiled trees. Their evidentiary weight is not identical.",
+      "Original records, historical publications, indexes and compiled trees.",
     ) +
     (data.sourceModified
       ? `<div class="summary">Source document revision included: ${esc(new Date(data.sourceModified).toLocaleString())}</div>`
       : "") +
-    `<div class="filter-row"><input type="search" id="source-query" placeholder="Search source titles and descriptions…" value="${esc(state.query)}" aria-label="Search sources"><select id="source-kind" aria-label="Source type">${options(kinds, state.sourceKind, "All source types")}</select><button data-clear id="clear-filters">Clear filters</button></div><div id="source-results"></div>`;
+    `<div class="filter-row"><input type="search" id="source-query" placeholder="Search source titles and descriptions…" value="${esc(state.query)}" aria-label="Search sources"><select id="source-kind" aria-label="Source type">${options(kinds, state.sourceKind, "All source types")}</select><button data-clear id="clear-filters">Clear filters</button></div>` +
+    evidenceNote +
+    `<div id="source-results"></div>`;
   $("#source-query").oninput = (e) => {
     state.query = e.target.value;
     updateSources();

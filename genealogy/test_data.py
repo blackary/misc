@@ -53,6 +53,38 @@ class AtlasTests(unittest.TestCase):
                 d[section].append(dict(d[section][-1], id="orphan"))
                 validate(d)
 
+    def test_malformed_source_urls(self):
+        for url in (
+            "https://example.org:bad/",
+            "https://example.org:70000/",
+            "https://@example.org/",
+            "https://example.org\\path",
+            "https://example.org/\x00",
+        ):
+            with self.subTest(url=url), self.assertRaisesRegex(ValueError, "Invalid source URL"):
+                d = copy.deepcopy(self.data)
+                d["sources"][0]["url"] = url
+                validate(d)
+
+    def test_phone_formats_in_public_text(self):
+        for number in (
+            "(317)555-0100",
+            "+1 (317) 555-0100",
+            "317\u00a0555\u00a00100",
+            "317  555  0100",
+            "317.555.0100",
+            "317\t555-0100",
+        ):
+            with self.subTest(number=number), self.assertRaisesRegex(ValueError, "Possible phone"):
+                d = copy.deepcopy(self.data)
+                d["sources"][0]["detail"] = f"Call {number} for details."
+                validate(d)
+
+    def test_checkpoint_format(self):
+        for stamp in ("20261227T120000Z", "2026-12-27T12Z", "2026-12-27T12:00:00+01:00Z"):
+            with self.subTest(stamp=stamp), self.assertRaises(ValueError):
+                validate(dict(self.data, sourceModified=stamp))
+
     def test_no_cycles(self):
         d = copy.deepcopy(self.data)
         d["links"].append(dict(**{"from": "family", "to": "blackwood-parent"}, type="parent",

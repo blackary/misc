@@ -65,7 +65,7 @@ agent, not the public browser.
 
 ### Local private data
 
-Use **Open data file** in the explorer to load a compatible JSON on your own device.
+Use **Load local JSON** in the explorer to load a compatible JSON on your own device.
 The file is parsed in-memory; it is never uploaded, saved to local storage, or
 shared. Refreshing the page restores the public dataset. Do not commit a private
 file, even temporarily. To validate one locally use
@@ -123,8 +123,10 @@ Use `python3 genealogy/atlas_cli.py diff-summary` to compare record counts
 with Git HEAD, or pass `--base path/to/baseline.json`. The summary omits
 record contents. Review the actual diff privately for evidence and privacy.
 
-Run `python3 genealogy/atlas_cli.py upsert-person patch.json` to dry-run a
-partial person object containing its stable id. Add `--write` to save locally.
+Install the schema validator shown above before running
+`python3 genealogy/atlas_cli.py upsert-person patch.json`. This dry-runs a
+partial person object containing its stable ID against the same schema and
+public data checks used in CI. Add `--write` to save a changed record locally.
 The public validator requires connected people, so add new people and their
 relationships together in the dataset before using the helper for refinements.
 The helper leaves dates and research checkpoints alone. The editor schema

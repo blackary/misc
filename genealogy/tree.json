@@ -5481,7 +5481,7 @@
       "birth": "1856-10-20 (death certificate)",
       "death": "1912-08-20",
       "place": "Mississippi or Tennessee; Wright County, Missouri",
-      "notes": "The death certificate calls him Max Fountain Grissom and names James Grissom and Elizabeth Blythe as his parents. The reported Mississippi birthplace differs from the Tennessee birthplace of Mac F. in 1900, although the month and year agree. Earlier census entries for Mc or Mack have conflicting ages and remain possible matches.",
+      "notes": "The death certificate calls him Max Fountain Grissom and names James Grissom and Elizabeth Blythe as his parents. The reported Mississippi birthplace differs from the Tennessee birthplace of Mac F. in 1900, although the month and year agree. Earlier census entries for Mc or Mack have conflicting ages and remain possible matches. The likely 1910 Wright County entry agrees with the death certificate on Mississippi and preserves the 1900 report of his parents’ birthplaces.",
       "sources": [
         "fs-l8b4-g9c",
         "mo-death-grissom-1912",
@@ -5489,7 +5489,8 @@
         "grissom-reber-marriage-1884",
         "grissom-campbell-census-1870",
         "grissom-itawamba-census-1880",
-        "grissom-greene-census-1860"
+        "grissom-greene-census-1860",
+        "grissom-boone-census-1910"
       ],
       "status": "conflict",
       "aliases": [
@@ -5854,14 +5855,16 @@
       "birth": "1821-12",
       "death": "1901-06-09",
       "place": "Lawrence County, Tennessee",
-      "notes": "The 1838 marriage index and extracts name Elizabeth Blythe and James Grissom. Max Fountain Grissom’s 1912 death certificate names her as his mother. It gives her birthplace as Mississippi, while the 1860 Greene County census gives Tennessee for the apparent same Elizabeth. Her proposed parents remain unverified.",
+      "notes": "The 1838 marriage index and extracts name Elizabeth Blythe and James Grissom. Max Fountain Grissom’s 1912 death certificate names her as his mother. It gives her birthplace as Mississippi, while the 1860 Greene County census gives Tennessee for the apparent same Elizabeth. Her proposed parents remain unverified. Meridian Dulin’s death certificate also names her as mother and reports Mississippi as her birthplace. A possible 1900 entry in the Dulin household gives Tennessee and reports just one child born and living.",
       "sources": [
         "fs-l7f9-f5g",
         "wikitree-blythe-1611",
         "grissom-blythe-marriage-1838",
         "grissom-blythe-bond-extract-1838",
         "grissom-greene-census-1860",
-        "mo-death-grissom-1912"
+        "mo-death-grissom-1912",
+        "mo-death-dulin-1940",
+        "grissom-dulin-franklin-census-1900"
       ],
       "status": "tentative",
       "private": false,
@@ -5877,7 +5880,7 @@
       "birth": "1797 or c. 1800",
       "death": "1859 or 1860",
       "place": "South Carolina or Kentucky; Tishomingo County, Mississippi",
-      "notes": "The Tennessee marriage index records Lemuel Blythe and Nelly Spencer in 1819. The 1850 Tishomingo household gives Lemuel’s birthplace as South Carolina. An 1859 mortality entry for a possible match gives Kentucky. The reported Jacob Blythe will requires comparison with the 1850 Lawrence County household.",
+      "notes": "The Tennessee marriage index records Lemuel Blythe and Nelly Spencer in 1819. The 1850 Tishomingo household gives Lemuel’s birthplace as South Carolina. An 1859 mortality entry for a possible match gives Kentucky. The reported Jacob Blythe will requires comparison with the 1850 Lawrence County household. Lawrence County minutes name a Lemuel Blythe in tax-list and road appointments. The junior estate inventory also mentions a case involving a Lemuel Blythe. Those entries give no kinship and need to be matched to the 1819 groom.",
       "sources": [
         "fs-l7f9-f5g",
         "wikitree-blythe-1611",
@@ -5885,7 +5888,9 @@
         "blythe-lawrence-1847",
         "blythe-spencer-marriage-1819",
         "blythe-arkansas-mortality-1860",
-        "blythe-lawrence-census-1850"
+        "blythe-lawrence-census-1850",
+        "blythe-lawrence-court-minutes-1835-1844",
+        "blythe-junior-estate-1844-1847"
       ],
       "status": "tentative",
       "private": false,
@@ -6132,16 +6137,19 @@
       "name": "Jacob Blythe Sr.",
       "branch": "Mitchell / Allen",
       "birth": "c. 1770",
-      "death": "May 1847 (reported probate; disputed identity)",
+      "death": "Unknown (reported May 1847 probate unresolved)",
       "place": "South Carolina and Tennessee",
-      "notes": "A reported May 1847 probate names wife Nancy and son Lemuel. An 80-year-old Jacob Blythe appears with Nancy and Sarah in the 1850 Lawrence County census. The schedules do not establish that this is the same Jacob.",
+      "notes": "A reported May 1847 probate names wife Nancy and son Lemuel. An 80-year-old Jacob Blythe appears with Nancy and Sarah in the 1850 Lawrence County census. The schedules do not establish that this is the same Jacob. A May 1847 rent account belongs to the junior estate. Court minutes identify that junior as deceased by May 1844. The original record for the reported senior will has yet to be verified.",
       "status": "conflict",
       "private": false,
       "aliases": [],
       "sources": [
         "blythe-lawrence-1847",
         "blythe-greenville-1800",
-        "blythe-lawrence-census-1850"
+        "blythe-lawrence-census-1850",
+        "blythe-junior-estate-1844-1847",
+        "blythe-lawrence-court-minutes-1835-1844",
+        "blythe-lawrence-deeds-1825-1842"
       ]
     },
     {
@@ -6594,6 +6602,28 @@
       "status": "supported",
       "aliases": [
         "Dora Bell Eaton"
+      ]
+    },
+    {
+      "id": "meridian-grissom-dulin",
+      "name": "Meridian Elizabeth Grissom Dulin",
+      "branch": "Mitchell / Allen",
+      "birth": "1852-07-25",
+      "death": "1940-08-30",
+      "place": "Mississippi; Greene County, Missouri",
+      "notes": "The 1940 death certificate names James Grissom and Elizabeth Blythe as her parents, the same names reported on Max Fountain Grissom’s certificate. An 1860 Meredien Grisham and the wife in the 1900 Dulin household are likely comparisons. The identity of the elder Elizabeth in that household remains open.",
+      "sources": [
+        "mo-death-dulin-1940",
+        "dulin-grissom-marriage-1870",
+        "grissom-greene-census-1860",
+        "grissom-dulin-franklin-census-1900"
+      ],
+      "status": "supported",
+      "aliases": [
+        "Meridian E. Grissom",
+        "Meridian Elizabeth Dulin",
+        "Meredien Grisham",
+        "Elizabeth Dulin"
       ]
     }
   ],
@@ -12638,6 +12668,28 @@
         "grissom-boone-census-1900"
       ],
       "note": "The 1884 return names M. F. Grissom and Mary Reber. The identity of the 1900 Mac F. and Mary M. with that couple remains provisional."
+    },
+    {
+      "from": "james-grissom-virginia",
+      "to": "meridian-grissom-dulin",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mo-death-dulin-1940",
+        "grissom-greene-census-1860"
+      ],
+      "note": "The 1940 death certificate names James Grissom as her parent. The 1860 household supports comparison but gives no relationships."
+    },
+    {
+      "from": "elizabeth-blythe",
+      "to": "meridian-grissom-dulin",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mo-death-dulin-1940",
+        "grissom-greene-census-1860"
+      ],
+      "note": "The 1940 death certificate names Elizabeth Blythe as her parent. The 1860 household supports comparison but gives no relationships."
     }
   ],
   "sources": [
@@ -14292,9 +14344,9 @@
     },
     {
       "id": "blythe-lawrence-1847",
-      "title": "Lawrence County, Tennessee, probate · Jacob Blythe Sr., May 1847",
+      "title": "Lawrence County, Tennessee · reported May 1847 probate of Jacob Blythe Sr.",
       "kind": "Probate record",
-      "detail": "The reported will names wife Nancy, son Lemuel, three daughters and heirs of deceased son Jacob Jr. The May 1847 probate date and identity need comparison with the original file and the 1850 household."
+      "detail": "The reported will names wife Nancy, son Lemuel, three daughters and heirs of deceased son Jacob Jr. The May 1847 probate date and identity need comparison with the original file and the 1850 household. The documented May 1847 rent entry belongs to the estate of Jacob Jr., already under administration in 1844. A separate will for Jacob Sr. remains unverified."
     },
     {
       "id": "blythe-greenville-1800",
@@ -14712,7 +14764,7 @@
       "id": "grissom-greene-census-1860",
       "title": "1860 U.S. census · Greene County, Missouri, household 494",
       "kind": "Census",
-      "detail": "Image 74 indexes James and Elizabeth Grisham, an abbreviated “Mc,” age six, and Lemuel and Elender Blythe in the household. Relationships are unstated.",
+      "detail": "Image 74 indexes James and Elizabeth Grisham, an abbreviated “Mc,” age six, Meredien Grisham, eight, and Lemuel and Elender Blythe in the household. Relationships are unstated.",
       "url": "https://www.familysearch.org/ark:/61903/1:1:MHZQ-7NG"
     },
     {
@@ -14840,6 +14892,55 @@
       "kind": "Institutional history",
       "detail": "Identifies Larkin Goddard as a son of Ira Goddard and Elizabeth Blythe.",
       "url": "https://www.okhistory.org/research/daweshistory"
+    },
+    {
+      "id": "blythe-junior-estate-1844-1847",
+      "title": "Lawrence County, Tennessee, probate book B · Jacob Blythe Jr. estate (1844–1847)",
+      "kind": "Probate",
+      "detail": "Typescript copy, DGS 004769034: images 680, 682–684, 703, 735, 737–738 and 767. The 1844 inventory and later settlement name Jacob Jr. and record a note from Jacob Sr. The inventory also mentions a case involving Lemuel Blythe and an account against James Grissom, without stating kinship. The 1846 rental account uses J. B. or Jacob B. Blythe and names the same administrator, William B. Tays. The May 1847 entry is a rent account for the junior estate, without evidence of a death or a will that year.",
+      "url": "https://www.familysearch.org/en/search/catalog/koha:233856"
+    },
+    {
+      "id": "blythe-lawrence-court-minutes-1835-1844",
+      "title": "Lawrence County, Tennessee, court minutes · Blythe entries (1835–1844)",
+      "kind": "Court minutes",
+      "detail": "DGS 007642970, item 3, images 642, 654–655, 755, 777, 784 and 860–861. The 1835 minutes record separate orders concerning Jacob Sr. and Jr. and name Lemuel among the justices taking and returning tax lists. Road orders name Jacob Jr. in 1838 and Lemuel in October 1839 and April 1840 (p. 296). On May 6, 1844, the court said Jacob Jr. died without a written will and appointed William B. Tays. A neighboring order names Jane as widow of a deceased Jacob without a suffix. That context favors, but does not prove, that she was the junior’s widow.",
+      "url": "https://www.familysearch.org/en/search/catalog/koha:198587"
+    },
+    {
+      "id": "blythe-lawrence-deeds-1825-1842",
+      "title": "Lawrence County, Tennessee, deed books B, E, F and H · Blythe entries (1825–1842)",
+      "kind": "Deeds",
+      "detail": "DGS 008151389, images 159–160, 232, 605–606 and 754, and DGS 008151388, images 54 and 492. A 1825 deed names Jacob Sr. as grantee and Jacob Jr. as witness. The 1826 mortgage does not give a suffix. Deed book E records an 1834 purchase by Jacob Jr. and a separate October 5, 1835 conveyance from Jacob Jr. to Jacob Sr. Book F records J. B. Blythe as grantor without a suffix. Book H identifies Jacob Sr. as grantor in 1840, registered 1842. The records distinguish contemporary men but leave kinship, the tract matches and several cross-record identities open.",
+      "url": "https://www.familysearch.org/en/search/catalog/koha:201518"
+    },
+    {
+      "id": "grissom-boone-census-1910",
+      "title": "1910 U.S. census · Boone Township, Wright County, Missouri, Grissom household",
+      "kind": "Census",
+      "detail": "Film 1374841, image 779. Mack F. Grissom, age 53, reports Mississippi as his birthplace and Virginia and Tennessee as his parents’ birthplaces. Mary appears as wife. The parental birthplaces agree with the 1900 Mac F. entry, which gives Tennessee for Mac himself.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MLM8-BX7"
+    },
+    {
+      "id": "grissom-dulin-franklin-census-1900",
+      "title": "1900 U.S. census · Franklin No. 2 Township, Greene County, Missouri, Dulin household",
+      "kind": "Census",
+      "detail": "Film 004118778, item 2, image 201, line 97. Elizabeth Grissom, widowed and born December 1821 in Tennessee, appears as Thomas Dulin’s mother-in-law. The schedule reports one child born and living. Thomas’s wife Elizabeth is recorded as born July 1852 in Mississippi. The elder Elizabeth’s identification with Max’s mother remains uncertain.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M3C2-LG9"
+    },
+    {
+      "id": "mo-death-dulin-1940",
+      "title": "Missouri State Archives · Meridian Elizabeth Dulin death certificate (1940)",
+      "kind": "Death certificate",
+      "detail": "Greene County, certificate 32083, p. 1. Records a July 25, 1852 Mississippi birth and death on August 30, 1940. The parentage report names James Grissom and Elizabeth Blythe and gives Mississippi as the mother’s birthplace. The informant’s signature is difficult to read.",
+      "url": "https://sos.mo.gov/images/archives/deathcerts/1940/1940_00031979.PDF"
+    },
+    {
+      "id": "dulin-grissom-marriage-1870",
+      "title": "Greene County, Missouri, marriage return · Grissom and Dulin (1870)",
+      "kind": "Marriage record",
+      "detail": "DGS 007424399, image 216. Records Meridian E. Grissom’s marriage to Thomas Dulin on January 13, 1870. The index’s reading of Thomas’s middle initial is uncertain. The return does not name parents.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6XD7-73YK"
     }
   ],
   "events": [
@@ -16115,6 +16216,20 @@
       ],
       "note": "The card gives 24 March 1892 and Springfield, Missouri, as his birth date and place.",
       "kind": "Record"
+    },
+    {
+      "year": 1870,
+      "date": "1870-01-13",
+      "title": "Meridian E. Grissom marries Thomas Dulin",
+      "people": [
+        "meridian-grissom-dulin"
+      ],
+      "place": "Greene County, Missouri",
+      "sources": [
+        "dulin-grissom-marriage-1870"
+      ],
+      "note": "The county marriage return gives the date.",
+      "kind": "Marriage"
     }
   ],
   "issues": [
@@ -16893,10 +17008,11 @@
         "lemuel-blythe",
         "eleanor-spencer-blythe",
         "jacob-blythe-sr",
-        "nancy-rogers-blythe"
+        "nancy-rogers-blythe",
+        "meridian-grissom-dulin"
       ],
-      "detail": "Max Fountain Grissom’s 1912 death certificate names James Grissom and Elizabeth Blythe as his parents. The 1838 marriage evidence and the 1860 household provide context but do not name Elizabeth’s parents. The reported 1847 probate appears to conflict with an 1850 household with Jacob, Nancy and Sarah. A separate 1850 Elizabeth Grisham household gives Georgia as her birthplace and has different household members. William Blythe II and Sarah Murphree remain unverified leads for Jacob’s parents.",
-      "next": "Compare the original Lawrence County probate, deeds and census. Seek a record naming Elizabeth’s parents. Check the candidate 1840 entry and evaluate the 1847 Ryler–Blyth bond before linking the Blythe households.",
+      "detail": "Max Fountain Grissom’s 1912 death certificate names James Grissom and Elizabeth Blythe as his parents. The 1838 marriage evidence and the 1860 household provide context but do not name Elizabeth’s parents. The reported 1847 probate appears to conflict with an 1850 household with Jacob, Nancy and Sarah. A separate 1850 Elizabeth Grisham household gives Georgia as her birthplace and has different household members. William Blythe II and Sarah Murphree remain unverified leads for Jacob’s parents. Meridian Dulin’s death certificate also names James and Elizabeth as her parents. The 1900 Dulin household includes a possible Elizabeth Grissom, reported with one child born and living, which is difficult to reconcile with the proposed family. The 1844 court orders and 1847 rent account document the junior estate. The deeds distinguish men styled senior and junior without stating kinship.",
+      "next": "Verify the reported senior will separately from the junior estate, trace the deed tracts, and seek a record naming Elizabeth’s parents. Compare the elder Elizabeth in the Dulin household with the 1860 household and death certificates. Continue to test the candidate 1840 entry and the 1847 Ryler–Blyth bond before linking households.",
       "sources": [
         "fs-l7f9-f5g",
         "wikitree-blythe-1611",
@@ -16911,7 +17027,12 @@
         "blythe-lawrence-census-1850",
         "grisham-tishomingo-candidate-1850",
         "blythe-ryler-marriage-1847",
-        "blythe-arkansas-mortality-1860"
+        "blythe-arkansas-mortality-1860",
+        "mo-death-dulin-1940",
+        "grissom-dulin-franklin-census-1900",
+        "blythe-junior-estate-1844-1847",
+        "blythe-lawrence-court-minutes-1835-1844",
+        "blythe-lawrence-deeds-1825-1842"
       ],
       "status": "open"
     },
@@ -16964,7 +17085,7 @@
         "orpha-orma-young",
         "minnie-allen"
       ],
-      "detail": "The 1912 death certificate gives an October 1856 Mississippi birth for Max Fountain Grissom. The 1900 Mac F. entry gives the same month and year but Tennessee. The 1860 Mc and 1870 Mack entries disagree on age. The 1880 Mississippi candidate gives different parental birthplaces. An Elizabeth Grissom household near the 1870 Mack entry offers a lead. Leroy W.’s March 1892 census birth agrees with the 1917 card, but would make him 19 when the 1911 license said he was over 21.",
+      "detail": "The 1912 death certificate gives an October 1856 Mississippi birth for Max Fountain Grissom. The 1900 Mac F. entry gives the same month and year but Tennessee. The 1860 Mc and 1870 Mack entries disagree on age. The 1880 Mississippi candidate gives different parental birthplaces. An Elizabeth Grissom household near the 1870 Mack entry offers a lead. Leroy W.’s March 1892 census birth agrees with the 1917 card, but would make him 19 when the 1911 license said he was over 21. The likely 1910 entry records Mississippi and agrees with the 1900 entry on parental birthplaces.",
       "next": "Compare census, probate and vital records for each identity, and verify Mary Reber’s and Leroy’s family links independently.",
       "sources": [
         "mo-death-grissom-1912",
@@ -16976,7 +17097,8 @@
         "grissom-reber-marriage-1884",
         "grissom-draft-1917",
         "grissom-allen-numident",
-        "grissom-young-marriage-1911"
+        "grissom-young-marriage-1911",
+        "grissom-boone-census-1910"
       ],
       "status": "conflict"
     }
@@ -17055,5 +17177,5 @@
       "root": "minnie-allen"
     }
   ],
-  "sourceModified": "2026-12-29T15:49:41.467Z"
+  "sourceModified": "2026-12-29T16:21:14.538Z"
 }

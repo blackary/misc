@@ -1298,7 +1298,9 @@
         "faris",
         "paul50",
         "ruth-grave",
-        "prosser-graham-family-history"
+        "prosser-graham-family-history",
+        "fs-6yc4-t3dx",
+        "fs-xczf-v5r"
       ],
       "status": "supported",
       "private": false,
@@ -2203,11 +2205,15 @@
       "birth": "c. 1795 (candidate)",
       "death": "",
       "place": "County Tyrone, Ireland",
-      "notes": "Named in Thomas's eleven-child family in Samuel's 1891 biography. Reportedly emigrated to America and settled in Ohio. The proposed match is the Freeport settler and husband of Eliza Jane Aiken, named as Eliza King Blackwood’s father in the compiled family group.",
+      "notes": "Named in Thomas's eleven-child family in Samuel's 1891 biography. Reportedly emigrated to America and settled in Ohio. The proposed match is the Freeport settler and husband of Eliza Jane Aiken, named as Eliza King Blackwood’s father in the compiled family group. The proposed Ohio match has conflicting evidence. A memorial gives 1876 but a plausible father and daughter appear in 1880.",
       "sources": [
         "ohio",
         "fs-kdwx-fgt",
-        "prosser-graham-family-history"
+        "prosser-graham-family-history",
+        "fs-mx3m-rpy",
+        "fs-mcpz-7j5",
+        "fs-m8mv-58r",
+        "fs-qvkx-fbk4"
       ],
       "status": "supported",
       "private": false,
@@ -5875,45 +5881,65 @@
       "id": "rosser-prosser-jr",
       "name": "Rosser Prosser Jr.",
       "branch": "Faris",
-      "birth": "7 February (year unverified)",
-      "death": "",
+      "birth": "1894-02-07",
+      "death": "1966",
       "place": "Beaver Falls, Pennsylvania",
-      "notes": "Operated a freight-delivery business serving Beaver Falls. His exact vital years and marriage return still need verification.",
+      "notes": "Operated a freight-delivery business serving Beaver Falls. Buried at Beaver Falls Cemetery and Mausoleum.",
       "sources": [
-        "prosser-graham-family-history"
+        "prosser-graham-family-history",
+        "fs-vfwp-ph1",
+        "fs-6yc4-t3dx",
+        "fs-xczf-v5r",
+        "fs-hwkz-jfpz",
+        "fs-dmmp-mmpz"
       ],
-      "status": "tentative",
+      "status": "supported",
       "private": false,
       "aliases": []
     },
     {
       "id": "prosser-graham",
-      "name": "Mrs. Rosser Prosser (née Graham)",
+      "name": "Florence Jennie Graham Prosser",
       "branch": "Faris",
-      "birth": "",
+      "birth": "1894-08",
       "death": "1974-06-04",
       "place": "Beaver County, Pennsylvania",
-      "notes": "Named in family accounts as the daughter of William Galloway Graham and Eliza King Blackwood and as the mother of Ruth Ellen Prosser. Her given name still needs confirmation.",
+      "notes": "The 1900 census gives August 1894. The 1915 marriage index estimates 1895 from age 20. Ruth’s marriage identifies Florence as her mother.",
       "sources": [
-        "prosser-graham-family-history"
+        "prosser-graham-family-history",
+        "fs-vfwp-ph1",
+        "fs-6bw6-25gn",
+        "fs-6yc4-t3dx",
+        "fs-m3mn-vn6",
+        "fs-m3mn-vnz",
+        "fs-xczf-v5r"
       ],
-      "status": "tentative",
+      "status": "supported",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Mrs. Rosser Prosser (née Graham)",
+        "Jennie F. Graham",
+        "Florence Graham Prosser",
+        "Florence Jennie Graham"
+      ]
     },
     {
       "id": "william-galloway-graham",
       "name": "William Galloway Graham",
       "branch": "Faris",
-      "birth": "",
+      "birth": "1854-07",
       "death": "",
       "place": "Beaver Falls, Pennsylvania",
-      "notes": "",
+      "notes": "Widowed by 1920. The shared tree’s 1921 death year lacks a supporting record.",
       "sources": [
         "prosser-graham-family-history",
-        "eliza-graham-grave"
+        "eliza-graham-grave",
+        "fs-6bw6-25gn",
+        "fs-m3mn-vn6",
+        "fs-m3mn-vnz",
+        "fs-mftl-v4t"
       ],
-      "status": "tentative",
+      "status": "supported",
       "private": false,
       "aliases": []
     },
@@ -5924,13 +5950,18 @@
       "birth": "1851-09-15",
       "death": "1918-06-11",
       "place": "Harrison County, Ohio and Beaver Falls, Pennsylvania",
-      "notes": "",
+      "notes": "The June death date follows the cemetery index. The shared tree gives January. The 1880 census identifies her father as Robert but does not identify his siblings.",
       "sources": [
         "prosser-graham-family-history",
         "eliza-graham-grave",
-        "fs-kdwx-fgt"
+        "fs-kdwx-fgt",
+        "fs-6bw6-25gn",
+        "fs-m3mn-vnz",
+        "fs-mcpz-7j5",
+        "fs-m8mv-58r",
+        "fs-qvlk-1gjx"
       ],
-      "status": "tentative",
+      "status": "supported",
       "private": false,
       "aliases": [
         "Elizabeth Graham",
@@ -5941,13 +5972,17 @@
       "id": "eliza-jane-aiken",
       "name": "Eliza Jane Aiken",
       "branch": "Blackwood",
-      "birth": "c. 1814–1815",
-      "death": "",
+      "birth": "1814-06-18",
+      "death": "1865-08-18",
       "place": "Pennsylvania and Ohio",
-      "notes": "",
+      "notes": "Buried at Scotch Covenanter Cemetery, Londonderry, Ohio.",
       "sources": [
         "fs-kdwx-fgt",
-        "prosser-graham-family-history"
+        "prosser-graham-family-history",
+        "fs-mx3m-rpy",
+        "fs-mcpz-7j5",
+        "fs-xzw3-35y",
+        "fs-qvkx-fbvb"
       ],
       "status": "tentative",
       "private": false,
@@ -6447,6 +6482,38 @@
       "aliases": [
         "Laura Hodson"
       ]
+    },
+    {
+      "id": "rosser-prosser-sr",
+      "name": "Rosser Prosser Sr.",
+      "branch": "Faris",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "Named in the birth and marriage records of Rosser Prosser Jr.",
+      "sources": [
+        "fs-vfwp-ph1",
+        "fs-hwkz-jfpz"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "sarah-thomas-prosser",
+      "name": "Sarah Thomas",
+      "branch": "Faris",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "Named in the birth and marriage records of Rosser Prosser Jr.",
+      "sources": [
+        "fs-vfwp-ph1",
+        "fs-hwkz-jfpz"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
     }
   ],
   "links": [
@@ -11683,42 +11750,52 @@
       "from": "rosser-prosser-jr",
       "to": "ruth-prosser",
       "type": "parent",
-      "status": "tentative",
+      "status": "supported",
       "sources": [
-        "prosser-graham-family-history"
+        "prosser-graham-family-history",
+        "fs-6yc4-t3dx",
+        "fs-xczf-v5r"
       ],
-      "note": "Family accounts and compiled evidence. Check original records before treating the full bridge as established."
+      "note": "Supported by the indexed family records."
     },
     {
       "from": "prosser-graham",
       "to": "ruth-prosser",
       "type": "parent",
-      "status": "tentative",
+      "status": "supported",
       "sources": [
-        "prosser-graham-family-history"
+        "prosser-graham-family-history",
+        "fs-6yc4-t3dx",
+        "fs-xczf-v5r"
       ],
-      "note": "Family accounts and compiled evidence. Check original records before treating the full bridge as established."
+      "note": "Supported by the indexed family records."
     },
     {
       "from": "eliza-king-blackwood-graham",
       "to": "prosser-graham",
       "type": "parent",
-      "status": "tentative",
+      "status": "supported",
       "sources": [
         "prosser-graham-family-history",
-        "eliza-graham-grave"
+        "eliza-graham-grave",
+        "fs-6bw6-25gn",
+        "fs-m3mn-vn6",
+        "fs-m3mn-vnz"
       ],
-      "note": "Family accounts and compiled evidence. Check original records before treating the full bridge as established."
+      "note": "Supported by the indexed family records."
     },
     {
       "from": "william-galloway-graham",
       "to": "prosser-graham",
       "type": "parent",
-      "status": "tentative",
+      "status": "supported",
       "sources": [
-        "prosser-graham-family-history"
+        "prosser-graham-family-history",
+        "fs-vfwp-ph1",
+        "fs-6bw6-25gn",
+        "fs-m3mn-vn6"
       ],
-      "note": "Family accounts and compiled evidence. Check original records before treating the full bridge as established."
+      "note": "Supported by the indexed family records."
     },
     {
       "from": "eliza-jane-aiken",
@@ -11747,22 +11824,25 @@
       "from": "rosser-prosser-jr",
       "to": "prosser-graham",
       "type": "spouse",
-      "status": "tentative",
+      "status": "supported",
       "sources": [
-        "prosser-graham-family-history"
+        "prosser-graham-family-history",
+        "fs-vfwp-ph1",
+        "fs-xczf-v5r"
       ],
-      "note": "Reported wedding about 1908. Confirm the marriage return."
+      "note": "The 1915 marriage supersedes the estimate of about 1908."
     },
     {
       "from": "william-galloway-graham",
       "to": "eliza-king-blackwood-graham",
       "type": "spouse",
-      "status": "tentative",
+      "status": "supported",
       "sources": [
         "prosser-graham-family-history",
-        "eliza-graham-grave"
+        "eliza-graham-grave",
+        "fs-m3mn-vnz"
       ],
-      "note": ""
+      "note": "Supported by the indexed family records."
     },
     {
       "from": "thomas-child-robert",
@@ -12378,6 +12458,28 @@
         "fs-mh9h-xth"
       ],
       "note": "The family group identifies Delilah as mother. Verify with an individual record."
+    },
+    {
+      "from": "rosser-prosser-sr",
+      "to": "rosser-prosser-jr",
+      "type": "parent",
+      "sources": [
+        "fs-vfwp-ph1",
+        "fs-hwkz-jfpz"
+      ],
+      "status": "supported",
+      "note": "Birth and marriage entries identify the parents."
+    },
+    {
+      "from": "sarah-thomas-prosser",
+      "to": "rosser-prosser-jr",
+      "type": "parent",
+      "sources": [
+        "fs-vfwp-ph1",
+        "fs-hwkz-jfpz"
+      ],
+      "status": "supported",
+      "note": "Birth and marriage entries identify the parents."
     }
   ],
   "sources": [
@@ -14263,6 +14365,118 @@
       "kind": "Compiled tree",
       "detail": "Delilah Hart. Birth listed as 29 July 1828, conflicting with the cemetery index.",
       "url": "https://www.familysearch.org/en/tree/person/details/LJTS-QHC"
+    },
+    {
+      "id": "fs-vfwp-ph1",
+      "title": "FamilySearch · Prosser marriage · VFWP-PH1",
+      "kind": "Vital record index",
+      "detail": "Florence Jennie Graham and Rosser Prosser, 5 August 1915, Beaver County. His parents are Rosser and Sarah Thomas.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:VFWP-PH1"
+    },
+    {
+      "id": "fs-6bw6-25gn",
+      "title": "FamilySearch · Beaver license 15715 · 6BW6-25GN",
+      "kind": "Vital record index",
+      "detail": "Indexed as Florenve Jennie Graham and Rosen Prosser. Names Elizabeth Blackwood and William G.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6BW6-25GN"
+    },
+    {
+      "id": "fs-6yc4-t3dx",
+      "title": "FamilySearch · Faris marriage · 6YC4-T3DX",
+      "kind": "Vital record index",
+      "detail": "Beaver Falls, 14 September 1944. Names Florence Graham Prosser and Rosser as Ruth Ellen’s parents.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6YC4-T3DX"
+    },
+    {
+      "id": "fs-m3mn-vn6",
+      "title": "FamilySearch · 1900 Graham census · M3MN-VN6",
+      "kind": "Census",
+      "detail": "Jennie F., born August 1894, daughter in household 33, Beaver Falls.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M3MN-VN6"
+    },
+    {
+      "id": "fs-m3mn-vnz",
+      "title": "FamilySearch · 1900 Eliza census · M3MN-VNZ",
+      "kind": "Census",
+      "detail": "Same household. William born July 1854 in Ohio and Eliza born September 1851 in Ohio.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M3MN-VNZ"
+    },
+    {
+      "id": "fs-xczf-v5r",
+      "title": "FamilySearch · 1930 Prosser census · XCZF-V5R",
+      "kind": "Census",
+      "detail": "Patterson, Beaver County. Rosser, Florence, Ruth E. and Marian.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XCZF-V5R"
+    },
+    {
+      "id": "fs-hwkz-jfpz",
+      "title": "FamilySearch · Prosser birth · HWKZ-JFPZ",
+      "kind": "Vital record index",
+      "detail": "7 February 1894 in Beaver, Pennsylvania. Parents Rosser and Sarah.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:HWKZ-JFPZ"
+    },
+    {
+      "id": "fs-dmmp-mmpz",
+      "title": "FamilySearch · Prosser burial · DMMP-MMPZ",
+      "kind": "Find a Grave Index",
+      "detail": "Beaver Falls Cemetery and Mausoleum. Born 7 February 1894 and died in 1966.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:DMMP-MMPZ"
+    },
+    {
+      "id": "fs-mx3m-rpy",
+      "title": "FamilySearch · 1850 Freeport census · MX3M-RPY",
+      "kind": "Census",
+      "detail": "Household 354 includes Robert, Eliza J. and William J. Blackwood.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MX3M-RPY"
+    },
+    {
+      "id": "fs-mcpz-7j5",
+      "title": "FamilySearch · 1860 Freeport census · MCPZ-7J5",
+      "kind": "Census",
+      "detail": "Household 265 includes Robert, Eliza J., William J. and Eliza K., age eight.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MCPZ-7J5"
+    },
+    {
+      "id": "fs-m8mv-58r",
+      "title": "FamilySearch · 1880 Londonderry census · M8MV-58R",
+      "kind": "Census",
+      "detail": "Widowed Robert, 84, born in Ireland, with daughter Eliza K., 27.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M8MV-58R"
+    },
+    {
+      "id": "fs-xzw3-35y",
+      "title": "FamilySearch · William’s death · XZW3-35Y",
+      "kind": "Vital record index",
+      "detail": "William J. Blackwood died 12 June 1902 in Allegheny City. Parents Robert and Eliza.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XZW3-35Y"
+    },
+    {
+      "id": "fs-qvkx-fbvb",
+      "title": "FamilySearch · Eliza Jane’s burial · QVKX-FBVB",
+      "kind": "Find a Grave Index",
+      "detail": "Scotch Covenanter Cemetery, Londonderry. 18 June 1814 to 18 August 1865.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QVKX-FBVB"
+    },
+    {
+      "id": "fs-qvkx-fbk4",
+      "title": "FamilySearch · Robert’s burial candidate · QVKX-FBK4",
+      "kind": "Find a Grave Index",
+      "detail": "Memorial 43547948 gives 1 February 1876. Incompatible with the proposed 1880 identification.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QVKX-FBK4"
+    },
+    {
+      "id": "fs-qvlk-1gjx",
+      "title": "FamilySearch · Eliza King’s burial · QVLK-1GJX",
+      "kind": "Find a Grave Index",
+      "detail": "Beaver Falls Cemetery and Mausoleum. 15 September 1851 to 11 June 1918.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QVLK-1GJX"
+    },
+    {
+      "id": "fs-mftl-v4t",
+      "title": "FamilySearch · 1920 Graham census · MFTL-V4T",
+      "kind": "Census",
+      "detail": "William G., widower, in Beaver Falls with son Robert.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MFTL-V4T"
     }
   ],
   "events": [
@@ -15383,7 +15597,8 @@
       "place": "Beaver Falls, Pennsylvania",
       "sources": [
         "faris",
-        "prosser-graham-family-history"
+        "prosser-graham-family-history",
+        "fs-6yc4-t3dx"
       ],
       "note": "The family account identifies College Hill Reformed Presbyterian Church.",
       "kind": "Marriage"
@@ -15432,6 +15647,22 @@
       ],
       "kind": "Census",
       "note": "Honey Creek, Howard County, Indiana. Names Delilah as wife and Sahrah, William E., Benton and Laura as children of David."
+    },
+    {
+      "year": 1915,
+      "date": "1915-08-05",
+      "title": "Florence Jennie Graham marries Rosser Prosser",
+      "people": [
+        "prosser-graham",
+        "rosser-prosser-jr"
+      ],
+      "place": "Beaver County, Pennsylvania",
+      "sources": [
+        "fs-vfwp-ph1",
+        "fs-6bw6-25gn"
+      ],
+      "note": "The marriage index corrects the earlier estimate of about 1908.",
+      "kind": "Marriage"
     }
   ],
   "issues": [
@@ -16217,13 +16448,19 @@
         "eliza-king-blackwood-graham",
         "thomas-child-robert"
       ],
-      "detail": "Family accounts and the compiled Blackwood family group suggest a bridge through Eliza King Blackwood Graham. Mrs. Prosser’s given name and the match between the Freeport Robert and Samuel’s brother need verification.",
-      "next": "Compare Beaver County censuses and the Prosser marriage return with Ohio marriage, land and probate records.",
+      "detail": "Florence Jennie Graham’s identity is supported by two marriages and the census. The 1880 census names Eliza K. as Robert’s daughter. A memorial dated 1876 conflicts with that household. No record here identifies the Ohio Robert as Samuel’s brother.",
+      "next": "Compare the Londonderry stone, probate files and deeds with the Freeport households and seek a record naming Samuel.",
       "sources": [
         "prosser-graham-family-history",
         "eliza-graham-grave",
         "fs-kdwx-fgt",
-        "ohio"
+        "ohio",
+        "fs-vfwp-ph1",
+        "fs-6bw6-25gn",
+        "fs-6yc4-t3dx",
+        "fs-mcpz-7j5",
+        "fs-m8mv-58r",
+        "fs-qvkx-fbk4"
       ],
       "status": "open"
     },
@@ -16317,5 +16554,5 @@
       "root": "minnie-allen"
     }
   ],
-  "sourceModified": "2026-12-29T02:53:10.781Z"
+  "sourceModified": "2026-12-29T02:59:59.130Z"
 }

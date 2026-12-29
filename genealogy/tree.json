@@ -328,16 +328,20 @@
       "birth": "1939-04-11",
       "death": "2014-05-08",
       "place": "Topeka, Kansas",
-      "notes": "Her obituary names her parents as Edwin Mitchell and Minnie Allen. Her compiled pedigree uses Edwin Orland Mitchell and Minnie Emma Grissom, the names in their 1937 marriage record. She later married Jack Wallace.",
+      "notes": "Her obituary names parents Edwin Mitchell and Minnie Allen. The 1940 Topeka census records her as Barbara Joe, daughter in Edwin’s household, with Minnie listed as Edwin’s wife. The 1937 application records the couple as Edwin O. Mitchell and Minnie E. Grissom. She later married Jack Wallace.",
       "sources": [
         "barbara",
         "wallace",
         "fs-lrlf-l8n",
-        "mitchell-grissom-marriage-1937"
+        "mitchell-grissom-marriage-1937",
+        "mitchell-topeka-census-1940"
       ],
       "status": "supported",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Barbara Joe Mitchell",
+        "Barbara Jo Wallace"
+      ]
     },
     {
       "id": "edwin-mitchell",
@@ -346,13 +350,14 @@
       "birth": "1906-08-10",
       "death": "1978-06-29",
       "place": "Hoxie, Kansas · Topeka, Kansas",
-      "notes": "Barbara Jo Wallace’s obituary names Edwin Mitchell as her father. Her compiled FamilySearch pedigree gives his full name. The 1937 Jackson County marriage record names Edwin Orland Mitchell and Minnie Emma Grissom. His burial is indexed at Mount Hope Cemetery, Topeka.",
+      "notes": "Barbara Jo Wallace’s obituary names Edwin Mitchell as her father. Her compiled FamilySearch pedigree gives his full name. Their 1937 Jackson County marriage application uses the names Edwin O. Mitchell and Minnie E. Grissom. His burial is indexed at Mount Hope Cemetery, Topeka.",
       "sources": [
         "barbara",
         "mitchell",
         "fs-lrlf-l8n",
         "fs-93zj-vkc",
-        "mitchell-grissom-marriage-1937"
+        "mitchell-grissom-marriage-1937",
+        "mitchell-topeka-census-1940"
       ],
       "status": "supported",
       "private": false,
@@ -364,22 +369,26 @@
       "id": "minnie-allen",
       "name": "Minnie Emma Grissom",
       "branch": "Mitchell / Allen",
-      "birth": "1916",
-      "death": "1988",
+      "birth": "1916-05-05",
+      "death": "1988-03-28",
       "place": "Topeka, Kansas",
-      "notes": "The 1937 marriage record gives her name as Minnie Emma Grissom. Barbara Jo Wallace’s obituary calls her mother Minnie Allen. A FamilySearch profile identifies Raymond John Allen as a later husband. The date of that marriage remains unknown.",
+      "notes": "Barbara Jo Wallace’s obituary calls her mother Minnie Allen. The 1937 marriage application names her Minnie E. Grissom. Social Security records give her dates and name Leroy W. Grissom and Orphia Young as her parents. A compiled profile identifies Raymond John Allen as a later husband. That marriage date remains unknown.",
       "sources": [
         "barbara",
         "fs-lrlf-l8n",
         "fs-l8b4-g9c",
         "mitchell-grissom-marriage-1937",
-        "fs-lccp-r6q"
+        "fs-lccp-r6q",
+        "grissom-allen-numident",
+        "mitchell-topeka-census-1940"
       ],
       "status": "supported",
       "private": false,
       "aliases": [
         "Minnie Allen",
-        "Minnie Grissom"
+        "Minnie Grissom",
+        "Minnie Emma Allen",
+        "Minnie E. Grissom"
       ]
     },
     {
@@ -5403,17 +5412,22 @@
       "id": "leroy-william-grissom",
       "name": "Leroy William Grissom",
       "branch": "Mitchell / Allen",
-      "birth": "",
+      "birth": "1892-03-24 (draft card)",
       "death": "",
-      "place": "Wright County, Missouri",
-      "notes": "Married Orpha Orma Young in 1911.",
+      "place": "Springfield and Wright County, Missouri",
+      "notes": "His signed draft card reports 24 March 1892 in Springfield, consistent with Leroy W.’s reported month and year in 1900. The 1911 marriage license records Leroy W. as over 21, which conflicts with that birth date. The record linkage remains open.",
       "sources": [
         "grissom-young-marriage-1911",
-        "fs-l8b4-g9c"
+        "fs-l8b4-g9c",
+        "grissom-draft-1917",
+        "grissom-boone-census-1900",
+        "grissom-allen-numident"
       ],
-      "status": "tentative",
+      "status": "conflict",
       "aliases": [
-        "Leroy Grissom"
+        "Leroy Grissom",
+        "Leroy W. Grissom",
+        "LeRoy William Grissom"
       ]
     },
     {
@@ -5428,13 +5442,16 @@
         "grissom-young-marriage-1911",
         "wikitree-young-59497",
         "fs-l8b4-g9c",
-        "mo-death-grissom-1918"
+        "mo-death-grissom-1918",
+        "grissom-allen-numident"
       ],
       "status": "supported",
       "aliases": [
         "Orphia Orma Young",
         "Orphia Orma Grissom",
-        "Orpha Orma Grissom"
+        "Orpha Orma Grissom",
+        "Orphie O. Young",
+        "Orphia Young"
       ]
     },
     {
@@ -5461,16 +5478,25 @@
       "id": "mack-grissom",
       "name": "Mack Grissom",
       "branch": "Mitchell / Allen",
-      "birth": "",
-      "death": "",
-      "place": "",
-      "notes": "The reported given-name fragment is Mack Fount… in the compiled pedigree.",
+      "birth": "1856-10-20 (death certificate)",
+      "death": "1912-08-20",
+      "place": "Mississippi or Tennessee; Wright County, Missouri",
+      "notes": "The death certificate calls him Max Fountain Grissom and names James Grissom and Elizabeth Blythe as his parents. The reported Mississippi birthplace differs from the Tennessee birthplace of Mac F. in 1900, although the month and year agree. Earlier census entries for Mc or Mack have conflicting ages and remain possible matches.",
       "sources": [
-        "fs-l8b4-g9c"
+        "fs-l8b4-g9c",
+        "mo-death-grissom-1912",
+        "grissom-boone-census-1900",
+        "grissom-reber-marriage-1884",
+        "grissom-campbell-census-1870",
+        "grissom-itawamba-census-1880",
+        "grissom-greene-census-1860"
       ],
-      "status": "tentative",
+      "status": "conflict",
       "aliases": [
-        "Mack Fountain Grissom"
+        "Mack Fountain Grissom",
+        "Max Fountain Grissom",
+        "Mac F. Grissom",
+        "M. F. Grissom"
       ]
     },
     {
@@ -5479,11 +5505,13 @@
       "branch": "Mitchell / Allen",
       "birth": "",
       "death": "",
-      "place": "",
-      "notes": "The reported given-name fragment is Mary Marg… in the compiled pedigree.",
+      "place": "Greene and Wright counties, Missouri",
+      "notes": "The 1884 marriage return names Mary Reber. The 1900 Wright County census names Mary M. as Mac F. Grissom’s wife. Their identification as the same couple is plausible. The compiled pedigree suggests the middle name Margaret.",
       "sources": [
         "fs-l8b4-g9c",
-        "reber-staats-wi-marriage-index"
+        "reber-staats-wi-marriage-index",
+        "grissom-reber-marriage-1884",
+        "grissom-boone-census-1900"
       ],
       "status": "tentative",
       "aliases": [
@@ -5804,14 +5832,20 @@
       "birth": "c. 1803",
       "death": "c. 1860",
       "place": "Virginia",
-      "notes": "",
+      "notes": "The 1838 marriage index and extracts name James Grissom and Elizabeth Blythe. The 1860 Greene County census lists a James and Elizabeth Grisham household. Max Fountain Grissom’s 1912 death certificate names James Grissom as his father.",
       "sources": [
         "fs-l7f9-f5g",
-        "wikitree-blythe-1611"
+        "wikitree-blythe-1611",
+        "grissom-blythe-marriage-1838",
+        "grissom-blythe-bond-extract-1838",
+        "grissom-greene-census-1860",
+        "mo-death-grissom-1912"
       ],
       "status": "tentative",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "James Grisham"
+      ]
     },
     {
       "id": "elizabeth-blythe",
@@ -5820,14 +5854,21 @@
       "birth": "1821-12",
       "death": "1901-06-09",
       "place": "Lawrence County, Tennessee",
-      "notes": "",
+      "notes": "The 1838 marriage index and extracts name Elizabeth Blythe and James Grissom. Max Fountain Grissom’s 1912 death certificate names her as his mother. It gives her birthplace as Mississippi, while the 1860 Greene County census gives Tennessee for the apparent same Elizabeth. Her proposed parents remain unverified.",
       "sources": [
         "fs-l7f9-f5g",
-        "wikitree-blythe-1611"
+        "wikitree-blythe-1611",
+        "grissom-blythe-marriage-1838",
+        "grissom-blythe-bond-extract-1838",
+        "grissom-greene-census-1860",
+        "mo-death-grissom-1912"
       ],
       "status": "tentative",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Elizabeth Blythe Grissom",
+        "Elizabeth Grisham"
+      ]
     },
     {
       "id": "lemuel-blythe",
@@ -5835,18 +5876,22 @@
       "branch": "Mitchell / Allen",
       "birth": "1797 or c. 1800",
       "death": "1859 or 1860",
-      "place": "South Carolina and Mississippi",
-      "notes": "The 1850 Tishomingo County census places Lemuel and Elender in one household. Jacob Blythe Sr.’s will names Lemuel as a son. The 1840 Marshall County entry remains unconfirmed.",
+      "place": "South Carolina or Kentucky; Tishomingo County, Mississippi",
+      "notes": "The Tennessee marriage index records Lemuel Blythe and Nelly Spencer in 1819. The 1850 Tishomingo household gives Lemuel’s birthplace as South Carolina. An 1859 mortality entry for a possible match gives Kentucky. The reported Jacob Blythe will requires comparison with the 1850 Lawrence County household.",
       "sources": [
         "fs-l7f9-f5g",
         "wikitree-blythe-1611",
         "blythe-tishomingo-1850",
-        "blythe-lawrence-1847"
+        "blythe-lawrence-1847",
+        "blythe-spencer-marriage-1819",
+        "blythe-arkansas-mortality-1860",
+        "blythe-lawrence-census-1850"
       ],
       "status": "tentative",
       "private": false,
       "aliases": [
-        "Lemuel Blythe"
+        "Lemuel Blythe",
+        "Lemuel Absalom Blythe"
       ]
     },
     {
@@ -5860,7 +5905,8 @@
       "sources": [
         "fs-l7f9-f5g",
         "wikitree-blythe-1611",
-        "blythe-tishomingo-1850"
+        "blythe-tishomingo-1850",
+        "blythe-spencer-marriage-1819"
       ],
       "status": "tentative",
       "private": false,
@@ -5868,7 +5914,8 @@
         "Ellender Spencer",
         "Nellie Spencer",
         "Nelly C. Spencer",
-        "Elender C. Blythe"
+        "Elender C. Blythe",
+        "Nelly Spencer"
       ]
     },
     {
@@ -6085,15 +6132,16 @@
       "name": "Jacob Blythe Sr.",
       "branch": "Mitchell / Allen",
       "birth": "c. 1770",
-      "death": "by 1847-05",
+      "death": "May 1847 (reported probate; disputed identity)",
       "place": "South Carolina and Tennessee",
-      "notes": "His will was probated in May 1847 in Lawrence County, Tennessee. It names wife Nancy and son Lemuel.",
-      "status": "tentative",
+      "notes": "A reported May 1847 probate names wife Nancy and son Lemuel. An 80-year-old Jacob Blythe appears with Nancy and Sarah in the 1850 Lawrence County census. The schedules do not establish that this is the same Jacob.",
+      "status": "conflict",
       "private": false,
       "aliases": [],
       "sources": [
         "blythe-lawrence-1847",
-        "blythe-greenville-1800"
+        "blythe-greenville-1800",
+        "blythe-lawrence-census-1850"
       ]
     },
     {
@@ -6103,7 +6151,7 @@
       "birth": "",
       "death": "",
       "place": "Tennessee",
-      "notes": "Jacob Blythe’s will names his wife as Nancy. Rogers is the proposed maiden surname. Her parents have not been documented.",
+      "notes": "The reported will names Jacob Blythe’s wife as Nancy. Nancy, Jacob and Sarah appear together in the 1850 Lawrence County census. Neither the census grouping nor the will establishes the proposed Rogers maiden surname.",
       "status": "tentative",
       "private": false,
       "aliases": [
@@ -6111,7 +6159,8 @@
       ],
       "sources": [
         "blythe-lawrence-1847",
-        "research"
+        "research",
+        "blythe-lawrence-census-1850"
       ]
     },
     {
@@ -6804,9 +6853,10 @@
       "status": "supported",
       "sources": [
         "barbara",
-        "fs-lrlf-l8n"
+        "fs-lrlf-l8n",
+        "mitchell-topeka-census-1940"
       ],
-      "note": "Parent named in Barbara's obituary and identified in her compiled FamilySearch pedigree.",
+      "note": "Named as her father in her obituary and identified as the household head in the 1940 census, which lists Barbara Joe as his daughter.",
       "from": "edwin-mitchell"
     },
     {
@@ -6815,9 +6865,10 @@
       "status": "supported",
       "sources": [
         "barbara",
-        "fs-lrlf-l8n"
+        "fs-lrlf-l8n",
+        "mitchell-topeka-census-1940"
       ],
-      "note": "Parent named in Barbara's obituary and identified in her compiled FamilySearch pedigree.",
+      "note": "Named as her mother in her obituary. The 1940 schedule corroborates the household and states relationships to Edwin, the head.",
       "from": "minnie-allen"
     },
     {
@@ -11192,9 +11243,10 @@
       "type": "spouse",
       "status": "supported",
       "sources": [
-        "mitchell-grissom-marriage-1937"
+        "mitchell-grissom-marriage-1937",
+        "mitchell-topeka-census-1940"
       ],
-      "note": ""
+      "note": "The 1937 application names the couple, and the 1940 census lists Edwin and Minnie as husband and wife. The ceremony date awaits the return."
     },
     {
       "from": "james-welcome-mitchell",
@@ -11414,21 +11466,24 @@
       "from": "leroy-william-grissom",
       "to": "minnie-allen",
       "type": "parent",
-      "status": "tentative",
+      "status": "supported",
       "sources": [
-        "fs-l8b4-g9c"
+        "fs-l8b4-g9c",
+        "grissom-allen-numident"
       ],
-      "note": "Compiled pedigree. Confirm with original records."
+      "note": "The Social Security extract names Leroy W. Grissom as Minnie’s father. Connecting him across the earlier census, marriage and draft records still requires comparison."
     },
     {
       "from": "orpha-orma-young",
       "to": "minnie-allen",
       "type": "parent",
-      "status": "tentative",
+      "status": "supported",
       "sources": [
-        "fs-l8b4-g9c"
+        "fs-l8b4-g9c",
+        "grissom-allen-numident",
+        "grissom-young-marriage-1911"
       ],
-      "note": "Compiled pedigree. Confirm with original records."
+      "note": "The Social Security extract names Orphia Young as Minnie’s mother. The 1911 marriage return spells her name Orphie O. Young."
     },
     {
       "from": "leroy-william-grissom",
@@ -11459,9 +11514,11 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "fs-l8b4-g9c"
+        "fs-l8b4-g9c",
+        "grissom-boone-census-1900",
+        "grissom-draft-1917"
       ],
-      "note": "Compiled pedigree. Confirm with original records."
+      "note": "The 1900 schedule names Leroy W. as son of Mac F. Grissom. His reported March 1892 birth agrees with the later draft card. Record linkage remains provisional."
     },
     {
       "from": "mary-reber-grissom",
@@ -11469,9 +11526,11 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "fs-l8b4-g9c"
+        "fs-l8b4-g9c",
+        "grissom-boone-census-1900",
+        "grissom-reber-marriage-1884"
       ],
-      "note": "Compiled pedigree. Confirm with original records."
+      "note": "The 1900 schedule names Mary M. as Mac F.’s wife and Leroy W. as his son. Their identities and Mary’s maternity still require corroboration."
     },
     {
       "from": "nelson-a-reber",
@@ -11741,22 +11800,26 @@
       "from": "lemuel-blythe",
       "to": "eleanor-spencer-blythe",
       "type": "spouse",
-      "status": "tentative",
+      "status": "supported",
       "sources": [
-        "fs-l7f9-f5g"
+        "fs-l7f9-f5g",
+        "blythe-spencer-marriage-1819",
+        "blythe-tishomingo-1850"
       ],
-      "note": "The compiled profile gives 5 August 1819 in Lawrence County, Tennessee."
+      "note": "The county marriage index names Nelly Spencer and Lemuel Blythe in 1819. The 1850 census places Elender C. and Lemuel together."
     },
     {
       "from": "james-grissom-virginia",
       "to": "elizabeth-blythe",
       "type": "spouse",
-      "status": "tentative",
+      "status": "supported",
       "sources": [
         "fs-l7f9-f5g",
-        "wikitree-blythe-1611"
+        "wikitree-blythe-1611",
+        "grissom-blythe-marriage-1838",
+        "grissom-blythe-bond-extract-1838"
       ],
-      "note": "The compiled profile gives 15 August 1838 in Lawrence County, Tennessee."
+      "note": "The Lawrence County index and typed bond and license extracts give 15 August 1838. They may derive from the same records."
     },
     {
       "from": "lemuel-blythe",
@@ -11765,9 +11828,12 @@
       "status": "tentative",
       "sources": [
         "fs-l7f9-f5g",
-        "wikitree-blythe-1611"
+        "wikitree-blythe-1611",
+        "grissom-greene-census-1860",
+        "blythe-tishomingo-1850",
+        "blythe-ryler-marriage-1847"
       ],
-      "note": "Compiled family group; verify the original records."
+      "note": "The compiled family group proposes this link. The 1860 occupants and nearby Blythe households provide leads. Neither the census nor the marriage extracts state Elizabeth’s parents."
     },
     {
       "from": "eleanor-spencer-blythe",
@@ -11776,9 +11842,12 @@
       "status": "tentative",
       "sources": [
         "fs-l7f9-f5g",
-        "wikitree-blythe-1611"
+        "wikitree-blythe-1611",
+        "grissom-greene-census-1860",
+        "blythe-tishomingo-1850",
+        "blythe-ryler-marriage-1847"
       ],
-      "note": "Compiled family group; verify the original records."
+      "note": "The compiled family group proposes this link. The 1860 occupants and nearby Blythe households provide leads. Neither the census nor the marriage extracts state Elizabeth’s parents."
     },
     {
       "from": "rosser-prosser-jr",
@@ -11963,21 +12032,23 @@
       "from": "jacob-blythe-sr",
       "to": "lemuel-blythe",
       "type": "parent",
-      "status": "supported",
+      "status": "conflict",
       "sources": [
-        "blythe-lawrence-1847"
+        "blythe-lawrence-1847",
+        "blythe-lawrence-census-1850"
       ],
-      "note": "Jacob’s will names Lemuel as his son."
+      "note": "The reported will names a son Lemuel. Compare the probate file with the Jacob enumerated in 1850 before identifying either household with the proposed parents."
     },
     {
       "from": "jacob-blythe-sr",
       "to": "nancy-rogers-blythe",
       "type": "spouse",
-      "status": "supported",
+      "status": "conflict",
       "sources": [
-        "blythe-lawrence-1847"
+        "blythe-lawrence-1847",
+        "blythe-lawrence-census-1850"
       ],
-      "note": "Jacob’s will names his wife Nancy. Her proposed maiden surname remains a lead."
+      "note": "The reported will names a wife Nancy. The 1850 Jacob and Nancy may or may not be the same couple, and the proposed maiden surname remains unverified."
     },
     {
       "from": "elizabeth-tinsley-spencer",
@@ -12536,6 +12607,37 @@
         "fs-l2wr-1s1"
       ],
       "note": "The compiled reconstruction places their marriage in New York around 1794. Verify with an original record."
+    },
+    {
+      "from": "james-grissom-virginia",
+      "to": "mack-grissom",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mo-death-grissom-1912"
+      ],
+      "note": "The 1912 death certificate names James Grissom as Max Fountain Grissom’s father, based on the informant’s report."
+    },
+    {
+      "from": "elizabeth-blythe",
+      "to": "mack-grissom",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mo-death-grissom-1912"
+      ],
+      "note": "The 1912 death certificate names Elizabeth Blythe as Max Fountain Grissom’s mother, based on the informant’s report."
+    },
+    {
+      "from": "mack-grissom",
+      "to": "mary-reber-grissom",
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "grissom-reber-marriage-1884",
+        "grissom-boone-census-1900"
+      ],
+      "note": "The 1884 return names M. F. Grissom and Mary Reber. The identity of the 1900 Mac F. and Mary M. with that couple remains provisional."
     }
   ],
   "sources": [
@@ -13943,9 +14045,10 @@
     },
     {
       "id": "mitchell-grissom-marriage-1937",
-      "title": "Jackson County, Missouri, marriage records · Mitchell and Grissom (1937)",
-      "kind": "Marriage record",
-      "detail": "Edwin Orland Mitchell and Minnie Emma Grissom married on 25 August 1937."
+      "title": "Jackson County, Missouri, marriage application · Mitchell and Grissom (1937)",
+      "kind": "Marriage application",
+      "detail": "Image 710 records affidavits signed 25 August 1937 by Edwin O. Mitchell and Minnie E. Grissom of Topeka, Kansas. The index treats that date as their marriage date. The application does not document the ceremony date.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:WGT2-3QPZ"
     },
     {
       "id": "selden-mitchell-deibert-1905",
@@ -13992,7 +14095,8 @@
       "id": "grissom-young-marriage-1911",
       "title": "Wright County, Missouri, marriage records · Grissom and Young (1911)",
       "kind": "Marriage record",
-      "detail": "Leroy Grissom and Orpha Orma Young married on 11 July 1911."
+      "detail": "License 33, image 56, records Leroy W. Grissom and Orphie O. Young marrying on 11 July 1911. The license records the consent of Thomas and Dora Young. Its age statements require comparison with other records.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6X46-44SW"
     },
     {
       "id": "wikitree-deibert-156",
@@ -14183,13 +14287,14 @@
       "id": "blythe-tishomingo-1850",
       "title": "1850 U.S. census · Tishomingo County, Mississippi, household 49, line 41",
       "kind": "Census",
-      "detail": "Lemuel and Elender C. Blythe appear in the same household. Elender is listed as 50 and born in Kentucky."
+      "detail": "Film 004200053, images 185–186. Household 49 includes Lemuel, born in South Carolina, and Elender C., born in Kentucky. A younger Lemuel in nearby household 51 is a separate entry. The schedule does not assign relationships.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M4LJ-D77"
     },
     {
       "id": "blythe-lawrence-1847",
       "title": "Lawrence County, Tennessee, probate · Jacob Blythe Sr., May 1847",
       "kind": "Probate record",
-      "detail": "The will names wife Nancy, son Lemuel, three daughters, and heirs of deceased son Jacob Jr."
+      "detail": "The reported will names wife Nancy, son Lemuel, three daughters and heirs of deceased son Jacob Jr. The May 1847 probate date and identity need comparison with the original file and the 1850 household."
     },
     {
       "id": "blythe-greenville-1800",
@@ -14567,6 +14672,174 @@
       "title": "Logansport Pharos-Tribune · county corn-husking contest (1923)",
       "kind": "Newspaper",
       "detail": "The research notes cite a 1923 report that places the county contest at Evan Sanderson’s farm. The exact issue date is unverified."
+    },
+    {
+      "id": "blythe-spencer-marriage-1819",
+      "title": "Lawrence County, Tennessee, marriage index · Blythe and Spencer (1819)",
+      "kind": "Marriage index",
+      "detail": "Typed bond and license entries, image 9 of 531, name Nelly Spencer and Lemuel Blythe and give 5 August 1819.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q2ZS-W86Z"
+    },
+    {
+      "id": "blythe-lawrence-census-1850",
+      "title": "1850 U.S. census · Lawrence County, Tennessee, household 284",
+      "kind": "Census",
+      "detail": "Image 616 places Nancy, Jacob and Sarah Blythe in one household. Relationships and Nancy’s maiden surname are unstated. This Jacob was enumerated after the reported May 1847 probate.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MCD2-B22"
+    },
+    {
+      "id": "blythe-arkansas-mortality-1860",
+      "title": "1860 U.S. mortality schedule · Scott County, Arkansas, Lemuel Blythe",
+      "kind": "Mortality schedule",
+      "detail": "Image 187, attached to the compiled profile, records a married farmer, age 62, born in Kentucky, who died in December 1859. The 1850 Tishomingo entry gives South Carolina for a possibly matching Lemuel.",
+      "url": "https://www.familysearch.org/tree/person/details/K2JN-5ZX"
+    },
+    {
+      "id": "grissom-blythe-marriage-1838",
+      "title": "Lawrence County, Tennessee, marriage index · Grissom and Blythe (1838)",
+      "kind": "Marriage index",
+      "detail": "Indexes Elizabeth Blythe and James Grissom on 15 August 1838.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:X8BS-LWY"
+    },
+    {
+      "id": "grissom-blythe-bond-extract-1838",
+      "title": "Lawrence County, Tennessee, bond and license extracts · Grissom and Blythe (1838)",
+      "kind": "Marriage extract",
+      "detail": "DGS 007728148, image 13. Typed bond and license rows both give 15 August. The extracts may share an underlying record with the index. Neither establishes Elizabeth’s parentage.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q2ZS-WNMQ"
+    },
+    {
+      "id": "grissom-greene-census-1860",
+      "title": "1860 U.S. census · Greene County, Missouri, household 494",
+      "kind": "Census",
+      "detail": "Image 74 indexes James and Elizabeth Grisham, an abbreviated “Mc,” age six, and Lemuel and Elender Blythe in the household. Relationships are unstated.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MHZQ-7NG"
+    },
+    {
+      "id": "grissom-campbell-census-1870",
+      "title": "1870 U.S. census · Campbell Township, Missouri, household 1281",
+      "kind": "Census",
+      "detail": "Film 004273252, image 96. An 18-year-old Mack Grissom, born Mississippi, is listed in the McCracken household. His identity with the later Mac F. remains uncertain.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M46Q-FRQ"
+    },
+    {
+      "id": "grissom-campbell-neighbor-1870",
+      "title": "1870 U.S. census · Campbell Township, Missouri, household 1285",
+      "kind": "Census",
+      "detail": "On the same sheet as household 1281, Elizabeth Grissom appears with Ellen and Sarah. Nearby households and a shared surname are clues. The schedule does not state relationships.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M46Q-FR5"
+    },
+    {
+      "id": "grissom-itawamba-census-1880",
+      "title": "1880 U.S. census · Itawamba County, Mississippi, Mack Grissom candidate",
+      "kind": "Census candidate",
+      "detail": "Image 505 lists a Mississippi-born Mack Grissom, 22, as brother-in-law in the Wooldridge household, with both parents born in Alabama. The 1900 Missouri entry reports different birthplaces.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M4G6-W4W"
+    },
+    {
+      "id": "grissom-boone-census-1900",
+      "title": "1900 U.S. census · Boone Township, Wright County, Missouri, Grissom household",
+      "kind": "Census",
+      "detail": "Film 004118869, image 4, names head Mac F., wife Mary M., and son Leroy W., age eight, born March 1892. Mac’s row appears to report a Tennessee birthplace and October 1856 birth.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M3DL-FZJ"
+    },
+    {
+      "id": "grissom-reber-marriage-1884",
+      "title": "Greene County, Missouri, marriage license and return · Grissom and Reber (1884)",
+      "kind": "Marriage record",
+      "detail": "Page 158, image 501, records M. F. Grissom and Mary Reber marrying in North Springfield on 17 November 1884. The initials and locality are consistent with the 1900 couple; the record does not name parents.",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89CT-PS8R"
+    },
+    {
+      "id": "mo-death-grissom-1912",
+      "title": "Missouri State Archives · Max Fountain Grissom death certificate (1912)",
+      "kind": "Death certificate",
+      "detail": "Wright County file 28586 names James Grissom and Elizabeth Blythe as his parents. The informant reports a Mississippi birth on 20 October 1856. He died in Pleasant Valley Township on 20 August 1912.",
+      "url": "https://sos.mo.gov/images/archives/deathcerts/1912/1912_00028726.PDF"
+    },
+    {
+      "id": "grissom-draft-1917",
+      "title": "World War I draft registration · LeRoy William Grissom (1917)",
+      "kind": "Draft registration",
+      "detail": "Lafayette County, Missouri, image 3193. The signed card reports birth on 24 March 1892 in Springfield and is dated 5 June 1917.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:WHKR-ZLW2"
+    },
+    {
+      "id": "mitchell-topeka-census-1940",
+      "title": "1940 U.S. census · Topeka, Kansas, Mitchell household",
+      "kind": "Census",
+      "detail": "Image 827 lists Edwin as head, Minnie as wife and Barbara Joe as daughter of the head. This corroborates the household grouping; the schedule does not separately state the daughter’s mother.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:VR2D-KWQ"
+    },
+    {
+      "id": "grissom-allen-numident",
+      "title": "U.S. Social Security NUMIDENT extract · Minnie Emma Allen",
+      "kind": "Administrative extract",
+      "detail": "The extract lists the maiden name Minnie Emma Grissom, dates of birth and death, and parents Leroy W. Grissom and Orphia Young. An original image is unavailable.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6KWV-NV2V"
+    },
+    {
+      "id": "blythe-ryler-marriage-1847",
+      "title": "Tishomingo County, Mississippi, marriage records · Ryler and Blyth (1847)",
+      "kind": "Marriage record",
+      "detail": "Film 007619985, image 280, page 72, names Sarah J. Blyth and John F. Ryler. The bond’s apparent second obligor, “L Blyth,” is an uncertain reading. No kinship is stated.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:V28V-9NW"
+    },
+    {
+      "id": "grisham-tishomingo-candidate-1850",
+      "title": "1850 U.S. census · Tishomingo County, Mississippi, household 151",
+      "kind": "Census candidate",
+      "detail": "DGS 004200053, image 202. Elizabeth Grisham is listed as Georgia-born, age 32. No James appears in the indexed household. The members differ from the 1860 Greene County household.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M4LN-BHS"
+    },
+    {
+      "id": "nara-guion-miller-grisham-index",
+      "title": "National Archives · Guion Miller name index, Grisham entries",
+      "kind": "Archival index",
+      "detail": "NAID 300330, image 121, lists Martha Grisham, application 14219, and Susan L. Grisham, application 22848. Neither has been connected to the Mitchell–Grissom family.",
+      "url": "https://catalog.archives.gov/id/300330?objectPage=121"
+    },
+    {
+      "id": "nara-guion-miller-martha-grisham",
+      "title": "National Archives · Eastern Cherokee application 14219, Martha Grisham",
+      "kind": "Historical application",
+      "detail": "The rejected application describes a claim through Martha’s Headrick family. Her Grisham surname came by marriage. No relationship to the Mitchell–Grissom line has been established.",
+      "url": "https://catalog.archives.gov/id/56544821?objectPage=4"
+    },
+    {
+      "id": "nara-guion-miller-william-blythe",
+      "title": "National Archives · Eastern Cherokee application 23990, William H. Blythe",
+      "kind": "Historical application",
+      "detail": "The admitted application identifies William as the son of applicant 3203, Napoleon B. Blythe. It does not connect their family to Elizabeth Blythe or the proposed Lemuel line.",
+      "url": "https://catalog.archives.gov/id/56660928"
+    },
+    {
+      "id": "nara-guion-miller-napoleon-blythe",
+      "title": "National Archives · Eastern Cherokee application 3203, Napoleon B. Blythe",
+      "kind": "Historical application",
+      "detail": "The admitted applicant names his father as Absalom Ellis Blythe and names an apparent grandmother Nancy Fields. The file does not establish kinship with the proposed Lemuel Absalom Blythe.",
+      "url": "https://catalog.archives.gov/id/56413348"
+    },
+    {
+      "id": "nara-guion-miller-goddard",
+      "title": "National Archives · Eastern Cherokee application 2115, William P. Goddard",
+      "kind": "Historical application",
+      "detail": "Images 4–5 identify claimant’s father Larkin and grandparents Ira and Elizabeth Goddard, née Blythe. The admitted claimant’s account does not connect this Elizabeth with the Grissom family.",
+      "url": "https://catalog.archives.gov/id/56400452?objectPage=5"
+    },
+    {
+      "id": "starr-cherokee-blythe-goddard",
+      "title": "Emmet Starr, History of the Cherokee Indians, p. 320",
+      "kind": "Published history",
+      "detail": "Lists Elizabeth Blythe with Ira Goddard in the Blythe family. The compilation does not identify James Grissom’s wife.",
+      "url": "https://archive.org/details/historyofcheroke00lcstar/page/320/mode/2up"
+    },
+    {
+      "id": "okhistory-dawes-goddard",
+      "title": "Oklahoma Historical Society · Dawes Commission history",
+      "kind": "Institutional history",
+      "detail": "Identifies Larkin Goddard as a son of Ira Goddard and Elizabeth Blythe.",
+      "url": "https://www.okhistory.org/research/daweshistory"
     }
   ],
   "events": [
@@ -15664,7 +15937,7 @@
     {
       "year": 1937,
       "date": "1937-08-25",
-      "title": "Edwin Mitchell and Minnie Grissom married",
+      "title": "Edwin Mitchell and Minnie Grissom sign marriage application",
       "people": [
         "edwin-mitchell",
         "minnie-allen"
@@ -15673,8 +15946,8 @@
       "sources": [
         "mitchell-grissom-marriage-1937"
       ],
-      "note": "The county marriage record uses their full names, Edwin Orland Mitchell and Minnie Emma Grissom.",
-      "kind": "Marriage"
+      "note": "Their affidavits were signed on 25 August 1937. The marriage return is needed to verify the ceremony date.",
+      "kind": "Record"
     },
     {
       "year": 1944,
@@ -15781,6 +16054,66 @@
         "pharos-tribune-sanderson-1923"
       ],
       "note": "The newspaper account identifies the farm as the contest venue.",
+      "kind": "Record"
+    },
+    {
+      "year": 1838,
+      "date": "1838-08-15",
+      "title": "Grissom and Blythe marriage records indexed",
+      "people": [
+        "james-grissom-virginia",
+        "elizabeth-blythe"
+      ],
+      "place": "Lawrence County, Tennessee",
+      "sources": [
+        "grissom-blythe-marriage-1838",
+        "grissom-blythe-bond-extract-1838"
+      ],
+      "note": "The typed extracts list both a bond and a license dated 15 August.",
+      "kind": "Marriage"
+    },
+    {
+      "year": 1884,
+      "date": "1884-11-17",
+      "title": "M. F. Grissom and Mary Reber marry",
+      "people": [
+        "mack-grissom",
+        "mary-reber-grissom"
+      ],
+      "place": "North Springfield, Missouri",
+      "sources": [
+        "grissom-reber-marriage-1884"
+      ],
+      "note": "The return gives the date and place. Identification with the 1900 couple remains provisional.",
+      "kind": "Marriage"
+    },
+    {
+      "year": 1911,
+      "date": "1911-07-11",
+      "title": "Leroy W. Grissom and Orphie O. Young marry",
+      "people": [
+        "leroy-william-grissom",
+        "orpha-orma-young"
+      ],
+      "place": "Wright County, Missouri",
+      "sources": [
+        "grissom-young-marriage-1911"
+      ],
+      "note": "The return records the marriage. The license’s reported ages require comparison with other records.",
+      "kind": "Marriage"
+    },
+    {
+      "year": 1917,
+      "date": "1917-06-05",
+      "title": "LeRoy William Grissom signs his draft card",
+      "people": [
+        "leroy-william-grissom"
+      ],
+      "place": "Lafayette County, Missouri",
+      "sources": [
+        "grissom-draft-1917"
+      ],
+      "note": "The card gives 24 March 1892 and Springfield, Missouri, as his birth date and place.",
       "kind": "Record"
     }
   ],
@@ -15890,15 +16223,17 @@
         "minnie-allen",
         "barbara-mitchell"
       ],
-      "detail": "A Topeka census hit for Barbara J. Mitchell is a different child. She was 14 in 1950 and listed with Allen D. and Pauline V. Barbara Jo was born in 1939 to Edwin Mitchell and Minnie Allen. Barbara’s compiled pedigree identifies Edwin Orland Mitchell and Minnie Emma Grissom. Their 1937 Missouri marriage record corroborates the couple’s names. The same-name Topeka cemetery lead for a different Minnie Allen remains excluded. A compiled profile names Raymond John Allen as Minnie's later husband.",
-      "next": "Find Minnie's later marriage to document the Allen surname and obtain Barbara’s birth return for independent confirmation.",
+      "detail": "A Topeka census hit for Barbara J. Mitchell is a different child. She was 14 in 1950 and listed with Allen D. and Pauline V. Barbara Jo was born in 1939 to Edwin Mitchell and Minnie Allen. Barbara’s compiled pedigree identifies Edwin Orland Mitchell and Minnie Emma Grissom. Their 1937 Missouri application and 1940 Topeka household corroborate the couple’s names. The same-name Topeka cemetery lead for a different Minnie Allen remains excluded. A compiled profile names Raymond John Allen as Minnie's later husband.",
+      "next": "Find Minnie's later marriage to document the Allen surname and obtain Barbara’s birth return for independent confirmation. Check the signed marriage return for the ceremony date.",
       "sources": [
         "barbara",
         "mitchell",
         "mitchell50",
         "fs-lrlf-l8n",
         "mitchell-grissom-marriage-1937",
-        "fs-lccp-r6q"
+        "fs-lccp-r6q",
+        "mitchell-topeka-census-1940",
+        "grissom-allen-numident"
       ],
       "status": "resolved"
     },
@@ -16485,12 +16820,19 @@
         "eleanor-spencer-blythe",
         "nancy-rogers-blythe"
       ],
-      "detail": "The research has not identified a direct Native American ancestor or verified a tribal affiliation. One lead concerns a possible collateral relationship between the Blythes and a Cherokee Blythe family. It depends on an unproved sibling relationship and does not establish direct descent. The 1850 census places Elender Blythe in Mississippi but does not establish a tribal connection.",
-      "next": "Prove each intervening generation before testing the proposed relationship between Jacob and Jonathan Blythe. Seek records naming Nancy Rogers Blythe’s parents, and use tribal records only after identifying a specific person and community.",
+      "detail": "The documented records leave this family tradition unverified. Several Eastern Cherokee applications provide leads in other Blythe and Grisham families. The admitted Blythe applications name Napoleon and William and do not connect their family to Elizabeth or the proposed Lemuel line. Martha Grisham’s claim was through her Headrick family. Her married surname does not establish kinship. A separate Goddard family includes an Elizabeth Blythe who married Ira Goddard, according to a descendant’s Eastern Cherokee application and historical accounts. A shared name does not identify her with Elizabeth, wife of James Grissom.",
+      "next": "Verify the earlier Blythe parent links and compare the documented families before connecting any applicant to this line.",
       "sources": [
         "fs-lrlf-l8n",
         "blythe-tishomingo-1850",
-        "blythe-lawrence-1847"
+        "blythe-lawrence-1847",
+        "nara-guion-miller-grisham-index",
+        "nara-guion-miller-martha-grisham",
+        "nara-guion-miller-william-blythe",
+        "nara-guion-miller-napoleon-blythe",
+        "nara-guion-miller-goddard",
+        "starr-cherokee-blythe-goddard",
+        "okhistory-dawes-goddard"
       ],
       "status": "open"
     },
@@ -16543,14 +16885,18 @@
       "status": "conflict"
     },
     {
-      "title": "Can the earlier Grissom and Blythe families be connected?",
+      "title": "Elizabeth Blythe’s parents and the reported Blythe probate",
       "people": [
         "mack-grissom",
         "james-grissom-virginia",
-        "elizabeth-blythe"
+        "elizabeth-blythe",
+        "lemuel-blythe",
+        "eleanor-spencer-blythe",
+        "jacob-blythe-sr",
+        "nancy-rogers-blythe"
       ],
-      "detail": "The compiled line identifies James Grissom and Elizabeth Blythe. The supplied summary omits the intervening parent–child steps linking them to Mack Grissom. The proposed parents of Jacob Blythe Sr. are William Blythe II and Sarah Murphree. This additional generation is unverified.",
-      "next": "Locate the household, marriage and probate records that name each intervening generation. Compare the cited Lawrence County will and the census households with the intervening Grissom records. Look for South Carolina or Tennessee deeds or probate that directly name Jacob as their son. Verify the candidate 1840 census entry against the original handwriting.",
+      "detail": "Max Fountain Grissom’s 1912 death certificate names James Grissom and Elizabeth Blythe as his parents. The 1838 marriage evidence and the 1860 household provide context but do not name Elizabeth’s parents. The reported 1847 probate appears to conflict with an 1850 household with Jacob, Nancy and Sarah. A separate 1850 Elizabeth Grisham household gives Georgia as her birthplace and has different household members. William Blythe II and Sarah Murphree remain unverified leads for Jacob’s parents.",
+      "next": "Compare the original Lawrence County probate, deeds and census. Seek a record naming Elizabeth’s parents. Check the candidate 1840 entry and evaluate the 1847 Ryler–Blyth bond before linking the Blythe households.",
       "sources": [
         "fs-l7f9-f5g",
         "wikitree-blythe-1611",
@@ -16558,7 +16904,14 @@
         "blythe-lawrence-1847",
         "fs-ldmx-tkj",
         "fs-lhv1-dcp",
-        "blythe-marshall-1840-candidate"
+        "blythe-marshall-1840-candidate",
+        "mo-death-grissom-1912",
+        "grissom-blythe-bond-extract-1838",
+        "grissom-greene-census-1860",
+        "blythe-lawrence-census-1850",
+        "grisham-tishomingo-candidate-1850",
+        "blythe-ryler-marriage-1847",
+        "blythe-arkansas-mortality-1860"
       ],
       "status": "open"
     },
@@ -16601,6 +16954,31 @@
         "research"
       ],
       "status": "open"
+    },
+    {
+      "title": "Which records identify Mack and Leroy Grissom?",
+      "people": [
+        "mack-grissom",
+        "mary-reber-grissom",
+        "leroy-william-grissom",
+        "orpha-orma-young",
+        "minnie-allen"
+      ],
+      "detail": "The 1912 death certificate gives an October 1856 Mississippi birth for Max Fountain Grissom. The 1900 Mac F. entry gives the same month and year but Tennessee. The 1860 Mc and 1870 Mack entries disagree on age. The 1880 Mississippi candidate gives different parental birthplaces. An Elizabeth Grissom household near the 1870 Mack entry offers a lead. Leroy W.’s March 1892 census birth agrees with the 1917 card, but would make him 19 when the 1911 license said he was over 21.",
+      "next": "Compare census, probate and vital records for each identity, and verify Mary Reber’s and Leroy’s family links independently.",
+      "sources": [
+        "mo-death-grissom-1912",
+        "grissom-greene-census-1860",
+        "grissom-campbell-census-1870",
+        "grissom-campbell-neighbor-1870",
+        "grissom-itawamba-census-1880",
+        "grissom-boone-census-1900",
+        "grissom-reber-marriage-1884",
+        "grissom-draft-1917",
+        "grissom-allen-numident",
+        "grissom-young-marriage-1911"
+      ],
+      "status": "conflict"
     }
   ],
   "branches": [
@@ -16677,5 +17055,5 @@
       "root": "minnie-allen"
     }
   ],
-  "sourceModified": "2026-12-29T14:07:29.113Z"
+  "sourceModified": "2026-12-29T15:49:41.467Z"
 }

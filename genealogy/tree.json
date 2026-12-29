@@ -6072,12 +6072,19 @@
       "name": "David Hodson Sr.",
       "branch": "Hodson / Quaker",
       "birth": "1824-10-09",
-      "death": "",
-      "place": "Highland County, Ohio; Madison County, Indiana",
-      "notes": "The county biography identifies him as the youngest of thirteen children. He married Delilah Hart in 1845 and worked as a teacher, minister and Civil War chaplain.",
+      "death": "1890-08-25",
+      "place": "Highland County, Ohio; Madison County, Indiana; Clinton and Howard counties, Indiana",
+      "notes": "The county biography identifies him as the youngest of thirteen children. He married Delilah Hart in 1845 and worked as a teacher, minister and Civil War chaplain. Buried at Russiaville Cemetery. The Ohio indexes disagree on the marriage date.",
       "sources": [
         "blanchard-howard-hodson-386",
-        "forkner-dyson-hodson-669"
+        "forkner-dyson-hodson-669",
+        "fs-qvk2-ql7n",
+        "fs-zzrq-kbzm",
+        "fs-xdnn-5zv",
+        "fs-m4n9-2dv",
+        "fs-mxxw-ktz",
+        "fs-mh9h-xth",
+        "fs-kxct-71m"
       ],
       "status": "supported"
     },
@@ -6085,14 +6092,15 @@
       "id": "eli-hodson-1805",
       "name": "Eli Hodson",
       "branch": "Hodson / Quaker",
-      "birth": "1805",
-      "death": "",
+      "birth": "1805-10-05",
+      "death": "1880-02-27",
       "place": "North Carolina; Madison County, Indiana",
-      "notes": "Judge Eli Hodson’s biography reports that his father George married a woman surnamed Powell in North Carolina. David’s biography also names Eli as his brother.",
+      "notes": "Judge Eli Hodson’s biography reports that his father George married a woman surnamed Powell in North Carolina. David’s biography also names Eli as his brother. Buried at Capp-Tucker Cemetery in Adams Township, Madison County.",
       "sources": [
         "blanchard-howard-hodson-386",
         "harden-pioneer-hodson-178",
-        "forkner-dyson-hodson-669"
+        "forkner-dyson-hodson-669",
+        "fs-qvk8-vdn3"
       ],
       "status": "supported"
     },
@@ -6213,6 +6221,232 @@
         "fs-k8hd-w7y"
       ],
       "status": "tentative"
+    },
+    {
+      "id": "delilah-hart",
+      "name": "Delilah Hart",
+      "branch": "Hodson / Quaker",
+      "birth": "",
+      "death": "1909-01-21",
+      "place": "Highland County, Ohio; Indiana",
+      "notes": "Buried at Russiaville Cemetery. The memorial gives 23 July 1827 and the shared tree gives 29 July 1828. Ages 41 and 51 in 1870 and 1880 favor the latter year.",
+      "sources": [
+        "fs-qvk2-ql7v",
+        "fs-zzrq-kbzm",
+        "fs-xdnn-5zv",
+        "fs-m4n9-2dv",
+        "fs-mxxw-ktz",
+        "fs-mh9h-xth",
+        "fs-kxct-71m",
+        "fs-ljts-qhc"
+      ],
+      "status": "conflict",
+      "private": false,
+      "aliases": [
+        "Delila Hart",
+        "Delilah Hart Hodson"
+      ]
+    },
+    {
+      "id": "miles-jefferson-hodson",
+      "name": "Miles Jefferson Hodson",
+      "branch": "Hodson / Quaker",
+      "birth": "1846",
+      "death": "1909",
+      "place": "Indiana",
+      "notes": "The family group supplies the full name and years. Listed as Miles J Hodson in 1860.",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-m4n9-2dv"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": [
+        "Miles J Hodson"
+      ]
+    },
+    {
+      "id": "drusilla-hodson",
+      "name": "Drusilla Hodson",
+      "branch": "Hodson / Quaker",
+      "birth": "1847",
+      "death": "1868",
+      "place": "Indiana",
+      "notes": "The family group supplies the full name and years. Listed as Drusilla Hodson in 1860.",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-m4n9-2dv"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "amy-ann-hodson",
+      "name": "Amy Ann Hodson",
+      "branch": "Hodson / Quaker",
+      "birth": "1849",
+      "death": "1910",
+      "place": "Indiana",
+      "notes": "The family group supplies the full name and years. The 1860 entry for Emma is a possible match only.",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-m4n9-2dv"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "john-luke-hodson",
+      "name": "John Luke Hodson",
+      "branch": "Hodson / Quaker",
+      "birth": "1851",
+      "death": "1924",
+      "place": "Indiana",
+      "notes": "The family group supplies the full name and years. Listed as John L Hodson in 1870.",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-m4n9-2dv",
+        "fs-mxxw-ktz"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": [
+        "John L Hodson"
+      ]
+    },
+    {
+      "id": "william-eli-hodson",
+      "name": "William Eli Hodson",
+      "branch": "Hodson / Quaker",
+      "birth": "1853",
+      "death": "1927",
+      "place": "Indiana",
+      "notes": "The family group supplies the full name and years. Listed as William E. Hodson in 1880. Census ages suggest a later birth than 1853.",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-m4n9-2dv",
+        "fs-mxxw-ktz",
+        "fs-mh9h-xth"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": [
+        "William E. Hodson"
+      ]
+    },
+    {
+      "id": "melvina-isabella-hodson",
+      "name": "Melvina Isabella Hodson",
+      "branch": "Hodson / Quaker",
+      "birth": "1858",
+      "death": "1932",
+      "place": "Indiana",
+      "notes": "The family group supplies the full name and years. Listed as Isabell Hodson in 1870.",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-m4n9-2dv",
+        "fs-mxxw-ktz"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": [
+        "Isabell Hodson"
+      ]
+    },
+    {
+      "id": "mary-evaline-hodson",
+      "name": "Mary Evaline Hodson",
+      "branch": "Hodson / Quaker",
+      "birth": "1861",
+      "death": "1918",
+      "place": "Indiana",
+      "notes": "The family group supplies the full name and years. Listed as Mary Hodson in 1870.",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-mxxw-ktz"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": [
+        "Mary Hodson"
+      ]
+    },
+    {
+      "id": "martha-ellen-hodson",
+      "name": "Martha Ellen Hodson",
+      "branch": "Hodson / Quaker",
+      "birth": "1861",
+      "death": "1930",
+      "place": "Indiana",
+      "notes": "The family group supplies the full name and years. Listed as Martha Hodson in 1870.",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-mxxw-ktz"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": [
+        "Martha Hodson"
+      ]
+    },
+    {
+      "id": "sarah-c-hodson",
+      "name": "Sarah C. Hodson",
+      "branch": "Hodson / Quaker",
+      "birth": "1863",
+      "death": "1921",
+      "place": "Indiana",
+      "notes": "The family group supplies the full name and years. Listed as Sahrah Hodson in 1880.",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-mxxw-ktz",
+        "fs-mh9h-xth"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": [
+        "Sahrah Hodson"
+      ]
+    },
+    {
+      "id": "david-benton-hodson",
+      "name": "David Benton Hodson",
+      "branch": "Hodson / Quaker",
+      "birth": "1866",
+      "death": "1934",
+      "place": "Indiana",
+      "notes": "The family group supplies the full name and years. Listed as Benton Hodson in 1880.",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-mxxw-ktz",
+        "fs-mh9h-xth"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": [
+        "Benton Hodson"
+      ]
+    },
+    {
+      "id": "laura-ruth-hodson",
+      "name": "Laura Ruth Hodson",
+      "branch": "Hodson / Quaker",
+      "birth": "1869",
+      "death": "1917",
+      "place": "Indiana",
+      "notes": "The family group supplies the full name and years. Listed as Laura Hodson in 1880.",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-mxxw-ktz",
+        "fs-mh9h-xth"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": [
+        "Laura Hodson"
+      ]
     }
   ],
   "links": [
@@ -11876,6 +12110,274 @@
         "fs-l7gb-259"
       ],
       "note": "Listed as a child in the compiled family group."
+    },
+    {
+      "from": "david-hodson-1824",
+      "to": "delilah-hart",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "fs-zzrq-kbzm",
+        "fs-xdnn-5zv",
+        "fs-mh9h-xth"
+      ],
+      "note": "Married in Highland County, Ohio, in 1845. The exact date is disputed."
+    },
+    {
+      "from": "david-hodson-1824",
+      "to": "miles-jefferson-hodson",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-m4n9-2dv"
+      ],
+      "note": "Earlier household lists do not specify relationships."
+    },
+    {
+      "from": "delilah-hart",
+      "to": "miles-jefferson-hodson",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-m4n9-2dv"
+      ],
+      "note": "The family group identifies Delilah as mother. Verify with an individual record."
+    },
+    {
+      "from": "david-hodson-1824",
+      "to": "drusilla-hodson",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-m4n9-2dv"
+      ],
+      "note": "Earlier household lists do not specify relationships."
+    },
+    {
+      "from": "delilah-hart",
+      "to": "drusilla-hodson",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-m4n9-2dv"
+      ],
+      "note": "The family group identifies Delilah as mother. Verify with an individual record."
+    },
+    {
+      "from": "david-hodson-1824",
+      "to": "amy-ann-hodson",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-m4n9-2dv"
+      ],
+      "note": "Earlier household lists do not specify relationships."
+    },
+    {
+      "from": "delilah-hart",
+      "to": "amy-ann-hodson",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-m4n9-2dv"
+      ],
+      "note": "The family group identifies Delilah as mother. Verify with an individual record."
+    },
+    {
+      "from": "david-hodson-1824",
+      "to": "john-luke-hodson",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-m4n9-2dv",
+        "fs-mxxw-ktz"
+      ],
+      "note": "Earlier household lists do not specify relationships."
+    },
+    {
+      "from": "delilah-hart",
+      "to": "john-luke-hodson",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-m4n9-2dv",
+        "fs-mxxw-ktz"
+      ],
+      "note": "The family group identifies Delilah as mother. Verify with an individual record."
+    },
+    {
+      "from": "david-hodson-1824",
+      "to": "william-eli-hodson",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-m4n9-2dv",
+        "fs-mxxw-ktz",
+        "fs-mh9h-xth"
+      ],
+      "note": "Named as a child in 1880."
+    },
+    {
+      "from": "delilah-hart",
+      "to": "william-eli-hodson",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-m4n9-2dv",
+        "fs-mxxw-ktz",
+        "fs-mh9h-xth"
+      ],
+      "note": "The family group identifies Delilah as mother. Verify with an individual record."
+    },
+    {
+      "from": "david-hodson-1824",
+      "to": "melvina-isabella-hodson",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-m4n9-2dv",
+        "fs-mxxw-ktz"
+      ],
+      "note": "Earlier household lists do not specify relationships."
+    },
+    {
+      "from": "delilah-hart",
+      "to": "melvina-isabella-hodson",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-m4n9-2dv",
+        "fs-mxxw-ktz"
+      ],
+      "note": "The family group identifies Delilah as mother. Verify with an individual record."
+    },
+    {
+      "from": "david-hodson-1824",
+      "to": "mary-evaline-hodson",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-mxxw-ktz"
+      ],
+      "note": "Earlier household lists do not specify relationships."
+    },
+    {
+      "from": "delilah-hart",
+      "to": "mary-evaline-hodson",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-mxxw-ktz"
+      ],
+      "note": "The family group identifies Delilah as mother. Verify with an individual record."
+    },
+    {
+      "from": "david-hodson-1824",
+      "to": "martha-ellen-hodson",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-mxxw-ktz"
+      ],
+      "note": "Earlier household lists do not specify relationships."
+    },
+    {
+      "from": "delilah-hart",
+      "to": "martha-ellen-hodson",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-mxxw-ktz"
+      ],
+      "note": "The family group identifies Delilah as mother. Verify with an individual record."
+    },
+    {
+      "from": "david-hodson-1824",
+      "to": "sarah-c-hodson",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-mxxw-ktz",
+        "fs-mh9h-xth"
+      ],
+      "note": "Named as a child in 1880."
+    },
+    {
+      "from": "delilah-hart",
+      "to": "sarah-c-hodson",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-mxxw-ktz",
+        "fs-mh9h-xth"
+      ],
+      "note": "The family group identifies Delilah as mother. Verify with an individual record."
+    },
+    {
+      "from": "david-hodson-1824",
+      "to": "david-benton-hodson",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-mxxw-ktz",
+        "fs-mh9h-xth"
+      ],
+      "note": "Named as a child in 1880."
+    },
+    {
+      "from": "delilah-hart",
+      "to": "david-benton-hodson",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-mxxw-ktz",
+        "fs-mh9h-xth"
+      ],
+      "note": "The family group identifies Delilah as mother. Verify with an individual record."
+    },
+    {
+      "from": "david-hodson-1824",
+      "to": "laura-ruth-hodson",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-mxxw-ktz",
+        "fs-mh9h-xth"
+      ],
+      "note": "Named as a child in 1880."
+    },
+    {
+      "from": "delilah-hart",
+      "to": "laura-ruth-hodson",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kxct-71m",
+        "fs-mxxw-ktz",
+        "fs-mh9h-xth"
+      ],
+      "note": "The family group identifies Delilah as mother. Verify with an individual record."
     }
   ],
   "sources": [
@@ -13691,6 +14193,76 @@
       "title": "1840 U.S. census · Marshall County, Tennessee, image group 005154903, image 233",
       "kind": "Census candidate",
       "detail": "The indexed entry may be a Belew household. Inspect the original handwriting before attributing this census entry to Lemuel Blythe."
+    },
+    {
+      "id": "fs-qvk2-ql7n",
+      "title": "FamilySearch · David’s burial · QVK2-QL7N",
+      "kind": "Find a Grave Index",
+      "detail": "David Hodson Sr., memorial 46574692. Died 25 August 1890 and buried at Russiaville Cemetery, Howard County, Indiana.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QVK2-QL7N"
+    },
+    {
+      "id": "fs-qvk8-vdn3",
+      "title": "FamilySearch · Eli’s burial · QVK8-VDN3",
+      "kind": "Find a Grave Index",
+      "detail": "Eli Hodson Sr., memorial 41800388. Born 5 October 1805 and died 27 February 1880. Burial at Capp-Tucker Cemetery, Madison County, Indiana.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QVK8-VDN3"
+    },
+    {
+      "id": "fs-qvk2-ql7v",
+      "title": "FamilySearch · Delilah’s burial · QVK2-QL7V",
+      "kind": "Find a Grave Index",
+      "detail": "Delilah Hart Hodson, memorial 46574694. Gives 23 July 1827 and 21 January 1909. Burial at Russiaville Cemetery.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QVK2-QL7V"
+    },
+    {
+      "id": "fs-zzrq-kbzm",
+      "title": "FamilySearch · County marriage index · ZZRQ-KBZM",
+      "kind": "Marriage index",
+      "detail": "David Hodson and Delila Hart, Highland County, Ohio. Indexed as 23 April 1845.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:ZZRQ-KBZM"
+    },
+    {
+      "id": "fs-xdnn-5zv",
+      "title": "FamilySearch · State marriage index · XDNN-5ZV",
+      "kind": "Marriage index",
+      "detail": "David Hodson and Delila Hart, Highland County, Ohio. Indexed as 23 September 1845.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XDNN-5ZV"
+    },
+    {
+      "id": "fs-m4n9-2dv",
+      "title": "FamilySearch · 1860 census · M4N9-2DV",
+      "kind": "Census",
+      "detail": "Honey Creek Township, Howard County, Indiana, household 17. Relationships are unstated.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M4N9-2DV"
+    },
+    {
+      "id": "fs-mxxw-ktz",
+      "title": "FamilySearch · 1870 census · MXXW-KTZ",
+      "kind": "Census",
+      "detail": "Johnson Township, Clinton County, Indiana, household 230. Relationships are unstated.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MXXW-KTZ"
+    },
+    {
+      "id": "fs-mh9h-xth",
+      "title": "FamilySearch · 1880 census · MH9H-XTH",
+      "kind": "Census",
+      "detail": "Honey Creek, Howard County, Indiana. Names Delilah as wife and Sahrah, William E., Benton and Laura as children of David.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MH9H-XTH"
+    },
+    {
+      "id": "fs-kxct-71m",
+      "title": "FamilySearch · Hodson family group · KXCT-71M",
+      "kind": "Compiled tree",
+      "detail": "David Hodson and Delilah Hart. Compiled names and lifespan years for eleven children await individual verification.",
+      "url": "https://www.familysearch.org/en/tree/person/details/KXCT-71M"
+    },
+    {
+      "id": "fs-ljts-qhc",
+      "title": "FamilySearch · Delilah Hart profile · LJTS-QHC",
+      "kind": "Compiled tree",
+      "detail": "Delilah Hart. Birth listed as 29 July 1828, conflicting with the cemetery index.",
+      "url": "https://www.familysearch.org/en/tree/person/details/LJTS-QHC"
     }
   ],
   "events": [
@@ -14815,6 +15387,51 @@
       ],
       "note": "The family account identifies College Hill Reformed Presbyterian Church.",
       "kind": "Marriage"
+    },
+    {
+      "year": 1860,
+      "date": "1860",
+      "title": "David and Delila Hodson in Honey Creek Township",
+      "place": "Howard County, Indiana",
+      "people": [
+        "david-hodson-1824",
+        "delilah-hart"
+      ],
+      "sources": [
+        "fs-m4n9-2dv"
+      ],
+      "kind": "Census",
+      "note": "Honey Creek Township, Howard County, Indiana, household 17. Relationships are unstated."
+    },
+    {
+      "year": 1870,
+      "date": "1870",
+      "title": "The Hodson household in Johnson Township",
+      "place": "Clinton County, Indiana",
+      "people": [
+        "david-hodson-1824",
+        "delilah-hart"
+      ],
+      "sources": [
+        "fs-mxxw-ktz"
+      ],
+      "kind": "Census",
+      "note": "Johnson Township, Clinton County, Indiana, household 230. Relationships are unstated."
+    },
+    {
+      "year": 1880,
+      "date": "1880",
+      "title": "David and Delilah Hodson in Honey Creek",
+      "place": "Howard County, Indiana",
+      "people": [
+        "david-hodson-1824",
+        "delilah-hart"
+      ],
+      "sources": [
+        "fs-mh9h-xth"
+      ],
+      "kind": "Census",
+      "note": "Honey Creek, Howard County, Indiana. Names Delilah as wife and Sahrah, William E., Benton and Laura as children of David."
     }
   ],
   "issues": [
@@ -15609,6 +16226,21 @@
         "ohio"
       ],
       "status": "open"
+    },
+    {
+      "title": "When did David Hodson and Delilah Hart marry?",
+      "people": [
+        "david-hodson-1824",
+        "delilah-hart"
+      ],
+      "detail": "The Highland County index gives 23 April 1845, the statewide index gives 23 September and the family research gives 24 September.",
+      "next": "Compare the original marriage license and signed return for separate dates and transcription errors.",
+      "sources": [
+        "fs-zzrq-kbzm",
+        "fs-xdnn-5zv",
+        "research"
+      ],
+      "status": "open"
     }
   ],
   "branches": [
@@ -15685,5 +16317,5 @@
       "root": "minnie-allen"
     }
   ],
-  "sourceModified": "2026-12-28T14:52:45.074Z"
+  "sourceModified": "2026-12-29T02:53:10.781Z"
 }

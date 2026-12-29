@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Blackwood family atlas",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "description": "Historical family research, with evidence and working hypotheses distinguished.",
   "people": [
     {
@@ -4722,11 +4722,12 @@
       "branch": "Wisehart / McCarty",
       "birth": "1770",
       "death": "1815-07-16",
-      "place": "",
+      "place": "Rhode Island (reported birthplace)",
       "notes": "Listed as a parent of Sarah Fowler in the linked family profile.",
       "sources": [
         "fs-l2wr-1s1",
-        "fowler-wiki"
+        "fowler-wiki",
+        "fs-g6ww-qsn"
       ],
       "status": "tentative",
       "private": false,
@@ -4738,7 +4739,7 @@
       "branch": "Wisehart / McCarty",
       "birth": "1773",
       "death": "1821-06-05",
-      "place": "",
+      "place": "Massachusetts (reported birthplace)",
       "notes": "Listed as a parent of Sarah Fowler in the linked family profile.",
       "sources": [
         "fs-l2wr-1s1",
@@ -5422,13 +5423,19 @@
       "birth": "1892-09-18",
       "death": "1918-10-24",
       "place": "Wright County, Missouri",
-      "notes": "Buried at Mount Olive Cemetery in Wright County.",
+      "notes": "Buried at Mount Olive Cemetery in Wright County. Her 1918 death certificate names T. W. Young as her father and Dora Eaton as her mother.",
       "sources": [
         "grissom-young-marriage-1911",
         "wikitree-young-59497",
-        "fs-l8b4-g9c"
+        "fs-l8b4-g9c",
+        "mo-death-grissom-1918"
       ],
-      "status": "tentative"
+      "status": "supported",
+      "aliases": [
+        "Orphia Orma Young",
+        "Orphia Orma Grissom",
+        "Orpha Orma Grissom"
+      ]
     },
     {
       "id": "thomas-wesley-young",
@@ -5437,13 +5444,18 @@
       "birth": "1874-11-04",
       "death": "1958-11-06",
       "place": "Wright County, Missouri",
-      "notes": "Dates follow the Mount Olive Cemetery index. A FamilySearch gravestone thumbnail appears to show different dates.",
+      "notes": "Dates follow the Mount Olive Cemetery index. A FamilySearch gravestone thumbnail appears to show different dates. Orpha’s death certificate names her father as T. W. Young, born in Wright County. The identification with this Thomas Wesley Young still needs an original household or marriage record.",
       "sources": [
         "wikitree-young-59497",
         "young-fs-pedigree-lead",
-        "mount-olive-young"
+        "mount-olive-young",
+        "mo-death-grissom-1918",
+        "young-boone-household-lead"
       ],
-      "status": "conflict"
+      "status": "conflict",
+      "aliases": [
+        "T. W. Young"
+      ]
     },
     {
       "id": "mack-grissom",
@@ -6488,12 +6500,13 @@
       "name": "Rosser Prosser Sr.",
       "branch": "Faris",
       "birth": "",
-      "death": "",
+      "death": "1913 (reported)",
       "place": "",
-      "notes": "Named in the birth and marriage records of Rosser Prosser Jr.",
+      "notes": "Named in the birth and marriage records of Rosser Prosser Jr. Family accounts report burial at Grove Cemetery in New Brighton and give 1913 from the gravestone, compared with 1914 in an older newspaper clipping. They trace his origins to Dowlais, Wales.",
       "sources": [
         "fs-vfwp-ph1",
-        "fs-hwkz-jfpz"
+        "fs-hwkz-jfpz",
+        "prosser-graham-family-history"
       ],
       "status": "supported",
       "private": false,
@@ -6506,14 +6519,33 @@
       "birth": "",
       "death": "",
       "place": "",
-      "notes": "Named in the birth and marriage records of Rosser Prosser Jr.",
+      "notes": "Named in the birth and marriage records of Rosser Prosser Jr. Family accounts report burial at Grove Cemetery in New Brighton and identify James Thomas and Mary Price as possible parents. Original records are needed to confirm the earlier generation.",
       "sources": [
         "fs-vfwp-ph1",
-        "fs-hwkz-jfpz"
+        "fs-hwkz-jfpz",
+        "prosser-graham-family-history"
       ],
       "status": "supported",
       "private": false,
       "aliases": []
+    },
+    {
+      "id": "dora-eaton",
+      "name": "Dora Eaton",
+      "branch": "Mitchell / Allen",
+      "birth": "",
+      "death": "",
+      "place": "Dallas County, Missouri",
+      "notes": "Named as Orpha’s mother on the 1918 death certificate, which gives Dallas County as her birthplace. A compiled family profile gives the possible fuller name Dora Bell Eaton. Her own dates and parentage remain unverified.",
+      "sources": [
+        "mo-death-grissom-1918",
+        "wikitree-young-59497",
+        "young-orval-familysearch"
+      ],
+      "status": "supported",
+      "aliases": [
+        "Dora Bell Eaton"
+      ]
     }
   ],
   "links": [
@@ -11415,9 +11447,11 @@
       "status": "tentative",
       "sources": [
         "wikitree-young-59497",
-        "young-fs-pedigree-lead"
+        "young-fs-pedigree-lead",
+        "mo-death-grissom-1918",
+        "young-boone-household-lead"
       ],
-      "note": "Both pedigrees name Thomas Young. Verify whether the cited records refer to the same person."
+      "note": "The death certificate names T. W. Young. His identification as Thomas Wesley Young of Mount Olive Cemetery is probable and remains subject to confirmation."
     },
     {
       "from": "mack-grissom",
@@ -12480,6 +12514,28 @@
       ],
       "status": "supported",
       "note": "Birth and marriage entries identify the parents."
+    },
+    {
+      "from": "dora-eaton",
+      "to": "orpha-orma-young",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "mo-death-grissom-1918",
+        "wikitree-young-59497"
+      ],
+      "note": "Orpha’s Missouri death certificate identifies Dora Eaton as her mother."
+    },
+    {
+      "from": "joseph-fowler",
+      "to": "sarah-spencer",
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "fs-g6ww-qsn",
+        "fs-l2wr-1s1"
+      ],
+      "note": "The compiled reconstruction places their marriage in New York around 1794. Verify with an original record."
     }
   ],
   "sources": [
@@ -14477,6 +14533,40 @@
       "kind": "Census",
       "detail": "William G., widower, in Beaver Falls with son Robert.",
       "url": "https://www.familysearch.org/ark:/61903/1:1:MFTL-V4T"
+    },
+    {
+      "id": "mo-death-grissom-1918",
+      "title": "Missouri State Archives · Orphia Orma Grissom death certificate (1918)",
+      "kind": "Death certificate",
+      "detail": "Wright County certificate 37791-a, 24 October 1918. The parent fields identify T. W. Young of Wright County and Dora Eaton of Dallas County, Missouri.",
+      "url": "https://www.sos.mo.gov/images/archives/deathcerts/1918/1918_00039958.PDF"
+    },
+    {
+      "id": "young-orval-familysearch",
+      "title": "FamilySearch · Orval Robert Young (9CZH-YJG)",
+      "kind": "Compiled family tree",
+      "detail": "The profile gives the longer name Dora Bell Eaton. Original records are needed to verify this identification and link the household to the couple named on the death certificate.",
+      "url": "https://ancestors.familysearch.org/en/9CZH-YJG/orval-robert-young-1901-1976"
+    },
+    {
+      "id": "young-boone-household-lead",
+      "title": "Young household compilation · Boone Township, 1910",
+      "kind": "Compiled family history",
+      "detail": "A compiled account of the 1910 Boone Township household provides a lead for identifying the Young parents. Compare with the original schedule.",
+      "url": "https://mostlyangels.com/g3/p3443.htm"
+    },
+    {
+      "id": "fs-g6ww-qsn",
+      "title": "FamilySearch · Joseph Fowler (G6WW-QSN)",
+      "kind": "Compiled tree",
+      "detail": "A profile lead for Joseph Fowler of Rhode Island. The family reconstruction places his reported marriage to Sarah Spencer in New York around 1794.",
+      "url": "https://ancestors.familysearch.org/en/G6WW-QSN"
+    },
+    {
+      "id": "pharos-tribune-sanderson-1923",
+      "title": "Logansport Pharos-Tribune · county corn-husking contest (1923)",
+      "kind": "Newspaper",
+      "detail": "The research notes cite a 1923 report that places the county contest at Evan Sanderson’s farm. The exact issue date is unverified."
     }
   ],
   "events": [
@@ -15663,6 +15753,35 @@
       ],
       "note": "The marriage index corrects the earlier estimate of about 1908.",
       "kind": "Marriage"
+    },
+    {
+      "year": 1918,
+      "date": "1918-10-24",
+      "title": "Missouri death certificate names Orpha Young Grissom’s parents",
+      "people": [
+        "orpha-orma-young",
+        "dora-eaton"
+      ],
+      "place": "Wright County, Missouri",
+      "sources": [
+        "mo-death-grissom-1918"
+      ],
+      "note": "The certificate identifies her parents as T. W. Young and Dora Eaton.",
+      "kind": "Record"
+    },
+    {
+      "year": 1923,
+      "date": "1923",
+      "title": "County corn-husking contest at Evan Sanderson’s farm",
+      "people": [
+        "evan-sanderson"
+      ],
+      "place": "Indiana",
+      "sources": [
+        "pharos-tribune-sanderson-1923"
+      ],
+      "note": "The newspaper account identifies the farm as the contest venue.",
+      "kind": "Record"
     }
   ],
   "issues": [
@@ -16341,17 +16460,21 @@
       "status": "conflict"
     },
     {
-      "title": "Orpha Orma Young’s mother and Thomas Young’s dates",
+      "title": "Orpha Young’s mother identified; Thomas Young’s identity and dates",
       "people": [
         "orpha-orma-young",
-        "thomas-wesley-young"
+        "thomas-wesley-young",
+        "dora-eaton"
       ],
-      "detail": "FamilySearch names Alice R. Morris as Orpha’s mother. WikiTree names Dora Eaton. The cemetery index gives dates for Thomas Wesley Young that differ from a gravestone thumbnail associated with the compiled profile.",
-      "next": "Find Orpha’s birth or marriage return and compare Thomas Young’s marriage records and gravestone.",
+      "detail": "The 1918 Missouri death certificate names Dora Eaton as Orpha’s mother and T. W. Young as her father. The older FamilySearch assignment to Alice R. Morris conflicts with that record. A compiled profile gives the possible fuller name Dora Bell Eaton. The likely identification of T. W. with the Wright County Thomas Wesley Young and the conflicting cemetery dates still require verification. The proposed Young, Gaines and Haskins generations remain unlinked.",
+      "next": "Compare the original 1910 Boone Township schedule and the Young–Eaton marriage record, then check the Mount Olive marker and Thomas’s death record.",
       "sources": [
         "wikitree-young-59497",
         "young-fs-pedigree-lead",
-        "mount-olive-young"
+        "mount-olive-young",
+        "mo-death-grissom-1918",
+        "young-orval-familysearch",
+        "young-boone-household-lead"
       ],
       "status": "conflict"
     },
@@ -16554,5 +16677,5 @@
       "root": "minnie-allen"
     }
   ],
-  "sourceModified": "2026-12-29T02:59:59.130Z"
+  "sourceModified": "2026-12-29T14:07:29.113Z"
 }

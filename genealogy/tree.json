@@ -5624,16 +5624,18 @@
       "id": "elizabeth-betsey-baker",
       "name": "Elizabeth Baker",
       "branch": "Mitchell / Allen",
-      "birth": "",
-      "death": "",
-      "place": "Carlisle, Pennsylvania",
-      "notes": "Reported marriage to Thomas on 12 June 1764.",
+      "birth": "1745-04-18",
+      "death": "1830-03-25",
+      "place": "Centre County, Pennsylvania",
+      "notes": "Reported marriage to Thomas on 12 June 1764. The cemetery dates do not establish the Baker parentage.",
       "sources": [
-        "fs-l7nt-1xb"
+        "fs-l7nt-1xb",
+        "fs-qvvg-cl4b"
       ],
       "status": "tentative",
       "aliases": [
-        "Betsey Baker"
+        "Betsy Askey",
+        "Elizabeth Baker Askey"
       ]
     },
     {
@@ -5745,7 +5747,7 @@
       "birth": "1847-12",
       "death": "1904-09-05",
       "place": "Iowa, Nebraska and Sheridan County, Kansas",
-      "notes": "Jane in 1880 and S. J. in 1900. Buried in Hoxie Cemetery.",
+      "notes": "Jane in 1880 and S. J. in 1900. Buried in Hoxie Cemetery. Listed as Samantha in Ohio and Cyminthe in Iowa.",
       "sources": [
         "fs-kcm8-cfx",
         "fs-kp4q-2zj",
@@ -5753,11 +5755,15 @@
         "fs-m8yp-732",
         "fs-mmy5-4tm",
         "fs-xjxs-9xg",
-        "fs-qvlm-8f4l"
+        "fs-qvlm-8f4l",
+        "fs-mx3d-pf1",
+        "fs-m825-n6q"
       ],
       "status": "supported",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Cyminthe Cox"
+      ]
     },
     {
       "id": "albert-mitchell",
@@ -5796,11 +5802,16 @@
       "branch": "Mitchell / Allen",
       "birth": "",
       "death": "",
-      "place": "",
-      "notes": "",
+      "place": "Ohio, Iowa and Wisconsin",
+      "notes": "Ages 36, 38 and 48 in successive censuses conflict. The 1880 Leadville burial has no identifying relatives.",
       "sources": [
         "fs-l7gb-259",
-        "fs-ldpn-wzk"
+        "fs-ldpn-wzk",
+        "fs-mx3d-pf1",
+        "fs-m825-n6q",
+        "fs-m4l2-q5c",
+        "fs-mfdj-4dq",
+        "fs-qvgt-qvj2"
       ],
       "status": "tentative",
       "private": false,
@@ -5810,27 +5821,36 @@
       "id": "angeline-bogart",
       "name": "Angeline Bogart",
       "branch": "Mitchell / Allen",
-      "birth": "",
+      "birth": "c. 1824",
       "death": "",
-      "place": "",
-      "notes": "",
+      "place": "Ohio, Iowa and Wisconsin",
+      "notes": "Ages 26, 36 and 46 point to about 1824. The Colorado widow reports Germany instead of New York. These records do not establish the surname Bogart.",
       "sources": [
-        "fs-l7gb-259"
+        "fs-l7gb-259",
+        "fs-mx3d-pf1",
+        "fs-m825-n6q",
+        "fs-m4l2-q5c",
+        "fs-mfdj-4dq"
       ],
       "status": "tentative",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Angeline Cox"
+      ]
     },
     {
       "id": "ralph-cox",
       "name": "Ralph Cox",
       "branch": "Mitchell / Allen",
-      "birth": "",
+      "birth": "c. 1800",
       "death": "",
-      "place": "",
-      "notes": "",
+      "place": "Jackson County, Virginia and Rock Island County, Illinois",
+      "notes": "The 1850 and 1870 ages suggest about 1800. Age 66 in 1860 is inconsistent.",
       "sources": [
-        "fs-ldpn-wzk"
+        "fs-ldpn-wzk",
+        "fs-m8d4-8r3",
+        "fs-mxhj-p9s",
+        "fs-m6h1-7kk"
       ],
       "status": "tentative",
       "private": false,
@@ -5841,15 +5861,23 @@
       "name": "Loana Atkins",
       "branch": "Mitchell / Allen",
       "birth": "c. 1806",
-      "death": "after 1870",
+      "death": "1870 or later",
       "place": "New York",
-      "notes": "",
+      "notes": "The death record names Lawina Atkins as mother of Sulvenus, not William. The 1870 census establishes survival to that enumeration only.",
       "sources": [
-        "fs-ldpn-wzk"
+        "fs-ldpn-wzk",
+        "fs-m8d4-8r3",
+        "fs-mxhj-p9s",
+        "fs-m6h1-7kk",
+        "fs-qp8x-kwnv"
       ],
       "status": "tentative",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Loana Cox",
+        "Louanna Cox",
+        "Lorena Cox"
+      ]
     },
     {
       "id": "james-grissom-virginia",
@@ -12194,9 +12222,11 @@
       "status": "tentative",
       "sources": [
         "fs-l7gb-259",
-        "fs-ldpn-wzk"
+        "fs-ldpn-wzk",
+        "fs-mx3d-pf1",
+        "fs-m825-n6q"
       ],
-      "note": "Listed in the compiled family group."
+      "note": "Two matching households support the association. Neither census states parentage."
     },
     {
       "from": "angeline-bogart",
@@ -12204,9 +12234,11 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "fs-l7gb-259"
+        "fs-l7gb-259",
+        "fs-mx3d-pf1",
+        "fs-m825-n6q"
       ],
-      "note": "Listed in the compiled family group."
+      "note": "Two matching households support the association. Neither census states parentage."
     },
     {
       "from": "ralph-cox",
@@ -12214,9 +12246,13 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "fs-ldpn-wzk"
+        "fs-ldpn-wzk",
+        "fs-m8d4-8r3",
+        "fs-mxhj-p9s",
+        "fs-m6h1-7kk",
+        "fs-qp8x-kwnv"
       ],
-      "note": "Listed in the compiled family group."
+      "note": "William does not appear in these households. The death entry is for Sulvenus. William’s parentage remains unverified."
     },
     {
       "from": "loana-atkins",
@@ -12224,9 +12260,13 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "fs-ldpn-wzk"
+        "fs-ldpn-wzk",
+        "fs-m8d4-8r3",
+        "fs-mxhj-p9s",
+        "fs-m6h1-7kk",
+        "fs-qp8x-kwnv"
       ],
-      "note": "Listed in the compiled family group."
+      "note": "William does not appear in these households. The death entry is for Sulvenus. William’s parentage remains unverified."
     },
     {
       "from": "moses-spencer",
@@ -13503,6 +13543,30 @@
         "fs-xjn6-lp1"
       ],
       "note": "The 1894 groom matches Aaron by age and initials. His identity needs confirmation.",
+      "status": "tentative"
+    },
+    {
+      "from": "william-cox-iowa",
+      "to": "angeline-bogart",
+      "type": "spouse",
+      "sources": [
+        "fs-mx3d-pf1",
+        "fs-m825-n6q",
+        "fs-m4l2-q5c"
+      ],
+      "note": "Repeated household pairing. A marriage record is still needed.",
+      "status": "tentative"
+    },
+    {
+      "from": "ralph-cox",
+      "to": "loana-atkins",
+      "type": "spouse",
+      "sources": [
+        "fs-m8d4-8r3",
+        "fs-mxhj-p9s",
+        "fs-m6h1-7kk"
+      ],
+      "note": "Listed together in three census households. Marriage date unverified.",
       "status": "tentative"
     }
   ],
@@ -15965,6 +16029,76 @@
       "detail": "Eusebia Johnson, aged 77, died in Middletown, Minnesota, 14 November 1907. Father indexed as John Ames.",
       "kind": "Marriage index",
       "url": "https://www.familysearch.org/ark:/61903/1:1:FDZ3-545"
+    },
+    {
+      "id": "fs-mx3d-pf1",
+      "title": "FamilySearch · 1850 Ohio census · MX3D-PF1",
+      "detail": "Newport, Washington County, household 73. Samantha, three, with William and Angeline Cox.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MX3D-PF1"
+    },
+    {
+      "id": "fs-m825-n6q",
+      "title": "FamilySearch · 1860 Iowa census · M825-N6Q",
+      "detail": "Berlin Township, Clinton County, household 564. Cyminthe, 12, with William, Angeline, Mary and Loena.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M825-N6Q"
+    },
+    {
+      "id": "fs-m4l2-q5c",
+      "title": "FamilySearch · 1870 Wisconsin census · M4L2-Q5C",
+      "detail": "Jefferson household 87. William, Angeline, Levina, Conelia, William H. and Ada A.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M4L2-Q5C"
+    },
+    {
+      "id": "fs-mfdj-4dq",
+      "title": "FamilySearch · 1880 Colorado census · MFDJ-4DQ",
+      "detail": "Bergen, Jefferson County. Widowed Angeline with William H. and Addie. Her reported German birthplace conflicts with earlier entries.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MFDJ-4DQ"
+    },
+    {
+      "id": "fs-qvgt-qvj2",
+      "title": "FamilySearch · William Cox burial candidate · QVGT-QVJ2",
+      "detail": "Evergreen Cemetery, Leadville. Burial in 1880 without identifying family information.",
+      "kind": "Find a Grave Index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QVGT-QVJ2"
+    },
+    {
+      "id": "fs-m8d4-8r3",
+      "title": "FamilySearch · 1850 Ripley census · M8D4-8R3",
+      "detail": "Ralph and Loana Cox with John, Sandford, Susanna, Levi, Sylvanus, Charles and Mary.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M8D4-8R3"
+    },
+    {
+      "id": "fs-mxhj-p9s",
+      "title": "FamilySearch · 1860 Illinois census · MXHJ-P9S",
+      "detail": "Canoe Creek, Rock Island County. Ralph and Louanna with Sandford, Susama, Levi, Selanus, Charles and Marry.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MXHJ-P9S"
+    },
+    {
+      "id": "fs-m6h1-7kk",
+      "title": "FamilySearch · 1870 Cordova census · M6H1-7KK",
+      "detail": "Ralph, 71, and Lorena, 61, both born in New York.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M6H1-7KK"
+    },
+    {
+      "id": "fs-qp8x-kwnv",
+      "title": "FamilySearch · Cox death index · QP8X-KWNV",
+      "detail": "Sulvenus Cox died 23 April 1918 in Hawarden, Iowa. Mother indexed as Lawina Atkins.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QP8X-KWNV"
+    },
+    {
+      "id": "fs-qvvg-cl4b",
+      "title": "FamilySearch · Betsy Askey burial · QVVG-CL4B",
+      "detail": "Memorial 19885722. Lick Run Presbyterian Church Cemetery, Centre County, Pennsylvania. 18 April 1745 to 25 March 1830.",
+      "kind": "Find a Grave Index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QVVG-CL4B"
     }
   ],
   "events": [
@@ -17334,6 +17468,38 @@
       ],
       "kind": "Marriage",
       "note": "County marriage register, page 227."
+    },
+    {
+      "year": 1850,
+      "date": "1850",
+      "title": "Samantha Cox in the Newport household",
+      "people": [
+        "william-cox-iowa",
+        "angeline-bogart",
+        "samantha-jane-cox"
+      ],
+      "place": "Washington County, Ohio",
+      "sources": [
+        "fs-mx3d-pf1"
+      ],
+      "kind": "Census",
+      "note": "Newport, Washington County, household 73. Samantha, three, with William and Angeline Cox."
+    },
+    {
+      "year": 1860,
+      "date": "1860",
+      "title": "The Cox family in Berlin Township",
+      "people": [
+        "william-cox-iowa",
+        "angeline-bogart",
+        "samantha-jane-cox"
+      ],
+      "place": "Clinton County, Iowa",
+      "sources": [
+        "fs-m825-n6q"
+      ],
+      "kind": "Census",
+      "note": "Berlin Township, Clinton County, household 564. Cyminthe, 12, with William, Angeline, Mary and Loena."
     }
   ],
   "issues": [
@@ -18222,6 +18388,25 @@
         "fs-qvnn-z9rp",
         "fs-fdz3-545",
         "fs-fd9q-4d9"
+      ],
+      "status": "open"
+    },
+    {
+      "title": "Were Ralph Cox and Loana Atkins the parents of William Cox?",
+      "people": [
+        "ralph-cox",
+        "loana-atkins",
+        "william-cox-iowa"
+      ],
+      "detail": "The older household is traceable, but the death entry identifies the mother of Sulvenus. No reviewed entry names William as their child.",
+      "next": "Check probate and deeds in Rock Island County and seek a marriage entry for William and Angeline naming parents.",
+      "sources": [
+        "fs-mx3d-pf1",
+        "fs-m825-n6q",
+        "fs-m8d4-8r3",
+        "fs-mxhj-p9s",
+        "fs-m6h1-7kk",
+        "fs-qp8x-kwnv"
       ],
       "status": "open"
     }

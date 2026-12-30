@@ -5136,18 +5136,21 @@
       "id": "james-welcome-mitchell",
       "name": "James Welcome Mitchell",
       "branch": "Mitchell / Allen",
-      "birth": "1876",
-      "death": "1942",
+      "birth": "1876-08-05",
+      "death": "1942-07-24",
       "place": "Oberlin, Kansas",
-      "notes": "The Selden Independent reports his 29 December 1904 marriage to Laura Iola Deibert. His FamilySearch profile identifies Riley Theodore Mitchell and Samantha Jane Cox as his parents and conflicts with the earlier James H. Mitchell and Elvira Gertrude Rice assignment.",
+      "notes": "The Selden Independent reports his 29 December 1904 marriage to Laura Iola Deibert. His FamilySearch profile identifies Riley Theodore Mitchell and Samantha Jane Cox as his parents and conflicts with the earlier James H. Mitchell and Elvira Gertrude Rice assignment. The census ages and birthplaces of James and Edward agree across both households. Buried at Mount Hope Cemetery in Topeka.",
       "sources": [
         "selden-mitchell-deibert-1905",
         "fs-93zj-vkc",
         "fs-kcm8-cfx",
         "fs-kp4q-2zj",
-        "fs-l7gb-259"
+        "fs-l7gb-259",
+        "fs-m8yp-732",
+        "fs-mmy5-4tm",
+        "fs-qvk9-2vzk"
       ],
-      "status": "tentative"
+      "status": "supported"
     },
     {
       "id": "laura-iola-deibert",
@@ -5705,16 +5708,20 @@
       "id": "riley-theodore-mitchell",
       "name": "Riley Theodore Mitchell",
       "branch": "Mitchell / Allen",
-      "birth": "1843",
-      "death": "1915",
-      "place": "Ringgold County, Iowa",
-      "notes": "",
+      "birth": "1843-07-23",
+      "death": "1915-10-28",
+      "place": "Iowa, Nebraska and Sheridan County, Kansas",
+      "notes": "Indexed as Kiley in 1880. Buried in Hoxie Cemetery.",
       "sources": [
         "fs-kcm8-cfx",
         "fs-kp4q-2zj",
-        "fs-l7gb-259"
+        "fs-l7gb-259",
+        "fs-m8yp-732",
+        "fs-mmy5-4tm",
+        "fs-xjxs-9xg",
+        "fs-qvlm-8f42"
       ],
-      "status": "tentative",
+      "status": "supported",
       "private": false,
       "aliases": []
     },
@@ -5722,16 +5729,20 @@
       "id": "samantha-jane-cox",
       "name": "Samantha Jane Cox",
       "branch": "Mitchell / Allen",
-      "birth": "1847",
-      "death": "1904",
-      "place": "Ringgold County, Iowa",
-      "notes": "",
+      "birth": "1847-12",
+      "death": "1904-09-05",
+      "place": "Iowa, Nebraska and Sheridan County, Kansas",
+      "notes": "Jane in 1880 and S. J. in 1900. Buried in Hoxie Cemetery.",
       "sources": [
         "fs-kcm8-cfx",
         "fs-kp4q-2zj",
-        "fs-l7gb-259"
+        "fs-l7gb-259",
+        "fs-m8yp-732",
+        "fs-mmy5-4tm",
+        "fs-xjxs-9xg",
+        "fs-qvlm-8f4l"
       ],
-      "status": "tentative",
+      "status": "supported",
       "private": false,
       "aliases": []
     },
@@ -5757,9 +5768,10 @@
       "birth": "",
       "death": "",
       "place": "",
-      "notes": "",
+      "notes": "The 1900 census names M. E. Stringer, 78, born in New York, as Riley’s mother. A surname connection remains unproven.",
       "sources": [
-        "fs-kp4q-2zj"
+        "fs-kp4q-2zj",
+        "fs-mmy5-4tm"
       ],
       "status": "tentative",
       "private": false,
@@ -6270,7 +6282,8 @@
       "place": "",
       "notes": "",
       "sources": [
-        "fs-lz28-dyq"
+        "fs-lz28-dyq",
+        "fs-m8yp-732"
       ],
       "status": "tentative"
     },
@@ -6296,7 +6309,8 @@
       "place": "",
       "notes": "",
       "sources": [
-        "fs-kfyd-dm5"
+        "fs-kfyd-dm5",
+        "fs-m8yp-732"
       ],
       "status": "tentative"
     },
@@ -6309,7 +6323,8 @@
       "place": "",
       "notes": "",
       "sources": [
-        "fs-mckp-36y"
+        "fs-mckp-36y",
+        "fs-m8yp-732"
       ],
       "status": "tentative"
     },
@@ -6322,7 +6337,9 @@
       "place": "",
       "notes": "",
       "sources": [
-        "fs-k8hd-w7y"
+        "fs-k8hd-w7y",
+        "fs-m8yp-732",
+        "fs-mmy5-4tm"
       ],
       "status": "tentative"
     },
@@ -6625,6 +6642,51 @@
         "Meredien Grisham",
         "Elizabeth Dulin"
       ]
+    },
+    {
+      "id": "iva-mitchell-1900",
+      "name": "Iva Mitchell",
+      "branch": "Mitchell / Allen",
+      "birth": "c. 1881",
+      "death": "",
+      "place": "",
+      "notes": "Age 19 in 1900, born in Nebraska. Birth year estimated from age.",
+      "sources": [
+        "fs-mmy5-4tm"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "orval-mitchell-1900",
+      "name": "Orval Mitchell",
+      "branch": "Mitchell / Allen",
+      "birth": "c. 1885",
+      "death": "",
+      "place": "",
+      "notes": "Age 15 in 1900, born in Kansas. Birth year estimated from age.",
+      "sources": [
+        "fs-mmy5-4tm"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "ray-mitchell-1900",
+      "name": "Ray Mitchell",
+      "branch": "Mitchell / Allen",
+      "birth": "c. 1887",
+      "death": "",
+      "place": "",
+      "notes": "Age 13 in 1900, born in Kansas. Birth year estimated from age.",
+      "sources": [
+        "fs-mmy5-4tm"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
     }
   ],
   "links": [
@@ -11723,25 +11785,30 @@
       "from": "riley-theodore-mitchell",
       "to": "samantha-jane-cox",
       "type": "spouse",
-      "status": "tentative",
+      "status": "supported",
       "sources": [
         "fs-kcm8-cfx",
         "fs-kp4q-2zj",
-        "fs-l7gb-259"
+        "fs-l7gb-259",
+        "fs-m8yp-732",
+        "fs-mmy5-4tm",
+        "fs-xjxs-9xg"
       ],
-      "note": "Their compiled family group places the marriage in Ringgold County, Iowa, in 1866."
+      "note": "Married in Iowa in 1866. The county index gives Muscatine and the family group gives Ringgold."
     },
     {
       "from": "riley-theodore-mitchell",
       "to": "james-welcome-mitchell",
       "type": "parent",
-      "status": "tentative",
+      "status": "supported",
       "sources": [
         "fs-kcm8-cfx",
         "fs-kp4q-2zj",
-        "fs-l7gb-259"
+        "fs-l7gb-259",
+        "fs-m8yp-732",
+        "fs-mmy5-4tm"
       ],
-      "note": "Named as a parent in the compiled family group. The original birth or household record remains to be checked."
+      "note": "Listed as a child of the household head."
     },
     {
       "from": "samantha-jane-cox",
@@ -11751,9 +11818,11 @@
       "sources": [
         "fs-kcm8-cfx",
         "fs-kp4q-2zj",
-        "fs-l7gb-259"
+        "fs-l7gb-259",
+        "fs-m8yp-732",
+        "fs-mmy5-4tm"
       ],
-      "note": "Named as a parent in the compiled family group. The original birth or household record remains to be checked."
+      "note": "Jane was the wife in 1880. The relationship to her is inferred from the family group and household."
     },
     {
       "from": "albert-mitchell",
@@ -12220,12 +12289,13 @@
       "from": "riley-theodore-mitchell",
       "to": "mary-emily-mitchell",
       "type": "parent",
-      "status": "tentative",
+      "status": "supported",
       "sources": [
         "fs-lz28-dyq",
-        "fs-l7gb-259"
+        "fs-l7gb-259",
+        "fs-m8yp-732"
       ],
-      "note": "Listed as a child in the compiled family group."
+      "note": "Listed as a child of the household head."
     },
     {
       "from": "samantha-jane-cox",
@@ -12234,9 +12304,10 @@
       "status": "tentative",
       "sources": [
         "fs-lz28-dyq",
-        "fs-l7gb-259"
+        "fs-l7gb-259",
+        "fs-m8yp-732"
       ],
-      "note": "Listed as a child in the compiled family group."
+      "note": "Jane was the wife in 1880. The relationship to her is inferred from the family group and household."
     },
     {
       "from": "riley-theodore-mitchell",
@@ -12264,12 +12335,13 @@
       "from": "riley-theodore-mitchell",
       "to": "laura-alvarettie-mitchell",
       "type": "parent",
-      "status": "tentative",
+      "status": "supported",
       "sources": [
         "fs-kfyd-dm5",
-        "fs-l7gb-259"
+        "fs-l7gb-259",
+        "fs-m8yp-732"
       ],
-      "note": "Listed as a child in the compiled family group."
+      "note": "Listed as a child of the household head."
     },
     {
       "from": "samantha-jane-cox",
@@ -12278,20 +12350,22 @@
       "status": "tentative",
       "sources": [
         "fs-kfyd-dm5",
-        "fs-l7gb-259"
+        "fs-l7gb-259",
+        "fs-m8yp-732"
       ],
-      "note": "Listed as a child in the compiled family group."
+      "note": "Jane was the wife in 1880. The relationship to her is inferred from the family group and household."
     },
     {
       "from": "riley-theodore-mitchell",
       "to": "josephine-mitchell-1874",
       "type": "parent",
-      "status": "tentative",
+      "status": "supported",
       "sources": [
         "fs-mckp-36y",
-        "fs-l7gb-259"
+        "fs-l7gb-259",
+        "fs-m8yp-732"
       ],
-      "note": "Listed as a child in the compiled family group."
+      "note": "Listed as a child of the household head."
     },
     {
       "from": "samantha-jane-cox",
@@ -12300,20 +12374,23 @@
       "status": "tentative",
       "sources": [
         "fs-mckp-36y",
-        "fs-l7gb-259"
+        "fs-l7gb-259",
+        "fs-m8yp-732"
       ],
-      "note": "Listed as a child in the compiled family group."
+      "note": "Jane was the wife in 1880. The relationship to her is inferred from the family group and household."
     },
     {
       "from": "riley-theodore-mitchell",
       "to": "edward-theodore-mitchell",
       "type": "parent",
-      "status": "tentative",
+      "status": "supported",
       "sources": [
         "fs-k8hd-w7y",
-        "fs-l7gb-259"
+        "fs-l7gb-259",
+        "fs-m8yp-732",
+        "fs-mmy5-4tm"
       ],
-      "note": "Listed as a child in the compiled family group."
+      "note": "Listed as a child of the household head."
     },
     {
       "from": "samantha-jane-cox",
@@ -12322,9 +12399,11 @@
       "status": "tentative",
       "sources": [
         "fs-k8hd-w7y",
-        "fs-l7gb-259"
+        "fs-l7gb-259",
+        "fs-m8yp-732",
+        "fs-mmy5-4tm"
       ],
-      "note": "Listed as a child in the compiled family group."
+      "note": "Jane was the wife in 1880. The relationship to her is inferred from the family group and household."
     },
     {
       "from": "david-hodson-1824",
@@ -12690,6 +12769,66 @@
         "grissom-greene-census-1860"
       ],
       "note": "The 1940 death certificate names Elizabeth Blythe as her parent. The 1860 household supports comparison but gives no relationships."
+    },
+    {
+      "from": "riley-theodore-mitchell",
+      "to": "iva-mitchell-1900",
+      "type": "parent",
+      "sources": [
+        "fs-mmy5-4tm"
+      ],
+      "note": "Named as a child of R. T. Mitchell.",
+      "status": "supported"
+    },
+    {
+      "from": "samantha-jane-cox",
+      "to": "iva-mitchell-1900",
+      "type": "parent",
+      "sources": [
+        "fs-mmy5-4tm"
+      ],
+      "note": "S. J. is listed as wife. Maternity is inferred.",
+      "status": "tentative"
+    },
+    {
+      "from": "riley-theodore-mitchell",
+      "to": "orval-mitchell-1900",
+      "type": "parent",
+      "sources": [
+        "fs-mmy5-4tm"
+      ],
+      "note": "Named as a child of R. T. Mitchell.",
+      "status": "supported"
+    },
+    {
+      "from": "samantha-jane-cox",
+      "to": "orval-mitchell-1900",
+      "type": "parent",
+      "sources": [
+        "fs-mmy5-4tm"
+      ],
+      "note": "S. J. is listed as wife. Maternity is inferred.",
+      "status": "tentative"
+    },
+    {
+      "from": "riley-theodore-mitchell",
+      "to": "ray-mitchell-1900",
+      "type": "parent",
+      "sources": [
+        "fs-mmy5-4tm"
+      ],
+      "note": "Named as a child of R. T. Mitchell.",
+      "status": "supported"
+    },
+    {
+      "from": "samantha-jane-cox",
+      "to": "ray-mitchell-1900",
+      "type": "parent",
+      "sources": [
+        "fs-mmy5-4tm"
+      ],
+      "note": "S. J. is listed as wife. Maternity is inferred.",
+      "status": "tentative"
     }
   ],
   "sources": [
@@ -14941,6 +15080,48 @@
       "kind": "Marriage record",
       "detail": "DGS 007424399, image 216. Records Meridian E. Grissom’s marriage to Thomas Dulin on January 13, 1870. The index’s reading of Thomas’s middle initial is uncertain. The return does not name parents.",
       "url": "https://www.familysearch.org/ark:/61903/1:1:6XD7-73YK"
+    },
+    {
+      "id": "fs-m8yp-732",
+      "title": "FamilySearch · 1880 York census · M8YP-732",
+      "detail": "Kiley and Jane Mitchell with Mary, Alfaretta, Josephine, James and Edward.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M8YP-732"
+    },
+    {
+      "id": "fs-mmy5-4tm",
+      "title": "FamilySearch · 1900 Sheridan census · MMY5-4TM",
+      "detail": "Kansas household 242 includes R. T., S. J., J. W., Ed, Iva, Orval and Ray Mitchell and M. E. Stringer, mother.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MMY5-4TM"
+    },
+    {
+      "id": "fs-xjxs-9xg",
+      "title": "FamilySearch · Iowa marriage · XJXS-9XG",
+      "detail": "Riley Mitchell and Samantha Cox in 1866. Indexed in Muscatine, conflicting with the compiled Ringgold attribution.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XJXS-9XG"
+    },
+    {
+      "id": "fs-qvlm-8f42",
+      "title": "FamilySearch · Riley’s burial · QVLM-8F42",
+      "detail": "Reiley Theodore Mitchell, Hoxie Cemetery. 23 July 1843 to 28 October 1915.",
+      "kind": "Find a Grave Index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QVLM-8F42"
+    },
+    {
+      "id": "fs-qvlm-8f4l",
+      "title": "FamilySearch · Samantha’s burial · QVLM-8F4L",
+      "detail": "Samentha Jane Cox Mitchell, Hoxie Cemetery. December 1847 to 5 September 1904.",
+      "kind": "Find a Grave Index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QVLM-8F4L"
+    },
+    {
+      "id": "fs-qvk9-2vzk",
+      "title": "FamilySearch · James’s burial · QVK9-2VZK",
+      "detail": "James Welcome Mitchell, Mount Hope Cemetery, Topeka. 5 August 1876 to 24 July 1942.",
+      "kind": "Find a Grave Index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QVK9-2VZK"
     }
   ],
   "events": [
@@ -16230,6 +16411,40 @@
       ],
       "note": "The county marriage return gives the date.",
       "kind": "Marriage"
+    },
+    {
+      "year": 1880,
+      "date": "1880",
+      "title": "James and Edward Mitchell in Nebraska",
+      "people": [
+        "riley-theodore-mitchell",
+        "samantha-jane-cox",
+        "james-welcome-mitchell",
+        "edward-theodore-mitchell"
+      ],
+      "place": "York, Nebraska",
+      "sources": [
+        "fs-m8yp-732"
+      ],
+      "kind": "Census",
+      "note": "Kiley and Jane Mitchell with Mary, Alfaretta, Josephine, James and Edward."
+    },
+    {
+      "year": 1900,
+      "date": "1900",
+      "title": "Three generations in the Mitchell household",
+      "people": [
+        "riley-theodore-mitchell",
+        "samantha-jane-cox",
+        "james-welcome-mitchell",
+        "edward-theodore-mitchell"
+      ],
+      "place": "Sheridan County, Kansas",
+      "sources": [
+        "fs-mmy5-4tm"
+      ],
+      "kind": "Census",
+      "note": "Kansas household 242 includes R. T., S. J., J. W., Ed, Iva, Orval and Ray Mitchell and M. E. Stringer, mother."
     }
   ],
   "issues": [
@@ -16988,14 +17203,17 @@
         "james-h-mitchell",
         "elvira-gertrude-rice"
       ],
-      "detail": "The FamilySearch family group places James Welcome with Riley Theodore Mitchell and Samantha Jane Cox. That conflicts with the earlier assignment to James H. Mitchell and Elvira Gertrude Rice. The earlier assignment is retained here as a superseded lead.",
-      "next": "Compare the original 1866 Ringgold County marriage and census households with James’s 1904 marriage application and vital records.",
+      "detail": "The FamilySearch family group places James Welcome with Riley Theodore Mitchell and Samantha Jane Cox. That conflicts with the earlier assignment to James H. Mitchell and Elvira Gertrude Rice. The earlier assignment is retained here as a superseded lead. The 1880 and 1900 censuses favor Riley and Samantha. James and Edward appear as sons in both with consistent ages and birthplaces.",
+      "next": "Check James’s marriage application for his mother’s maiden name and compare the Muscatine and Ringgold registers for 1866.",
       "sources": [
         "fs-kcm8-cfx",
         "fs-kp4q-2zj",
         "fs-l7gb-259",
         "fs-2wff-2kg",
-        "fs-klxj-llj"
+        "fs-klxj-llj",
+        "fs-m8yp-732",
+        "fs-mmy5-4tm",
+        "fs-xjxs-9xg"
       ],
       "status": "conflict"
     },
@@ -17177,5 +17395,5 @@
       "root": "minnie-allen"
     }
   ],
-  "sourceModified": "2026-12-29T16:21:14.538Z"
+  "sourceModified": "2026-12-30T01:57:03.277Z"
 }

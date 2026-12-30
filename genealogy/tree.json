@@ -4497,10 +4497,11 @@
       "birth": "1842-03-23",
       "death": "1905-10-02",
       "place": "",
-      "notes": "Listed as a parent of Mariah Keesling in the linked family profile.",
+      "notes": "Listed as a parent of Mariah Keesling in the linked family profile. Jacob Keisling, seven, appears with Andrew and Mahala in Harrison Township in 1850.",
       "sources": [
         "fs-k2ck-whp",
-        "fs-l8s7-wym"
+        "fs-l8s7-wym",
+        "fs-mhjv-kqz"
       ],
       "status": "tentative",
       "private": false,
@@ -4529,11 +4530,14 @@
       "birth": "1816-09-08",
       "death": "1904-10-09",
       "place": "",
-      "notes": "Listed as a parent of Jacob Keesling in the linked family profile.",
+      "notes": "Listed as a parent of Jacob Keesling in the linked family profile. Indexed as Kesling on the license and Kisling on the marriage entry.",
       "sources": [
-        "fs-l8s7-wym"
+        "fs-l8s7-wym",
+        "fs-xxft-9qs",
+        "fs-hslz-mm6z",
+        "fs-mhjv-kqz"
       ],
-      "status": "tentative",
+      "status": "supported",
       "private": false,
       "aliases": []
     },
@@ -4544,11 +4548,14 @@
       "birth": "1820-03-20",
       "death": "1900-02-26",
       "place": "",
-      "notes": "Listed as a parent of Jacob Keesling in the linked family profile.",
+      "notes": "Listed as a parent of Jacob Keesling in the linked family profile. Age 27 in the 1850 transcription suggests 1823, at variance with the compiled 1820 date.",
       "sources": [
-        "fs-l8s7-wym"
+        "fs-l8s7-wym",
+        "fs-xxft-9qs",
+        "fs-hslz-mm6z",
+        "fs-mhjv-kqz"
       ],
-      "status": "tentative",
+      "status": "supported",
       "private": false,
       "aliases": []
     },
@@ -4649,18 +4656,21 @@
       "id": "peter-dicks",
       "name": "Peter Dicks",
       "branch": "Hodson / Quaker",
-      "birth": "1654-01-18",
+      "birth": "",
       "death": "1704-09-08",
       "place": "",
-      "notes": "A flaxdresser from Chester, England. The county account describes his land purchase in 1684 and arrival with Esther in 1686. Settled in Birmingham, Pennsylvania.",
+      "notes": "A flaxdresser from Chester, England. The county account describes his land purchase in 1684 and arrival with Esther in 1686. Settled in Birmingham, Pennsylvania. The Sandbach christening on 18 January 1654 names Roger. The identification with the immigrant remains tentative. The date previously displayed as a birth is a christening.",
       "sources": [
         "fs-lydq-ypl",
         "dicks-pa",
-        "fs-lj5d-z6j"
+        "fs-lj5d-z6j",
+        "fs-f3lr-yzg"
       ],
       "status": "supported",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Peter Dickes"
+      ]
     },
     {
       "id": "esther-maddock",
@@ -4683,16 +4693,21 @@
       "id": "roger-dickes",
       "name": "Roger Dickes",
       "branch": "Hodson / Quaker",
-      "birth": "1622-12-15",
+      "birth": "",
       "death": "1694-09-29",
-      "place": "",
-      "notes": "Listed as a parent of Peter Dicks in the linked family profile.",
+      "place": "Sandbach, Cheshire, England",
+      "notes": "Listed as a parent of Peter Dicks in the linked family profile. Rogerus was christened 15 December 1622 at Sandbach. The exact birth date is unknown. The Norfolk Dickson entry is not sufficient evidence for a mother.",
       "sources": [
-        "fs-lj5d-z6j"
+        "fs-lj5d-z6j",
+        "fs-f3lr-yzg",
+        "fs-f3lr-vb3",
+        "fs-nl12-mqd"
       ],
       "status": "tentative",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Rogerus Dickes"
+      ]
     },
     {
       "id": "elizabeth-dickes",
@@ -7169,6 +7184,21 @@
         "fs-n3n6-njh"
       ],
       "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "roger-dickes-elder",
+      "name": "Roger Dickes (elder)",
+      "branch": "Hodson / Quaker",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "Named as Rogeri Dickes in the Sandbach register. The index does not give his age or wife.",
+      "sources": [
+        "fs-f3lr-vb3"
+      ],
+      "status": "tentative",
       "private": false,
       "aliases": []
     }
@@ -11219,9 +11249,10 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "fs-l8s7-wym"
+        "fs-l8s7-wym",
+        "fs-mhjv-kqz"
       ],
-      "note": "Proposed by the compiled pedigree."
+      "note": "The 1850 household includes Jacob but does not specify parentage."
     },
     {
       "from": "mahala-davis",
@@ -11229,9 +11260,10 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "fs-l8s7-wym"
+        "fs-l8s7-wym",
+        "fs-mhjv-kqz"
       ],
-      "note": "Proposed by the compiled pedigree."
+      "note": "The 1850 household includes Jacob but does not specify parentage."
     },
     {
       "from": "philip-olinger",
@@ -11357,9 +11389,11 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "fs-lj5d-z6j"
+        "fs-lj5d-z6j",
+        "fs-f3lr-yzg",
+        "fs-f3lr-vb3"
       ],
-      "note": "Proposed by the compiled pedigree."
+      "note": "Peter’s father is Roger. The identification of the two Sandbach children with the subsequent family requires more evidence."
     },
     {
       "from": "elizabeth-dickes",
@@ -13768,6 +13802,27 @@
         "fs-n3n6-njh"
       ],
       "note": "Named as a parent in the Michigan marriage entry.",
+      "status": "supported"
+    },
+    {
+      "from": "roger-dickes-elder",
+      "to": "roger-dickes",
+      "type": "parent",
+      "sources": [
+        "fs-f3lr-vb3"
+      ],
+      "note": "The 1622 register names Rogeri as father. The later identity of the baptized child is provisional.",
+      "status": "tentative"
+    },
+    {
+      "from": "andrew-keesling",
+      "to": "mahala-davis",
+      "type": "spouse",
+      "sources": [
+        "fs-xxft-9qs",
+        "fs-hslz-mm6z"
+      ],
+      "note": "License on 1 February and marriage on 8 February 1838 in Henry County.",
       "status": "supported"
     }
   ],
@@ -16356,6 +16411,48 @@
       "detail": "Indiana draft index attached to Morton gives a 1927 Lafayette birth, inconsistent with Morton’s generation.",
       "kind": "Marriage index",
       "url": "https://www.familysearch.org/ark:/61903/1:1:QPHF-25B"
+    },
+    {
+      "id": "fs-f3lr-yzg",
+      "title": "FamilySearch · Peter’s christening · F3LR-YZG",
+      "detail": "Sandbach, Cheshire, 18 January 1654. Peter Dickes, father Roger. No mother named in the index.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:F3LR-YZG"
+    },
+    {
+      "id": "fs-f3lr-vb3",
+      "title": "FamilySearch · Roger’s christening · F3LR-VB3",
+      "detail": "Sandbach, Cheshire, 15 December 1622. Rogerus Dickes, father Rogeri Dickes. No mother named in the index.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:F3LR-VB3"
+    },
+    {
+      "id": "fs-nl12-mqd",
+      "title": "FamilySearch · Norfolk comparison · NL12-MQD",
+      "detail": "Francis Dickson, christened 29 May 1651 in Wells, Norfolk. Parents Roger and Elizabeth Dickson. Not evidence of identity with the Sandbach family.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:NL12-MQD"
+    },
+    {
+      "id": "fs-xxft-9qs",
+      "title": "FamilySearch · Keesling license · XXFT-9QS",
+      "detail": "Henry County, Indiana, 1 February 1838. Andrew Kesling and Mahala Davis.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XXFT-9QS"
+    },
+    {
+      "id": "fs-hslz-mm6z",
+      "title": "FamilySearch · Keesling marriage · HSLZ-MM6Z",
+      "detail": "New Castle, Indiana, 8 February 1838. Andrew Kisling and Mahala Davis.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:HSLZ-MM6Z"
+    },
+    {
+      "id": "fs-mhjv-kqz",
+      "title": "FamilySearch · 1850 Keisling census · MHJV-KQZ",
+      "detail": "Harrison Township, Henry County, Indiana, household 194. Andrew, Mahala and Jacob, seven, appear together.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MHJV-KQZ"
     }
   ],
   "events": [
@@ -17773,6 +17870,50 @@
       ],
       "kind": "Marriage",
       "note": "The index names both sets of parents."
+    },
+    {
+      "year": 1622,
+      "date": "1622-12-15",
+      "title": "Rogerus Dickes christened at Sandbach",
+      "people": [
+        "roger-dickes"
+      ],
+      "place": "Sandbach, Cheshire, England",
+      "sources": [
+        "fs-f3lr-vb3"
+      ],
+      "kind": "Faith",
+      "note": "The register supplies a baptism date. Identity with the later family remains provisional."
+    },
+    {
+      "year": 1654,
+      "date": "1654-01-18",
+      "title": "Possible Sandbach christening of Peter Dicks",
+      "people": [
+        "peter-dicks"
+      ],
+      "place": "Sandbach, Cheshire, England",
+      "sources": [
+        "fs-f3lr-yzg"
+      ],
+      "kind": "Faith",
+      "note": "The register supplies a baptism date. Identity with the later family remains provisional."
+    },
+    {
+      "year": 1838,
+      "date": "1838-02-08",
+      "title": "Andrew Keesling marries Mahala Davis",
+      "people": [
+        "andrew-keesling",
+        "mahala-davis"
+      ],
+      "place": "New Castle, Henry County, Indiana",
+      "sources": [
+        "fs-xxft-9qs",
+        "fs-hslz-mm6z"
+      ],
+      "kind": "Marriage",
+      "note": "The license was issued one week earlier."
     }
   ],
   "issues": [

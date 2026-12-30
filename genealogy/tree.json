@@ -2894,7 +2894,8 @@
         "long-profile",
         "bill-memorial",
         "fs-lts6-ndv",
-        "fs-gstj-96q"
+        "fs-gstj-96q",
+        "fs-xxvc-53k"
       ],
       "status": "supported",
       "private": false,
@@ -2911,13 +2912,14 @@
       "birth": "1924-12-22",
       "death": "1950-08-25",
       "place": "Elkhart County, Indiana and Chicago, Illinois",
-      "notes": "The marriage and death years come from Lois’s obituary. The family profiles give the exact dates and place the wedding in Flora. John died in Chicago at 25, one week after their third anniversary. Reported burial in Oak Hill Cemetery, Plymouth, Indiana.",
+      "notes": "The marriage and death years come from Lois’s obituary. The family profiles give the exact dates and place the wedding in Flora. John died in Chicago at 25, one week after their third anniversary. Reported burial in Oak Hill Cemetery, Plymouth, Indiana. The 1947 license gives his exact birth date and Elkhart birthplace.",
       "sources": [
         "lois-long-obit",
         "slack-candidate",
         "slack-candidate-census",
         "fs-lts6-ndv",
-        "fs-gstj-96q"
+        "fs-gstj-96q",
+        "fs-xxvc-53k"
       ],
       "status": "supported",
       "private": false,
@@ -3518,12 +3520,14 @@
       "birth": "1889-07-21",
       "death": "1972-11-05",
       "place": "Michigan and Lafayette, Indiana",
-      "notes": "Born in Manistee, Michigan, according to his compiled profile. The 1950 census records him as a construction plumber in Lafayette.",
+      "notes": "Born in Manistee, Michigan, according to his compiled profile. The 1950 census records him as a construction plumber in Lafayette. The 1900 index reports July 1885 instead of 1889. The attached 1927 birth in a draft entry belongs to a later generation.",
       "sources": [
         "long-household",
         "long-profile",
         "bill-memorial",
-        "fs-g38t-92j"
+        "fs-g38t-92j",
+        "fs-m91k-tv5",
+        "fs-qphf-25b"
       ],
       "status": "supported",
       "private": false,
@@ -3598,14 +3602,16 @@
       "birth": "1887-04-17",
       "death": "1975-09-07",
       "place": "",
-      "notes": "John’s compiled profile names Arthur as father. The Marshall County census places Arthur with Annette and the Seneker family in 1950.",
+      "notes": "John’s compiled profile names Arthur as father. The Marshall County census places Arthur with Annette and the Seneker family in 1950. The 1947 license names Arthur Ray Slack as father.",
       "sources": [
         "fs-lts6-ndv",
         "slack-candidate",
         "fs-9kxq-7mn",
-        "slack-candidate-census"
+        "slack-candidate-census",
+        "fs-xxvc-53k",
+        "fs-msw9-tvj"
       ],
-      "status": "tentative",
+      "status": "supported",
       "private": false,
       "aliases": []
     },
@@ -3616,12 +3622,13 @@
       "birth": "1899-01-21",
       "death": "1991-02-01",
       "place": "",
-      "notes": "John’s compiled profile names Lura Annette as mother. The 1950 Marshall County household gives her name as Annette L.",
+      "notes": "John’s compiled profile names Lura Annette as mother. The 1950 Marshall County household gives her name as Annette L. The license index reads Annette Lura Seanber. Check the original surname.",
       "sources": [
         "fs-lts6-ndv",
         "slack-candidate",
         "fs-lv6z-j9m",
-        "slack-candidate-census"
+        "slack-candidate-census",
+        "fs-xxvc-53k"
       ],
       "status": "tentative",
       "private": false,
@@ -3638,9 +3645,11 @@
       "birth": "1851-09-12",
       "death": "1913-01-19",
       "place": "",
-      "notes": "Listed as a parent of Arthur Rae Slack in the linked family profile.",
+      "notes": "Listed as a parent of Arthur Rae Slack in the linked family profile. William is named in the census. The middle initial in Nettie’s death index is A., so Henry remains uncertain.",
       "sources": [
-        "fs-9kxq-7mn"
+        "fs-9kxq-7mn",
+        "fs-msw9-tvj",
+        "fs-nqyx-rr1"
       ],
       "status": "tentative",
       "private": false,
@@ -3650,16 +3659,22 @@
       "id": "annetta-leeper",
       "name": "Annetta M. Leeper",
       "branch": "Slack / Seneker",
-      "birth": "1853-09-11",
+      "birth": "1855-09-11",
       "death": "1926-04-12",
       "place": "",
-      "notes": "Listed as a parent of Arthur Rae Slack in the linked family profile.",
+      "notes": "Listed as a parent of Arthur Rae Slack in the linked family profile. The death entry gives 11 September 1855, consistent with ages four in 1860 and 45 in 1900. The compiled profile gives 1853.",
       "sources": [
-        "fs-9kxq-7mn"
+        "fs-9kxq-7mn",
+        "fs-msw9-tvj",
+        "fs-nqyx-rr1",
+        "fs-mxc8-bt3"
       ],
-      "status": "tentative",
+      "status": "supported",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Nettie M. Slack",
+        "Arnetta Leeper"
+      ]
     },
     {
       "id": "john-seneker",
@@ -3919,9 +3934,12 @@
       "place": "",
       "notes": "Listed as a parent of Morton Benjamin Long in the linked family profile.",
       "sources": [
-        "fs-g38t-92j"
+        "fs-g38t-92j",
+        "fs-n3n6-nj8",
+        "fs-n3n6-njh",
+        "fs-m91k-tv5"
       ],
-      "status": "tentative",
+      "status": "supported",
       "private": false,
       "aliases": []
     },
@@ -3934,9 +3952,12 @@
       "place": "",
       "notes": "Listed as a parent of Morton Benjamin Long in the linked family profile.",
       "sources": [
-        "fs-g38t-92j"
+        "fs-g38t-92j",
+        "fs-n3n6-nj8",
+        "fs-n3n6-njh",
+        "fs-m91k-tv5"
       ],
-      "status": "tentative",
+      "status": "supported",
       "private": false,
       "aliases": []
     },
@@ -7054,6 +7075,102 @@
       "status": "tentative",
       "private": false,
       "aliases": []
+    },
+    {
+      "id": "william-leeper",
+      "name": "William Leeper",
+      "branch": "Slack / Seneker",
+      "birth": "c. 1809",
+      "death": "",
+      "place": "",
+      "notes": "Born in Ohio. Approximate year inferred from the 1860 census.",
+      "sources": [
+        "fs-nqyx-rr1",
+        "fs-mxc8-bt3"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "eleanor-lake",
+      "name": "Eleanor Lake",
+      "branch": "Slack / Seneker",
+      "birth": "c. 1815",
+      "death": "",
+      "place": "",
+      "notes": "Born in Ohio. Approximate year inferred from the 1860 census.",
+      "sources": [
+        "fs-nqyx-rr1",
+        "fs-mxc8-bt3"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "louis-b-long",
+      "name": "Louis B. Long",
+      "branch": "Long / Rooney",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "Named in the 1888 marriage index.",
+      "sources": [
+        "fs-n3n6-nj8",
+        "fs-n3n6-njh"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "elizabeth-lee-long",
+      "name": "Elizabeth Lee",
+      "branch": "Long / Rooney",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "Named in the 1888 marriage index.",
+      "sources": [
+        "fs-n3n6-nj8",
+        "fs-n3n6-njh"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "stephen-tondu",
+      "name": "Stephen Tondu",
+      "branch": "Long / Rooney",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "Named in the 1888 marriage index.",
+      "sources": [
+        "fs-n3n6-nj8",
+        "fs-n3n6-njh"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "addie-trombly",
+      "name": "Addie Trombly",
+      "branch": "Long / Rooney",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "Named in the 1888 marriage index.",
+      "sources": [
+        "fs-n3n6-nj8",
+        "fs-n3n6-njh"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
     }
   ],
   "links": [
@@ -9792,9 +9909,10 @@
       "sources": [
         "lois-long-obit",
         "fs-lts6-ndv",
-        "fs-gstj-96q"
+        "fs-gstj-96q",
+        "fs-xxvc-53k"
       ],
-      "note": "Married 18 August 1947 in Flora, Indiana. John died 25 August 1950."
+      "note": "The Flora license dated 18 August 1947 matches both birthdays."
     },
     {
       "from": "lois-sanderson",
@@ -10370,12 +10488,13 @@
       "from": "arthur-slack",
       "to": "john-gordon-slack",
       "type": "parent",
-      "status": "tentative",
+      "status": "supported",
       "sources": [
         "fs-lts6-ndv",
-        "slack-candidate"
+        "slack-candidate",
+        "fs-xxvc-53k"
       ],
-      "note": "Proposed by the compiled pedigree."
+      "note": "The license identifies Arthur Ray Slack as father."
     },
     {
       "from": "lura-seneker",
@@ -10384,29 +10503,32 @@
       "status": "tentative",
       "sources": [
         "fs-lts6-ndv",
-        "slack-candidate"
+        "slack-candidate",
+        "fs-xxvc-53k"
       ],
-      "note": "Proposed by the compiled pedigree."
+      "note": "Annette Lura Seanber in the index. Compare the original spelling with Seneker."
     },
     {
       "from": "william-h-slack",
       "to": "arthur-slack",
       "type": "parent",
-      "status": "tentative",
+      "status": "supported",
       "sources": [
-        "fs-9kxq-7mn"
+        "fs-9kxq-7mn",
+        "fs-msw9-tvj"
       ],
-      "note": "Proposed by the compiled pedigree."
+      "note": "The 1900 household identifies Arthur as their son."
     },
     {
       "from": "annetta-leeper",
       "to": "arthur-slack",
       "type": "parent",
-      "status": "tentative",
+      "status": "supported",
       "sources": [
-        "fs-9kxq-7mn"
+        "fs-9kxq-7mn",
+        "fs-msw9-tvj"
       ],
-      "note": "Proposed by the compiled pedigree."
+      "note": "The 1900 household identifies Arthur as their son."
     },
     {
       "from": "john-seneker",
@@ -10609,9 +10731,10 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "fs-g38t-92j"
+        "fs-g38t-92j",
+        "fs-m91k-tv5"
       ],
-      "note": "Proposed by the compiled pedigree."
+      "note": "The census names Lewis and Addie as parents. Verify the discrepancy in Morton’s birth year."
     },
     {
       "from": "addie-tondu",
@@ -10619,9 +10742,10 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "fs-g38t-92j"
+        "fs-g38t-92j",
+        "fs-m91k-tv5"
       ],
-      "note": "Proposed by the compiled pedigree."
+      "note": "The census names Lewis and Addie as parents. Verify the discrepancy in Morton’s birth year."
     },
     {
       "from": "mary-leuthardt",
@@ -13568,6 +13692,83 @@
       ],
       "note": "Listed together in three census households. Marriage date unverified.",
       "status": "tentative"
+    },
+    {
+      "from": "william-leeper",
+      "to": "annetta-leeper",
+      "type": "parent",
+      "sources": [
+        "fs-nqyx-rr1",
+        "fs-mxc8-bt3"
+      ],
+      "note": "Named in Nettie’s death entry and consistent with the childhood household.",
+      "status": "supported"
+    },
+    {
+      "from": "eleanor-lake",
+      "to": "annetta-leeper",
+      "type": "parent",
+      "sources": [
+        "fs-nqyx-rr1",
+        "fs-mxc8-bt3"
+      ],
+      "note": "Named in Nettie’s death entry and consistent with the childhood household.",
+      "status": "supported"
+    },
+    {
+      "from": "louis-long",
+      "to": "addie-tondu",
+      "type": "spouse",
+      "sources": [
+        "fs-n3n6-nj8",
+        "fs-n3n6-njh"
+      ],
+      "note": "Married 15 November 1888 in Michigan. The entries index the same event.",
+      "status": "supported"
+    },
+    {
+      "from": "louis-b-long",
+      "to": "louis-long",
+      "type": "parent",
+      "sources": [
+        "fs-n3n6-nj8",
+        "fs-n3n6-njh"
+      ],
+      "note": "Named as a parent in the Michigan marriage entry.",
+      "status": "supported"
+    },
+    {
+      "from": "elizabeth-lee-long",
+      "to": "louis-long",
+      "type": "parent",
+      "sources": [
+        "fs-n3n6-nj8",
+        "fs-n3n6-njh"
+      ],
+      "note": "Named as a parent in the Michigan marriage entry.",
+      "status": "supported"
+    },
+    {
+      "from": "stephen-tondu",
+      "to": "addie-tondu",
+      "type": "parent",
+      "sources": [
+        "fs-n3n6-nj8",
+        "fs-n3n6-njh"
+      ],
+      "note": "Named as a parent in the Michigan marriage entry.",
+      "status": "supported"
+    },
+    {
+      "from": "addie-trombly",
+      "to": "addie-tondu",
+      "type": "parent",
+      "sources": [
+        "fs-n3n6-nj8",
+        "fs-n3n6-njh"
+      ],
+      "note": "Named as a parent in the Michigan marriage entry.",
+      "status": "supported"
     }
   ],
   "sources": [
@@ -16099,6 +16300,62 @@
       "detail": "Memorial 19885722. Lick Run Presbyterian Church Cemetery, Centre County, Pennsylvania. 18 April 1745 to 25 March 1830.",
       "kind": "Find a Grave Index",
       "url": "https://www.familysearch.org/ark:/61903/1:1:QVVG-CL4B"
+    },
+    {
+      "id": "fs-xxvc-53k",
+      "title": "FamilySearch · Slack–Sanderson license · XXVC-53K",
+      "detail": "Carroll County, Indiana, 18 August 1947. Both birth dates match. Parents indexed as Arthur Ray Slack and Annette Lura Seanber.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XXVC-53K"
+    },
+    {
+      "id": "fs-msw9-tvj",
+      "title": "FamilySearch · 1900 Slack census · MSW9-TVJ",
+      "detail": "Farmington Township, Fulton County, Illinois. Arthur, born April 1887, is the son of William and Nettie.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MSW9-TVJ"
+    },
+    {
+      "id": "fs-nqyx-rr1",
+      "title": "FamilySearch · Nettie’s death · NQYX-RR1",
+      "detail": "Trivoli Township, Illinois, 12 April 1926. Born 11 September 1855. Parents William Leeper and Eleanor Lake.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:NQYX-RR1"
+    },
+    {
+      "id": "fs-mxc8-bt3",
+      "title": "FamilySearch · 1860 Leeper census · MXC8-BT3",
+      "detail": "Fairview Township, Illinois. Arnetta, four, with William, 51, and Ellinore, 45, both Ohio-born.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MXC8-BT3"
+    },
+    {
+      "id": "fs-n3n6-nj8",
+      "title": "FamilySearch · Louis Long marriage · N3N6-NJ8",
+      "detail": "Michigan, 15 November 1888. Parents Louis B. Long and Elizabeth Lee.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:N3N6-NJ8"
+    },
+    {
+      "id": "fs-n3n6-njh",
+      "title": "FamilySearch · Addie Tondu marriage · N3N6-NJH",
+      "detail": "Bride’s entry in the same Michigan marriage. Parents Stephen Tondu and Addie Trombly.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:N3N6-NJH"
+    },
+    {
+      "id": "fs-m91k-tv5",
+      "title": "FamilySearch · 1900 Long census · M91K-TV5",
+      "detail": "Gilmore Township, Benzie County. Morton B., son of Lewis and Addie, with sister Irene. The indexed birth year is 1885.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M91K-TV5"
+    },
+    {
+      "id": "fs-qphf-25b",
+      "title": "FamilySearch · Draft record mismatch · QPHF-25B",
+      "detail": "Indiana draft index attached to Morton gives a 1927 Lafayette birth, inconsistent with Morton’s generation.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QPHF-25B"
     }
   ],
   "events": [
@@ -17500,6 +17757,22 @@
       ],
       "kind": "Census",
       "note": "Berlin Township, Clinton County, household 564. Cyminthe, 12, with William, Angeline, Mary and Loena."
+    },
+    {
+      "year": 1888,
+      "date": "1888-11-15",
+      "title": "Louis Long marries Addie Tondu",
+      "people": [
+        "louis-long",
+        "addie-tondu"
+      ],
+      "place": "Michigan",
+      "sources": [
+        "fs-n3n6-nj8",
+        "fs-n3n6-njh"
+      ],
+      "kind": "Marriage",
+      "note": "The index names both sets of parents."
     }
   ],
   "issues": [
@@ -18035,17 +18308,18 @@
         "lura-seneker",
         "david-slack-long"
       ],
-      "detail": "The groom, bride, years and son match. The profiles identify Arthur Slack and Lura Seneker as John’s parents. Their 1950 Marshall County household is a separate household from John’s.",
-      "next": "Check the 18 August 1947 marriage application and the 25 August 1950 Cook County death record for both parents.",
+      "detail": "The 1947 license matches both spouses, both birthdays and the Flora location. It names Arthur Ray Slack and indexes the mother as Annette Lura Seanber.",
+      "next": "Verify the mother’s surname on the original image independently of the groom’s identity.",
       "sources": [
         "lois-long-obit",
         "slack-candidate",
         "slack-candidate-census",
         "fs-lts6-ndv",
         "fs-gstj-96q",
-        "fs-gstn-1rl"
+        "fs-gstn-1rl",
+        "fs-xxvc-53k"
       ],
-      "status": "open"
+      "status": "resolved"
     },
     {
       "title": "Laura Reynolds and the Brenneman household",
@@ -18485,5 +18759,5 @@
       "root": "minnie-allen"
     }
   ],
-  "sourceModified": "2026-12-30T02:19:43.033Z"
+  "sourceModified": "2026-12-30T02:25:51.346Z"
 }

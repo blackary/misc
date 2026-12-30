@@ -4072,11 +4072,12 @@
       "branch": "Kerr / Copeland",
       "birth": "1850-03-23",
       "death": "1945-11-18",
-      "place": "",
-      "notes": "Reported as Maria Kerr in the 1895 Kansas census index. Look for her daughter under Rossetta.",
+      "place": "Ohio, Iowa and Kansas",
+      "notes": "Reported as Maria Kerr in the 1895 Kansas census index. Look for her daughter under Rossetta. Maria J., ten, appears in the Oran household in 1860.",
       "sources": [
         "fs-l6yf-fnk",
-        "fs-l6rq-fm5"
+        "fs-l6rq-fm5",
+        "fs-m8ls-19z"
       ],
       "status": "tentative",
       "private": false,
@@ -4118,11 +4119,14 @@
       "branch": "Kerr / Copeland",
       "birth": "1814",
       "death": "1876-02-25",
-      "place": "",
-      "notes": "Listed as a parent of Maria Jane Copeland in the linked family profile.",
+      "place": "Fayette and Bremer counties, Iowa",
+      "notes": "Listed as a parent of Maria Jane Copeland in the linked family profile. The 1860 index gives age 33 and the 1870 index gives 55. The cemetery dates agree more closely with 1870.",
       "sources": [
         "fs-l6rq-fm5",
-        "fs-l6rq-x51"
+        "fs-l6rq-x51",
+        "fs-m8ls-19z",
+        "fs-mdjk-q6x",
+        "fs-qvkk-hxv6"
       ],
       "status": "tentative",
       "private": false,
@@ -4134,11 +4138,14 @@
       "branch": "Kerr / Copeland",
       "birth": "1827-09",
       "death": "c. 1904",
-      "place": "",
-      "notes": "Listed as a parent of Maria Jane Copeland in the linked family profile.",
+      "place": "Fayette and Bremer counties, Iowa",
+      "notes": "Listed as a parent of Maria Jane Copeland in the linked family profile. Birthplace varies between Pennsylvania and Ohio. The Kansas widow indexed as Mary in 1880 may be Margaret based on four matching children.",
       "sources": [
         "fs-l6rq-fm5",
-        "fs-l6rq-x51"
+        "fs-l6rq-x51",
+        "fs-m8ls-19z",
+        "fs-mdjk-q6x",
+        "fs-mfpg-mpt"
       ],
       "status": "tentative",
       "private": false,
@@ -5078,12 +5085,14 @@
       "birth": "1809 (compiled)",
       "death": "1848 (compiled)",
       "place": "Indiana",
-      "notes": "Named among the nine children of Mary Adair in the estate of her half brother James. The heir list reports that all nine sold their shares to William Miller. A compiled family group proposes this heir’s individual profile and vital years. The identity and biographical details remain provisional.",
+      "notes": "Named among the nine children of Mary Adair in the estate of her half brother James. The heir list reports that all nine sold their shares to William Miller. A compiled family group proposes this heir’s individual profile and vital years. The identity and biographical details remain provisional. The Smelcer Cemetery candidate died 8 March 1848. The index gives 1802, conflicting with 1809 in the shared tree. Neither the license nor the burial identifies his parents.",
       "sources": [
         "adair-heirs-12",
         "adair-heirs-3",
         "adair-heirs-44",
-        "fs-l5tr-pwp"
+        "fs-l5tr-pwp",
+        "fs-xxfr-bxg",
+        "fs-qvk8-k11p"
       ],
       "status": "supported",
       "private": false,
@@ -6683,6 +6692,158 @@
       "notes": "Age 13 in 1900, born in Kansas. Birth year estimated from age.",
       "sources": [
         "fs-mmy5-4tm"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "ambrose-copeland",
+      "name": "Ambrose Copeland",
+      "branch": "Kerr / Copeland",
+      "birth": "1847 (compiled)",
+      "death": "",
+      "place": "",
+      "notes": "Full name and year follow the shared family group. Census households support a possible match.",
+      "sources": [
+        "fs-m8ls-19z",
+        "fs-mfpg-mpt",
+        "fs-l6rq-x51"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "henry-george-copeland",
+      "name": "Henry George Copeland",
+      "branch": "Kerr / Copeland",
+      "birth": "1851 (compiled)",
+      "death": "",
+      "place": "",
+      "notes": "Full name and year follow the shared family group. Census households support a possible match.",
+      "sources": [
+        "fs-m8ls-19z",
+        "fs-mdjk-q6x",
+        "fs-l6rq-x51"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "john-calvin-copeland",
+      "name": "John Calvin Copeland",
+      "branch": "Kerr / Copeland",
+      "birth": "1853 (compiled)",
+      "death": "",
+      "place": "",
+      "notes": "Full name and year follow the shared family group. Census households support a possible match.",
+      "sources": [
+        "fs-m8ls-19z",
+        "fs-mdjk-q6x",
+        "fs-l6rq-x51"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "david-copeland",
+      "name": "David Copeland",
+      "branch": "Kerr / Copeland",
+      "birth": "1855 (compiled)",
+      "death": "",
+      "place": "",
+      "notes": "Full name and year follow the shared family group. Census households support a possible match.",
+      "sources": [
+        "fs-m8ls-19z",
+        "fs-mdjk-q6x",
+        "fs-l6rq-x51"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "mary-elizabeth-copeland",
+      "name": "Mary Elizabeth Copeland",
+      "branch": "Kerr / Copeland",
+      "birth": "1857 (compiled)",
+      "death": "",
+      "place": "",
+      "notes": "Full name and year follow the shared family group. Census households support a possible match.",
+      "sources": [
+        "fs-m8ls-19z",
+        "fs-mdjk-q6x",
+        "fs-mfpg-mpt",
+        "fs-l6rq-x51"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "william-w-copeland",
+      "name": "William W. Copeland",
+      "branch": "Kerr / Copeland",
+      "birth": "1859 (compiled)",
+      "death": "",
+      "place": "",
+      "notes": "Full name and year follow the shared family group. Census households support a possible match.",
+      "sources": [
+        "fs-m8ls-19z",
+        "fs-mdjk-q6x",
+        "fs-l6rq-x51"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "margaret-idell-copeland",
+      "name": "Margaret Idell Copeland",
+      "branch": "Kerr / Copeland",
+      "birth": "1865 (compiled)",
+      "death": "",
+      "place": "",
+      "notes": "Full name and year follow the shared family group. Census households support a possible match. Idell is eight in 1870, suggesting an earlier birth.",
+      "sources": [
+        "fs-mdjk-q6x",
+        "fs-mfpg-mpt",
+        "fs-l6rq-x51"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "robert-gamble-copeland",
+      "name": "Robert Gamble Copeland",
+      "branch": "Kerr / Copeland",
+      "birth": "1867 (compiled)",
+      "death": "",
+      "place": "",
+      "notes": "Full name and year follow the shared family group. Census households support a possible match.",
+      "sources": [
+        "fs-mdjk-q6x",
+        "fs-mfpg-mpt",
+        "fs-l6rq-x51"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "martha-ann-moore",
+      "name": "Martha Ann Moore",
+      "branch": "Wisehart / McCarty",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "Named on the 1831 Indiana license with John Wiseheart. The groom’s identity as the Adair heir remains uncertain.",
+      "sources": [
+        "fs-xxfr-bxg"
       ],
       "status": "tentative",
       "private": false,
@@ -10444,9 +10605,10 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "fs-l6rq-fm5"
+        "fs-l6rq-fm5",
+        "fs-m8ls-19z"
       ],
-      "note": "Proposed by the compiled pedigree."
+      "note": "Maria J. appears in the household in 1860. The census does not specify kinship."
     },
     {
       "from": "margaret-george",
@@ -10454,9 +10616,10 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "fs-l6rq-fm5"
+        "fs-l6rq-fm5",
+        "fs-m8ls-19z"
       ],
-      "note": "Proposed by the compiled pedigree."
+      "note": "Maria J. appears in the household in 1860. The census does not specify kinship."
     },
     {
       "from": "john-black",
@@ -12829,6 +12992,210 @@
       ],
       "note": "S. J. is listed as wife. Maternity is inferred.",
       "status": "tentative"
+    },
+    {
+      "from": "william-copeland",
+      "to": "ambrose-copeland",
+      "type": "parent",
+      "sources": [
+        "fs-m8ls-19z",
+        "fs-mfpg-mpt",
+        "fs-l6rq-x51"
+      ],
+      "note": "Proposed by the family group. The Iowa censuses do not specify relationships.",
+      "status": "tentative"
+    },
+    {
+      "from": "margaret-george",
+      "to": "ambrose-copeland",
+      "type": "parent",
+      "sources": [
+        "fs-m8ls-19z",
+        "fs-mfpg-mpt",
+        "fs-l6rq-x51"
+      ],
+      "note": "Proposed by the family group. The Iowa censuses do not specify relationships.",
+      "status": "tentative"
+    },
+    {
+      "from": "william-copeland",
+      "to": "henry-george-copeland",
+      "type": "parent",
+      "sources": [
+        "fs-m8ls-19z",
+        "fs-mdjk-q6x",
+        "fs-l6rq-x51"
+      ],
+      "note": "Proposed by the family group. The Iowa censuses do not specify relationships.",
+      "status": "tentative"
+    },
+    {
+      "from": "margaret-george",
+      "to": "henry-george-copeland",
+      "type": "parent",
+      "sources": [
+        "fs-m8ls-19z",
+        "fs-mdjk-q6x",
+        "fs-l6rq-x51"
+      ],
+      "note": "Proposed by the family group. The Iowa censuses do not specify relationships.",
+      "status": "tentative"
+    },
+    {
+      "from": "william-copeland",
+      "to": "john-calvin-copeland",
+      "type": "parent",
+      "sources": [
+        "fs-m8ls-19z",
+        "fs-mdjk-q6x",
+        "fs-l6rq-x51"
+      ],
+      "note": "Proposed by the family group. The Iowa censuses do not specify relationships.",
+      "status": "tentative"
+    },
+    {
+      "from": "margaret-george",
+      "to": "john-calvin-copeland",
+      "type": "parent",
+      "sources": [
+        "fs-m8ls-19z",
+        "fs-mdjk-q6x",
+        "fs-l6rq-x51"
+      ],
+      "note": "Proposed by the family group. The Iowa censuses do not specify relationships.",
+      "status": "tentative"
+    },
+    {
+      "from": "william-copeland",
+      "to": "david-copeland",
+      "type": "parent",
+      "sources": [
+        "fs-m8ls-19z",
+        "fs-mdjk-q6x",
+        "fs-l6rq-x51"
+      ],
+      "note": "Proposed by the family group. The Iowa censuses do not specify relationships.",
+      "status": "tentative"
+    },
+    {
+      "from": "margaret-george",
+      "to": "david-copeland",
+      "type": "parent",
+      "sources": [
+        "fs-m8ls-19z",
+        "fs-mdjk-q6x",
+        "fs-l6rq-x51"
+      ],
+      "note": "Proposed by the family group. The Iowa censuses do not specify relationships.",
+      "status": "tentative"
+    },
+    {
+      "from": "william-copeland",
+      "to": "mary-elizabeth-copeland",
+      "type": "parent",
+      "sources": [
+        "fs-m8ls-19z",
+        "fs-mdjk-q6x",
+        "fs-mfpg-mpt",
+        "fs-l6rq-x51"
+      ],
+      "note": "Proposed by the family group. The Iowa censuses do not specify relationships.",
+      "status": "tentative"
+    },
+    {
+      "from": "margaret-george",
+      "to": "mary-elizabeth-copeland",
+      "type": "parent",
+      "sources": [
+        "fs-m8ls-19z",
+        "fs-mdjk-q6x",
+        "fs-mfpg-mpt",
+        "fs-l6rq-x51"
+      ],
+      "note": "Proposed by the family group. The Iowa censuses do not specify relationships.",
+      "status": "tentative"
+    },
+    {
+      "from": "william-copeland",
+      "to": "william-w-copeland",
+      "type": "parent",
+      "sources": [
+        "fs-m8ls-19z",
+        "fs-mdjk-q6x",
+        "fs-l6rq-x51"
+      ],
+      "note": "Proposed by the family group. The Iowa censuses do not specify relationships.",
+      "status": "tentative"
+    },
+    {
+      "from": "margaret-george",
+      "to": "william-w-copeland",
+      "type": "parent",
+      "sources": [
+        "fs-m8ls-19z",
+        "fs-mdjk-q6x",
+        "fs-l6rq-x51"
+      ],
+      "note": "Proposed by the family group. The Iowa censuses do not specify relationships.",
+      "status": "tentative"
+    },
+    {
+      "from": "william-copeland",
+      "to": "margaret-idell-copeland",
+      "type": "parent",
+      "sources": [
+        "fs-mdjk-q6x",
+        "fs-mfpg-mpt",
+        "fs-l6rq-x51"
+      ],
+      "note": "Proposed by the family group. The Iowa censuses do not specify relationships.",
+      "status": "tentative"
+    },
+    {
+      "from": "margaret-george",
+      "to": "margaret-idell-copeland",
+      "type": "parent",
+      "sources": [
+        "fs-mdjk-q6x",
+        "fs-mfpg-mpt",
+        "fs-l6rq-x51"
+      ],
+      "note": "Proposed by the family group. The Iowa censuses do not specify relationships.",
+      "status": "tentative"
+    },
+    {
+      "from": "william-copeland",
+      "to": "robert-gamble-copeland",
+      "type": "parent",
+      "sources": [
+        "fs-mdjk-q6x",
+        "fs-mfpg-mpt",
+        "fs-l6rq-x51"
+      ],
+      "note": "Proposed by the family group. The Iowa censuses do not specify relationships.",
+      "status": "tentative"
+    },
+    {
+      "from": "margaret-george",
+      "to": "robert-gamble-copeland",
+      "type": "parent",
+      "sources": [
+        "fs-mdjk-q6x",
+        "fs-mfpg-mpt",
+        "fs-l6rq-x51"
+      ],
+      "note": "Proposed by the family group. The Iowa censuses do not specify relationships.",
+      "status": "tentative"
+    },
+    {
+      "from": "john-wisehart-adair",
+      "to": "martha-ann-moore",
+      "type": "spouse",
+      "sources": [
+        "fs-xxfr-bxg"
+      ],
+      "note": "The license was issued on 28 June 1831 in Henry County. Verify the groom against the Adair estate.",
+      "status": "tentative"
     }
   ],
   "sources": [
@@ -15122,6 +15489,48 @@
       "detail": "James Welcome Mitchell, Mount Hope Cemetery, Topeka. 5 August 1876 to 24 July 1942.",
       "kind": "Find a Grave Index",
       "url": "https://www.familysearch.org/ark:/61903/1:1:QVK9-2VZK"
+    },
+    {
+      "id": "fs-m8ls-19z",
+      "title": "FamilySearch · 1860 Oran census · M8LS-19Z",
+      "detail": "Iowa household 2078. Maria J., ten, born in Ohio, with William, Margaret and six other young Copelands.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M8LS-19Z"
+    },
+    {
+      "id": "fs-mdjk-q6x",
+      "title": "FamilySearch · 1870 Franklin census · MDJK-Q6X",
+      "detail": "Bremer County household 49. William, 55, and Margaret, 43, with seven younger Copelands.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MDJK-Q6X"
+    },
+    {
+      "id": "fs-qvkk-hxv6",
+      "title": "FamilySearch · William’s burial · QVKK-HXV6",
+      "detail": "Grove Hill Cemetery, Readlyn, Iowa. Born 1814 and died 25 February 1876.",
+      "kind": "Find a Grave Index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QVKK-HXV6"
+    },
+    {
+      "id": "fs-mfpg-mpt",
+      "title": "FamilySearch · 1880 Five Creeks census · MFPG-MPT",
+      "detail": "Widowed Mary Copeland with Ambros, Mary E., Maggie I. and Robert G. Identification as Margaret is provisional.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MFPG-MPT"
+    },
+    {
+      "id": "fs-xxfr-bxg",
+      "title": "FamilySearch · Wiseheart license · XXFR-BXG",
+      "detail": "John Wiseheart and Martha Ann Moore, Henry County, Indiana. License dated 28 June 1831.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XXFR-BXG"
+    },
+    {
+      "id": "fs-qvk8-k11p",
+      "title": "FamilySearch · John’s burial candidate · QVK8-K11P",
+      "detail": "Smelcer Cemetery, Brookston, Indiana. Birth 1802 and death 8 March 1848. No photograph in the index.",
+      "kind": "Find a Grave Index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QVK8-K11P"
     }
   ],
   "events": [
@@ -16445,6 +16854,37 @@
       ],
       "kind": "Census",
       "note": "Kansas household 242 includes R. T., S. J., J. W., Ed, Iva, Orval and Ray Mitchell and M. E. Stringer, mother."
+    },
+    {
+      "year": 1860,
+      "date": "1860",
+      "title": "Maria J. Copeland in the Oran household",
+      "people": [
+        "william-copeland",
+        "margaret-george",
+        "maria-copeland"
+      ],
+      "place": "Fayette County, Iowa",
+      "sources": [
+        "fs-m8ls-19z"
+      ],
+      "kind": "Census",
+      "note": "Iowa household 2078. Maria J., ten, born in Ohio, with William, Margaret and six other young Copelands."
+    },
+    {
+      "year": 1870,
+      "date": "1870",
+      "title": "The Copeland family in Franklin Township",
+      "people": [
+        "william-copeland",
+        "margaret-george"
+      ],
+      "place": "Bremer County, Iowa",
+      "sources": [
+        "fs-mdjk-q6x"
+      ],
+      "kind": "Census",
+      "note": "Bremer County household 49. William, 55, and Margaret, 43, with seven younger Copelands."
     }
   ],
   "issues": [

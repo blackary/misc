@@ -2924,8 +2924,8 @@
       "branch": "Slack / Seneker",
       "birth": "1924-12-22",
       "death": "1950-08-25",
-      "place": "Elkhart County, Indiana and Chicago, Illinois",
-      "notes": "The marriage and death years come from Lois’s obituary. The family profiles give the exact dates and place the wedding in Flora. John died in Chicago at 25, one week after their third anniversary. Reported burial in Oak Hill Cemetery, Plymouth, Indiana. The 1947 license gives his exact birth date and Elkhart birthplace. The Cook County index names Annette Seneker but gives a conflicting Pennsylvania death place. Verify the Chicago account against the certificate.",
+      "place": "Elkhart County, Indiana",
+      "notes": "The Carroll County marriage license confirms his birth date and birthplace and identifies the groom at the 1947 wedding. The Cook County death index confirms the date and burial in Plymouth and names his mother as Annette Seneker. Family records identify the cemetery as Oak Hill. Family accounts give Chicago as his death place, while the indexed place reads Bethel Park, Pennsylvania. The original certificate is needed to resolve the location.",
       "sources": [
         "lois-long-obit",
         "slack-candidate",
@@ -7514,6 +7514,62 @@
       "status": "tentative",
       "private": false,
       "aliases": []
+    },
+    {
+      "id": "richard-lee-cole",
+      "name": "Rev. Richard Lee Cole",
+      "branch": "Cole / Scott",
+      "birth": "1953-08-29",
+      "death": "2025-04-09",
+      "place": "",
+      "notes": "Son of James Andrew Cole.",
+      "sources": [
+        "cole"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "Richard Lee Cole",
+        "Richard Cole"
+      ]
+    },
+    {
+      "id": "thomas-emerson-graham",
+      "name": "Thomas Emerson Graham",
+      "branch": "Faris",
+      "birth": "1889-04-05",
+      "death": "1978-04-29",
+      "place": "Verona, Pennsylvania and Greenwood, Indiana",
+      "notes": "Reformed Presbyterian minister in Bovina, New York, from 1914 to 1918. Family accounts identify him as Florence Jennie Graham’s brother.",
+      "sources": [
+        "prosser-graham-family-history",
+        "thomas-graham-memorial"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "Thomas E. Graham",
+        "Tom Graham"
+      ]
+    },
+    {
+      "id": "wilba-katherine-barber",
+      "name": "Wilba Katherine Barber Graham",
+      "branch": "Faris",
+      "birth": "1890-07-23",
+      "death": "1980-06-06",
+      "place": "Pittsburgh, Pennsylvania and Greenwood, Indiana",
+      "notes": "Buried in Jefferson Memorial Cemetery, Pleasant Hills, Pennsylvania.",
+      "sources": [
+        "prosser-graham-family-history",
+        "wilba-barber-memorial"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "Wilba Katherine Barber",
+        "Wilba Graham"
+      ]
     }
   ],
   "links": [
@@ -14380,6 +14436,48 @@
       ],
       "note": "The Peoria household is a possible match. No relationship is stated.",
       "status": "tentative"
+    },
+    {
+      "from": "jim-cole",
+      "to": "richard-lee-cole",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "cole"
+      ],
+      "note": "The Cole family research identifies Richard as a son of James Andrew Cole and cites Richard’s obituary."
+    },
+    {
+      "from": "william-galloway-graham",
+      "to": "thomas-emerson-graham",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "prosser-graham-family-history"
+      ],
+      "note": "Family history identifies Thomas as Florence Jennie Graham’s brother. Confirm the parent pair in a household or vital record."
+    },
+    {
+      "from": "eliza-king-blackwood-graham",
+      "to": "thomas-emerson-graham",
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "prosser-graham-family-history"
+      ],
+      "note": "Family history identifies Thomas as Florence Jennie Graham’s brother. Confirm the parent pair in a household or vital record."
+    },
+    {
+      "from": "thomas-emerson-graham",
+      "to": "wilba-katherine-barber",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "prosser-graham-family-history",
+        "thomas-graham-memorial",
+        "wilba-barber-memorial"
+      ],
+      "note": "The family account names Wilba as Thomas’s wife. Both are indexed in the same cemetery."
     }
   ],
   "sources": [
@@ -17282,6 +17380,20 @@
       "detail": "Peoria City Township, household 449. Robt, eleven, with E. O., 37, and Emily M., 36.",
       "kind": "Census",
       "url": "https://www.familysearch.org/ark:/61903/1:1:M85D-RKZ"
+    },
+    {
+      "id": "thomas-graham-memorial",
+      "title": "Find a Grave · Thomas Emerson Graham · memorial 59021850",
+      "kind": "Cemetery index",
+      "url": "https://www.findagrave.com/memorial/59021850",
+      "detail": "Dates and burial in Jefferson Memorial Cemetery, Pleasant Hills, Pennsylvania."
+    },
+    {
+      "id": "wilba-barber-memorial",
+      "title": "Find a Grave · Wilba Katherine Barber Graham · memorial 59021856",
+      "kind": "Cemetery index",
+      "url": "https://www.findagrave.com/memorial/59021856",
+      "detail": "Dates and burial in Jefferson Memorial Cemetery, Pleasant Hills, Pennsylvania."
     }
   ],
   "events": [
@@ -18033,9 +18145,10 @@
       "sources": [
         "lois-long-obit",
         "fs-lts6-ndv",
-        "fs-gstj-96q"
+        "fs-gstj-96q",
+        "fs-xxvc-53k"
       ],
-      "note": "The obituary gives 1947. The compiled profiles give the day and place.",
+      "note": "The Carroll County license dated 18 August 1947 confirms both identities. Lois’s obituary gives 1947 and the family account gives the wedding day and place.",
       "kind": "Marriage"
     },
     {
@@ -18149,17 +18262,18 @@
     {
       "year": 1950,
       "date": "25 August 1950",
-      "title": "John Gordon Slack dies in Chicago",
+      "title": "John Gordon Slack dies",
       "people": [
         "john-gordon-slack",
         "lois-sanderson"
       ],
-      "place": "Chicago, Illinois",
+      "place": "",
       "sources": [
         "fs-lts6-ndv",
-        "lois-long-obit"
+        "lois-long-obit",
+        "fs-q23w-q38b"
       ],
-      "note": "John was 25. Lois was 22. The exact date comes from the linked profile.",
+      "note": "The Cook County death index corroborates the date. The family account gives Chicago, while the indexed death place reads Bethel Park, Pennsylvania.",
       "kind": "Death"
     },
     {
@@ -19816,5 +19930,5 @@
       "root": "minnie-allen"
     }
   ],
-  "sourceModified": "2026-12-30T03:08:00.789Z"
+  "sourceModified": "2026-12-30T03:09:56.559Z"
 }

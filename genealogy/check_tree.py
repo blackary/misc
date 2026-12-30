@@ -63,6 +63,9 @@ def check(browser, base, width, height):
     page.get_by_text("Tree link copied").wait_for()
     shared = page.evaluate("navigator.clipboard.readText()")
     assert shared == page.url
+    page.evaluate("Object.defineProperty(navigator,'share',{configurable:true,value: async payload => window.shared = payload})")
+    page.get_by_role("button", name="Share", exact=True).click()
+    assert page.evaluate("window.shared.url") == shared
     fresh = context.new_page()
     fresh.goto(shared)
     if narrow:
@@ -135,10 +138,23 @@ def check(browser, base, width, height):
     expect(dialog.locator("li")).to_have_count(1)
     dialog.locator("#path-from").select_option("family")
     expect(dialog.locator("li").first).to_be_visible()
-    dialog.locator("#filter-from").fill("Minnie Emma Grissom")
-    dialog.locator("#filter-to").fill("Raymond John Allen")
+    dialog.locator("#path-filter-from").fill("no such relative xyz")
+    expect(dialog.locator("output").first).to_have_text("0 matches")
+    expect(dialog.locator("#path-from")).to_be_disabled()
+    dialog.locator("#path-filter-from").fill("Hodson")
+    options = dialog.locator("#path-from option").count() - 1
+    assert 1 < options < 100
+    expect(dialog.locator("output").first).to_have_text(f"{options} matches")
+    expect(dialog.locator("#path-from")).not_to_have_attribute("size", "1")
+    dialog.locator("#path-filter-from").fill("Minnie Emma Grissom")
+    expect(dialog.locator("output").first).to_have_text("1 match")
+    dialog.locator("#path-filter-to").fill("Raymond John Allen")
     dialog.locator("#path-hypotheses").check()
     expect(dialog.locator(".path-edge.tentative")).to_have_count(1)
+    expect(dialog.locator(".path-stop")).to_have_count(2)
+    assert dialog.locator(".path-map").bounding_box()["y"] < dialog.locator("ol").bounding_box()["y"]
+    dialog.locator(".path-stop").last.click()
+    expect(dialog.locator("li button").last).to_be_focused()
     dialog.locator("#path-hypotheses").uncheck()
     expect(dialog.locator("[role=status]")).to_contain_text("provisional path")
     expect(dialog.locator("li")).to_have_count(0)

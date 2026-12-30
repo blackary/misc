@@ -1728,3 +1728,45 @@ dialog.connection {
   .tree-tools { max-width: 100%; }
   .tree-actions { flex-wrap: wrap; }
 }
+.connection .pair { align-items: start; }
+.connection .pair output { display: block; color: var(--green); font-size: 12px; margin-top: 4px; }
+.connection select[size]:not([size="1"]) { height: auto; padding: 3px; }
+.connection option { padding: 6px; }
+#swap-path { align-self: center; }
+.connection [role=status] { margin: 12px 0; }
+.path-map {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-flow: dense;
+  gap: 21px 28px;
+  background: var(--green-soft);
+  border-radius: 12px;
+  padding: 12px;
+}
+.path-stop {
+  position: relative;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  padding: 7px;
+  font-size: 13px;
+  border-top: 3px solid var(--branch);
+  line-height: 1.3;
+}
+.path-stop span { display: block; font-size: 11px; font-weight: 500; color: var(--green); margin-bottom: 3px; }
+.path-stop:is(.tentative,.conflict) { border-style: dashed; border-color: var(--rust); }
+.path-stop:is(.tentative,.conflict) span { color: var(--rust); }
+.path-stop:nth-child(4n+3) { grid-column: 2; }
+.path-stop:nth-child(4n) { grid-column: 1; }
+.path-stop:not(:first-child)::before {
+  position: absolute;
+  content: "↓";
+  top: -24px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 17px;
+  line-height: 20px;
+  color: var(--green);
+}
+.path-stop:nth-child(4n+2)::before { content: "→"; left: -15px; top: calc(50% - 10px); }
+.path-stop:nth-child(4n)::before { content: "←"; left: calc(100% + 15px); top: calc(50% - 10px); }
+.connection h3 { font: 600 18px var(--serif); margin: 20px 0 10px; }

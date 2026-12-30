@@ -537,7 +537,7 @@ function showPerson(id, trigger) {
     ["Spouses", spouses.get(id)],
     ["Children", children.get(id)],
   ];
-  inspector.innerHTML = `<div class="inspector-top"><span class="eyebrow">Individual record</span>${!localMode && !p.private ? "<button data-copy>Copy link</button>" : ""}<button data-close aria-label="Close details">×</button></div><span style="color:${color(p.branch)};font-size:12px;font-weight:650">${esc(p.branch)}</span><h2>${esc(p.name)}</h2><div class="detail-years">${esc(lifesp(p))}</div>${p.place ? `<div class="detail-place">${esc(p.place)}</div>` : ""}<div style="margin-top:10px">${chip(p.private ? "private" : p.status)}</div>${p.aliases?.length ? `<p class="detail-place">Also: ${esc(p.aliases.join(", "))}</p>` : ""}<p class="profile-note">${esc(p.notes || "No additional biography recorded yet.")}</p><div class="profile-actions"><button class="primary" data-focus="${esc(id)}" data-direction="ancestors">Explore ancestors</button><button data-focus="${esc(id)}" data-direction="descendants">Descendants</button></div>${groups.map(([label, list]) => `<div class="section-label">${label} · ${list.length}</div>${list.length ? list.map((r) => `<button class="relation" data-person="${esc(r.id)}" title="${esc(r.note || evidence(r.status))}"><span>${esc(P.get(r.id).name)}${r.note ? `<small style="display:block;color:var(--muted);font-size:10px">${esc(r.note)}</small>` : ""}</span>${r.status !== "supported" ? chip(r.status) : `<span class="arrow">›</span>`}</button>`).join("") : "<p class='detail-place'>No records added.</p>"}`).join("")}<div class="section-label">Source notes</div>${sourcesHtml(p.sources)}${groups.some(([, list]) => list.length) ? `<details class="connection-sources"><summary>Relationship evidence</summary>${groups.flatMap(([label, list]) => list.map((r) => `<div class="source-link"><strong>${esc(P.get(r.id).name)}</strong> · ${esc(label)}<small>${esc(evidence(r.status))}${r.note ? " — " + esc(r.note) : ""}</small>${sourcesHtml(r.sources)}</div>`)).join("")}</details>` : ""}${
+  inspector.innerHTML = `<div class="inspector-top"><span class="eyebrow">Individual record</span>${!localMode && !p.private ? "<button data-copy>Share</button>" : ""}<button data-close aria-label="Close details">×</button></div><span style="color:${color(p.branch)};font-size:12px;font-weight:650">${esc(p.branch)}</span><h2>${esc(p.name)}</h2><div class="detail-years">${esc(lifesp(p))}</div>${p.place ? `<div class="detail-place">${esc(p.place)}</div>` : ""}<div style="margin-top:10px">${chip(p.private ? "private" : p.status)}</div>${p.aliases?.length ? `<p class="detail-place">Also: ${esc(p.aliases.join(", "))}</p>` : ""}<p class="profile-note">${esc(p.notes || "No additional biography recorded yet.")}</p><div class="profile-actions"><button class="primary" data-focus="${esc(id)}" data-direction="ancestors">Explore ancestors</button><button data-focus="${esc(id)}" data-direction="descendants">Descendants</button></div>${groups.map(([label, list]) => `<div class="section-label">${label} · ${list.length}</div>${list.length ? list.map((r) => `<button class="relation" data-person="${esc(r.id)}" title="${esc(r.note || evidence(r.status))}"><span>${esc(P.get(r.id).name)}${r.note ? `<small style="display:block;color:var(--muted);font-size:10px">${esc(r.note)}</small>` : ""}</span>${r.status !== "supported" ? chip(r.status) : `<span class="arrow">›</span>`}</button>`).join("") : "<p class='detail-place'>No records added.</p>"}`).join("")}<div class="section-label">Source notes</div>${sourcesHtml(p.sources)}${groups.some(([, list]) => list.length) ? `<details class="connection-sources"><summary>Relationship evidence</summary>${groups.flatMap(([label, list]) => list.map((r) => `<div class="source-link"><strong>${esc(P.get(r.id).name)}</strong> · ${esc(label)}<small>${esc(evidence(r.status))}${r.note ? " — " + esc(r.note) : ""}</small>${sourcesHtml(r.sources)}</div>`)).join("")}</details>` : ""}${
     data.issues.some((i) => i.people.includes(id))
       ? `<div class="section-label">Research questions</div>${data.issues
           .filter((i) => i.people.includes(id))
@@ -590,43 +590,64 @@ function showConnection() {
   dialog.innerHTML = `
     <header><h2 id="connection-title">Find a connection</h2><button aria-label="Close connection">Close</button></header>
     <div class="pair">
-      <div><label>From<input type="search" placeholder="Filter names" id="filter-from"></label><select aria-label="From person" id="path-from"></select></div>
+      <div><label>From<input type="search" placeholder="Filter names" id="path-filter-from"></label><select aria-label="From person" id="path-from"></select></div>
       <button id="swap-path" aria-label="Swap people">⇄</button>
-      <div><label>To<input type="search" placeholder="Filter names" id="filter-to"></label><select aria-label="To person" id="path-to"></select></div>
+      <div><label>To<input type="search" placeholder="Filter names" id="path-filter-to"></label><select aria-label="To person" id="path-to"></select></div>
     </div>
     <label><input type="checkbox" id="path-hypotheses"> Include hypotheses</label>
-    <p role="status"></p><ol></ol>`;
+    <p role="status"></p>
+    <section class="path-overview" hidden>
+      <div class="path-map" aria-label="Connection diagram"></div>
+      <h3>Relationship details</h3>
+    </section><ol></ol>`;
   document.body.append(dialog);
-  const from = $("#path-from"), to = $("#path-to"), include = $("#path-hypotheses");
+  const [from, to] = dialog.querySelectorAll("select");
+  const include = dialog.querySelector("#path-hypotheses");
   include.checked = state.hypotheses;
   const people = [...P.values()].sort((a, b) => a.name.localeCompare(b.name));
   const labels = people.map(p => p.name + " · " + (p.private ? p.branch : lifesp(p)));
   const counts = new Map();
   for (const label of labels) counts.set(label, (counts.get(label) || 0) + 1);
-  const filters = [$("#filter-from"), $("#filter-to")];
+  const filters = [...dialog.querySelectorAll('input[type="search"]')];
+  const records = people.map((p, i) => ({
+    id: p.id,
+    label: labels[i] + (counts.get(labels[i]) > 1 ? " · " + p.id : ""),
+    text: slug([p.name, ...(p.aliases || []), ...(p.private ? [] : [p.birth, p.death])].join(" ")),
+  }));
   function populate(select, query = "") {
-    const terms = slug(query).split(" ");
-    select.replaceChildren(new Option("Choose a person", ""));
-    people.forEach((p, i) => {
-      const searchable = slug([labels[i], p.branch, ...(p.aliases || [])].join(" "));
-      if (!terms.every(term => searchable.includes(term))) return;
-      const suffix = counts.get(labels[i]) > 1 ? " · " + p.id : "";
-      select.add(new Option(labels[i] + suffix, p.id));
-    });
-    if (select.length === 1) select.options[0].text = "No matches";
-    if (select.length === 2) select.selectedIndex = 1;
+    const terms = slug(query).split(" ").filter(Boolean);
+    const matches = records.filter(record => terms.every(term => record.text.includes(term)));
+    const count = matches.length;
+    const message = count + (count === 1 ? " match" : " matches");
+    select.parentElement.querySelector("output").textContent = message;
+    const previous = select.value;
+    select.replaceChildren(new Option(count ? "Choose a person" : "No matches", ""),
+      ...matches.map(record => new Option(record.label, record.id)));
+    select.disabled = !count;
+    if (count === 1) select.selectedIndex = 1;
+    else if (previous && matches.some(record => record.id === previous)) select.value = previous;
+    // Show filtered choices immediately without opening a native picker while typing.
+    select.size = terms.length && count > 1 ? Math.min(5, count + 1) : 1;
   }
   [from, to].forEach((select, i) => {
+    const output = document.createElement("output");
+    output.setAttribute("for", filters[i].id);
+    select.before(output);
     populate(select);
     filters[i].oninput = () => {
       populate(select, filters[i].value);
       draw();
     };
+    select.onchange = () => { select.size = 1; };
   });
   from.value = state.focus;
   if (state.selected && state.selected !== state.focus) to.value = state.selected;
   const status = dialog.querySelector("[role=status]"), list = dialog.querySelector("ol");
+  const overview = dialog.querySelector(".path-overview");
+  const diagram = dialog.querySelector(".path-map");
   function draw() {
+    overview.hidden = true;
+    diagram.replaceChildren();
     list.replaceChildren();
     if (!from.value || !to.value) {
       status.textContent = "Choose two people to trace their shortest recorded connection.";
@@ -643,7 +664,9 @@ function showConnection() {
     status.textContent = path.length
       ? `Shortest path · ${path.length} ${path.length === 1 ? "link" : "links"} · ${uncertain ? uncertain + " provisional" : "All links supported"}`
       : "These selections are the same person.";
-    for (const step of [{ id: from.value }, ...path]) {
+    overview.hidden = false;
+    const steps = [{ id: from.value }, ...path];
+    for (const [index, step] of steps.entries()) {
       const person = P.get(step.id);
       const item = document.createElement("li");
       item.style.setProperty("--branch", color(person.branch));
@@ -656,10 +679,19 @@ function showConnection() {
         dialog.close();
         showPerson(person.id, $("#connect"));
       };
+      const node = document.createElement("button");
+      node.className = "path-stop " + (step.status || "start");
+      node.style.setProperty("--branch", color(person.branch));
+      node.innerHTML = `<span>${index + 1} · ${step.relation || "Start"}${step.status && step.status !== "supported" ? " · " + esc(evidence(step.status)) : ""}</span>${esc(person.name)}`;
+      node.onclick = () => {
+        item.scrollIntoView({ block: "center" });
+        item.querySelector("button").focus({ preventScroll: true });
+      };
+      diagram.append(node);
       list.append(item);
     }
   }
-  dialog.onchange = draw;
+  dialog.onchange = (event) => { if (event.target.type !== "search") draw(); };
   $("#swap-path").onclick = () => {
     const reversed = [to.value, from.value];
     filters.forEach(input => { input.value = ""; });
@@ -695,8 +727,8 @@ function renderTree() {
   const historical = data.people.filter((x) => !x.private).length;
   const actions = `<div class="tree-actions">
     <button id="connect">Find connection</button>
-    ${localMode ? "" : '<button id="copy-tree">Copy link</button>'}
-    <button class="primary" id="export-tree" title="Download the full tree at this generation depth">Save PNG</button>
+    ${localMode ? "" : '<button id="copy-tree">Share</button>'}
+    <button class="primary" id="export-tree" title="Download the full tree at this generation depth">Download PNG</button>
   </div>`;
   main.innerHTML =
     header(
@@ -817,14 +849,7 @@ function renderTree() {
   if (!localMode)
     $("#copy-tree").onclick = async () => {
       savePan();
-      try {
-        await navigator.clipboard.writeText(
-          new URL(route(), location.href).href,
-        );
-        notice("Tree link copied");
-      } catch {
-        notice("Copy the address from your browser.");
-      }
+      await shareLink(route(), "Tree link copied");
     };
   $("#export-tree").onclick = async (event) => {
     const button = event.currentTarget;
@@ -1347,6 +1372,25 @@ function updateSources() {
         : "<div class='empty'>No sources match.</div>"
     }`;
 }
+async function shareLink(hash, message) {
+  if (localMode) return;
+  const url = new URL(hash, location.href).href;
+  if (navigator.share) {
+    try {
+      await navigator.share({ title: document.title, url });
+      return;
+    } catch (error) {
+      if (error.name === "AbortError") return;
+    }
+  }
+  try {
+    await navigator.clipboard.writeText(url);
+    notice(message);
+  } catch {
+    window.prompt("Share this link", url);
+  }
+}
+
 function notice(message) {
   const n = $("#notice");
   n.textContent = message;
@@ -1374,17 +1418,7 @@ document.addEventListener("click", (e) => {
     return;
   }
   if ("copy" in d) {
-    Promise.resolve()
-      .then(() =>
-        navigator.clipboard.writeText(
-          new URL(
-            "#person/" + encodeURIComponent(state.selected),
-            location.href,
-          ).href,
-        ),
-      )
-      .then(() => notice("Link copied"))
-      .catch(() => notice("Copy the address from your browser."));
+    shareLink("#person/" + encodeURIComponent(state.selected), "Link copied");
     return;
   }
   if (d.focus) {

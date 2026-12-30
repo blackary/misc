@@ -53,7 +53,7 @@ def check(browser, base, width, height):
         expect(close).to_be_focused()
 
         # Shift+Tab from the first control wraps to the end of the drawer.
-        copy = inspector.get_by_role("button", name="Copy link")
+        copy = inspector.get_by_role("button", name="Share")
         page.keyboard.press("Shift+Tab")
         expect(copy).to_be_focused()
         page.keyboard.press("Shift+Tab")

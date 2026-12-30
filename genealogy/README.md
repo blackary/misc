@@ -5,14 +5,14 @@ There is no build step, external API, analytics, font service, or JavaScript dep
 
 ## Sharing a tree
 
-Use **Copy link** or copy the address bar. For example,
+Use **Share** to open the system share sheet. Browsers without sharing support copy the URL instead. For example,
 `#tree/mary-adair/descendants?depth=3&zoom=fit` fits three generations of
 descendants to the recipient’s screen. The tree URL also preserves the
 hypotheses toggle, manual zoom percentage and relative scroll position.
-Default settings are omitted so existing links still work. The copy button
+Default settings are omitted so existing links still work. The Share button
 is hidden for local imports, which never put local IDs into the address.
 
-**Save PNG** draws the complete tree through the chosen depth, including
+**Download PNG** draws the complete tree through the chosen depth, including
 offscreen branches, directly in the browser. Check for private details before
 sharing a PNG from a local import. Large trees automatically use a lower
 pixel density to fit mobile canvas limits.
@@ -141,7 +141,7 @@ either direction. Shared tree URLs use `depth=all`. The active hypothesis
 filter still applies. Separate paths to a shared ancestor remain visible.
 
 **Find connection** starts from the current tree root. Filter either selector
-by name, alias, branch or year. The diagram shows a shortest path through
+by name, alias or year. The diagram shows a shortest path through
 parent, child and spouse links, reading from top to bottom. Each label describes
 the next person's relationship to the person above. Switch off hypotheses to
 search again using supported links only. A path through a spouse is not evidence

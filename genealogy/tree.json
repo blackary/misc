@@ -3761,12 +3761,15 @@
       "birth": "1864-01-13",
       "death": "1938-02-15",
       "place": "",
-      "notes": "Listed as a parent of Evan Thomas Sanderson in the linked family profile.",
+      "notes": "Listed as a parent of Evan Thomas Sanderson in the linked family profile. The 1895 marriage entry names D. T. Sanderson and a Mitchell mother.",
       "sources": [
         "fs-m7pn-fp2",
-        "fs-mh1d-1m9"
+        "fs-mh1d-1m9",
+        "fs-fcx5-22f",
+        "fs-mhmf-mtf",
+        "fs-mxx3-v53"
       ],
-      "status": "tentative",
+      "status": "supported",
       "private": false,
       "aliases": []
     },
@@ -3825,11 +3828,17 @@
       "birth": "1837-02-26",
       "death": "1905-02-02",
       "place": "",
-      "notes": "Listed as a parent of Frank C. Sanderson in the linked family profile.",
+      "notes": "Listed as a parent of Frank C. Sanderson in the linked family profile. Thomas in the 1870 and 1880 households. The two earlier censuses place him with Alexander.",
       "sources": [
-        "fs-mh1d-1m9"
+        "fs-mh1d-1m9",
+        "fs-fcx5-22f",
+        "fs-mhmf-mtf",
+        "fs-mxx3-v53",
+        "fs-xxvm-fjs",
+        "fs-mhvv-3sh",
+        "fs-m4fg-cy6"
       ],
-      "status": "tentative",
+      "status": "supported",
       "private": false,
       "aliases": []
     },
@@ -3840,11 +3849,15 @@
       "birth": "1838-03-27",
       "death": "1876-02-02",
       "place": "",
-      "notes": "Listed as a parent of Frank C. Sanderson in the linked family profile.",
+      "notes": "Listed as a parent of Frank C. Sanderson in the linked family profile. Buried at Camden Cemetery in 1876. The 1880 household attached to her profile requires a different identification.",
       "sources": [
-        "fs-mh1d-1m9"
+        "fs-mh1d-1m9",
+        "fs-fcx5-22f",
+        "fs-mxx3-v53",
+        "fs-xxvm-fjs",
+        "fs-qvv8-g53w"
       ],
-      "status": "tentative",
+      "status": "supported",
       "private": false,
       "aliases": []
     },
@@ -7212,6 +7225,40 @@
       "notes": "Named as Rogeri Dickes in the Sandbach register. The index does not give his age or wife.",
       "sources": [
         "fs-f3lr-vb3"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "alexander-sanderson",
+      "name": "Alexander Sanderson",
+      "branch": "Sanderson / Ward / Long",
+      "birth": "c. 1810",
+      "death": "",
+      "place": "",
+      "notes": "Ohio-born, aged 40 and 50 in consecutive Indiana censuses.",
+      "sources": [
+        "fs-mhvv-3sh",
+        "fs-m4fg-cy6",
+        "fs-45nt-s1t2",
+        "fs-xxvm-hxh"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "jane-wyatt",
+      "name": "Jane Wyatt",
+      "branch": "Sanderson / Ward / Long",
+      "birth": "1820-09-23",
+      "death": "1848-11-06",
+      "place": "",
+      "notes": "Buried at Camden Cemetery before the 1850 census.",
+      "sources": [
+        "fs-45nt-s1t2",
+        "fs-qv27-kkr1"
       ],
       "status": "tentative",
       "private": false,
@@ -10701,21 +10748,28 @@
       "from": "david-t-sanderson",
       "to": "frank-sanderson",
       "type": "parent",
-      "status": "tentative",
+      "status": "supported",
       "sources": [
-        "fs-mh1d-1m9"
+        "fs-mh1d-1m9",
+        "fs-fcx5-22f",
+        "fs-mhmf-mtf",
+        "fs-mxx3-v53"
       ],
-      "note": "Proposed by the compiled pedigree."
+      "note": "Named on the Michigan marriage entry and in the 1880 census."
     },
     {
       "from": "mary-ann-mitchell",
       "to": "frank-sanderson",
       "type": "parent",
-      "status": "tentative",
+      "status": "supported",
       "sources": [
-        "fs-mh1d-1m9"
+        "fs-mh1d-1m9",
+        "fs-fcx5-22f",
+        "fs-mxx3-v53",
+        "fs-xxvm-fjs",
+        "fs-qvv8-g53w"
       ],
-      "note": "Proposed by the compiled pedigree."
+      "note": "The 1895 index preserves the surname Mitchell. The 1860 license and 1870 household identify Mary."
     },
     {
       "from": "john-waite",
@@ -13848,6 +13902,51 @@
       ],
       "note": "License on 1 February and marriage on 8 February 1838 in Henry County.",
       "status": "supported"
+    },
+    {
+      "from": "david-t-sanderson",
+      "to": "mary-ann-mitchell",
+      "type": "spouse",
+      "sources": [
+        "fs-mxx3-v53",
+        "fs-xxvm-fjs"
+      ],
+      "note": "Carroll County license dated 11 September 1860.",
+      "status": "supported"
+    },
+    {
+      "from": "alexander-sanderson",
+      "to": "jane-wyatt",
+      "type": "spouse",
+      "sources": [
+        "fs-45nt-s1t2"
+      ],
+      "note": "Married 26 May 1836 in Union County, Indiana.",
+      "status": "supported"
+    },
+    {
+      "from": "alexander-sanderson",
+      "to": "david-t-sanderson",
+      "type": "parent",
+      "sources": [
+        "fs-mhvv-3sh",
+        "fs-m4fg-cy6"
+      ],
+      "note": "David appears in both households. The census does not state relationships.",
+      "status": "tentative"
+    },
+    {
+      "from": "jane-wyatt",
+      "to": "david-t-sanderson",
+      "type": "parent",
+      "sources": [
+        "fs-mhvv-3sh",
+        "fs-45nt-s1t2",
+        "fs-qv27-kkr1",
+        "fs-xxvm-hxh"
+      ],
+      "note": "Jane married Alexander before David’s birth and died before the 1850 census. Anna appears on a later license.",
+      "status": "tentative"
     }
   ],
   "sources": [
@@ -16540,6 +16639,76 @@
       "detail": "Guilford County wills, volume A, image 83. Will dated 1764 and recorded in 1774. Distinct from the younger George’s 1808 will.",
       "kind": "Probate",
       "url": "https://www.familysearch.org/ark:/61903/3:1:939L-V1SV-4B"
+    },
+    {
+      "id": "fs-fcx5-22f",
+      "title": "FamilySearch · Frank’s marriage · FCX5-22F",
+      "detail": "Hudsonville, Michigan, 4 September 1895. D. T. Sanderson and a partially indexed Mitchell mother.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:FCX5-22F"
+    },
+    {
+      "id": "fs-mhmf-mtf",
+      "title": "FamilySearch · 1880 Sanderson census · MHMF-MTF",
+      "detail": "Franklin, 16, recorded as Thomas’s son in Jackson Township, Carroll County.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MHMF-MTF"
+    },
+    {
+      "id": "fs-mxx3-v53",
+      "title": "FamilySearch · 1870 Sanderson census · MXX3-V53",
+      "detail": "Thomas and Mary with Carrie, Frank and John in Carroll County.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MXX3-V53"
+    },
+    {
+      "id": "fs-xxvm-fjs",
+      "title": "FamilySearch · Sanderson license · XXVM-FJS",
+      "detail": "David T. Sanderson and Mary A. Mitchell, Carroll County, 11 September 1860.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XXVM-FJS"
+    },
+    {
+      "id": "fs-qvv8-g53w",
+      "title": "FamilySearch · Mary’s burial · QVV8-G53W",
+      "detail": "Camden Cemetery. Mary A. Mitchell Sanderson, 27 March 1838 to 2 February 1876.",
+      "kind": "Find a Grave Index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QVV8-G53W"
+    },
+    {
+      "id": "fs-mhvv-3sh",
+      "title": "FamilySearch · 1850 Sanderson census · MHVV-3SH",
+      "detail": "David T., thirteen, with Alexander and Anna in Jackson Township, Indiana.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MHVV-3SH"
+    },
+    {
+      "id": "fs-m4fg-cy6",
+      "title": "FamilySearch · 1860 Sanderson census · M4FG-CY6",
+      "detail": "D. T., 22, with Alex and Ann in Monroe Township, Carroll County.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M4FG-CY6"
+    },
+    {
+      "id": "fs-45nt-s1t2",
+      "title": "FamilySearch · Wyatt marriage · 45NT-S1T2",
+      "detail": "Alexander Sanderson and Jane Wyatt, Union County, Indiana, 26 May 1836.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:45NT-S1T2"
+    },
+    {
+      "id": "fs-qv27-kkr1",
+      "title": "FamilySearch · Jane’s burial · QV27-KKR1",
+      "detail": "Jane Wyatt Sanderson, Camden Cemetery, 23 September 1820 to 6 November 1848.",
+      "kind": "Find a Grave Index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QV27-KKR1"
+    },
+    {
+      "id": "fs-xxvm-hxh",
+      "title": "FamilySearch · Wilsen license · XXVM-HXH",
+      "detail": "Alexander Sandersen and Anna Wilsen, Carroll County, Indiana, 20 August 1849.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XXVM-HXH"
     }
   ],
   "events": [
@@ -18017,6 +18186,22 @@
       ],
       "kind": "Record",
       "note": "The deed names Jonathan and Hannah Thatcher and describes Peter Dix as deceased."
+    },
+    {
+      "year": 1870,
+      "date": "1870",
+      "title": "Frank Sanderson in the household of Thomas and Mary",
+      "people": [
+        "frank-sanderson",
+        "david-t-sanderson",
+        "mary-ann-mitchell"
+      ],
+      "place": "Carroll County, Indiana",
+      "sources": [
+        "fs-mxx3-v53"
+      ],
+      "kind": "Census",
+      "note": "Thomas and Mary with Carrie, Frank and John in Carroll County."
     }
   ],
   "issues": [
@@ -19025,5 +19210,5 @@
       "root": "minnie-allen"
     }
   ],
-  "sourceModified": "2026-12-30T03:00:05.433Z"
+  "sourceModified": "2026-12-30T03:08:00.789Z"
 }

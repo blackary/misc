@@ -372,7 +372,7 @@
       "birth": "1916-05-05",
       "death": "1988-03-28",
       "place": "Topeka, Kansas",
-      "notes": "Barbara Jo Wallace’s obituary calls her mother Minnie Allen. The 1937 marriage application names her Minnie E. Grissom. Social Security records give her dates and name Leroy W. Grissom and Orphia Young as her parents. A compiled profile identifies Raymond John Allen as a later husband. That marriage date remains unknown.",
+      "notes": "Barbara Jo Wallace’s obituary calls her mother Minnie Allen. The 1937 marriage application names her Minnie E. Grissom. Social Security records give her dates and name Leroy W. Grissom and Orphia Young as her parents. A compiled profile identifies Raymond John Allen as a later husband. That marriage date remains unknown. Buried at Deer Creek Cemetery in Selma, Oregon.",
       "sources": [
         "barbara",
         "fs-lrlf-l8n",
@@ -380,7 +380,8 @@
         "mitchell-grissom-marriage-1937",
         "fs-lccp-r6q",
         "grissom-allen-numident",
-        "mitchell-topeka-census-1940"
+        "mitchell-topeka-census-1940",
+        "fs-qvv1-lrc7"
       ],
       "status": "supported",
       "private": false,
@@ -5652,14 +5653,17 @@
       "id": "raymond-john-allen",
       "name": "Raymond John Allen",
       "branch": "Mitchell / Allen",
-      "birth": "1895",
-      "death": "1993",
-      "place": "",
-      "notes": "A compiled family profile lists Minnie Emma Grissom as his spouse. The marriage date remains unknown.",
+      "birth": "1895-06-29",
+      "death": "1993-09-21",
+      "place": "Jackson County, Minnesota and Josephine County, Oregon",
+      "notes": "A compiled family profile lists Minnie Emma Grissom as his spouse. The marriage date remains unknown. The birth and death indexes agree on his exact birthday.",
       "sources": [
-        "fs-lccp-r6q"
+        "fs-lccp-r6q",
+        "fs-fd9g-xg6",
+        "fs-vzwp-78f",
+        "fs-qvl8-k2l3"
       ],
-      "status": "tentative"
+      "status": "supported"
     },
     {
       "id": "james-lee-mitchell",
@@ -6844,6 +6848,180 @@
       "notes": "Named on the 1831 Indiana license with John Wiseheart. The groom’s identity as the Adair heir remains uncertain.",
       "sources": [
         "fs-xxfr-bxg"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "luther-sylvanus-allen",
+      "name": "Luther Sylvanus Allen",
+      "branch": "Mitchell / Allen",
+      "birth": "1870-12-27",
+      "death": "",
+      "place": "",
+      "notes": "Born in Middletown Township, Jackson County, Minnesota.",
+      "sources": [
+        "fs-fd9g-xg6",
+        "fs-qjgb-qqvs",
+        "fs-fd9q-4d9",
+        "fs-m9sp-xfc"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "mary-olive-pearson",
+      "name": "Mary Olive Pearson",
+      "branch": "Mitchell / Allen",
+      "birth": "1875-05",
+      "death": "",
+      "place": "",
+      "notes": "The 1880 and 1900 censuses agree on Iowa birth and the birth states of her parents.",
+      "sources": [
+        "fs-fd9g-xg6",
+        "fs-qjgb-qqvs",
+        "fs-m9sp-xfc",
+        "fs-md2n-tbj"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "Olive Pearson",
+        "Olive M. Allen"
+      ]
+    },
+    {
+      "id": "sylvanus-allen",
+      "name": "Sylvanus Allen",
+      "branch": "Mitchell / Allen",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "Born in New York according to Luther’s birth record.",
+      "sources": [
+        "fs-fd9q-4d9"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "euseba-allen",
+      "name": "Euseba Allen",
+      "branch": "Mitchell / Allen",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "Luther’s birth entry gives her married name and New York birthplace. Her maiden name remains under investigation. The proposed Arms connection is unresolved. The 1865 census calls Euseba Babcock a boarder, and the Johnson death entry gives Ames.",
+      "sources": [
+        "fs-fd9q-4d9",
+        "fs-mc44-rpy",
+        "fs-qvnn-z9rp",
+        "fs-fdz3-545"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "jesse-george-pearson",
+      "name": "Jesse G. Pearson",
+      "branch": "Mitchell / Allen",
+      "birth": "c. 1851",
+      "death": "1909-10-18",
+      "place": "Indiana, Iowa and Washington",
+      "notes": "Age 29 in 1880. Born in Indiana. The Washington index spells his name Jessee G. Pearson and gives Custer as the place of death.",
+      "sources": [
+        "fs-md2n-tbj",
+        "fs-kcwd-rm8",
+        "fs-n32f-znb",
+        "fs-m4n9-lqv"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "samantha-jane-campbell",
+      "name": "Samantha Jane Campbell",
+      "branch": "Mitchell / Allen",
+      "birth": "1854-06-04",
+      "death": "1937-01",
+      "place": "",
+      "notes": "The memorial gives 12 January and the shared family tree gives 13 January. Buried at Enterprise Cemetery in Ferndale, Washington.",
+      "sources": [
+        "fs-md2n-tbj",
+        "fs-kcwd-rm8",
+        "fs-qvvh-1dww"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "aaron-h-pearson",
+      "name": "Aaron H. Pearson",
+      "branch": "Mitchell / Allen",
+      "birth": "c. 1830",
+      "death": "",
+      "place": "",
+      "notes": "Age 30 in 1860. A possible second marriage in 1894 names Peter and Eunace.",
+      "sources": [
+        "fs-n32f-znb",
+        "fs-m4n9-lqv",
+        "fs-xjvp-63x",
+        "fs-xjq6-255"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "hope-george",
+      "name": "Hope George",
+      "branch": "Mitchell / Allen",
+      "birth": "c. 1830",
+      "death": "",
+      "place": "",
+      "notes": "Indexed as Hopee and Hoppe in records of two children.",
+      "sources": [
+        "fs-n32f-znb",
+        "fs-m4n9-lqv",
+        "fs-xjvp-63x"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "peter-pearson",
+      "name": "Peter Pearson",
+      "branch": "Mitchell / Allen",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "Father of the A. H. Pearson who married in Dickinson County in 1894.",
+      "sources": [
+        "fs-xjq6-255",
+        "fs-xjn6-lp1"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "eunice-hastings",
+      "name": "Eunice Hastings",
+      "branch": "Mitchell / Allen",
+      "birth": "",
+      "death": "",
+      "place": "",
+      "notes": "Indexed as Eunace in 1894 and Eunice in Stanton’s record.",
+      "sources": [
+        "fs-xjq6-255",
+        "fs-xjn6-lp1"
       ],
       "status": "tentative",
       "private": false,
@@ -11899,9 +12077,11 @@
       "type": "spouse",
       "status": "tentative",
       "sources": [
-        "fs-lccp-r6q"
+        "fs-lccp-r6q",
+        "fs-qvv1-lrc7",
+        "fs-qvl8-k2l3"
       ],
-      "note": "FamilySearch identifies Raymond John Allen as a later husband. The original marriage return remains to be located."
+      "note": "The memorials place both in Josephine County, in different cemeteries. Neither index identifies the spouse. The marriage remains unverified."
     },
     {
       "from": "edwin-mitchell",
@@ -13195,6 +13375,134 @@
         "fs-xxfr-bxg"
       ],
       "note": "The license was issued on 28 June 1831 in Henry County. Verify the groom against the Adair estate.",
+      "status": "tentative"
+    },
+    {
+      "from": "luther-sylvanus-allen",
+      "to": "raymond-john-allen",
+      "type": "parent",
+      "sources": [
+        "fs-fd9g-xg6",
+        "fs-qjgb-qqvs"
+      ],
+      "note": "Named as a parent in the birth index.",
+      "status": "supported"
+    },
+    {
+      "from": "mary-olive-pearson",
+      "to": "raymond-john-allen",
+      "type": "parent",
+      "sources": [
+        "fs-fd9g-xg6",
+        "fs-qjgb-qqvs"
+      ],
+      "note": "Named as a parent in the birth index.",
+      "status": "supported"
+    },
+    {
+      "from": "sylvanus-allen",
+      "to": "luther-sylvanus-allen",
+      "type": "parent",
+      "sources": [
+        "fs-fd9q-4d9"
+      ],
+      "note": "Named as a parent in the birth index.",
+      "status": "supported"
+    },
+    {
+      "from": "euseba-allen",
+      "to": "luther-sylvanus-allen",
+      "type": "parent",
+      "sources": [
+        "fs-fd9q-4d9"
+      ],
+      "note": "Named as a parent in the birth index.",
+      "status": "supported"
+    },
+    {
+      "from": "jesse-george-pearson",
+      "to": "mary-olive-pearson",
+      "type": "parent",
+      "sources": [
+        "fs-md2n-tbj",
+        "fs-kcwd-rm8"
+      ],
+      "note": "Named as a parent in Mary O. Pearson’s 1880 census entry.",
+      "status": "supported"
+    },
+    {
+      "from": "samantha-jane-campbell",
+      "to": "mary-olive-pearson",
+      "type": "parent",
+      "sources": [
+        "fs-md2n-tbj",
+        "fs-kcwd-rm8"
+      ],
+      "note": "Named as a parent in Mary O. Pearson’s 1880 census entry.",
+      "status": "supported"
+    },
+    {
+      "from": "luther-sylvanus-allen",
+      "to": "mary-olive-pearson",
+      "type": "spouse",
+      "sources": [
+        "fs-qjgb-qqvs"
+      ],
+      "note": "Married 8 May 1892.",
+      "status": "supported"
+    },
+    {
+      "from": "jesse-george-pearson",
+      "to": "samantha-jane-campbell",
+      "type": "spouse",
+      "sources": [
+        "fs-kcwd-rm8"
+      ],
+      "note": "Married in Union, Iowa, in 1874.",
+      "status": "supported"
+    },
+    {
+      "from": "aaron-h-pearson",
+      "to": "jesse-george-pearson",
+      "type": "parent",
+      "sources": [
+        "fs-n32f-znb",
+        "fs-m4n9-lqv"
+      ],
+      "note": "Washington death certificate index and Indiana census agree.",
+      "status": "supported"
+    },
+    {
+      "from": "hope-george",
+      "to": "jesse-george-pearson",
+      "type": "parent",
+      "sources": [
+        "fs-n32f-znb",
+        "fs-m4n9-lqv"
+      ],
+      "note": "Washington death certificate index and Indiana census agree.",
+      "status": "supported"
+    },
+    {
+      "from": "peter-pearson",
+      "to": "aaron-h-pearson",
+      "type": "parent",
+      "sources": [
+        "fs-xjq6-255",
+        "fs-xjn6-lp1"
+      ],
+      "note": "The 1894 groom matches Aaron by age and initials. His identity needs confirmation.",
+      "status": "tentative"
+    },
+    {
+      "from": "eunice-hastings",
+      "to": "aaron-h-pearson",
+      "type": "parent",
+      "sources": [
+        "fs-xjq6-255",
+        "fs-xjn6-lp1"
+      ],
+      "note": "The 1894 groom matches Aaron by age and initials. His identity needs confirmation.",
       "status": "tentative"
     }
   ],
@@ -15531,6 +15839,132 @@
       "detail": "Smelcer Cemetery, Brookston, Indiana. Birth 1802 and death 8 March 1848. No photograph in the index.",
       "kind": "Find a Grave Index",
       "url": "https://www.familysearch.org/ark:/61903/1:1:QVK8-K11P"
+    },
+    {
+      "id": "fs-fd9g-xg6",
+      "title": "FamilySearch · Raymond’s birth · FD9G-XG6",
+      "detail": "Middletown Township, Minnesota, 29 June 1895. Luther S. and Olive Allen are named.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:FD9G-XG6"
+    },
+    {
+      "id": "fs-vzwp-78f",
+      "title": "FamilySearch · Oregon death · VZWP-78F",
+      "detail": "Certificate 93-20129 gives 29 June 1895 and 21 September 1993.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:VZWP-78F"
+    },
+    {
+      "id": "fs-qvv1-lrc7",
+      "title": "FamilySearch · Minnie’s burial · QVV1-LRC7",
+      "detail": "Minnie Emma Grissom Allen, Deer Creek Cemetery, Selma, Oregon.",
+      "kind": "Find a Grave Index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QVV1-LRC7"
+    },
+    {
+      "id": "fs-qvl8-k2l3",
+      "title": "FamilySearch · Raymond’s burial · QVL8-K2L3",
+      "detail": "Hawthorne Memorial Gardens, Grants Pass, Oregon.",
+      "kind": "Find a Grave Index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QVL8-K2L3"
+    },
+    {
+      "id": "fs-qjgb-qqvs",
+      "title": "FamilySearch · Allen marriage · QJGB-QQVS",
+      "detail": "Luther S. Allen and Olive Pearson, 8 May 1892, Middletown Township, Jackson County, Minnesota, page 227.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QJGB-QQVS"
+    },
+    {
+      "id": "fs-fd9q-4d9",
+      "title": "FamilySearch · Luther’s birth · FD9Q-4D9",
+      "detail": "27 December 1870 in Middletown Township. Names Sylvanus and Euseba Allen, both born in New York.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:FD9Q-4D9"
+    },
+    {
+      "id": "fs-m9sp-xfc",
+      "title": "FamilySearch · 1900 Allen census · M9SP-XFC",
+      "detail": "Olive M., born May 1875 in Iowa, wife of Luther S. Allen in Middletown Township.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M9SP-XFC"
+    },
+    {
+      "id": "fs-md2n-tbj",
+      "title": "FamilySearch · 1880 Pearson census · MD2N-TBJ",
+      "detail": "Mary O., five, daughter of Jesse G. and Samantha Pearson, Union, Hardin County, Iowa.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MD2N-TBJ"
+    },
+    {
+      "id": "fs-kcwd-rm8",
+      "title": "FamilySearch · Pearson marriage · KCWD-RM8",
+      "detail": "Jesse G. Pearson and Samantha J. Campbell in Union, Hardin County, Iowa, 1874.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:KCWD-RM8"
+    },
+    {
+      "id": "fs-qvvh-1dww",
+      "title": "FamilySearch · Samantha’s burial · QVVH-1DWW",
+      "detail": "Enterprise Cemetery, Ferndale, Washington. 4 June 1854 to 12 January 1937.",
+      "kind": "Find a Grave Index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QVVH-1DWW"
+    },
+    {
+      "id": "fs-n32f-znb",
+      "title": "FamilySearch · Jesse’s death · N32F-ZNB",
+      "detail": "Washington death certificate index. Jessee G. Pearson died 18 October 1909 in Custer aged 58. Parents Aaron H. Pearson and Hopee George.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:N32F-ZNB"
+    },
+    {
+      "id": "fs-m4n9-lqv",
+      "title": "FamilySearch · 1860 Pearson census · M4N9-LQV",
+      "detail": "Howard County, Indiana, household 132. Jesse, nine, appears with Aaron and Hope, both 30.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M4N9-LQV"
+    },
+    {
+      "id": "fs-xjvp-63x",
+      "title": "FamilySearch · Flora’s marriage · XJVP-63X",
+      "detail": "Iowa, 1881. Flora A. Pearson’s parents indexed as Aaron H Pearson and Hoppe George.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XJVP-63X"
+    },
+    {
+      "id": "fs-xjq6-255",
+      "title": "FamilySearch · A. H. Pearson marriage · XJQ6-255",
+      "detail": "Dickinson County, Iowa, 14 February 1894. Groom aged 64. Parents Peter Pearson and Eunace Hastings.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XJQ6-255"
+    },
+    {
+      "id": "fs-xjn6-lp1",
+      "title": "FamilySearch · Stanton’s marriage · XJN6-LP1",
+      "detail": "Hardin County, Iowa, 1900. Parents Peter Pearson and Eunice Hastings.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XJN6-LP1"
+    },
+    {
+      "id": "fs-mc44-rpy",
+      "title": "FamilySearch · 1860 Arms census · MC44-RPY",
+      "detail": "Uceba Babcock in the household of John and Catharine Arms, Napoli, New York. Relationship unstated.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MC44-RPY"
+    },
+    {
+      "id": "fs-qvnn-z9rp",
+      "title": "FamilySearch · 1865 Arms census · QVNN-Z9RP",
+      "detail": "Euseba Babcock listed as boarder in Napoli, New York.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QVNN-Z9RP"
+    },
+    {
+      "id": "fs-fdz3-545",
+      "title": "FamilySearch · Johnson death candidate · FDZ3-545",
+      "detail": "Eusebia Johnson, aged 77, died in Middletown, Minnesota, 14 November 1907. Father indexed as John Ames.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:FDZ3-545"
     }
   ],
   "events": [
@@ -16885,6 +17319,21 @@
       ],
       "kind": "Census",
       "note": "Bremer County household 49. William, 55, and Margaret, 43, with seven younger Copelands."
+    },
+    {
+      "year": 1892,
+      "date": "1892-05-08",
+      "title": "Luther Allen marries Olive Pearson",
+      "people": [
+        "luther-sylvanus-allen",
+        "mary-olive-pearson"
+      ],
+      "place": "Middletown Township, Jackson County, Minnesota",
+      "sources": [
+        "fs-qjgb-qqvs"
+      ],
+      "kind": "Marriage",
+      "note": "County marriage register, page 227."
     }
   ],
   "issues": [
@@ -17759,6 +18208,22 @@
         "grissom-boone-census-1910"
       ],
       "status": "conflict"
+    },
+    {
+      "title": "Was Euseba Allen the former Euseba Babcock?",
+      "people": [
+        "euseba-allen",
+        "luther-sylvanus-allen"
+      ],
+      "detail": "The New York records show an Arms household. The Minnesota death index gives John Ames and inconsistent sex information.",
+      "next": "Find the Babcock–Allen and Allen–Johnson marriage records and compare children and witnesses.",
+      "sources": [
+        "fs-mc44-rpy",
+        "fs-qvnn-z9rp",
+        "fs-fdz3-545",
+        "fs-fd9q-4d9"
+      ],
+      "status": "open"
     }
   ],
   "branches": [
@@ -17835,5 +18300,5 @@
       "root": "minnie-allen"
     }
   ],
-  "sourceModified": "2026-12-30T01:57:03.277Z"
+  "sourceModified": "2026-12-30T02:19:43.033Z"
 }

@@ -5531,13 +5531,16 @@
       "birth": "1892-09-18",
       "death": "1918-10-24",
       "place": "Wright County, Missouri",
-      "notes": "Buried at Mount Olive Cemetery in Wright County. Her 1918 death certificate names T. W. Young as her father and Dora Eaton as her mother.",
+      "notes": "Buried at Mount Olive Cemetery in Wright County. Her 1918 death certificate names T. W. Young as her father and Dora Eaton as her mother. The 1900 census index gives September 1893, a year later than the birth date shown here. The 1910 index lists her as Opha Young, age 15.",
       "sources": [
         "grissom-young-marriage-1911",
         "wikitree-young-59497",
         "fs-l8b4-g9c",
         "mo-death-grissom-1918",
-        "grissom-allen-numident"
+        "grissom-allen-numident",
+        "young-boone-census-1900",
+        "young-boone-census-1910",
+        "young-grissom-parents-index-1911"
       ],
       "status": "supported",
       "aliases": [
@@ -5545,7 +5548,8 @@
         "Orphia Orma Grissom",
         "Orpha Orma Grissom",
         "Orphie O. Young",
-        "Orphia Young"
+        "Orphia Young",
+        "Opha Young"
       ]
     },
     {
@@ -5555,17 +5559,24 @@
       "birth": "1874-11-04",
       "death": "1958-11-06",
       "place": "Wright County, Missouri",
-      "notes": "Dates follow the Mount Olive Cemetery index. A FamilySearch gravestone thumbnail appears to show different dates. Orpha’s death certificate names her father as T. W. Young, born in Wright County. The identification with this Thomas Wesley Young still needs an original household or marriage record.",
+      "notes": "The 1900 and 1910 Boone Township households and the 1911 marriage index corroborate his identification as Orpha’s father. The cemetery index gives the dates displayed here. A gravestone thumbnail appears to differ, and the 1900 census supports only the birth month and year.",
       "sources": [
         "wikitree-young-59497",
         "young-fs-pedigree-lead",
         "mount-olive-young",
         "mo-death-grissom-1918",
-        "young-boone-household-lead"
+        "young-boone-household-lead",
+        "young-boone-census-1900",
+        "young-boone-census-1910",
+        "young-boone-census-1920",
+        "young-boone-census-1880",
+        "young-grissom-parents-index-1911"
       ],
       "status": "conflict",
       "aliases": [
-        "T. W. Young"
+        "T. W. Young",
+        "Thos. W. Young",
+        "Tom Young"
       ]
     },
     {
@@ -6729,18 +6740,24 @@
       "id": "dora-eaton",
       "name": "Dora Eaton",
       "branch": "Mitchell / Allen",
-      "birth": "",
+      "birth": "May 1874",
       "death": "",
       "place": "Dallas County, Missouri",
-      "notes": "Named as Orpha’s mother on the 1918 death certificate, which gives Dallas County as her birthplace. A compiled family profile gives the possible fuller name Dora Bell Eaton. Her own dates and parentage remain unverified.",
+      "notes": "Orpha’s death certificate names Dora Eaton and gives Dallas County, Missouri, as her birthplace. The 1900 index gives her birth month and year and reports Pennsylvania and New York as her father’s and mother’s birthplaces, respectively. Her parents remain unidentified. Dora appears in the 1920 census. Bell is a possible middle name from a compiled profile.",
       "sources": [
         "mo-death-grissom-1918",
         "wikitree-young-59497",
-        "young-orval-familysearch"
+        "young-orval-familysearch",
+        "young-boone-census-1900",
+        "young-boone-census-1910",
+        "young-boone-census-1920",
+        "young-grissom-parents-index-1911"
       ],
       "status": "supported",
       "aliases": [
-        "Dora Bell Eaton"
+        "Dora Bell Eaton",
+        "Dora B. Young",
+        "Dora Young"
       ]
     },
     {
@@ -7569,6 +7586,46 @@
       "aliases": [
         "Wilba Katherine Barber",
         "Wilba Graham"
+      ]
+    },
+    {
+      "id": "terril-w-young",
+      "name": "Terril W. Young",
+      "branch": "Mitchell / Allen",
+      "birth": "c. 1824",
+      "death": "",
+      "place": "Wright County, Missouri",
+      "notes": "The 1880 census index gives South Carolina as his birthplace. Thomas’s later returns give Kentucky in 1900 and Tennessee in 1910 and 1920 for his father. Lewis Jeff Young’s death certificate names his father as Terall Young.",
+      "sources": [
+        "young-boone-census-1880",
+        "young-boone-census-1900",
+        "young-boone-census-1910",
+        "young-boone-census-1920",
+        "mo-death-lewis-jeff-young-1957"
+      ],
+      "status": "supported",
+      "aliases": [
+        "Terall Young",
+        "Terril Young"
+      ]
+    },
+    {
+      "id": "amanda-a-center",
+      "name": "Amanda A. Center",
+      "branch": "Mitchell / Allen",
+      "birth": "c. 1831",
+      "death": "",
+      "place": "Kentucky; Wright County, Missouri",
+      "notes": "Recorded as Amanda A. Young in the 1880 census index. Lewis Jeff Young’s death certificate names his mother as Aminda Center, supporting the maiden surname. The reported earlier Gilliland marriage and 1863 marriage to Terril need original records.",
+      "sources": [
+        "young-boone-census-1880",
+        "mo-death-lewis-jeff-young-1957"
+      ],
+      "status": "supported",
+      "aliases": [
+        "Amanda A. Young",
+        "Aminda Center",
+        "Amanda Center"
       ]
     }
   ],
@@ -12510,14 +12567,17 @@
       "from": "thomas-wesley-young",
       "to": "orpha-orma-young",
       "type": "parent",
-      "status": "tentative",
+      "status": "supported",
       "sources": [
         "wikitree-young-59497",
         "young-fs-pedigree-lead",
         "mo-death-grissom-1918",
-        "young-boone-household-lead"
+        "young-boone-household-lead",
+        "young-boone-census-1900",
+        "young-boone-census-1910",
+        "young-grissom-parents-index-1911"
       ],
-      "note": "The death certificate names T. W. Young. His identification as Thomas Wesley Young of Mount Olive Cemetery is probable and remains subject to confirmation."
+      "note": "The 1911 marriage index and 1918 death certificate name her father. The 1900 and 1910 household indexes corroborate the identification."
     },
     {
       "from": "mack-grissom",
@@ -13635,9 +13695,12 @@
       "status": "supported",
       "sources": [
         "mo-death-grissom-1918",
-        "wikitree-young-59497"
+        "wikitree-young-59497",
+        "young-boone-census-1900",
+        "young-boone-census-1910",
+        "young-grissom-parents-index-1911"
       ],
-      "note": "Orpha’s Missouri death certificate identifies Dora Eaton as her mother."
+      "note": "The 1911 marriage index and 1918 death certificate name her mother. The 1900 and 1910 household indexes corroborate the identification."
     },
     {
       "from": "joseph-fowler",
@@ -14478,6 +14541,51 @@
         "wilba-barber-memorial"
       ],
       "note": "The family account names Wilba as Thomas’s wife. Both are indexed in the same cemetery."
+    },
+    {
+      "from": "terril-w-young",
+      "to": "thomas-wesley-young",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "young-boone-census-1880",
+        "mo-death-lewis-jeff-young-1957"
+      ],
+      "note": "The 1880 census index lists Thomas as a son in the household. The death certificate of his brother Lewis corroborates the parental names."
+    },
+    {
+      "from": "amanda-a-center",
+      "to": "thomas-wesley-young",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "young-boone-census-1880",
+        "mo-death-lewis-jeff-young-1957"
+      ],
+      "note": "The 1880 census index lists Thomas as a son in the household. The death certificate of his brother Lewis corroborates the parental names."
+    },
+    {
+      "from": "terril-w-young",
+      "to": "amanda-a-center",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "young-boone-census-1880",
+        "mo-death-lewis-jeff-young-1957"
+      ],
+      "note": "The census household and Lewis’s death certificate support the couple. The reported marriage date awaits an original return."
+    },
+    {
+      "from": "thomas-wesley-young",
+      "to": "dora-eaton",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "young-boone-census-1900",
+        "young-boone-census-1910",
+        "young-boone-census-1920"
+      ],
+      "note": "Recorded together as a married couple in the census. The 1900 report of five years married needs reconciliation with Orpha’s birth records."
     }
   ],
   "sources": [
@@ -17394,6 +17502,47 @@
       "kind": "Cemetery index",
       "url": "https://www.findagrave.com/memorial/59021856",
       "detail": "Dates and burial in Jefferson Memorial Cemetery, Pleasant Hills, Pennsylvania."
+    },
+    {
+      "id": "young-boone-census-1900",
+      "title": "1900 U.S. census · Young household in Boone Township, Wright County, Missouri",
+      "kind": "Census index",
+      "detail": "Household 118, sheet 6B, line 64. Thomas W. and Dora B. Young appear with Orpha I. The index gives the spouses’ birth months as November and May 1874, respectively. It gives Orpha’s birth as September 1893 and reports five years married for her parents. Compare those entries with the original schedule.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M3DG-ZBH"
+    },
+    {
+      "id": "young-boone-census-1910",
+      "title": "1910 U.S. census · Young household in Boone Township, Wright County, Missouri",
+      "kind": "Census index",
+      "detail": "Household 165, sheet 8A. Tom and Dora Young, each 35, appear with Opha, 15, and several children also recorded in 1900.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MLM8-5NX"
+    },
+    {
+      "id": "young-boone-census-1920",
+      "title": "1920 U.S. census · Young household in Boone Township, Wright County, Missouri",
+      "kind": "Census index",
+      "detail": "Household 35, sheet 2B. Thomas W. and Dora B. Young, each 45, appear with their children and a young Grissom grandson.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M88K-JF3"
+    },
+    {
+      "id": "young-boone-census-1880",
+      "title": "1880 U.S. census · Young household in Boone Township, Wright County, Missouri",
+      "kind": "Census index",
+      "detail": "Sheet 546C, line 45. Thomas W. Young, six, and Lewis J. Young, four, are recorded as sons of Terril W. and Amanda A. Young. The index gives South Carolina and Kentucky as Terril’s and Amanda’s birthplaces, respectively.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M6NV-P5Q"
+    },
+    {
+      "id": "young-grissom-parents-index-1911",
+      "title": "Wright County, Missouri, marriage index · Parents of Orphie O. Young (1911)",
+      "kind": "Marriage index",
+      "detail": "Certificate 33, 11 July 1911. The index names Thomas Young and Dora Young as the bride’s parents. Related index entries for the same certificate are 6X46-44SH and 6X46-44S7.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6X46-44S4"
+    },
+    {
+      "id": "mo-death-lewis-jeff-young-1957",
+      "title": "Missouri State Archives · Lewis Jeff Young death certificate (1957)",
+      "kind": "Death certificate",
+      "detail": "Greene County, 11 August 1957. State file 28074 on certificate, indexed as 28076. The certificate gives a 7 November 1876 Missouri birth and names Terall Young and Aminda Center as his parents."
     }
   ],
   "events": [
@@ -18589,7 +18738,8 @@
       "title": "Missouri death certificate names Orpha Young Grissom’s parents",
       "people": [
         "orpha-orma-young",
-        "dora-eaton"
+        "dora-eaton",
+        "thomas-wesley-young"
       ],
       "place": "Wright County, Missouri",
       "sources": [
@@ -18653,9 +18803,10 @@
       ],
       "place": "Wright County, Missouri",
       "sources": [
-        "grissom-young-marriage-1911"
+        "grissom-young-marriage-1911",
+        "young-grissom-parents-index-1911"
       ],
-      "note": "The return records the marriage. The license’s reported ages require comparison with other records.",
+      "note": "The return records the marriage. The license’s reported ages require comparison with other records. The marriage index names Thomas and Dora Young as the bride’s parents.",
       "kind": "Marriage"
     },
     {
@@ -18921,6 +19072,38 @@
       ],
       "kind": "Census",
       "note": "Peoria, Illinois. Laura A., ten, daughter of Robert H., 41, and Emma A., 37."
+    },
+    {
+      "year": 1880,
+      "date": "1880",
+      "title": "Census lists Thomas W. Young in the Terril and Amanda Young household",
+      "people": [
+        "terril-w-young",
+        "amanda-a-center",
+        "thomas-wesley-young"
+      ],
+      "place": "Boone Township, Wright County, Missouri",
+      "sources": [
+        "young-boone-census-1880"
+      ],
+      "note": "Indexed as their son, age six.",
+      "kind": "Record"
+    },
+    {
+      "year": 1900,
+      "date": "1900",
+      "title": "Thomas and Dora Young recorded with Orpha in Boone Township",
+      "people": [
+        "thomas-wesley-young",
+        "dora-eaton",
+        "orpha-orma-young"
+      ],
+      "place": "Boone Township, Wright County, Missouri",
+      "sources": [
+        "young-boone-census-1900"
+      ],
+      "note": "The reported duration of marriage and Orpha’s indexed birth date need comparison with original records.",
+      "kind": "Record"
     }
   ],
   "issues": [
@@ -19608,21 +19791,29 @@
       "status": "conflict"
     },
     {
-      "title": "Orpha Young’s mother identified; Thomas Young’s identity and dates",
+      "title": "Orpha Young’s parentage and unresolved Young–Eaton dates",
       "people": [
         "orpha-orma-young",
         "thomas-wesley-young",
-        "dora-eaton"
+        "dora-eaton",
+        "terril-w-young",
+        "amanda-a-center"
       ],
-      "detail": "The 1918 Missouri death certificate names Dora Eaton as Orpha’s mother and T. W. Young as her father. The older FamilySearch assignment to Alice R. Morris conflicts with that record. A compiled profile gives the possible fuller name Dora Bell Eaton. The likely identification of T. W. with the Wright County Thomas Wesley Young and the conflicting cemetery dates still require verification. The proposed Young, Gaines and Haskins generations remain unlinked.",
-      "next": "Compare the original 1910 Boone Township schedule and the Young–Eaton marriage record, then check the Mount Olive marker and Thomas’s death record.",
+      "detail": "Orpha’s marriage index, death certificate and census entries support the Wright County Thomas W. Young and Dora Eaton household. The 1880 census index and Lewis Jeff Young’s death certificate support Terril W. Young and Amanda A. Center as Thomas’s parents. The earlier Stoddard County Thomas and the proposed Gaines–Haskins and Morris–Norman pedigrees are excluded from this line. Dora’s parents are unidentified. Orpha’s birth year, Thomas’s cemetery dates, Terril’s birthplace and the couples’ exact marriage dates still need reconciliation.",
+      "next": "Compare the original census schedules, marriage returns and Thomas’s cemetery and death records. Check probate or land records before extending the Center or Young lines.",
       "sources": [
         "wikitree-young-59497",
         "young-fs-pedigree-lead",
         "mount-olive-young",
         "mo-death-grissom-1918",
         "young-orval-familysearch",
-        "young-boone-household-lead"
+        "young-boone-household-lead",
+        "young-boone-census-1900",
+        "young-boone-census-1910",
+        "young-boone-census-1920",
+        "young-boone-census-1880",
+        "mo-death-lewis-jeff-young-1957",
+        "young-grissom-parents-index-1911"
       ],
       "status": "conflict"
     },
@@ -19930,5 +20121,5 @@
       "root": "minnie-allen"
     }
   ],
-  "sourceModified": "2026-12-30T03:09:56.559Z"
+  "sourceModified": "2026-12-30T15:10:10.084Z"
 }

@@ -277,7 +277,7 @@ function route() {
     encodeURIComponent(state.focus) +
     (state.direction === "descendants" ? "/descendants" : "");
   const options = new URLSearchParams();
-  if (state.depth !== initialState.depth) options.set("depth", state.depth);
+  if (state.depth !== initialState.depth) options.set("depth", state.depth === Infinity ? "all" : state.depth);
   if (!state.hypotheses) options.set("hypotheses", "0");
   if (state.fit) options.set("zoom", "fit");
   else if (state.zoom !== 1) options.set("zoom", Math.round(state.zoom * 100));
@@ -286,6 +286,7 @@ function route() {
 }
 function readTreeOptions(query) {
   const options = new URLSearchParams(query);
+  if (options.get("depth") === "all") state.depth = Infinity;
   const depth = Number(options.get("depth"));
   if (Number.isInteger(depth) && depth >= 1 && depth <= 10) state.depth = depth;
   state.hypotheses = options.get("hypotheses") !== "0";
@@ -559,6 +560,121 @@ function closeInspector() {
   state.selected = null;
   $$(".tree-card.active").forEach((b) => b.classList.remove("active"));
 }
+// A breadth-first search counts every edge once, in either direction.
+// Keep the incoming edge so the diagram can distinguish parents from children.
+function connectionPath(start, end, hypotheses) {
+  const previous = new Map([[start, null]]);
+  const queue = [start];
+  for (const id of queue) {
+    if (id === end) {
+      const path = [];
+      for (let at = end; at !== start; at = previous.get(at).via)
+        path.push(previous.get(at));
+      return path.reverse();
+    }
+    for (const [index, relation] of [[parents, "Parent"], [children, "Child"], [spouses, "Spouse"]]) {
+      for (const edge of index.get(id)) {
+        if (previous.has(edge.id) || (!hypotheses && edge.status !== "supported")) continue;
+        previous.set(edge.id, { ...edge, via: id, relation });
+        queue.push(edge.id);
+      }
+    }
+  }
+  return null;
+}
+
+function showConnection() {
+  const dialog = document.createElement("dialog");
+  dialog.className = "connection";
+  dialog.setAttribute("aria-labelledby", "connection-title");
+  dialog.innerHTML = `
+    <header><h2 id="connection-title">Find a connection</h2><button aria-label="Close connection">Close</button></header>
+    <div class="pair">
+      <div><label>From<input type="search" placeholder="Filter names" id="filter-from"></label><select aria-label="From person" id="path-from"></select></div>
+      <button id="swap-path" aria-label="Swap people">⇄</button>
+      <div><label>To<input type="search" placeholder="Filter names" id="filter-to"></label><select aria-label="To person" id="path-to"></select></div>
+    </div>
+    <label><input type="checkbox" id="path-hypotheses"> Include hypotheses</label>
+    <p role="status"></p><ol></ol>`;
+  document.body.append(dialog);
+  const from = $("#path-from"), to = $("#path-to"), include = $("#path-hypotheses");
+  include.checked = state.hypotheses;
+  const people = [...P.values()].sort((a, b) => a.name.localeCompare(b.name));
+  const labels = people.map(p => p.name + " · " + (p.private ? p.branch : lifesp(p)));
+  const counts = new Map();
+  for (const label of labels) counts.set(label, (counts.get(label) || 0) + 1);
+  const filters = [$("#filter-from"), $("#filter-to")];
+  function populate(select, query = "") {
+    const terms = slug(query).split(" ");
+    select.replaceChildren(new Option("Choose a person", ""));
+    people.forEach((p, i) => {
+      const searchable = slug([labels[i], p.branch, ...(p.aliases || [])].join(" "));
+      if (!terms.every(term => searchable.includes(term))) return;
+      const suffix = counts.get(labels[i]) > 1 ? " · " + p.id : "";
+      select.add(new Option(labels[i] + suffix, p.id));
+    });
+    if (select.length === 1) select.options[0].text = "No matches";
+    if (select.length === 2) select.selectedIndex = 1;
+  }
+  [from, to].forEach((select, i) => {
+    populate(select);
+    filters[i].oninput = () => {
+      populate(select, filters[i].value);
+      draw();
+    };
+  });
+  from.value = state.focus;
+  if (state.selected && state.selected !== state.focus) to.value = state.selected;
+  const status = dialog.querySelector("[role=status]"), list = dialog.querySelector("ol");
+  function draw() {
+    list.replaceChildren();
+    if (!from.value || !to.value) {
+      status.textContent = "Choose two people to trace their shortest recorded connection.";
+      return;
+    }
+    const path = connectionPath(from.value, to.value, include.checked);
+    if (!path) {
+      status.textContent = !include.checked && connectionPath(from.value, to.value, true)
+        ? "Only a provisional path exists. Turn on Include hypotheses to see it."
+        : "No connection is recorded between these people.";
+      return;
+    }
+    const uncertain = path.filter(step => step.status !== "supported").length;
+    status.textContent = path.length
+      ? `Shortest path · ${path.length} ${path.length === 1 ? "link" : "links"} · ${uncertain ? uncertain + " provisional" : "All links supported"}`
+      : "These selections are the same person.";
+    for (const step of [{ id: from.value }, ...path]) {
+      const person = P.get(step.id);
+      const item = document.createElement("li");
+      item.style.setProperty("--branch", color(person.branch));
+      const connector = step.relation ? `<div class="path-edge ${step.status}">
+        ↓ ${step.relation} of the person above ${chip(step.status)}
+        ${step.note ? `<small>${esc(step.note)}</small>` : ""}</div>` : "";
+      item.innerHTML = connector + `<button><strong>${esc(person.name)}</strong>
+        <small>${esc(person.private ? "Recent generation" : lifesp(person))} · ${esc(person.branch)}</small></button>`;
+      item.querySelector("button").onclick = () => {
+        dialog.close();
+        showPerson(person.id, $("#connect"));
+      };
+      list.append(item);
+    }
+  }
+  dialog.onchange = draw;
+  $("#swap-path").onclick = () => {
+    const reversed = [to.value, from.value];
+    filters.forEach(input => { input.value = ""; });
+    populate(from);
+    populate(to);
+    [from.value, to.value] = reversed;
+    draw();
+  };
+  dialog.querySelector("header button").onclick = () => dialog.close();
+  dialog.onclose = () => dialog.remove();
+  draw();
+  dialog.showModal();
+  filters[1].focus();
+}
+
 function treeNode(id, level, path = []) {
   const p = P.get(id),
     rels = (state.direction === "ancestors" ? parents : children)
@@ -578,6 +694,7 @@ function renderTree() {
   const p = P.get(state.focus);
   const historical = data.people.filter((x) => !x.private).length;
   const actions = `<div class="tree-actions">
+    <button id="connect">Find connection</button>
     ${localMode ? "" : '<button id="copy-tree">Copy link</button>'}
     <button class="primary" id="export-tree" title="Download the full tree at this generation depth">Save PNG</button>
   </div>`;
@@ -609,6 +726,7 @@ function renderTree() {
         <label>
           Generations
           <select id="depth">
+            <option value="all" ${state.depth === Infinity ? "selected" : ""}>Unlimited</option>
             ${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((n) => `<option ${n === state.depth ? "selected" : ""}>${n}</option>`).join("")}
           </select>
         </label>
@@ -623,6 +741,7 @@ function renderTree() {
     </div><div class="tree-legend"><span><i class="line-sample"></i>Supported relationship</span><span><i class="line-sample dashed"></i>Tentative relationship</span><span><strong style="color:var(--rust)">!</strong> Conflicting record</span><span><strong style="color:var(--rust)">?</strong> Working lead</span></div><div class="tree-viewport" id="tree-viewport" tabindex="0" aria-label="Family tree, scroll to explore"><div class="tree-inner"><div class="tree-scale">${treeNode(p.id, 0)}</div></div></div><div class="tree-footer"><span id="tree-count"></span><span>Drag or scroll to explore. <button id="center-tree">Find starting person</button></span></div>`;
   const v = $("#tree-viewport"),
     scale = $(".tree-scale");
+  $("#connect").onclick = showConnection;
   const optionsToggle = $("#tree-options-toggle");
   optionsToggle.onclick = () => {
     treeOptionsOpen = !treeOptionsOpen;
@@ -716,7 +835,7 @@ function renderTree() {
         : slug(p.name).trim().replaceAll(" ", "-").slice(0, 72) || "family";
       await saveTreePng(
         scale,
-        name + "-" + state.direction + "-" + state.depth + ".png",
+        name + "-" + state.direction + "-" + (state.depth === Infinity ? "all" : state.depth) + ".png",
       );
     } catch {
       notice("Could not create this PNG. Try fewer generations.");
@@ -726,7 +845,7 @@ function renderTree() {
   };
   $("#branch-select").onchange = (e) => focus(e.target.value);
   $("#depth").onchange = (e) => {
-    state.depth = +e.target.value;
+    state.depth = e.target.value === "all" ? Infinity : +e.target.value;
     state.pan = "";
     rememberControls();
     renderTree();
@@ -1379,6 +1498,7 @@ $("#global-search").addEventListener("keydown", (e) => {
   if (e.key === "Escape") $("#suggestions").hidden = true;
 });
 document.addEventListener("keydown", (e) => {
+  if ($("dialog.connection[open]")) return;
   if (e.key === "Tab" && inspector.hasAttribute("aria-modal")) {
     const stops = Array.from(
       inspector.querySelectorAll("button, a[href], summary"),

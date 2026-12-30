@@ -1677,3 +1677,54 @@ tbody tr:hover {
 .png-tree .offspring {
   padding-left: 44px;
 }
+
+dialog.connection {
+  width: min(620px, 95vw);
+  max-height: 88dvh;
+  border: 1px solid #d6ded3;
+  border-radius: 18px;
+  background: #fafaf6;
+  color: var(--ink);
+  padding: clamp(14px, 3vw, 26px);
+  box-shadow: 0 22px 72px #12291c35;
+  overscroll-behavior: contain;
+}
+.connection::backdrop { background: #142b22a1; }
+.connection header, .connection .pair {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+.connection h2 { margin: 0; font-size: 23px; }
+.connection .pair { align-items: end; }
+.connection .pair > div { min-width: 0; flex: 1; }
+.connection input[type=search], .connection select { width: 100%; display: block; margin-top: 6px; }
+.connection label, .connection [role=status] { font-size: 14px; }
+.connection ol { list-style: none; margin: 0; padding: 0; }
+.connection li button {
+  width: 100%;
+  display: block;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  border-left: 5px solid var(--branch);
+  padding: 12px 15px;
+}
+.connection small { display: block; margin-top: 4px; color: #526157; font-weight: 400; }
+.path-edge {
+  margin-left: 20px;
+  padding: 10px 14px;
+  border-left: 2px solid #52755f;
+  font-size: 14px;
+}
+.path-edge:not(.supported) { border-left: 2px dashed #ab742a; }
+.path-edge .chip { margin-left: 5px; }
+@media (max-width: 630px) {
+  .connection .pair { display: grid; grid-template-columns: minmax(0, 1fr) auto; }
+  .connection .pair > div { grid-column: 1; }
+  #swap-path { grid-row: 1 / 3; grid-column: 2; align-self: center; }
+  .tree-tools { max-width: 100%; }
+  .tree-actions { flex-wrap: wrap; }
+}

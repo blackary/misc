@@ -133,3 +133,16 @@ The public validator requires connected people, so add new people and their
 relationships together in the dataset before using the helper for refinements.
 The helper leaves dates and research checkpoints alone. The editor schema
 is in `tree.schema.json`. Run all release checks after any change.
+
+## Exploring connections
+
+Select **Unlimited** under Generations to follow all recorded generations in
+either direction. Shared tree URLs use `depth=all`. The active hypothesis
+filter still applies. Separate paths to a shared ancestor remain visible.
+
+**Find connection** starts from the current tree root. Filter either selector
+by name, alias, branch or year. The diagram shows a shortest path through
+parent, child and spouse links, reading from top to bottom. Each label describes
+the next person's relationship to the person above. Switch off hypotheses to
+search again using supported links only. A path through a spouse is not evidence
+of biological descent. Select any card to open its record.

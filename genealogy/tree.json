@@ -2925,14 +2925,15 @@
       "birth": "1924-12-22",
       "death": "1950-08-25",
       "place": "Elkhart County, Indiana and Chicago, Illinois",
-      "notes": "The marriage and death years come from Lois’s obituary. The family profiles give the exact dates and place the wedding in Flora. John died in Chicago at 25, one week after their third anniversary. Reported burial in Oak Hill Cemetery, Plymouth, Indiana. The 1947 license gives his exact birth date and Elkhart birthplace.",
+      "notes": "The marriage and death years come from Lois’s obituary. The family profiles give the exact dates and place the wedding in Flora. John died in Chicago at 25, one week after their third anniversary. Reported burial in Oak Hill Cemetery, Plymouth, Indiana. The 1947 license gives his exact birth date and Elkhart birthplace. The Cook County index names Annette Seneker but gives a conflicting Pennsylvania death place. Verify the Chicago account against the certificate.",
       "sources": [
         "lois-long-obit",
         "slack-candidate",
         "slack-candidate-census",
         "fs-lts6-ndv",
         "fs-gstj-96q",
-        "fs-xxvc-53k"
+        "fs-xxvc-53k",
+        "fs-q23w-q38b"
       ],
       "status": "supported",
       "private": false,
@@ -3635,15 +3636,17 @@
       "birth": "1899-01-21",
       "death": "1991-02-01",
       "place": "",
-      "notes": "John’s compiled profile names Lura Annette as mother. The 1950 Marshall County household gives her name as Annette L. The license index reads Annette Lura Seanber. Check the original surname.",
+      "notes": "John’s compiled profile names Lura Annette as mother. The 1950 Marshall County household gives her name as Annette L. The license index reads Annette Lura Seanber. Check the original surname. The Cook County death index spells her surname Seneker.",
       "sources": [
         "fs-lts6-ndv",
         "slack-candidate",
         "fs-lv6z-j9m",
         "slack-candidate-census",
-        "fs-xxvc-53k"
+        "fs-xxvc-53k",
+        "fs-q23w-q38b",
+        "fs-msw9-7t2"
       ],
-      "status": "tentative",
+      "status": "supported",
       "private": false,
       "aliases": [
         "Annette Slack",
@@ -3696,11 +3699,13 @@
       "birth": "1869-05-06",
       "death": "1901-09-13",
       "place": "",
-      "notes": "Listed as a parent of Lura Annette Seneker in the linked family profile.",
+      "notes": "Listed as a parent of Lura Annette Seneker in the linked family profile. The Virginia birth record agrees with his birth month and state in the 1900 census.",
       "sources": [
-        "fs-lv6z-j9m"
+        "fs-lv6z-j9m",
+        "fs-msw9-7t2",
+        "fs-6k15-j1v4"
       ],
-      "status": "tentative",
+      "status": "supported",
       "private": false,
       "aliases": []
     },
@@ -3711,9 +3716,10 @@
       "birth": "1870-01-20",
       "death": "1954-10-26",
       "place": "",
-      "notes": "Listed as a parent of Lura Annette Seneker in the linked family profile.",
+      "notes": "Listed as a parent of Lura Annette Seneker in the linked family profile. Indexed as Lura A. Seneker in 1900.",
       "sources": [
-        "fs-lv6z-j9m"
+        "fs-lv6z-j9m",
+        "fs-msw9-7t2"
       ],
       "status": "tentative",
       "private": false,
@@ -3849,13 +3855,16 @@
       "birth": "1838-03-27",
       "death": "1876-02-02",
       "place": "",
-      "notes": "Listed as a parent of Frank C. Sanderson in the linked family profile. Buried at Camden Cemetery in 1876. The 1880 household attached to her profile requires a different identification.",
+      "notes": "Listed as a parent of Frank C. Sanderson in the linked family profile. Buried at Camden Cemetery in 1876. The 1880 household attached to her profile requires a different identification. Mary’s reported birthplace changes between the proposed households.",
       "sources": [
         "fs-mh1d-1m9",
         "fs-fcx5-22f",
         "fs-mxx3-v53",
         "fs-xxvm-fjs",
-        "fs-qvv8-g53w"
+        "fs-qvv8-g53w",
+        "fs-mhjj-cgr",
+        "fs-m4fl-132",
+        "fs-xxvm-d5v"
       ],
       "status": "supported",
       "private": false,
@@ -4540,10 +4549,11 @@
       "birth": "1848-04-11",
       "death": "1937-04-22",
       "place": "",
-      "notes": "Listed as a parent of Mariah Keesling in the linked family profile.",
+      "notes": "Listed as a parent of Mariah Keesling in the linked family profile. The 1860 index lists Maria, eleven, in the Wayne Township household.",
       "sources": [
         "fs-k2ck-whp",
-        "fs-k8mw-ffl"
+        "fs-k8mw-ffl",
+        "fs-m4nm-xjz"
       ],
       "status": "tentative",
       "private": false,
@@ -4592,9 +4602,12 @@
       "birth": "1811",
       "death": "1874-01-01",
       "place": "",
-      "notes": "Listed as a parent of Mariah C. Olinger in the linked family profile.",
+      "notes": "Listed as a parent of Mariah C. Olinger in the linked family profile. The Ohio entry names the groom as Philip Caroll. A record connecting the surnames is needed.",
       "sources": [
-        "fs-k8mw-ffl"
+        "fs-k8mw-ffl",
+        "fs-mhjj-vwn",
+        "fs-m4nm-xjz",
+        "fs-xzct-hls"
       ],
       "status": "tentative",
       "private": false,
@@ -4607,9 +4620,12 @@
       "birth": "1815",
       "death": "1879-05-24",
       "place": "",
-      "notes": "Listed as a parent of Mariah C. Olinger in the linked family profile.",
+      "notes": "Listed as a parent of Mariah C. Olinger in the linked family profile. The Ohio entry names the groom as Philip Caroll. A record connecting the surnames is needed.",
       "sources": [
-        "fs-k8mw-ffl"
+        "fs-k8mw-ffl",
+        "fs-mhjj-vwn",
+        "fs-m4nm-xjz",
+        "fs-xzct-hls"
       ],
       "status": "tentative",
       "private": false,
@@ -7261,6 +7277,141 @@
         "fs-qv27-kkr1"
       ],
       "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "samuel-calhoun-mitchell",
+      "name": "Samuel Calhoun Mitchell",
+      "branch": "Sanderson / Ward / Long",
+      "birth": "1806-04-20",
+      "death": "1862-08-06",
+      "place": "",
+      "notes": "The cemetery dates fit the 1850 Samuel C. Mitchell. The 1860 birthplace differs.",
+      "sources": [
+        "fs-mhjj-cgr",
+        "fs-m4fl-132",
+        "fs-xxvm-d5v",
+        "fs-qvv3-ydmv"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "polly-p-mitchell",
+      "name": "Polly P. Mitchell",
+      "branch": "Sanderson / Ward / Long",
+      "birth": "c. 1804",
+      "death": "",
+      "place": "",
+      "notes": "Age 46 in 1850. The attached Davis and Greggory entries name other husbands. Maiden name unverified.",
+      "sources": [
+        "fs-mhjj-cgr",
+        "fs-xf92-2t5",
+        "fs-f8bd-g4y"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "james-elias-seneker",
+      "name": "James Elias Seneker",
+      "branch": "Slack / Seneker",
+      "birth": "c. 1829",
+      "death": "",
+      "place": "",
+      "notes": "Age 21 in 1850, but 33 in 1866. Birthplace differs as well.",
+      "sources": [
+        "fs-6k15-j1v4",
+        "fs-xr7s-r8q",
+        "fs-68fd-9fsh",
+        "fs-mc6m-tzw"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "sarah-elizabeth-coyner",
+      "name": "Sarah Elizabeth Coyner",
+      "branch": "Slack / Seneker",
+      "birth": "c. 1847",
+      "death": "",
+      "place": "",
+      "notes": "The 1866 indexes report ages 18 and 22.",
+      "sources": [
+        "fs-6k15-j1v4",
+        "fs-xr7s-r8q",
+        "fs-68fd-9fsh",
+        "fs-m88g-ltq"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "john-seneker-elder",
+      "name": "John Seneker",
+      "branch": "Slack / Seneker",
+      "birth": "c. 1800",
+      "death": "",
+      "place": "",
+      "notes": "Indexed as Sineker at his son’s marriage.",
+      "sources": [
+        "fs-xr7s-r8q",
+        "fs-mc6m-tzw"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "frances-acres",
+      "name": "Frances Acres",
+      "branch": "Slack / Seneker",
+      "birth": "c. 1805",
+      "death": "",
+      "place": "",
+      "notes": "Maiden name as indexed in the Virginia marriage.",
+      "sources": [
+        "fs-xr7s-r8q",
+        "fs-mc6m-tzw"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "martin-coyner",
+      "name": "Martin Coyner",
+      "branch": "Slack / Seneker",
+      "birth": "c. 1804",
+      "death": "",
+      "place": "",
+      "notes": "Indexed as Koiner in 1850.",
+      "sources": [
+        "fs-xr7s-r8q",
+        "fs-m88g-ltq"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "anne-eckle",
+      "name": "Anne Eckle",
+      "branch": "Slack / Seneker",
+      "birth": "c. 1804",
+      "death": "",
+      "place": "",
+      "notes": "Indexed as Ann Koiner in 1850. Verify the Eckle spelling.",
+      "sources": [
+        "fs-xr7s-r8q",
+        "fs-m88g-ltq"
+      ],
+      "status": "supported",
       "private": false,
       "aliases": []
     }
@@ -10599,13 +10750,14 @@
       "from": "lura-seneker",
       "to": "john-gordon-slack",
       "type": "parent",
-      "status": "tentative",
+      "status": "supported",
       "sources": [
         "fs-lts6-ndv",
         "slack-candidate",
-        "fs-xxvc-53k"
+        "fs-xxvc-53k",
+        "fs-q23w-q38b"
       ],
-      "note": "Annette Lura Seanber in the index. Compare the original spelling with Seneker."
+      "note": "The death entry resolves the earlier Seanber transcription and matches the groom’s birth date and place."
     },
     {
       "from": "william-h-slack",
@@ -10633,21 +10785,23 @@
       "from": "john-seneker",
       "to": "lura-seneker",
       "type": "parent",
-      "status": "tentative",
+      "status": "supported",
       "sources": [
-        "fs-lv6z-j9m"
+        "fs-lv6z-j9m",
+        "fs-msw9-7t2"
       ],
-      "note": "Proposed by the compiled pedigree."
+      "note": "Named as a parent in the 1900 household."
     },
     {
       "from": "laura-woodcock",
       "to": "lura-seneker",
       "type": "parent",
-      "status": "tentative",
+      "status": "supported",
       "sources": [
-        "fs-lv6z-j9m"
+        "fs-lv6z-j9m",
+        "fs-msw9-7t2"
       ],
-      "note": "Proposed by the compiled pedigree."
+      "note": "Named as a parent in the 1900 household."
     },
     {
       "from": "arthur-slack",
@@ -11347,9 +11501,11 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "fs-k8mw-ffl"
+        "fs-k8mw-ffl",
+        "fs-mhjj-vwn",
+        "fs-m4nm-xjz"
       ],
-      "note": "Proposed by the compiled pedigree."
+      "note": "Maria, eleven, appears in the 1860 return. Neither household states kinship."
     },
     {
       "from": "anna-feltenberger",
@@ -11357,9 +11513,11 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "fs-k8mw-ffl"
+        "fs-k8mw-ffl",
+        "fs-mhjj-vwn",
+        "fs-m4nm-xjz"
       ],
-      "note": "Proposed by the compiled pedigree."
+      "note": "Maria, eleven, appears in the 1860 return. Neither household states kinship."
     },
     {
       "from": "andrew-j-cole",
@@ -13947,6 +14105,106 @@
       ],
       "note": "Jane married Alexander before David’s birth and died before the 1850 census. Anna appears on a later license.",
       "status": "tentative"
+    },
+    {
+      "from": "samuel-calhoun-mitchell",
+      "to": "mary-ann-mitchell",
+      "type": "parent",
+      "sources": [
+        "fs-mhjj-cgr",
+        "fs-m4fl-132",
+        "fs-xxvm-d5v"
+      ],
+      "note": "The initials and ages fit, but the two returns do not state parentage.",
+      "status": "tentative"
+    },
+    {
+      "from": "polly-p-mitchell",
+      "to": "mary-ann-mitchell",
+      "type": "parent",
+      "sources": [
+        "fs-mhjj-cgr",
+        "fs-m4fl-132"
+      ],
+      "note": "Polly is in the proposed 1850 household. Elisabeth appears in 1860.",
+      "status": "tentative"
+    },
+    {
+      "from": "james-elias-seneker",
+      "to": "john-seneker",
+      "type": "parent",
+      "sources": [
+        "fs-6k15-j1v4",
+        "fs-xr7s-r8q"
+      ],
+      "note": "Birth register initials match the Virginia couple married in 1866.",
+      "status": "supported"
+    },
+    {
+      "from": "sarah-elizabeth-coyner",
+      "to": "john-seneker",
+      "type": "parent",
+      "sources": [
+        "fs-6k15-j1v4",
+        "fs-xr7s-r8q"
+      ],
+      "note": "Birth register initials match the Virginia couple married in 1866.",
+      "status": "supported"
+    },
+    {
+      "from": "john-seneker-elder",
+      "to": "james-elias-seneker",
+      "type": "parent",
+      "sources": [
+        "fs-xr7s-r8q",
+        "fs-mc6m-tzw"
+      ],
+      "note": "The 1866 marriage names the parent. The earlier household corroborates the given name.",
+      "status": "supported"
+    },
+    {
+      "from": "frances-acres",
+      "to": "james-elias-seneker",
+      "type": "parent",
+      "sources": [
+        "fs-xr7s-r8q",
+        "fs-mc6m-tzw"
+      ],
+      "note": "The 1866 marriage names the parent. The earlier household corroborates the given name.",
+      "status": "supported"
+    },
+    {
+      "from": "martin-coyner",
+      "to": "sarah-elizabeth-coyner",
+      "type": "parent",
+      "sources": [
+        "fs-xr7s-r8q",
+        "fs-m88g-ltq"
+      ],
+      "note": "The 1866 marriage names the parent. The earlier household corroborates the given name.",
+      "status": "supported"
+    },
+    {
+      "from": "anne-eckle",
+      "to": "sarah-elizabeth-coyner",
+      "type": "parent",
+      "sources": [
+        "fs-xr7s-r8q",
+        "fs-m88g-ltq"
+      ],
+      "note": "The 1866 marriage names the parent. The earlier household corroborates the given name.",
+      "status": "supported"
+    },
+    {
+      "from": "james-elias-seneker",
+      "to": "sarah-elizabeth-coyner",
+      "type": "spouse",
+      "sources": [
+        "fs-xr7s-r8q",
+        "fs-68fd-9fsh"
+      ],
+      "note": "Married 12 September 1866 in Augusta County, Virginia.",
+      "status": "supported"
     }
   ],
   "sources": [
@@ -16709,6 +16967,118 @@
       "detail": "Alexander Sandersen and Anna Wilsen, Carroll County, Indiana, 20 August 1849.",
       "kind": "Marriage index",
       "url": "https://www.familysearch.org/ark:/61903/1:1:XXVM-HXH"
+    },
+    {
+      "id": "fs-mhjj-cgr",
+      "title": "FamilySearch · 1850 Mitchell census · MHJJ-CGR",
+      "detail": "Liberty Township, Hendricks County. Mary Ann, 12, with Samuel C. and Polly P.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MHJJ-CGR"
+    },
+    {
+      "id": "fs-m4fl-132",
+      "title": "FamilySearch · 1860 Mitchell census · M4FL-132",
+      "detail": "Carroll County. Mary A., 21, with S. C. and Elisabeth. Ohio birthplace conflicts with 1850.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M4FL-132"
+    },
+    {
+      "id": "fs-xxvm-d5v",
+      "title": "FamilySearch · Robinson license · XXVM-D5V",
+      "detail": "Samuel C. Mitchell and Elizabeth Robinson, Carroll County, 11 November 1856.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XXVM-D5V"
+    },
+    {
+      "id": "fs-qvv3-ydmv",
+      "title": "FamilySearch · Samuel’s burial · QVV3-YDMV",
+      "detail": "Clayton East Cemetery, Rev. Samuel Calhoun Mitchell, 20 April 1806 to 6 August 1862.",
+      "kind": "Find a Grave Index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QVV3-YDMV"
+    },
+    {
+      "id": "fs-xf92-2t5",
+      "title": "FamilySearch · Davis marriage comparison · XF92-2T5",
+      "detail": "Polly P Davis married Ambrose J Gregory, Surry County, North Carolina, 1818.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XF92-2T5"
+    },
+    {
+      "id": "fs-f8bd-g4y",
+      "title": "FamilySearch · Greggory marriage comparison · F8BD-G4Y",
+      "detail": "Mary Greggory married Hugh Booth in Surry County in 1821.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:F8BD-G4Y"
+    },
+    {
+      "id": "fs-mhjj-vwn",
+      "title": "FamilySearch · 1850 Olinger census · MHJJ-VWN",
+      "detail": "Harrison Township, Henry County, Indiana. Philip C. and Mariah with Squire, Betsy and Lavina.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MHJJ-VWN"
+    },
+    {
+      "id": "fs-m4nm-xjz",
+      "title": "FamilySearch · 1860 Olinger census · M4NM-XJZ",
+      "detail": "Wayne Township, Henry County. Philip E., Maria and younger Maria, age eleven.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M4NM-XJZ"
+    },
+    {
+      "id": "fs-xzct-hls",
+      "title": "FamilySearch · Caroll marriage candidate · XZCT-HLS",
+      "detail": "Harrison County, Ohio, 1832. Philip Caroll and Maria Feltebarger. The groom’s identity is unresolved.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XZCT-HLS"
+    },
+    {
+      "id": "fs-q23w-q38b",
+      "title": "FamilySearch · John Slack death · Q23W-Q38B",
+      "detail": "Cook County index. Mother Annette Seneker. The normalized Pennsylvania death place needs checking against the certificate.",
+      "kind": "Vital record index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q23W-Q38B"
+    },
+    {
+      "id": "fs-msw9-7t2",
+      "title": "FamilySearch · 1900 Seneker census · MSW9-7T2",
+      "detail": "Fulton County, Illinois. Daughter Lura A., born January 1899. John, born May 1869 in Virginia, and Lura A. are the named parents.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MSW9-7T2"
+    },
+    {
+      "id": "fs-6k15-j1v4",
+      "title": "FamilySearch · John Martin birth · 6K15-J1V4",
+      "detail": "Augusta County, Virginia, May 1869. Parents J. E. Senaker and Sarah E. Senaker.",
+      "kind": "Vital record index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6K15-J1V4"
+    },
+    {
+      "id": "fs-xr7s-r8q",
+      "title": "FamilySearch · Seneker marriage · XR7S-R8Q",
+      "detail": "Augusta County, 12 September 1866. James Elias Sineker and Sarah Elizabeth Coyner. Both sets of parents named.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XR7S-R8Q"
+    },
+    {
+      "id": "fs-68fd-9fsh",
+      "title": "FamilySearch · Waynesboro marriage · 68FD-9FSH",
+      "detail": "Second transcription of the 1866 event. The bride’s age is 22 instead of 18 and her surname is indexed as Cozner.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:68FD-9FSH"
+    },
+    {
+      "id": "fs-mc6m-tzw",
+      "title": "FamilySearch · 1850 Seneker census · MC6M-TZW",
+      "detail": "Sullivan County, Tennessee. James, 21, with John, 50, and Frances, 45.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MC6M-TZW"
+    },
+    {
+      "id": "fs-m88g-ltq",
+      "title": "FamilySearch · 1850 Koiner census · M88G-LTQ",
+      "detail": "Augusta County, Virginia. Sarah, three, with Martin and Ann, both 46.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M88G-LTQ"
     }
   ],
   "events": [
@@ -18202,6 +18572,22 @@
       ],
       "kind": "Census",
       "note": "Thomas and Mary with Carrie, Frank and John in Carroll County."
+    },
+    {
+      "year": 1866,
+      "date": "1866-09-12",
+      "title": "James Elias Seneker marries Sarah Elizabeth Coyner",
+      "people": [
+        "james-elias-seneker",
+        "sarah-elizabeth-coyner"
+      ],
+      "place": "Augusta County, Virginia",
+      "sources": [
+        "fs-xr7s-r8q",
+        "fs-68fd-9fsh"
+      ],
+      "kind": "Marriage",
+      "note": "The marriage index names all four parents."
     }
   ],
   "issues": [
@@ -18742,8 +19128,8 @@
         "lura-seneker",
         "david-slack-long"
       ],
-      "detail": "The 1947 license matches both spouses, both birthdays and the Flora location. It names Arthur Ray Slack and indexes the mother as Annette Lura Seanber.",
-      "next": "Verify the mother’s surname on the original image independently of the groom’s identity.",
+      "detail": "The 1947 license matches both spouses, both birthdays and the Flora location. It names Arthur Ray Slack and indexes the mother as Annette Lura Seanber. The Cook County death entry confirms Annette Seneker.",
+      "next": "Check the death certificate for the correct place of death.",
       "sources": [
         "lois-long-obit",
         "slack-candidate",
@@ -18751,7 +19137,8 @@
         "fs-lts6-ndv",
         "fs-gstj-96q",
         "fs-gstn-1rl",
-        "fs-xxvc-53k"
+        "fs-xxvc-53k",
+        "fs-q23w-q38b"
       ],
       "status": "resolved"
     },

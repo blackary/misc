@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Blackwood family atlas",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "description": "Historical family research, with evidence and working hypotheses distinguished.",
   "people": [
     {
@@ -16453,6 +16453,27 @@
       "detail": "Harrison Township, Henry County, Indiana, household 194. Andrew, Mahala and Jacob, seven, appear together.",
       "kind": "Census",
       "url": "https://www.familysearch.org/ark:/61903/1:1:MHJV-KQZ"
+    },
+    {
+      "id": "grissom-tippah-sc-census-candidate-1850",
+      "title": "1850 U.S. census · Tippah County, Mississippi, James Grissom candidate born in South Carolina",
+      "kind": "Census candidate",
+      "detail": "The index gives age 46 and a South Carolina birthplace. The household does not closely match the later Greene County group.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M4LN-YXC"
+    },
+    {
+      "id": "grissom-tippah-tn-census-candidate-1850",
+      "title": "1850 U.S. census · Tippah County, Mississippi, James Grissom candidate born in Tennessee",
+      "kind": "Census candidate",
+      "detail": "The index gives age 50 and a Tennessee birthplace. The household does not closely match the later Greene County group.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M4LN-D5H"
+    },
+    {
+      "id": "grissom-gibson-census-candidate-1850",
+      "title": "1850 U.S. census · Gibson County, Tennessee, James Grissom candidate",
+      "kind": "Census candidate",
+      "detail": "The index gives age 43 and a North Carolina birthplace. The census does not state relationships among household members.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MCDD-NYQ"
     }
   ],
   "events": [
@@ -18824,6 +18845,23 @@
         "fs-qp8x-kwnv"
       ],
       "status": "open"
+    },
+    {
+      "title": "Where were James Grissom and Elizabeth Blythe in 1850?",
+      "people": [
+        "james-grissom-virginia",
+        "elizabeth-blythe"
+      ],
+      "detail": "Three indexed James Grissom households offer comparisons with the 1860 Greene County, Missouri, household. The two Tippah County entries give South Carolina and Tennessee birthplaces, and the Gibson County entry gives North Carolina. The household comparisons leave the identification open.",
+      "next": "Compare the original 1850 census images, household members and neighbors against the 1838 marriage and 1860 census before assigning a household to this couple.",
+      "sources": [
+        "grissom-tippah-sc-census-candidate-1850",
+        "grissom-tippah-tn-census-candidate-1850",
+        "grissom-gibson-census-candidate-1850",
+        "grissom-blythe-marriage-1838",
+        "grissom-greene-census-1860"
+      ],
+      "status": "open"
     }
   ],
   "branches": [
@@ -18900,5 +18938,5 @@
       "root": "minnie-allen"
     }
   ],
-  "sourceModified": "2026-12-30T02:25:51.346Z"
+  "sourceModified": "2026-12-30T02:26:28.413Z"
 }

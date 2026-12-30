@@ -537,7 +537,7 @@ function showPerson(id, trigger) {
     ["Spouses", spouses.get(id)],
     ["Children", children.get(id)],
   ];
-  inspector.innerHTML = `<div class="inspector-top"><span class="eyebrow">Individual record</span>${!localMode && !p.private ? "<button data-copy>Share</button>" : ""}<button data-close aria-label="Close details">×</button></div><span style="color:${color(p.branch)};font-size:12px;font-weight:650">${esc(p.branch)}</span><h2>${esc(p.name)}</h2><div class="detail-years">${esc(lifesp(p))}</div>${p.place ? `<div class="detail-place">${esc(p.place)}</div>` : ""}<div style="margin-top:10px">${chip(p.private ? "private" : p.status)}</div>${p.aliases?.length ? `<p class="detail-place">Also: ${esc(p.aliases.join(", "))}</p>` : ""}<p class="profile-note">${esc(p.notes || "No additional biography recorded yet.")}</p><div class="profile-actions"><button class="primary" data-focus="${esc(id)}" data-direction="ancestors">Explore ancestors</button><button data-focus="${esc(id)}" data-direction="descendants">Descendants</button></div>${groups.map(([label, list]) => `<div class="section-label">${label} · ${list.length}</div>${list.length ? list.map((r) => `<button class="relation" data-person="${esc(r.id)}" title="${esc(r.note || evidence(r.status))}"><span>${esc(P.get(r.id).name)}${r.note ? `<small style="display:block;color:var(--muted);font-size:10px">${esc(r.note)}</small>` : ""}</span>${r.status !== "supported" ? chip(r.status) : `<span class="arrow">›</span>`}</button>`).join("") : "<p class='detail-place'>No records added.</p>"}`).join("")}<div class="section-label">Source notes</div>${sourcesHtml(p.sources)}${groups.some(([, list]) => list.length) ? `<details class="connection-sources"><summary>Relationship evidence</summary>${groups.flatMap(([label, list]) => list.map((r) => `<div class="source-link"><strong>${esc(P.get(r.id).name)}</strong> · ${esc(label)}<small>${esc(evidence(r.status))}${r.note ? " — " + esc(r.note) : ""}</small>${sourcesHtml(r.sources)}</div>`)).join("")}</details>` : ""}${
+  inspector.innerHTML = `<div class="inspector-top"><span class="eyebrow">Individual record</span>${!localMode && !p.private ? "<button data-copy aria-expanded='false'>Share<span aria-hidden='true'> ▾</span></button>" : ""}<button data-close aria-label="Close details">×</button></div><span style="color:${color(p.branch)};font-size:12px;font-weight:650">${esc(p.branch)}</span><h2>${esc(p.name)}</h2><div class="detail-years">${esc(lifesp(p))}</div>${p.place ? `<div class="detail-place">${esc(p.place)}</div>` : ""}<div style="margin-top:10px">${chip(p.private ? "private" : p.status)}</div>${p.aliases?.length ? `<p class="detail-place">Also: ${esc(p.aliases.join(", "))}</p>` : ""}<p class="profile-note">${esc(p.notes || "No additional biography recorded yet.")}</p><div class="profile-actions"><button class="primary" data-focus="${esc(id)}" data-direction="ancestors">Explore ancestors</button><button data-focus="${esc(id)}" data-direction="descendants">Descendants</button></div>${groups.map(([label, list]) => `<div class="section-label">${label} · ${list.length}</div>${list.length ? list.map((r) => `<button class="relation" data-person="${esc(r.id)}" title="${esc(r.note || evidence(r.status))}"><span>${esc(P.get(r.id).name)}${r.note ? `<small style="display:block;color:var(--muted);font-size:10px">${esc(r.note)}</small>` : ""}</span>${r.status !== "supported" ? chip(r.status) : `<span class="arrow">›</span>`}</button>`).join("") : "<p class='detail-place'>No records added.</p>"}`).join("")}<div class="section-label">Source notes</div>${sourcesHtml(p.sources)}${groups.some(([, list]) => list.length) ? `<details class="connection-sources"><summary>Relationship evidence</summary>${groups.flatMap(([label, list]) => list.map((r) => `<div class="source-link"><strong>${esc(P.get(r.id).name)}</strong> · ${esc(label)}<small>${esc(evidence(r.status))}${r.note ? " — " + esc(r.note) : ""}</small>${sourcesHtml(r.sources)}</div>`)).join("")}</details>` : ""}${
     data.issues.some((i) => i.people.includes(id))
       ? `<div class="section-label">Research questions</div>${data.issues
           .filter((i) => i.people.includes(id))
@@ -583,6 +583,99 @@ function connectionPath(start, end, hypotheses) {
   return null;
 }
 
+// Lay out the selected path by generation, with other recorded parents in
+// context. A co-parent edge does not imply a marriage.
+function drawKinship(map, steps, hypotheses, list) {
+  const rows = new Map(), nodes = new Map(), edges = [];
+  function add(id, level, order, index) {
+    const node = { id, level, order, index };
+    nodes.set(id, node);
+    if (!rows.has(level)) rows.set(level, []);
+    rows.get(level).push(node);
+    return node;
+  }
+  let level = 0;
+  steps.forEach((step, i) => {
+    if (step.relation === "Parent") level--;
+    if (step.relation === "Child") level++;
+    add(step.id, level, i, i);
+    if (i) edges.push(step);
+  });
+  for (const step of steps.slice(1)) {
+    if (step.type !== "parent") continue;
+    const parent = nodes.get(step.from), child = nodes.get(step.to);
+    for (const other of parents.get(child.id)) {
+      if (other.id === parent.id || (!hypotheses && other.status !== "supported")) continue;
+      if (!nodes.has(other.id))
+        add(other.id, parent.level, parent.order + (parent.order < child.order ? -0.5 : 0.5));
+      const relative = nodes.get(other.id);
+      if (relative.level === parent.level && relative.index === undefined)
+        edges.push({ ...other, context: true });
+    }
+  }
+  const canvas = document.createElement("div");
+  canvas.className = "kinship";
+  map.append(canvas);
+  const generations = [...rows.keys()].sort((a, b) => a - b);
+  const columns = Math.max(...generations.map(g => rows.get(g).length));
+  canvas.style.minWidth = (columns * 132) + "px";
+  for (const g of generations) {
+    const row = document.createElement("div");
+    row.className = "kin-row";
+    canvas.append(row);
+    for (const n of rows.get(g).sort((a, b) => a.order - b.order)) {
+      const p = P.get(n.id);
+      const el = document.createElement(n.index == null ? "div" : "button");
+      const endpoint = n.index === 0 || n.index === steps.length - 1;
+      el.className = "kin-person " + (n.index == null ? "kin-context" : "path-stop");
+      if (endpoint) el.classList.add("kin-end");
+      const dates = p.private ? "Recent generation" : [yr(p.birth) || "?", yr(p.death) || "?"].join("–");
+      el.innerHTML = `<strong>${esc(p.name)}</strong><span>${esc(dates)}</span>`;
+      if (n.index != null) {
+        el.onclick = () => {
+          const item = list.children[n.index];
+          item.scrollIntoView({ block: "center" });
+          item.querySelector("button").focus({ preventScroll: true });
+        };
+      }
+      n.el = el;
+      row.append(el);
+    }
+  }
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  svg.setAttribute("aria-hidden", "true");
+  canvas.prepend(svg);
+  function connect() {
+    svg.replaceChildren();
+    const origin = canvas.getBoundingClientRect();
+    for (const n of nodes.values()) {
+      const box = n.el.getBoundingClientRect();
+      n.x = box.left - origin.left + box.width / 2;
+      n.y = box.top - origin.top + box.height / 2;
+      n.top = box.top - origin.top;
+      n.bottom = box.bottom - origin.top;
+      n.half = box.width / 2;
+    }
+    for (const edge of edges) {
+      let a = nodes.get(edge.from), b = nodes.get(edge.to);
+      const line = document.createElementNS(svg.namespaceURI, "path");
+      const spouse = edge.type === "spouse";
+      if (spouse && a.x > b.x) [a, b] = [b, a];
+      const mid = (a.bottom + b.top) / 2;
+      const d = spouse
+        ? `M${a.x+a.half},${a.y-2} H${b.x-b.half} M${a.x+a.half},${a.y+2} H${b.x-b.half}`
+        : `M${a.x},${a.bottom} V${mid} H${b.x} V${b.top}`;
+      line.setAttribute("d", d);
+      line.setAttribute("class", (edge.context ? "context " : "") + edge.status);
+      svg.append(line);
+    }
+  }
+  const observer = new ResizeObserver(connect);
+  observer.observe(canvas);
+  connect();
+  return () => observer.disconnect();
+}
+
 function showConnection() {
   const dialog = document.createElement("dialog");
   dialog.className = "connection";
@@ -598,6 +691,7 @@ function showConnection() {
     <p role="status"></p>
     <section class="path-overview" hidden>
       <div class="path-map" aria-label="Connection diagram"></div>
+      <small class="kin-key">Parents above children · Double lines join spouses · Dashed lines are provisional · Gray names show other parents</small>
       <h3>Relationship details</h3>
     </section><ol></ol>`;
   document.body.append(dialog);
@@ -645,7 +739,9 @@ function showConnection() {
   const status = dialog.querySelector("[role=status]"), list = dialog.querySelector("ol");
   const overview = dialog.querySelector(".path-overview");
   const diagram = dialog.querySelector(".path-map");
+  let disconnect;
   function draw() {
+    disconnect?.();
     overview.hidden = true;
     diagram.replaceChildren();
     list.replaceChildren();
@@ -666,7 +762,7 @@ function showConnection() {
       : "These selections are the same person.";
     overview.hidden = false;
     const steps = [{ id: from.value }, ...path];
-    for (const [index, step] of steps.entries()) {
+    for (const step of steps) {
       const person = P.get(step.id);
       const item = document.createElement("li");
       item.style.setProperty("--branch", color(person.branch));
@@ -679,17 +775,9 @@ function showConnection() {
         dialog.close();
         showPerson(person.id, $("#connect"));
       };
-      const node = document.createElement("button");
-      node.className = "path-stop " + (step.status || "start");
-      node.style.setProperty("--branch", color(person.branch));
-      node.innerHTML = `<span>${index + 1} · ${step.relation || "Start"}${step.status && step.status !== "supported" ? " · " + esc(evidence(step.status)) : ""}</span>${esc(person.name)}`;
-      node.onclick = () => {
-        item.scrollIntoView({ block: "center" });
-        item.querySelector("button").focus({ preventScroll: true });
-      };
-      diagram.append(node);
       list.append(item);
     }
+    disconnect = drawKinship(diagram, steps, include.checked, list);
   }
   dialog.onchange = (event) => { if (event.target.type !== "search") draw(); };
   $("#swap-path").onclick = () => {
@@ -701,7 +789,7 @@ function showConnection() {
     draw();
   };
   dialog.querySelector("header button").onclick = () => dialog.close();
-  dialog.onclose = () => dialog.remove();
+  dialog.onclose = () => { disconnect?.(); dialog.remove(); };
   draw();
   dialog.showModal();
   filters[1].focus();
@@ -727,8 +815,7 @@ function renderTree() {
   const historical = data.people.filter((x) => !x.private).length;
   const actions = `<div class="tree-actions">
     <button id="connect">Find connection</button>
-    ${localMode ? "" : '<button id="copy-tree">Share</button>'}
-    <button class="primary" id="export-tree" title="Download the full tree at this generation depth">Download PNG</button>
+    ${localMode ? '<button class="primary" id="export-tree">Download PNG</button>' : '<button class="primary" id="copy-tree" aria-expanded="false">Share<span aria-hidden="true"> ▾</span></button>'}
   </div>`;
   main.innerHTML =
     header(
@@ -846,27 +933,10 @@ function renderTree() {
       rememberControls();
     };
   }
-  if (!localMode)
-    $("#copy-tree").onclick = async () => {
-      savePan();
-      await shareLink(route(), "Tree link copied");
-    };
-  $("#export-tree").onclick = async (event) => {
-    const button = event.currentTarget;
-    button.disabled = true;
-    try {
-      const name = localMode
-        ? "local"
-        : slug(p.name).trim().replaceAll(" ", "-").slice(0, 72) || "family";
-      await saveTreePng(
-        scale,
-        name + "-" + state.direction + "-" + (state.depth === Infinity ? "all" : state.depth) + ".png",
-      );
-    } catch {
-      notice("Could not create this PNG. Try fewer generations.");
-    } finally {
-      button.disabled = false;
-    }
+  if (localMode) $("#export-tree").onclick = () => downloadTree(p, scale);
+  else $("#copy-tree").onclick = (event) => {
+    savePan();
+    toggleShare(event.currentTarget, route(), p, scale);
   };
   $("#branch-select").onchange = (e) => focus(e.target.value);
   $("#depth").onchange = (e) => {
@@ -1372,24 +1442,87 @@ function updateSources() {
         : "<div class='empty'>No sources match.</div>"
     }`;
 }
-async function shareLink(hash, message) {
-  if (localMode) return;
-  const url = new URL(hash, location.href).href;
-  if (navigator.share) {
-    try {
-      await navigator.share({ title: document.title, url });
-      return;
-    } catch (error) {
-      if (error.name === "AbortError") return;
-    }
-  }
+async function downloadTree(person, scale) {
+  if (document.body.hasAttribute("data-exporting")) return;
+  document.body.setAttribute("data-exporting", "");
   try {
-    await navigator.clipboard.writeText(url);
-    notice(message);
+    if (!scale) {
+      // Export an individual without navigating away from their record.
+      scale = document.createElement("div");
+      scale.innerHTML = treeNode(person.id, 0);
+    }
+    const name = localMode ? "local" : slug(person.name).replaceAll(" ", "-").slice(0, 72) || "family";
+    const depth = state.depth === Infinity ? "all" : state.depth;
+    await saveTreePng(scale, name + "-" + state.direction + "-" + depth + ".png");
   } catch {
-    window.prompt("Share this link", url);
+    notice("Could not create this PNG. Try fewer generations.");
+  } finally {
+    document.body.removeAttribute("data-exporting");
   }
 }
+
+function closeShare(restore = false) {
+  const menu = $(".share-options");
+  if (!menu) return;
+  const trigger = menu.previousElementSibling;
+  menu.remove();
+  trigger.setAttribute("aria-expanded", "false");
+  if (restore) trigger.focus({ preventScroll: true });
+}
+
+function toggleShare(trigger, hash, person, scale) {
+  const expanded = trigger.getAttribute("aria-expanded") === "true";
+  closeShare();
+  if (expanded || localMode) return;
+  const menu = document.createElement("div");
+  menu.className = "share-options";
+  menu.role = "group";
+  menu.setAttribute("aria-label", "Share options");
+  menu.innerHTML = '<button>Copy link</button><button>Download PNG</button>';
+  trigger.after(menu);
+  trigger.setAttribute("aria-expanded", "true");
+  positionShare();
+  const [copy, png] = menu.querySelectorAll("button");
+  copy.onclick = async () => {
+    closeShare(true);
+    const url = new URL(hash, location.href).href;
+    try {
+      await navigator.clipboard.writeText(url);
+      notice(scale ? "Tree link copied" : "Link copied");
+    } catch {
+      window.prompt("Copy this link", url);
+    }
+  };
+  png.onclick = () => {
+    closeShare(true);
+    downloadTree(person, scale);
+  };
+  menu.onkeydown = event => {
+    if (["ArrowUp", "ArrowDown"].includes(event.key)) {
+      event.preventDefault();
+      (event.target === copy ? png : copy).focus();
+    }
+  };
+  copy.focus({ preventScroll: true });
+}
+
+document.addEventListener("pointerdown", event => {
+  if (!event.target.closest(".share-options, #copy-tree, [data-copy]")) closeShare();
+});
+document.addEventListener("focusin", event => {
+  if (!event.target.closest(".share-options, #copy-tree, [data-copy]")) closeShare();
+});
+function positionShare() {
+  const menu = $(".share-options");
+  if (!menu) return;
+  const trigger = menu.previousElementSibling;
+  const rect = trigger.getBoundingClientRect();
+  menu.style.left = Math.max(8, Math.min(innerWidth - menu.offsetWidth - 8, rect.right - menu.offsetWidth)) + "px";
+  menu.style.top = (rect.bottom + menu.offsetHeight + 8 < innerHeight
+    ? rect.bottom + 5 : Math.max(4, rect.top - menu.offsetHeight - 5)) + "px";
+}
+window.addEventListener("resize", positionShare);
+document.addEventListener("scroll", positionShare, true);
 
 function notice(message) {
   const n = $("#notice");
@@ -1418,7 +1551,7 @@ document.addEventListener("click", (e) => {
     return;
   }
   if ("copy" in d) {
-    shareLink("#person/" + encodeURIComponent(state.selected), "Link copied");
+    toggleShare(target, "#person/" + encodeURIComponent(state.selected), P.get(state.selected));
     return;
   }
   if (d.focus) {
@@ -1532,6 +1665,10 @@ $("#global-search").addEventListener("keydown", (e) => {
   if (e.key === "Escape") $("#suggestions").hidden = true;
 });
 document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && $(".share-options")) {
+    closeShare(true);
+    return;
+  }
   if ($("dialog.connection[open]")) return;
   if (e.key === "Tab" && inspector.hasAttribute("aria-modal")) {
     const stops = Array.from(

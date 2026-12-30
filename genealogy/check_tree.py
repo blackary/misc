@@ -11,8 +11,10 @@ from playwright.sync_api import expect, sync_playwright
 
 def export(page):
     with page.expect_download() as download:
-        page.click("#export-tree")
-        page.wait_for_function("!document.querySelector('#export-tree').disabled")
+        if page.locator("#copy-tree").count():
+            page.click("#copy-tree")
+        page.get_by_role("button", name="Download PNG").click()
+        page.wait_for_function("!document.body.hasAttribute('data-exporting')")
     png = download.value.path().read_bytes()
     assert png.startswith(b"\x89PNG\r\n\x1a\n")
     assert not page.locator(".png-tree").count()
@@ -60,12 +62,16 @@ def check(browser, base, width, height):
     assert "zoom=110" in page.url
     assert page.evaluate("history.length") == length
     page.click("#copy-tree")
+    page.locator(".share-options").get_by_text("Copy link").click()
     page.get_by_text("Tree link copied").wait_for()
     shared = page.evaluate("navigator.clipboard.readText()")
     assert shared == page.url
     page.evaluate("Object.defineProperty(navigator,'share',{configurable:true,value: async payload => window.shared = payload})")
     page.get_by_role("button", name="Share", exact=True).click()
-    assert page.evaluate("window.shared.url") == shared
+    expect(page.locator(".share-options")).to_be_visible()
+    assert not page.evaluate("window.shared")
+    page.keyboard.press("Escape")
+    expect(page.locator(".share-options")).to_have_count(0)
     fresh = context.new_page()
     fresh.goto(shared)
     if narrow:
@@ -131,6 +137,10 @@ def check(browser, base, width, height):
     expect(dialog.locator(".path-edge")).to_contain_text("Spouse")
     dialog.locator("#path-to").select_option("ruth-prosser")
     expect(dialog.locator(".path-edge")).to_contain_text("Child")
+    expect(dialog.locator(".kin-row")).to_have_count(2)
+    expect(dialog.locator(".kin-context")).to_contain_text("Florence")
+    assert dialog.locator(".kinship svg path").count() >= 2
+    assert dialog.locator(".path-stop").first.bounding_box()["y"] < dialog.locator(".path-stop").last.bounding_box()["y"]
     dialog.locator("#swap-path").click()
     expect(dialog.locator(".path-edge")).to_contain_text("Parent")
     assert dialog.evaluate("el => el.scrollWidth <= el.clientWidth")
@@ -163,6 +173,11 @@ def check(browser, base, width, height):
     page.goto(base + "#person/david-faris-1715")
     source = page.locator('#inspector > .source-link a[href*="Descendants"]')
     assert source.first.get_attribute("href").endswith("Faris.htm")
+    page.locator("#inspector [data-copy]").click()
+    with page.expect_download() as profile_png:
+        page.locator("#inspector .share-options").get_by_text("Download PNG").click()
+        page.wait_for_function("!document.body.hasAttribute('data-exporting')")
+    assert profile_png.value.suggested_filename.startswith("david-farrie-faris")
     page.click("#inspector [data-close]")
     before = page.url
     pending_data = []

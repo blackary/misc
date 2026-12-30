@@ -5,7 +5,7 @@ There is no build step, external API, analytics, font service, or JavaScript dep
 
 ## Sharing a tree
 
-Use **Share** to open the system share sheet. Browsers without sharing support copy the URL instead. For example,
+Open **Share** and select **Copy link** or **Download PNG**. From a person’s record the PNG starts at that person, using the current direction and depth. For example,
 `#tree/mary-adair/descendants?depth=3&zoom=fit` fits three generations of
 descendants to the recipient’s screen. The tree URL also preserves the
 hypotheses toggle, manual zoom percentage and relative scroll position.

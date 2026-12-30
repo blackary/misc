@@ -3716,12 +3716,13 @@
       "birth": "1870-01-20",
       "death": "1954-10-26",
       "place": "",
-      "notes": "Listed as a parent of Lura Annette Seneker in the linked family profile. Indexed as Lura A. Seneker in 1900.",
+      "notes": "Listed as a parent of Lura Annette Seneker in the linked family profile. Indexed as Lura A. Seneker in 1900. Her 1880 Peoria entry identifies Robert H. and Emma A. as her parents.",
       "sources": [
         "fs-lv6z-j9m",
-        "fs-msw9-7t2"
+        "fs-msw9-7t2",
+        "fs-mxks-t5v"
       ],
-      "status": "tentative",
+      "status": "supported",
       "private": false,
       "aliases": []
     },
@@ -7412,6 +7413,105 @@
         "fs-m88g-ltq"
       ],
       "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "robert-h-woodcock",
+      "name": "Robert H. Woodcock",
+      "branch": "Slack / Seneker",
+      "birth": "c. 1838",
+      "death": "",
+      "place": "",
+      "notes": "Age 41 in 1880. His wife’s death index gives the same initials.",
+      "sources": [
+        "fs-mxks-t5v",
+        "fs-n3lt-qpn",
+        "fs-m85d-rkz"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "emily-a-richardson",
+      "name": "Emily A. Richardson",
+      "branch": "Slack / Seneker",
+      "birth": "1842-07-29",
+      "death": "1936-07-14",
+      "place": "",
+      "notes": "Emma in 1880. The death entry gives 1936, differing from the 1935 profile year.",
+      "sources": [
+        "fs-mxks-t5v",
+        "fs-n3lt-qpn",
+        "fs-mcy6-lj5"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "Emma A. Woodcock",
+        "Emily A. Woodcock"
+      ]
+    },
+    {
+      "id": "levi-richardson",
+      "name": "Levi Richardson",
+      "branch": "Slack / Seneker",
+      "birth": "c. 1814",
+      "death": "",
+      "place": "",
+      "notes": "The 1850 census gives Levi. The Illinois death index gives Eli. Identity unresolved.",
+      "sources": [
+        "fs-n3lt-qpn",
+        "fs-mcy6-lj5"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "phoebe-bradley",
+      "name": "Phoebe Bradley",
+      "branch": "Slack / Seneker",
+      "birth": "c. 1820",
+      "death": "",
+      "place": "",
+      "notes": "Named by the Illinois death index and recorded as Phebe in LeRoy.",
+      "sources": [
+        "fs-n3lt-qpn",
+        "fs-mcy6-lj5"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "eo-woodcock",
+      "name": "E. O. Woodcock",
+      "branch": "Slack / Seneker",
+      "birth": "c. 1813",
+      "death": "",
+      "place": "",
+      "notes": "In the 1850 household with Robert. Relationships not recorded.",
+      "sources": [
+        "fs-m85d-rkz"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "emily-m-woodcock",
+      "name": "Emily M. Woodcock",
+      "branch": "Slack / Seneker",
+      "birth": "c. 1814",
+      "death": "",
+      "place": "",
+      "notes": "In the 1850 household with Robert. Relationships not recorded.",
+      "sources": [
+        "fs-m85d-rkz"
+      ],
+      "status": "tentative",
       "private": false,
       "aliases": []
     }
@@ -14205,6 +14305,81 @@
       ],
       "note": "Married 12 September 1866 in Augusta County, Virginia.",
       "status": "supported"
+    },
+    {
+      "from": "robert-h-woodcock",
+      "to": "laura-woodcock",
+      "type": "parent",
+      "sources": [
+        "fs-mxks-t5v",
+        "fs-n3lt-qpn"
+      ],
+      "note": "The 1880 census names both parents. Emily’s death entry confirms her husband.",
+      "status": "supported"
+    },
+    {
+      "from": "emily-a-richardson",
+      "to": "laura-woodcock",
+      "type": "parent",
+      "sources": [
+        "fs-mxks-t5v",
+        "fs-n3lt-qpn"
+      ],
+      "note": "The 1880 census names both parents. Emily’s death entry confirms her husband.",
+      "status": "supported"
+    },
+    {
+      "from": "robert-h-woodcock",
+      "to": "emily-a-richardson",
+      "type": "spouse",
+      "sources": [
+        "fs-mxks-t5v",
+        "fs-n3lt-qpn"
+      ],
+      "note": "Robert H. is named as husband on Emily’s death entry.",
+      "status": "supported"
+    },
+    {
+      "from": "phoebe-bradley",
+      "to": "emily-a-richardson",
+      "type": "parent",
+      "sources": [
+        "fs-n3lt-qpn",
+        "fs-mcy6-lj5"
+      ],
+      "note": "Named in the death entry and consistent with the LeRoy household.",
+      "status": "supported"
+    },
+    {
+      "from": "levi-richardson",
+      "to": "emily-a-richardson",
+      "type": "parent",
+      "sources": [
+        "fs-n3lt-qpn",
+        "fs-mcy6-lj5"
+      ],
+      "note": "The father is indexed as Eli at death and the household includes Levi in 1850.",
+      "status": "tentative"
+    },
+    {
+      "from": "eo-woodcock",
+      "to": "robert-h-woodcock",
+      "type": "parent",
+      "sources": [
+        "fs-m85d-rkz"
+      ],
+      "note": "The Peoria household is a possible match. No relationship is stated.",
+      "status": "tentative"
+    },
+    {
+      "from": "emily-m-woodcock",
+      "to": "robert-h-woodcock",
+      "type": "parent",
+      "sources": [
+        "fs-m85d-rkz"
+      ],
+      "note": "The Peoria household is a possible match. No relationship is stated.",
+      "status": "tentative"
     }
   ],
   "sources": [
@@ -17079,6 +17254,34 @@
       "detail": "Augusta County, Virginia. Sarah, three, with Martin and Ann, both 46.",
       "kind": "Census",
       "url": "https://www.familysearch.org/ark:/61903/1:1:M88G-LTQ"
+    },
+    {
+      "id": "fs-mxks-t5v",
+      "title": "FamilySearch · 1880 Woodcock census · MXKS-T5V",
+      "detail": "Peoria, Illinois. Laura A., ten, daughter of Robert H., 41, and Emma A., 37.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MXKS-T5V"
+    },
+    {
+      "id": "fs-n3lt-qpn",
+      "title": "FamilySearch · Emily Woodcock death · N3LT-QPN",
+      "detail": "Illinois death index. Emily A. Woodcock, wife of Robert H., daughter of Eli Richardson and Phoebe Bradley. Death 14 July 1936.",
+      "kind": "Vital record index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:N3LT-QPN"
+    },
+    {
+      "id": "fs-mcy6-lj5",
+      "title": "FamilySearch · 1850 Richardson census · MCY6-LJ5",
+      "detail": "LeRoy, Genesee County, New York. Emily A., eight, in household 289 with Levi and Phebe Richardson.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MCY6-LJ5"
+    },
+    {
+      "id": "fs-m85d-rkz",
+      "title": "FamilySearch · 1850 Woodcock census · M85D-RKZ",
+      "detail": "Peoria City Township, household 449. Robt, eleven, with E. O., 37, and Emily M., 36.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M85D-RKZ"
     }
   ],
   "events": [
@@ -18588,6 +18791,22 @@
       ],
       "kind": "Marriage",
       "note": "The marriage index names all four parents."
+    },
+    {
+      "year": 1880,
+      "date": "1880",
+      "title": "Laura Woodcock in Peoria",
+      "people": [
+        "laura-woodcock",
+        "robert-h-woodcock",
+        "emily-a-richardson"
+      ],
+      "place": "Peoria, Illinois",
+      "sources": [
+        "fs-mxks-t5v"
+      ],
+      "kind": "Census",
+      "note": "Peoria, Illinois. Laura A., ten, daughter of Robert H., 41, and Emma A., 37."
     }
   ],
   "issues": [

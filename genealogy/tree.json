@@ -591,12 +591,13 @@
       "birth": "1818-10-26",
       "death": "1883-12-20",
       "place": "Highland County, Ohio",
-      "notes": "John and Ann named as Mary's parents in 1884 biography; exact middle initial and dates derive from tree and census citations. Duck Creek abstracts contain several Hodson households and a John as a wedding witness, but do not establish his parents.",
+      "notes": "John and Ann named as Mary's parents in 1884 biography; exact middle initial and dates derive from tree and census citations. Duck Creek abstracts contain several Hodson households and a John as a wedding witness, but do not establish his parents. His 1880 entry gives North Carolina as both parents’ birthplace.",
       "sources": [
         "reynolds",
         "hodsoncensus",
         "quaker",
-        "duck-creek-friends"
+        "duck-creek-friends",
+        "fs-mh9w-18b"
       ],
       "status": "supported",
       "private": false,
@@ -633,7 +634,8 @@
         "hodgson-wills-transcripts",
         "blanchard-howard-hodson-386",
         "harden-pioneer-hodson-178",
-        "forkner-dyson-hodson-669"
+        "forkner-dyson-hodson-669",
+        "fs-xhrw-9nm"
       ],
       "status": "tentative",
       "private": false,
@@ -673,7 +675,9 @@
       "sources": [
         "quaker",
         "hodgson-wills-transcripts",
-        "hinshaw-new-garden"
+        "hinshaw-new-garden",
+        "fs-xhrw-9nm",
+        "fs-939l-v1sv-4b"
       ],
       "status": "tentative",
       "private": false,
@@ -709,7 +713,9 @@
         "quaker",
         "hodgson-wills-transcripts",
         "holy-trinity-marriage1729",
-        "hinshaw-new-garden"
+        "hinshaw-new-garden",
+        "fs-qgpx-c6pr",
+        "fs-939l-v1sv-4b"
       ],
       "status": "tentative",
       "private": false,
@@ -728,7 +734,8 @@
       "notes": "Reported disownment in 1729 for marriage outside Friends’ prescribed procedure. The Holy Trinity printed register names Mary Tatcher and George Hudson; whether they are the same North Carolina couple remains to be established. Proposed parents Jonathan Thatcher and Hannah Dicks.",
       "sources": [
         "quaker",
-        "holy-trinity-marriage1729"
+        "holy-trinity-marriage1729",
+        "fs-qgpx-c6pr"
       ],
       "status": "tentative",
       "private": false,
@@ -743,11 +750,12 @@
       "birth": "1667",
       "death": "",
       "place": "Uffington, Berkshire, England",
-      "notes": "Local history says arrived Pennsylvania 1685 and land patented 1694; father Richard named. Original records needed.",
+      "notes": "Local history says arrived Pennsylvania 1685 and land patented 1694; father Richard named. Original records needed. Named with wife Hannah in the Chester County deed.",
       "sources": [
         "thatcher",
         "quaker",
-        "fs-kn3g-6xf"
+        "fs-kn3g-6xf",
+        "fs-3q9m-csf1-mqcb-5"
       ],
       "status": "tentative",
       "private": false,
@@ -760,15 +768,20 @@
       "birth": "",
       "death": "",
       "place": "",
-      "notes": "Proposed mother of Mary Thatcher; parents not established.",
+      "notes": "The 1713 deed identifies her as Peter Dix’s daughter and Jonathan Thatcher’s wife. Her mother and proposed daughter Mary still need evidence.",
       "sources": [
         "quaker",
         "fs-lydq-ypl",
-        "dicks-pa"
+        "dicks-pa",
+        "fs-3q9m-csf1-mqcb-5",
+        "fs-3q9m-c9b2-rh3r-n"
       ],
-      "status": "tentative",
+      "status": "supported",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Hannah Dix",
+        "Hannah Thatcher"
+      ]
     },
     {
       "id": "richard-thatcher",
@@ -4659,12 +4672,14 @@
       "birth": "",
       "death": "1704-09-08",
       "place": "",
-      "notes": "A flaxdresser from Chester, England. The county account describes his land purchase in 1684 and arrival with Esther in 1686. Settled in Birmingham, Pennsylvania. The Sandbach christening on 18 January 1654 names Roger. The identification with the immigrant remains tentative. The date previously displayed as a birth is a christening.",
+      "notes": "A flaxdresser from Chester, England. The county account describes his land purchase in 1684 and arrival with Esther in 1686. Settled in Birmingham, Pennsylvania. The Sandbach christening on 18 January 1654 names Roger. The identification with the immigrant remains tentative. The date previously displayed as a birth is a christening. The Chester County deed identifies Hannah, wife of Jonathan Thatcher, as his daughter.",
       "sources": [
         "fs-lydq-ypl",
         "dicks-pa",
         "fs-lj5d-z6j",
-        "fs-f3lr-yzg"
+        "fs-f3lr-yzg",
+        "fs-3q9m-csf1-mqcb-5",
+        "fs-3q9m-c9b2-rh3r-n"
       ],
       "status": "supported",
       "private": false,
@@ -7567,9 +7582,10 @@
         "quaker",
         "blanchard-howard-hodson-386",
         "harden-pioneer-hodson-178",
-        "forkner-dyson-hodson-669"
+        "forkner-dyson-hodson-669",
+        "fs-mh9w-18b"
       ],
-      "note": "Neither county biography identifies John T. as their child. The migration account names six accompanying sons and is not a complete list of children.",
+      "note": "Family recollection and birthplaces are consistent. The 1880 entry names neither parent and the biographies name other children.",
       "from": "gw-hodson"
     },
     {
@@ -7591,9 +7607,10 @@
       "status": "tentative",
       "sources": [
         "quaker",
-        "hodgson-wills-transcripts"
+        "hodgson-wills-transcripts",
+        "fs-xhrw-9nm"
       ],
-      "note": "1808 will names a son George, but middle name and identity not established.",
+      "note": "The 1808 will names George. The 1800 census does not distinguish the namesakes or establish the Indiana identity.",
       "from": "george-hodson-jr"
     },
     {
@@ -7622,9 +7639,11 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "quaker"
+        "quaker",
+        "fs-qgpx-c6pr",
+        "fs-939l-v1sv-4b"
       ],
-      "note": "",
+      "note": "The marriage identifies the couple and the will names a son George. Neither establishes his mother.",
       "from": "mary-thatcher"
     },
     {
@@ -7642,9 +7661,11 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "quaker"
+        "quaker",
+        "fs-3q9m-csf1-mqcb-5",
+        "fs-qgpx-c6pr"
       ],
-      "note": "",
+      "note": "The deed identifies Hannah’s father and husband. The marriage index omits Mary’s parents.",
       "from": "hannah-dicks"
     },
     {
@@ -8211,11 +8232,12 @@
     {
       "to": "hannah-dicks",
       "type": "spouse",
-      "status": "tentative",
+      "status": "supported",
       "sources": [
-        "quaker"
+        "quaker",
+        "fs-3q9m-csf1-mqcb-5"
       ],
-      "note": "",
+      "note": "The 1713 deed names them as husband and wife.",
       "from": "jonathan-thatcher"
     },
     {
@@ -11365,12 +11387,14 @@
       "from": "peter-dicks",
       "to": "hannah-dicks",
       "type": "parent",
-      "status": "tentative",
+      "status": "supported",
       "sources": [
         "fs-lydq-ypl",
-        "dicks-pa"
+        "dicks-pa",
+        "fs-3q9m-csf1-mqcb-5",
+        "fs-3q9m-c9b2-rh3r-n"
       ],
-      "note": "Proposed by the compiled pedigree."
+      "note": "The deed identifies Jonathan Thatcher’s wife Hannah as Peter Dix’s daughter. Probate notes corroborate the married name."
     },
     {
       "from": "esther-maddock",
@@ -16474,6 +16498,48 @@
       "kind": "Census candidate",
       "detail": "The index gives age 43 and a North Carolina birthplace. The census does not state relationships among household members.",
       "url": "https://www.familysearch.org/ark:/61903/1:1:MCDD-NYQ"
+    },
+    {
+      "id": "fs-3q9m-csf1-mqcb-5",
+      "title": "FamilySearch · Thatcher–Dix deed · 3Q9M-CSF1-MQCB-5",
+      "detail": "Chester County, volume 3, image group 008066907, image 223. Jonathan Thatcher’s wife Hannah is identified as a daughter of the deceased Peter Dix.",
+      "kind": "Deed",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSF1-MQCB-5"
+    },
+    {
+      "id": "fs-3q9m-c9b2-rh3r-n",
+      "title": "FamilySearch · Peter Dix will · 3Q9M-C9B2-RH3R-N",
+      "detail": "Philadelphia probate film 007726371. Contributor notes identify daughter Hannah Thacker. The deed independently identifies her.",
+      "kind": "Probate",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9B2-RH3R-N"
+    },
+    {
+      "id": "fs-mh9w-18b",
+      "title": "FamilySearch · 1880 Hodson census · MH9W-18B",
+      "detail": "John Hodson, 61, Harrison Township, Henry County, Indiana. Ohio birth and North Carolina-born parents.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MH9W-18B"
+    },
+    {
+      "id": "fs-xhrw-9nm",
+      "title": "FamilySearch · 1800 Hodgins census · XHRW-9NM",
+      "detail": "George Hodgins, Guilford County, North Carolina. No child named in the index.",
+      "kind": "Census",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XHRW-9NM"
+    },
+    {
+      "id": "fs-qgpx-c6pr",
+      "title": "FamilySearch · Tatcher–Hudson marriage · QGPX-C6PR",
+      "detail": "Delaware church records. Mary Tatcher married George Hudson on 21 February 1729 in Wilmington. No parents given.",
+      "kind": "Marriage index",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QGPX-C6PR"
+    },
+    {
+      "id": "fs-939l-v1sv-4b",
+      "title": "FamilySearch · George Hodgson will · 939L-V1SV-4B",
+      "detail": "Guilford County wills, volume A, image 83. Will dated 1764 and recorded in 1774. Distinct from the younger George’s 1808 will.",
+      "kind": "Probate",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:939L-V1SV-4B"
     }
   ],
   "events": [
@@ -17935,6 +18001,22 @@
       ],
       "kind": "Marriage",
       "note": "The license was issued one week earlier."
+    },
+    {
+      "year": 1713,
+      "date": "1713",
+      "title": "Hannah Thatcher identified as Peter Dix’s daughter",
+      "place": "Chester County, Pennsylvania",
+      "people": [
+        "hannah-dicks",
+        "jonathan-thatcher",
+        "peter-dicks"
+      ],
+      "sources": [
+        "fs-3q9m-csf1-mqcb-5"
+      ],
+      "kind": "Record",
+      "note": "The deed names Jonathan and Hannah Thatcher and describes Peter Dix as deceased."
     }
   ],
   "issues": [
@@ -18095,7 +18177,7 @@
         "david-hodson-1824",
         "eli-hodson-1805"
       ],
-      "detail": "John and Ann → Mary supported by 1884 history; colonial generations remain a researched hypothesis. Will transcriptions name George in both generations, Rachel and Zaccariah; the register names Hudson and Tatcher; Duck Creek abstracts do not identify John’s parents. Friends connections in the extended Cook family and a 1953 Cadiz wedding are not proof of a direct ancestor’s membership. The county biographies corroborate the George and Sarah Powell household. The migration history omits John T. from its list of six accompanying sons, which is not a complete list of children.",
+      "detail": "John and Ann → Mary supported by 1884 history; colonial generations remain a researched hypothesis. Will transcriptions name George in both generations, Rachel and Zaccariah; the register names Hudson and Tatcher; Duck Creek abstracts do not identify John’s parents. Friends connections in the extended Cook family and a 1953 Cadiz wedding are not proof of a direct ancestor’s membership. The county biographies corroborate the George and Sarah Powell household. The migration history omits John T. from its list of six accompanying sons, which is not a complete list of children. The Chester County deed supports Peter Dix as Hannah’s father. The intervening Hodson links remain tentative.",
       "next": "Compare original wills and Old Swedes register with Hinshaw; seek a Friends birth/removal record naming John and parents together. Distinguish extended-family connections from membership. Check the 1831–1837 Madison County estate and guardianship records, early deeds under Hodson, Hudson and Hodgson, and the Tucker Cemetery burials.",
       "sources": [
         "reynolds",
@@ -18109,7 +18191,12 @@
         "cole-friends1953",
         "blanchard-howard-hodson-386",
         "harden-pioneer-hodson-178",
-        "forkner-dyson-hodson-669"
+        "forkner-dyson-hodson-669",
+        "fs-3q9m-csf1-mqcb-5",
+        "fs-mh9w-18b",
+        "fs-xhrw-9nm",
+        "fs-qgpx-c6pr",
+        "fs-939l-v1sv-4b"
       ],
       "status": "open"
     },
@@ -18938,5 +19025,5 @@
       "root": "minnie-allen"
     }
   ],
-  "sourceModified": "2026-12-30T02:26:28.413Z"
+  "sourceModified": "2026-12-30T03:00:05.433Z"
 }

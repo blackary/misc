@@ -21,6 +21,29 @@ def export(page):
     return struct.unpack(">II", png[16:24])
 
 
+def pinch(page, view, readout):
+    view.scroll_into_view_if_needed()
+    box = view.bounding_box()
+    x = box["x"] + box["width"] / 2
+    y = box["y"] + box["height"] / 2
+    session = page.context.new_cdp_session(page)
+
+    def touch(kind, radius):
+        points = [{"x": x + sign * radius, "y": y, "id": i}
+                  for i, sign in enumerate((-1, 1))] if radius else []
+        session.send("Input.dispatchTouchEvent", {"type": kind, "touchPoints": points})
+
+    touch("touchStart", 40)
+    touch("touchMove", 80)
+    expect(readout).to_have_text("200%")
+    touch("touchMove", 30)
+    expect(readout).to_have_text("75%")
+    touch("touchEnd", 0)
+    assert page.evaluate("visualViewport.scale") == 1
+    session.detach()
+    readout.click()
+
+
 def check(browser, base, width, height):
     narrow = width <= 630
     context = browser.new_context(
@@ -65,6 +88,8 @@ def check(browser, base, width, height):
       const [root, child] = v.querySelectorAll('.tree-card')
       return child.getBoundingClientRect().top > root.getBoundingClientRect().bottom
     }""")
+    if narrow:
+        pinch(page, view, page.locator('[data-zoom="0"]'))
     vertical_size = export(page)
     view.focus()
     page.keyboard.press("=")
@@ -182,6 +207,8 @@ def check(browser, base, width, height):
     expect(dialog.locator(".path-edge.tentative")).to_have_count(1)
     expect(dialog.locator(".path-stop")).to_have_count(2)
     assert dialog.locator(".path-map").bounding_box()["y"] < dialog.locator("ol").bounding_box()["y"]
+    if narrow:
+        pinch(page, dialog.locator(".path-map"), dialog.locator(".kin-controls button").nth(1))
     dialog.get_by_role("button", name="Horizontal").click()
     expect(dialog.locator(".kinship.sideways")).to_have_count(1)
     dialog.locator(".path-map").focus()

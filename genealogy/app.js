@@ -611,14 +611,41 @@ function zoomNavigation(view, content, read, set, fit) {
   view.gestures?.abort();
   view.gestures = new AbortController();
   const options = { passive: false, signal: view.gestures.signal };
-  let start;
+  // On phones the two fingers can land on different cards. Track their
+  // distance in viewport coordinates, leaving single-finger scrolling native.
+  let pinch, start;
+  function measure(e) {
+    const [a, b] = e.touches;
+    return {
+      distance: Math.hypot(b.clientX - a.clientX, b.clientY - a.clientY),
+      clientX: (a.clientX + b.clientX) / 2,
+      clientY: (a.clientY + b.clientY) / 2,
+    };
+  }
+  function track(e) {
+    pinch = null;
+    if (e.touches.length !== 2 ||
+        !Array.from(e.touches).every(t => view.contains(t.target))) return;
+    e.preventDefault();
+    const { distance } = measure(e);
+    if (distance) pinch = read() / distance;
+  }
+  view.addEventListener("touchstart", track, options);
+  view.addEventListener("touchend", track, options);
+  view.addEventListener("touchcancel", () => { pinch = null; }, options);
+  view.addEventListener("touchmove", e => {
+    if (!pinch || e.touches.length !== 2) return;
+    e.preventDefault();
+    const point = measure(e);
+    zoom(pinch * point.distance, point);
+  }, options);
   view.addEventListener("gesturestart", e => {
     e.preventDefault();
     start = read();
   }, options);
   view.addEventListener("gesturechange", e => {
     e.preventDefault();
-    if (start) zoom(start * e.scale, e);
+    if (!pinch && start) zoom(start * e.scale, e);
   }, options);
 }
 document.addEventListener("keydown", e => {

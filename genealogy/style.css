@@ -1807,3 +1807,6 @@ dialog.connection {
 .kinship.sideways { display: flex; gap: 34px; }
 .sideways .kin-row { width: 150px; flex-direction: column; margin: 0; }
 .sideways .kin-person { flex: none; }
+
+/* Keep browser page zoom available outside the diagrams. */
+.tree-viewport, .path-map { touch-action: pan-x pan-y; }

@@ -10,7 +10,7 @@ Open **Share** and select **Copy link** or **Download PNG**. From a person’s r
 descendants to the recipient’s screen. The tree URL also preserves the
 hypotheses toggle, layout, manual zoom percentage and relative scroll position.
 Choose Horizontal or Vertical under Layout. PNG exports follow that choice.
-Over either diagram, pinch on a trackpad or hold Ctrl or Command while scrolling
+Over either diagram, pinch with two fingers on a phone or trackpad or hold Ctrl or Command while scrolling
 to zoom at the pointer. Ordinary scrolling pans. Hover or focus the diagram
 and use + or − to zoom, 0 to reset, or F to fit.
 Default settings are omitted so existing links still work. The Share button

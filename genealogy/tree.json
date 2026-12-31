@@ -17968,6 +17968,27 @@
       "url": "https://ancestors.familysearch.org/en/24RH-DGV/mary-e.-riley-1822-1921",
       "kind": "Compiled tree",
       "detail": "Lists Mary Mitchell in the 1860 census and a Mitchell-Stringer memorial. The maiden name needs independent confirmation."
+    },
+    {
+      "id": "henry-county-m13",
+      "title": "Indiana State Library · Henry County Records on Microfilm, p. 4",
+      "url": "https://www.in.gov/library/files/Henry-microfilm-final.pdf#page=4",
+      "kind": "Collection guide",
+      "detail": "Marriage volumes 22–23 cover 1924–1927 on M-13, GSU film 1887603. The inventory does not specify whether applications were retained."
+    },
+    {
+      "id": "uwm-series-2070",
+      "title": "University of Wisconsin–Milwaukee · Wisconsin Series 2070",
+      "url": "https://uwm.edu/libraries/archives-special/genealogy-research/",
+      "kind": "Collection guide",
+      "detail": "Birth registrations from Waukesha and four other counties include fields for parents and the mother’s maiden name. Henry’s entry has not been examined."
+    },
+    {
+      "id": "fs-wis-births-1708703",
+      "title": "FamilySearch · Wisconsin Births and Christenings, 1826–1926",
+      "url": "https://www.familysearch.org/en/search/collection/1708703/records",
+      "kind": "Collection guide",
+      "detail": "Name index listed on Henry’s profile. The profile does not display the indexed parents."
     }
   ],
   "events": [
@@ -19723,7 +19744,7 @@
         "ruth-reynolds"
       ],
       "detail": "The original obituary and 1950 census identify James and his parents. The 1926 license and wedding notices support Howard B. Scott and Ruth Reynolds’s marriage, likely 3 February. A compiled FamilySearch pedigree gives the initial E. The March 1956 Markleville notice names Howard B. Scott but implies a different birth year from the census. A 1971 index candidate remains unverified.",
-      "next": "Search under Ruth Reynolds and both Howard B. and Howard E. Scott in January and February 1926, using Cadiz and Charlottesville to distinguish couples. Compare the original Scott–Reynolds application and return, the complete 1956 obituary, the 1950 census and the compiled Howard E. profile before assigning a death date. Confirm Ruth’s later surname and the Cole–Scott marriage from original records.",
+      "next": "If the license was issued in Henry County, search marriage volumes 22–23, M-13 (GSU 1887603), under Ruth Reynolds and Howard B. or E. Scott around 28 January–4 February 1926. Check the application for parents and return for date. Compare the 1956 obituary with the 1950 census before assigning a death date.",
       "sources": [
         "jamescole-obit",
         "jackiecole-obit",
@@ -19735,7 +19756,8 @@
         "scott-wedding1926",
         "anderson-herald-scott-1956",
         "research",
-        "indiana-marriages-1410397"
+        "indiana-marriages-1410397",
+        "henry-county-m13"
       ],
       "status": "open"
     },
@@ -19818,14 +19840,16 @@
         "julia-mclaughlin"
       ],
       "detail": "The Wisconsin birth index, the ministerial directory and the Kansas household agree on the identification of Henry. The published birth index omits the parents. FamilySearch proposes Isaiah and Julia McLaughlin and lists the 1930 household under Taris.",
-      "next": "Read Wisconsin Historical Society microfilm reel 298, Waukesha birth 1951 (BR2556392), for the parents. The record number is 1951.",
+      "next": "Check Waukesha County, 7 February 1885, Wisconsin Historical Society reel 298, record 1951 (BR2556392). UW–Milwaukee holds registrations in Wisconsin Series 2070. Compare both parents and the mother’s maiden name against the FamilySearch index.",
       "sources": [
         "faris",
         "isaiah",
         "wi-henry",
         "faris50",
         "henry-directory",
-        "fs-gdf7-ykl"
+        "fs-gdf7-ykl",
+        "uwm-series-2070",
+        "fs-wis-births-1708703"
       ],
       "status": "open"
     },
@@ -20719,5 +20743,5 @@
       "root": "minnie-allen"
     }
   ],
-  "sourceModified": "2026-12-31T15:10:03.349Z"
+  "sourceModified": "2026-12-31T15:11:44.159Z"
 }

@@ -4,6 +4,7 @@
 // Measure a separate, unzoomed copy so that neither Fit nor scrolling crops it.
 async function saveTreePng(scale, filename) {
   const tree = scale.firstElementChild.cloneNode(true);
+  if (scale.closest(".vertical")) tree.classList.add("vertical");
   tree.classList.add("png-tree");
   tree.setAttribute("aria-hidden", "true");
   tree.querySelectorAll(".more-node").forEach((button) => button.remove());
@@ -55,25 +56,30 @@ function drawPedigree(tree, canvas) {
     ctx.stroke();
   }
 
-  const cardBox = (node) =>
-    node.querySelector(".tree-card").getBoundingClientRect();
+  // Draw in generation and sibling coordinates, swapping axes for vertical trees.
+  const vertical = tree.classList.contains("vertical");
+  function anchor(node, outgoing) {
+    const box = node.querySelector(".tree-card").getBoundingClientRect();
+    return vertical
+      ? [outgoing ? box.bottom : box.top, box.left + box.width / 2]
+      : [outgoing ? box.right : box.left, box.top + box.height / 2];
+  }
+  function segment(x, y, u, v, tentative) {
+    if (vertical) line(y, x, v, u, tentative);
+    else line(x, y, u, v, tentative);
+  }
   for (const group of tree.querySelectorAll(".offspring")) {
-    const root = cardBox(group.previousElementSibling);
-    const mid =
-      root.right +
-      (group.firstElementChild.getBoundingClientRect().left - root.right) / 2;
-    const y = root.top + root.height / 2;
-    line(root.right, y, mid, y);
-    let top = y,
-      bottom = y;
+    const [start, center] = anchor(group.previousElementSibling, true);
+    const mid = (start + anchor(group.firstElementChild, false)[0]) / 2;
+    segment(start, center, mid, center);
+    let low = center, high = center;
     for (const branch of group.children) {
-      const box = cardBox(branch);
-      const row = box.top + box.height / 2;
-      top = Math.min(top, row);
-      bottom = Math.max(bottom, row);
-      line(mid, row, box.left, row, branch.classList.contains("tentative"));
+      const [end, row] = anchor(branch, false);
+      low = Math.min(low, row);
+      high = Math.max(high, row);
+      segment(mid, row, end, row, branch.classList.contains("tentative"));
     }
-    line(mid, top, mid, bottom);
+    segment(mid, low, mid, high);
   }
 
   ctx.setLineDash([]);

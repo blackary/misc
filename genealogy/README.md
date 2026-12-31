@@ -8,7 +8,11 @@ There is no build step, external API, analytics, font service, or JavaScript dep
 Open **Share** and select **Copy link** or **Download PNG**. From a person’s record the PNG starts at that person, using the current direction and depth. For example,
 `#tree/mary-adair/descendants?depth=3&zoom=fit` fits three generations of
 descendants to the recipient’s screen. The tree URL also preserves the
-hypotheses toggle, manual zoom percentage and relative scroll position.
+hypotheses toggle, layout, manual zoom percentage and relative scroll position.
+Choose Horizontal or Vertical under Layout. PNG exports follow that choice.
+Over either diagram, pinch on a trackpad or hold Ctrl or Command while scrolling
+to zoom at the pointer. Ordinary scrolling pans. Hover or focus the diagram
+and use + or − to zoom, 0 to reset, or F to fit.
 Default settings are omitted so existing links still work. The Share button
 is hidden for local imports, which never put local IDs into the address.
 
@@ -142,7 +146,8 @@ filter still applies. Separate paths to a shared ancestor remain visible.
 
 **Find connection** starts from the current tree root. Filter either selector
 by name, alias or year. The diagram shows a shortest path through
-parent, child and spouse links, reading from top to bottom. Each label describes
-the next person's relationship to the person above. Switch off hypotheses to
+parent, child and spouse links. Parents appear above their children or to
+their left in horizontal mode. Select a name on the path to jump to its
+entry in the ordered list below. Switch off hypotheses to
 search again using supported links only. A path through a spouse is not evidence
 of biological descent. Select any card to open its record.

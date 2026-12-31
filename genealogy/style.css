@@ -1782,3 +1782,28 @@ dialog.connection {
 .kin-person.kin-end { background: var(--green); color: white; border-radius: 14px; }
 .kin-person.path-stop:hover { color: white; background: #426852; }
 .kin-key { margin: 9px 0; line-height: 1.5; }
+
+.tree-inner.vertical { align-items: flex-start; justify-content: center; }
+.vertical:is(.pedigree), .vertical .pedigree { flex-direction: column; }
+.vertical .offspring { flex-direction: row; padding: 43px 0 0; }
+.vertical .link-branch { align-items: flex-start; }
+.vertical .offspring::before {
+  left: 50%; top: 0; width: 0; height: 21px;
+  border: none; border-left: 1px solid #a6ad9e;
+}
+.vertical .link-branch::before {
+  inset: -22px -5px auto;
+  border: none; border-top: 1px solid #a6ad9e;
+}
+.vertical .link-branch:first-child::before { left: 50%; }
+.vertical .link-branch:last-child::before { right: 50%; }
+.vertical .link-branch::after {
+  left: 50%; top: -22px; height: 22px; width: 0;
+  border: none; border-left: 1px solid #a6ad9e;
+}
+.vertical .link-branch.tentative::after { border-left: 1px dashed var(--rust); }
+.kin-controls { margin-bottom: 8px; flex-wrap: wrap; }
+.path-map { overflow: auto; max-height: 55dvh; }
+.kinship.sideways { display: flex; gap: 34px; }
+.sideways .kin-row { width: 150px; flex-direction: column; margin: 0; }
+.sideways .kin-person { flex: none; }

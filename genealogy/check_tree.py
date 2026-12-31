@@ -58,6 +58,25 @@ def check(browser, base, width, height):
     expect(page.locator("#hypotheses")).to_be_focused()
     assert "hypotheses=0" in page.url
     assert page.locator(".tree-card").count() < count
+    page.select_option("#layout", "vertical")
+    assert "layout=vertical" in page.url
+    view = page.locator("#tree-viewport")
+    assert view.evaluate("""v => {
+      const [root, child] = v.querySelectorAll('.tree-card')
+      return child.getBoundingClientRect().top > root.getBoundingClientRect().bottom
+    }""")
+    vertical_size = export(page)
+    view.focus()
+    page.keyboard.press("=")
+    expect(page.locator('[data-zoom="0"]')).to_have_text("110%")
+    page.keyboard.press("0")
+    view.dispatch_event("wheel", {"ctrlKey": True, "deltaY": -100})
+    expect(page.locator('[data-zoom="0"]')).to_have_text("149%")
+    page.keyboard.press("f")
+    assert "zoom=fit" in page.url
+    page.keyboard.press("0")
+    page.select_option("#layout", "horizontal")
+    assert vertical_size != export(page)
     page.click("[data-zoom='1']")
     assert "zoom=110" in page.url
     assert page.evaluate("history.length") == length
@@ -163,6 +182,12 @@ def check(browser, base, width, height):
     expect(dialog.locator(".path-edge.tentative")).to_have_count(1)
     expect(dialog.locator(".path-stop")).to_have_count(2)
     assert dialog.locator(".path-map").bounding_box()["y"] < dialog.locator("ol").bounding_box()["y"]
+    dialog.get_by_role("button", name="Horizontal").click()
+    expect(dialog.locator(".kinship.sideways")).to_have_count(1)
+    dialog.locator(".path-map").focus()
+    page.keyboard.press("0")
+    page.keyboard.press("-")
+    expect(dialog.locator(".kin-controls button").nth(1)).to_have_text("91%")
     dialog.locator(".path-stop").last.click()
     expect(dialog.locator("li button").last).to_be_focused()
     dialog.locator("#path-hypotheses").uncheck()

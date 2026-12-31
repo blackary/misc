@@ -279,6 +279,7 @@ function route() {
   const options = new URLSearchParams();
   if (state.depth !== initialState.depth) options.set("depth", state.depth === Infinity ? "all" : state.depth);
   if (!state.hypotheses) options.set("hypotheses", "0");
+  if (state.vertical) options.set("layout", "vertical");
   if (state.fit) options.set("zoom", "fit");
   else if (state.zoom !== 1) options.set("zoom", Math.round(state.zoom * 100));
   if (state.pan && !state.fit) options.set("pan", state.pan);
@@ -290,9 +291,10 @@ function readTreeOptions(query) {
   const depth = Number(options.get("depth"));
   if (Number.isInteger(depth) && depth >= 1 && depth <= 10) state.depth = depth;
   state.hypotheses = options.get("hypotheses") !== "0";
+  state.vertical = options.get("layout") === "vertical";
   const zoom = options.get("zoom");
   state.fit = zoom === "fit";
-  if (Number.isInteger(+zoom) && +zoom >= 35 && +zoom <= 160)
+  if (Number.isInteger(+zoom) && +zoom >= 1 && +zoom <= 400)
     state.zoom = +zoom / 100;
   const pan = options.get("pan");
   if (
@@ -585,6 +587,51 @@ function connectionPath(start, end, hypotheses) {
 
 // Lay out the selected path by generation, with other recorded parents in
 // context. A co-parent edge does not imply a marriage.
+// Keep the same point of the diagram under the cursor during zoom.
+function zoomNavigation(view, content, read, set, fit) {
+  function zoom(value, point) {
+    const area = view.getBoundingClientRect();
+    const x = point?.clientX ?? area.left + area.width / 2;
+    const y = point?.clientY ?? area.top + area.height / 2;
+    const before = content.getBoundingClientRect();
+    set(Math.max(.01, Math.min(4, value)));
+    const after = content.getBoundingClientRect();
+    view.scrollBy(after.left - x + (x - before.left) * after.width / before.width,
+      after.top - y + (y - before.top) * after.height / before.height);
+  }
+  view.step = change => zoom(change ? read() * 1.1 ** change : 1);
+  view.fitDiagram = fit;
+  view.onwheel = e => {
+    if (!e.ctrlKey && !e.metaKey) return;
+    e.preventDefault();
+    const delta = e.deltaY * (e.deltaMode ? 16 : 1);
+    zoom(read() * Math.exp(Math.max(-.4, Math.min(.4, -delta * .005))), e);
+  };
+  // Safari exposes trackpad pinches as GestureEvents.
+  view.gestures?.abort();
+  view.gestures = new AbortController();
+  const options = { passive: false, signal: view.gestures.signal };
+  let start;
+  view.addEventListener("gesturestart", e => {
+    e.preventDefault();
+    start = read();
+  }, options);
+  view.addEventListener("gesturechange", e => {
+    e.preventDefault();
+    if (start) zoom(start * e.scale, e);
+  }, options);
+}
+document.addEventListener("keydown", e => {
+  if (e.ctrlKey || e.metaKey || e.altKey || e.target.closest("input,textarea,select,[contenteditable]")) return;
+  const view = $("dialog[open]") ? $("dialog[open] .path-map") : $("#tree-viewport");
+  if (!view?.offsetWidth || !view.matches(":hover,:focus-within")) return;
+  if (e.key === "f") view.fitDiagram();
+  else if (["+", "=", "-", "0"].includes(e.key))
+    view.step(e.key === "0" ? 0 : e.key === "-" ? -1 : 1);
+  else return;
+  e.preventDefault();
+});
+
 function drawKinship(map, steps, hypotheses, list) {
   const rows = new Map(), nodes = new Map(), edges = [];
   function add(id, level, order, index) {
@@ -618,7 +665,13 @@ function drawKinship(map, steps, hypotheses, list) {
   map.append(canvas);
   const generations = [...rows.keys()].sort((a, b) => a - b);
   const columns = Math.max(...generations.map(g => rows.get(g).length));
-  canvas.style.minWidth = (columns * 132) + "px";
+  const [minus, reset, plus, fit, flip] = map.previousElementSibling.children;
+  let horizontal = false, factor = 1;
+  function size() {
+    canvas.style.width = horizontal ? "max-content" : Math.max(map.clientWidth, columns * 132) + "px";
+  }
+  size();
+  map.scrollTo(0, 0);
   for (const g of generations) {
     const row = document.createElement("div");
     row.className = "kin-row";
@@ -648,6 +701,7 @@ function drawKinship(map, steps, hypotheses, list) {
   function connect() {
     svg.replaceChildren();
     const origin = canvas.getBoundingClientRect();
+    svg.setAttribute("viewBox", `0 0 ${origin.width} ${origin.height}`);
     for (const n of nodes.values()) {
       const box = n.el.getBoundingClientRect();
       n.x = box.left - origin.left + box.width / 2;
@@ -655,6 +709,12 @@ function drawKinship(map, steps, hypotheses, list) {
       n.top = box.top - origin.top;
       n.bottom = box.bottom - origin.top;
       n.half = box.width / 2;
+      if (horizontal) {
+        [n.x, n.y] = [n.y, n.x];
+        n.top = box.left - origin.left;
+        n.bottom = box.right - origin.left;
+        n.half = box.height / 2;
+      }
     }
     for (const edge of edges) {
       let a = nodes.get(edge.from), b = nodes.get(edge.to);
@@ -665,11 +725,36 @@ function drawKinship(map, steps, hypotheses, list) {
       const d = spouse
         ? `M${a.x+a.half},${a.y-2} H${b.x-b.half} M${a.x+a.half},${a.y+2} H${b.x-b.half}`
         : `M${a.x},${a.bottom} V${mid} H${b.x} V${b.top}`;
+      if (horizontal) line.setAttribute("transform", "matrix(0 1 1 0 0 0)");
       line.setAttribute("d", d);
       line.setAttribute("class", (edge.context ? "context " : "") + edge.status);
       svg.append(line);
     }
   }
+  function setZoom(value) {
+    factor = value;
+    canvas.style.zoom = factor;
+    reset.textContent = Math.round(factor * 100) + "%";
+    connect();
+  }
+  fit.onclick = () => {
+    setZoom(1);
+    const rect = canvas.getBoundingClientRect();
+    setZoom(Math.min(1, map.clientWidth / rect.width, parseFloat(getComputedStyle(map).maxHeight) / rect.height));
+  };
+  zoomNavigation(map, canvas, () => factor, setZoom, fit.onclick);
+  minus.onclick = () => map.step(-1);
+  reset.onclick = () => map.step(0);
+  plus.onclick = () => map.step(1);
+  flip.textContent = "Horizontal";
+  reset.textContent = "100%";
+  flip.onclick = () => {
+    horizontal = !horizontal;
+    flip.textContent = horizontal ? "Vertical" : "Horizontal";
+    canvas.classList.toggle("sideways", horizontal);
+    size();
+    fit.click();
+  };
   const observer = new ResizeObserver(connect);
   observer.observe(canvas);
   connect();
@@ -690,8 +775,9 @@ function showConnection() {
     <label><input type="checkbox" id="path-hypotheses"> Include hypotheses</label>
     <p role="status"></p>
     <section class="path-overview" hidden>
-      <div class="path-map" aria-label="Connection diagram"></div>
-      <small class="kin-key">Parents above children · Double lines join spouses · Dashed lines are provisional · Gray names show other parents</small>
+      <div class="toggle kin-controls"><button aria-label="Zoom out">−</button><button aria-label="Reset zoom">100%</button><button aria-label="Zoom in">+</button><button>Fit</button><button>Horizontal</button></div>
+      <div tabindex="0" class="path-map" aria-label="Connection diagram"></div>
+      <small class="kin-key">Double lines join spouses · Dashed lines are provisional · Gray names show other parents</small>
       <h3>Relationship details</h3>
     </section><ol></ol>`;
   document.body.append(dialog);
@@ -850,6 +936,7 @@ function renderTree() {
           </select>
         </label>
         <label><input type="checkbox" id="hypotheses" ${state.hypotheses ? "checked" : ""}> Include hypotheses</label>
+        <label>Layout<select id="layout"><option value="horizontal">Horizontal</option><option value="vertical" ${state.vertical ? "selected" : ""}>Vertical</option></select></label>
         <div class="toggle zoom-group" role="group" aria-label="Tree zoom">
           <button class="zoom-btn" data-zoom="-1" aria-label="Zoom out">−</button>
           <button class="zoom-btn" data-zoom="0" aria-label="Reset zoom">100%</button>
@@ -857,7 +944,7 @@ function renderTree() {
           <button class="zoom-btn" data-fit aria-label="Fit entire tree">Fit</button>
         </div>
       </div>
-    </div><div class="tree-legend"><span><i class="line-sample"></i>Supported relationship</span><span><i class="line-sample dashed"></i>Tentative relationship</span><span><strong style="color:var(--rust)">!</strong> Conflicting record</span><span><strong style="color:var(--rust)">?</strong> Working lead</span></div><div class="tree-viewport" id="tree-viewport" tabindex="0" aria-label="Family tree, scroll to explore"><div class="tree-inner"><div class="tree-scale">${treeNode(p.id, 0)}</div></div></div><div class="tree-footer"><span id="tree-count"></span><span>Drag or scroll to explore. <button id="center-tree">Find starting person</button></span></div>`;
+    </div><div class="tree-legend"><span><i class="line-sample"></i>Supported relationship</span><span><i class="line-sample dashed"></i>Tentative relationship</span><span><strong style="color:var(--rust)">!</strong> Conflicting record</span><span><strong style="color:var(--rust)">?</strong> Working lead</span></div><div class="tree-viewport" id="tree-viewport" tabindex="0" aria-label="Family tree, scroll to explore"><div class="tree-inner ${state.vertical ? "vertical" : ""}"><div class="tree-scale">${treeNode(p.id, 0)}</div></div></div><div class="tree-footer"><span id="tree-count"></span><span>Drag to pan · Pinch or Ctrl/⌘ + wheel · + / − zoom · 0 reset · F fit. <button id="center-tree">Find starting person</button></span></div>`;
   const v = $("#tree-viewport"),
     scale = $(".tree-scale");
   $("#connect").onclick = showConnection;
@@ -867,7 +954,7 @@ function renderTree() {
     optionsToggle.setAttribute("aria-expanded", String(treeOptionsOpen));
   };
   $("#tree-count").textContent =
-    `${$$(".tree-card").length} visible positions · ${state.direction === "ancestors" ? "earlier generations extend to the right" : "later generations extend to the right"}`;
+    `${$$(".tree-card").length} visible positions · ${state.direction === "ancestors" ? "earlier" : "later"} generations extend ${state.vertical ? "down" : "right"}`;
   function positionTree() {
     if (state.fit) fitTree(v);
     else {
@@ -917,20 +1004,24 @@ function renderTree() {
     positionTree();
     rememberControls();
   };
+  $("#layout").onchange = e => {
+    state.vertical = e.target.value === "vertical";
+    state.pan = "";
+    rememberControls();
+    renderTree();
+    $("#layout").focus({ preventScroll: true });
+  };
+  zoomNavigation(v, scale, () => state.zoom, value => {
+    state.fit = false;
+    state.zoom = value;
+    applyZoom();
+    lastX = NaN;
+    v.onscroll();
+  }, $("[data-fit]").onclick);
   for (const button of $$("[data-zoom]")) {
     button.onclick = () => {
+      v.step(Number(button.dataset.zoom));
       savePan();
-      const change = Number(button.dataset.zoom);
-      state.fit = false;
-      state.zoom =
-        change === 0
-          ? 1
-          : Math.max(
-              0.35,
-              Math.min(1.6, Math.round(state.zoom * 10 + change) / 10),
-            );
-      positionTree();
-      rememberControls();
     };
   }
   if (localMode) $("#export-tree").onclick = () => downloadTree(p, scale);
@@ -1009,6 +1100,11 @@ function centerTree() {
   if (!v || !r) return;
   const vr = v.getBoundingClientRect(),
     rr = r.getBoundingClientRect();
+  if (state.vertical) {
+    v.scrollTop = 0;
+    v.scrollLeft += rr.left - vr.left - (v.clientWidth - rr.width) / 2;
+    return;
+  }
   v.scrollLeft = 0;
   v.scrollTop = Math.max(
     0,

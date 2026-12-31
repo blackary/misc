@@ -178,11 +178,12 @@
       "birth": "1810",
       "death": "1889-10-21",
       "place": "County Tyrone, Ireland",
-      "notes": "Farmer, Covenanter from youth. Emigrated with sister Margaret to Ohio, lived in Lawrence County, Pennsylvania for six years, then Harrison County, Ohio. Married 18 Dec 1844.",
+      "notes": "Farmer, Covenanter from youth. Emigrated with sister Margaret to Ohio, lived in Lawrence County, Pennsylvania for six years, then Harrison County, Ohio. Married 18 Dec 1844. The compiled profile reports 1845 instead. Check the Beaver County record.",
       "sources": [
         "ohio",
         "john",
-        "ohio-scan"
+        "ohio-scan",
+        "fs-lzdh-32m"
       ],
       "status": "supported",
       "private": false,
@@ -732,11 +733,12 @@
       "birth": "",
       "death": "",
       "place": "Pennsylvania / Delaware",
-      "notes": "Reported disownment in 1729 for marriage outside Friends’ prescribed procedure. The Holy Trinity printed register names Mary Tatcher and George Hudson; whether they are the same North Carolina couple remains to be established. Proposed parents Jonathan Thatcher and Hannah Dicks.",
+      "notes": "Reported disownment in 1729 for marriage outside Friends’ prescribed procedure. The Holy Trinity printed register names Mary Tatcher and George Hudson; whether they are the same North Carolina couple remains to be established. Proposed parents Jonathan Thatcher and Hannah Dicks. Mary Dix Thatcher (1712–1764) is a candidate from the family timeline. Her identity as the bride is unverified.",
       "sources": [
         "quaker",
         "holy-trinity-marriage1729",
-        "fs-qgpx-c6pr"
+        "fs-qgpx-c6pr",
+        "fs-kn3g-6xf"
       ],
       "status": "tentative",
       "private": false,
@@ -751,7 +753,7 @@
       "birth": "1667",
       "death": "",
       "place": "Uffington, Berkshire, England",
-      "notes": "Local history says arrived Pennsylvania 1685 and land patented 1694; father Richard named. Original records needed. Named with wife Hannah in the Chester County deed.",
+      "notes": "Local history says arrived Pennsylvania 1685 and land patented 1694; father Richard named. Original records needed. Named with wife Hannah in the Chester County deed. The compiled profile gives 1755 for his death. Seek the Chester County probate file.",
       "sources": [
         "thatcher",
         "quaker",
@@ -2721,11 +2723,12 @@
       "birth": "c. 1783",
       "death": "1867",
       "place": "Rockingham County, North Carolina",
-      "notes": "1867 estate lead reportedly names widow Leah and son Theophilus; approximately 60 acres on Wolf Island Creek. Nancy Cunningham marriage bond 21 Dec 1804. Earlier same-name Tunis not established as father. On 21 March 1846 Tunis, aged 63, testified that the Cunninghams’ eldest daughter Sarah would have been older than him. This supports acquaintance with the family, not Nancy’s parentage.",
+      "notes": "1867 estate lead reportedly names widow Leah and son Theophilus; approximately 60 acres on Wolf Island Creek. Nancy Cunningham marriage bond 21 Dec 1804. Earlier same-name Tunis not established as father. On 21 March 1846 Tunis, aged 63, testified that the Cunninghams’ eldest daughter Sarah would have been older than him. This supports acquaintance with the family, not Nancy’s parentage. Search the 1850 census under Tunies Coal and Virginia marriages under Tunas Cole.",
       "sources": [
         "tunis-estate",
         "tunis-bond",
-        "cunningham-r2581-transcript"
+        "cunningham-r2581-transcript",
+        "fs-myly-c2s"
       ],
       "status": "tentative",
       "private": false,
@@ -5873,9 +5876,10 @@
       "birth": "",
       "death": "",
       "place": "",
-      "notes": "",
+      "notes": "The Toronto marriage about 1841 is an unsourced lead.",
       "sources": [
-        "fs-kp4q-2zj"
+        "fs-kp4q-2zj",
+        "fs-24rh-67h"
       ],
       "status": "tentative",
       "private": false,
@@ -5888,10 +5892,11 @@
       "birth": "",
       "death": "",
       "place": "",
-      "notes": "The 1900 census names M. E. Stringer, 78, born in New York, as Riley’s mother. A surname connection remains unproven.",
+      "notes": "The 1900 census names M. E. Stringer, 78, born in New York, as Riley’s mother. A surname connection remains unproven. The compiled Mitchell-Stringer name fits the 1900 entry. Compare Mary Mitchell in Sharon Township, Clinton County, Iowa, in 1860.",
       "sources": [
         "fs-kp4q-2zj",
-        "fs-mmy5-4tm"
+        "fs-mmy5-4tm",
+        "fs-24rh-dgv"
       ],
       "status": "tentative",
       "private": false,
@@ -6231,9 +6236,10 @@
       "birth": "1852-07-04",
       "death": "1924",
       "place": "Iowa and Jackson County, Kansas",
-      "notes": "The family account reports burial at Denison Cemetery.",
+      "notes": "The family account reports burial at Denison Cemetery. The compiled family group places her birth in Muskingum, Ohio. Seek Agnus J. Stevenson in the Iowa marriage index.",
       "sources": [
-        "mccrory-stevenson-family"
+        "mccrory-stevenson-family",
+        "fs-lh74-nxl"
       ],
       "status": "tentative",
       "private": false,
@@ -7700,6 +7706,99 @@
       "status": "supported",
       "private": false,
       "aliases": []
+    },
+    {
+      "id": "samuel-robert-stevenson",
+      "name": "Samuel Robert Stevenson",
+      "branch": "Faris",
+      "birth": "1811",
+      "death": "1886",
+      "place": "",
+      "notes": "Proposed in the compiled family group for Agnes Jane Stevenson. Dates are provisional. Reported born in Ireland. Search Ohio marriages under Samuel Stephenson.",
+      "sources": [
+        "fs-lh74-nxl",
+        "fs-lh74-xl1"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "margaret-king-wallace",
+      "name": "Margaret King Wallace",
+      "branch": "Faris",
+      "birth": "1813",
+      "death": "",
+      "place": "",
+      "notes": "Proposed in the compiled family group for Agnes Jane Stevenson. Dates are provisional. Her reported marriage to Samuel was on 13 January 1837 in Muskingum County, Ohio.",
+      "sources": [
+        "fs-lh74-nxl",
+        "fs-kv27-85j"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "thomas-robert-stevenson",
+      "name": "Thomas Robert Stevenson",
+      "branch": "Faris",
+      "birth": "1756",
+      "death": "1837",
+      "place": "",
+      "notes": "Proposed in the compiled family group for Samuel Robert Stevenson. Dates are provisional.",
+      "sources": [
+        "fs-lh74-xl1"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "mary-bigam",
+      "name": "Mary Bigam",
+      "branch": "Faris",
+      "birth": "1764",
+      "death": "1842",
+      "place": "",
+      "notes": "Proposed in the compiled family group for Samuel Robert Stevenson. Dates are provisional.",
+      "sources": [
+        "fs-lh74-xl1"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "robert-wallace-1772",
+      "name": "Rev. Robert Wallace",
+      "branch": "Faris",
+      "birth": "1772",
+      "death": "1849",
+      "place": "",
+      "notes": "Proposed in the compiled family group for Margaret King Wallace. Dates are provisional. Only a memorial index is listed on his own profile.",
+      "sources": [
+        "fs-kv27-85j",
+        "fs-g969-fln"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "margaret-king-1773",
+      "name": "Margaret King",
+      "branch": "Faris",
+      "birth": "1773",
+      "death": "1836",
+      "place": "",
+      "notes": "Proposed in the compiled family group for Margaret King Wallace. Dates are provisional.",
+      "sources": [
+        "fs-kv27-85j"
+      ],
+      "status": "tentative",
+      "private": false,
+      "aliases": []
     }
   ],
   "links": [
@@ -8135,7 +8234,8 @@
       "type": "parent",
       "status": "tentative",
       "sources": [
-        "quaker"
+        "quaker",
+        "fs-kn3g-6xf"
       ],
       "note": "",
       "from": "jonathan-thatcher"
@@ -8147,7 +8247,8 @@
       "sources": [
         "quaker",
         "fs-3q9m-csf1-mqcb-5",
-        "fs-qgpx-c6pr"
+        "fs-qgpx-c6pr",
+        "fs-kn3g-6xf"
       ],
       "note": "The deed identifies Hannah’s father and husband. The marriage index omits Mary’s parents.",
       "from": "hannah-dicks"
@@ -14729,6 +14830,66 @@
       "note": "Proposed in Henry’s compiled family group. The published Wisconsin index omits parents.",
       "from": "julia-mclaughlin",
       "to": "henry-faris"
+    },
+    {
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-lh74-nxl"
+      ],
+      "note": "Compiled family group. Seek independent parentage evidence.",
+      "from": "samuel-robert-stevenson",
+      "to": "agnes-jane-stevenson"
+    },
+    {
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-lh74-nxl"
+      ],
+      "note": "Compiled family group. Seek independent parentage evidence.",
+      "from": "margaret-king-wallace",
+      "to": "agnes-jane-stevenson"
+    },
+    {
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-lh74-xl1"
+      ],
+      "note": "Compiled family group. Seek independent parentage evidence.",
+      "from": "thomas-robert-stevenson",
+      "to": "samuel-robert-stevenson"
+    },
+    {
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-lh74-xl1"
+      ],
+      "note": "Compiled family group. Seek independent parentage evidence.",
+      "from": "mary-bigam",
+      "to": "samuel-robert-stevenson"
+    },
+    {
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kv27-85j"
+      ],
+      "note": "Compiled family group. Seek independent parentage evidence.",
+      "from": "robert-wallace-1772",
+      "to": "margaret-king-wallace"
+    },
+    {
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-kv27-85j"
+      ],
+      "note": "Compiled family group. Seek independent parentage evidence.",
+      "from": "margaret-king-1773",
+      "to": "margaret-king-wallace"
     }
   ],
   "sources": [
@@ -17737,6 +17898,76 @@
       "url": "https://ancestors.familysearch.org/en/LYP9-VXC/alice-elizabeth-mccrory-1886-1975",
       "kind": "Compiled tree",
       "detail": "Lists Alice E Taris in Henry Taris’s household in 1930 and gives a marriage on 30 August 1911 at Denison."
+    },
+    {
+      "id": "fs-lh74-nxl",
+      "title": "FamilySearch · Agnes Jane Stevenson (LH74-NXL)",
+      "url": "https://ancestors.familysearch.org/en/LH74-NXL/agnes-jane-stevenson-1852-1924",
+      "kind": "Compiled tree",
+      "detail": "Lists Agnes in Samuel Stevenson’s 1860 household and Agnus J. Stevenson in Iowa marriages. Reports marriage to Simeon McCrory on 13 October 1870, Page County, Iowa."
+    },
+    {
+      "id": "fs-lh74-xl1",
+      "title": "FamilySearch · Samuel Robert Stevenson (LH74-XL1)",
+      "url": "https://ancestors.familysearch.org/en/LH74-XL1/samuel-robert-stevenson-1811-1886",
+      "kind": "Compiled tree",
+      "detail": "Reports an Irish birth and a marriage in Muskingum County, Ohio, on 13 January 1837. Lists Samuel Stephenson in Ohio county marriages."
+    },
+    {
+      "id": "fs-kv27-85j",
+      "title": "FamilySearch · Margaret King Wallace (KV27-85J)",
+      "url": "https://ancestors.familysearch.org/en/KV27-85J/margaret-king-wallace-1813",
+      "kind": "Compiled tree",
+      "detail": "Reports a Pennsylvania birth. Lists Margaret Wallace in Ohio county marriages and Margaret Stevenson in the 1880 household of Saml. Stevenson."
+    },
+    {
+      "id": "fs-g969-fln",
+      "title": "FamilySearch · Rev. Robert Wallace (G969-FLN)",
+      "url": "https://ancestors.familysearch.org/en/G969-FLN/rev-robert-wallace-1772-1849",
+      "kind": "Compiled tree",
+      "detail": "The only listed source is a Find a Grave index. The marriage and parent assignments require separate proof."
+    },
+    {
+      "id": "fs-myly-c2s",
+      "title": "FamilySearch · Tunis Cole, died 1867 (MYLY-C2S)",
+      "url": "https://ancestors.familysearch.org/en/MYLY-C2S/tunis-cole-1784-1867",
+      "kind": "Compiled tree",
+      "detail": "Lists Tunies Coal in 1850 and Tunas Cole in Virginia marriages. The proposed father is another Tunis."
+    },
+    {
+      "id": "fs-9kbn-4ym",
+      "title": "FamilySearch · Tunis Cole, died 1823 (9KBN-4YM)",
+      "url": "https://ancestors.familysearch.org/en/9KBN-4YM/tunis-cole-1748-1823",
+      "kind": "Compiled tree",
+      "detail": "The older candidate’s source list points to deed image 3Q9M-C9R1-74KS and an 1820 census. The image has not been verified."
+    },
+    {
+      "id": "cole-deed-lead",
+      "title": "FamilySearch · Pittsylvania deed image lead for the older Tunis",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9R1-74KS",
+      "detail": "Image reference from the compiled profile. Parties, tracts and kinship still need verification.",
+      "kind": "Research lead"
+    },
+    {
+      "id": "fs-lzdh-32m",
+      "title": "FamilySearch · Samuel Morrow Blackwood (LZDH-32M)",
+      "url": "https://ancestors.familysearch.org/en/LZDH-32M/samuel-morrow-blackwood-1809-1888",
+      "kind": "Compiled tree",
+      "detail": "Lists Samuel in the Ohio death entry for Margaret Wylie and in 1860 and 1870. Its 1845 marriage year differs from the atlas date."
+    },
+    {
+      "id": "fs-24rh-67h",
+      "title": "FamilySearch · Albert Mitchell (24RH-67H)",
+      "url": "https://ancestors.familysearch.org/en/24RH-67H/albert-mitchell-1818",
+      "kind": "Compiled tree",
+      "detail": "No historical records are attached to the proposed father’s profile."
+    },
+    {
+      "id": "fs-24rh-dgv",
+      "title": "FamilySearch · Mary E. Riley (24RH-DGV)",
+      "url": "https://ancestors.familysearch.org/en/24RH-DGV/mary-e.-riley-1822-1921",
+      "kind": "Compiled tree",
+      "detail": "Lists Mary Mitchell in the 1860 census and a Mitchell-Stringer memorial. The maiden name needs independent confirmation."
     }
   ],
   "events": [
@@ -19521,7 +19752,7 @@
         "david-hodson-1824",
         "eli-hodson-1805"
       ],
-      "detail": "John and Ann → Mary supported by 1884 history; colonial generations remain a researched hypothesis. Will transcriptions name George in both generations, Rachel and Zaccariah; the register names Hudson and Tatcher; Duck Creek abstracts do not identify John’s parents. Friends connections in the extended Cook family and a 1953 Cadiz wedding are not proof of a direct ancestor’s membership. The county biographies corroborate the George and Sarah Powell household. The migration history omits John T. from its list of six accompanying sons, which is not a complete list of children. The Chester County deed supports Peter Dix as Hannah’s father. The intervening Hodson links remain tentative.",
+      "detail": "John and Ann → Mary supported by 1884 history; colonial generations remain a researched hypothesis. Will transcriptions name George in both generations, Rachel and Zaccariah; the register names Hudson and Tatcher; Duck Creek abstracts do not identify John’s parents. Friends connections in the extended Cook family and a 1953 Cadiz wedding are not proof of a direct ancestor’s membership. The county biographies corroborate the George and Sarah Powell household. The migration history omits John T. from its list of six accompanying sons, which is not a complete list of children. The Chester County deed supports Peter Dix as Hannah’s father. The intervening Hodson links remain tentative. The proposed daughter Mary Dix Thatcher needs a record tying her to the 1729 bride. Look for a married surname in Jonathan’s probate around 1755.",
       "next": "Compare original wills and Old Swedes register with Hinshaw; seek a Friends birth/removal record naming John and parents together. Distinguish extended-family connections from membership. Check the 1831–1837 Madison County estate and guardianship records, early deeds under Hodson, Hudson and Hodgson, and the Tucker Cemetery burials.",
       "sources": [
         "reynolds",
@@ -19540,7 +19771,8 @@
         "fs-mh9w-18b",
         "fs-xhrw-9nm",
         "fs-qgpx-c6pr",
-        "fs-939l-v1sv-4b"
+        "fs-939l-v1sv-4b",
+        "fs-kn3g-6xf"
       ],
       "status": "open"
     },
@@ -19704,14 +19936,17 @@
         "tunis-cole",
         "nancy-cunningham"
       ],
-      "detail": "Proposed generation links above Luther rely on compiled trees and transcribed record leads. The 1867 Tunis estate is particularly promising.",
+      "detail": "Proposed generation links above Luther rely on compiled trees and transcribed record leads. The 1867 Tunis estate is particularly promising. The marriage and census indexes use Tunas Cole and Tunies Coal. Compare the older Tunis’s deed reference with the 1867 estate before assigning a father.",
       "next": "Check Luther's birth and Andrew/Mariah marriage, 1870/1880 census, complete Tunis estate and 1804 original bond.",
       "sources": [
         "luthercole-fs",
         "andrew-cole-tree",
         "cole-bond",
         "tunis-estate",
-        "tunis-bond"
+        "tunis-bond",
+        "fs-myly-c2s",
+        "fs-9kbn-4ym",
+        "cole-deed-lead"
       ],
       "status": "open"
     },
@@ -20197,7 +20432,7 @@
         "eliza-king-blackwood-graham",
         "thomas-child-robert"
       ],
-      "detail": "Florence Jennie Graham’s identity is supported by two marriages and the census. The 1880 census names Eliza K. as Robert’s daughter. A memorial dated 1876 conflicts with that household. No record here identifies the Ohio Robert as Samuel’s brother.",
+      "detail": "Florence Jennie Graham’s identity is supported by two marriages and the census. The 1880 census names Eliza K. as Robert’s daughter. A memorial dated 1876 conflicts with that household. No record here identifies the Ohio Robert as Samuel’s brother. Samuel’s profile points to Margaret Wylie’s Ohio death record and two census households. It supplies no direct proof of the proposed brother relationship.",
       "next": "Compare the Londonderry stone, probate files and deeds with the Freeport households and seek a record naming Samuel.",
       "sources": [
         "prosser-graham-family-history",
@@ -20209,7 +20444,8 @@
         "fs-6yc4-t3dx",
         "fs-mcpz-7j5",
         "fs-m8mv-58r",
-        "fs-qvkx-fbk4"
+        "fs-qvkx-fbk4",
+        "fs-lzdh-32m"
       ],
       "status": "open"
     },
@@ -20372,6 +20608,40 @@
       "sources": [
         "fs-g45m-fry",
         "fs-g38t-92j"
+      ]
+    },
+    {
+      "title": "Were the Stevensons of Muskingum County the parents of Agnes McCrory?",
+      "status": "open",
+      "people": [
+        "agnes-jane-stevenson",
+        "samuel-robert-stevenson",
+        "margaret-king-wallace",
+        "robert-wallace-1772"
+      ],
+      "detail": "The proposed family connects Ohio with Page County, Iowa. The 1860 household listing alone cannot establish parentage.",
+      "next": "Compare Agnes in 1860 with the 1870 Iowa marriage under Agnus. Inspect the 1837 Stephenson–Wallace marriage and probate for Samuel and Robert before accepting the earlier generations.",
+      "sources": [
+        "fs-lh74-nxl",
+        "fs-lh74-xl1",
+        "fs-kv27-85j",
+        "fs-g969-fln"
+      ]
+    },
+    {
+      "title": "Can the Mitchell and Stringer households establish Riley’s parents?",
+      "people": [
+        "riley-theodore-mitchell",
+        "mary-e-riley",
+        "albert-mitchell"
+      ],
+      "status": "open",
+      "detail": "The 1900 census supports Mary as Riley’s mother. Her maiden name and the identification of Albert as his father need separate evidence.",
+      "next": "Compare the 1860 Iowa household and the Mitchell-Stringer memorial with a marriage return or probate naming Riley.",
+      "sources": [
+        "fs-24rh-dgv",
+        "fs-24rh-67h",
+        "fs-kp4q-2zj"
       ]
     }
   ],

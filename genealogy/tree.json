@@ -1353,7 +1353,9 @@
       ],
       "status": "tentative",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Henry Taris"
+      ]
     },
     {
       "id": "alice-mccrory",
@@ -1375,7 +1377,9 @@
       "private": false,
       "aliases": [
         "Alice E. McCrory",
-        "Alice Faris"
+        "Alice Faris",
+        "Alice E. Taris",
+        "Alice Taris"
       ]
     },
     {
@@ -2732,7 +2736,10 @@
       ],
       "status": "tentative",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Tunies Coal",
+        "Tunas Cole"
+      ]
     },
     {
       "id": "nancy-cunningham",
@@ -3541,7 +3548,7 @@
       "birth": "1889-07-21",
       "death": "1972-11-05",
       "place": "Michigan and Lafayette, Indiana",
-      "notes": "Born in Manistee, Michigan, according to his compiled profile. The 1950 census records him as a construction plumber in Lafayette. The 1900 index reports July 1885 instead of 1889. The attached 1927 birth in a draft entry belongs to a later generation.",
+      "notes": "Born in Manistee, Michigan, according to his compiled profile. The 1950 census records him as a construction plumber in Lafayette. The 1900 index reports July 1885 instead of 1889. The attached 1927 birth in a draft entry belongs to a later generation. The compiled profile lists the Chicago marriage index under Mortin Long.",
       "sources": [
         "long-household",
         "long-profile",
@@ -3555,7 +3562,8 @@
       "aliases": [
         "Morton B. Long",
         "Morton Benjamin Long Sr.",
-        "Morton Benjamin Long Sr"
+        "Morton Benjamin Long Sr",
+        "Mortin Long"
       ]
     },
     {
@@ -6243,7 +6251,9 @@
       ],
       "status": "tentative",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Agnus J. Stevenson"
+      ]
     },
     {
       "id": "samuel-rutherford-faris",
@@ -7319,8 +7329,8 @@
       "branch": "Sanderson / Ward / Long",
       "birth": "1806-04-20",
       "death": "1862-08-06",
-      "place": "",
-      "notes": "The Raber family history names him as Mary Ann Mitchell’s father. An 1837 indenture names his wife Polly, and the 1850 census records Mary Ann in their household. The cemetery dates fit the 1850 Samuel C. Mitchell. His reported birthplace differs in the 1860 census. An 1856 Carroll County license names Samuel C. Mitchell and Elizabeth Robinson.",
+      "place": "Hillham, Tennessee; Hendricks and Carroll counties, Indiana",
+      "notes": "The Raber family history names him as Mary Ann Mitchell’s father. An 1837 indenture names his wife Polly, and the 1850 census records Mary Ann in their household. The cemetery dates fit the 1850 Samuel C. Mitchell. His reported birthplace differs in the 1860 census. An 1856 Carroll County license names Samuel C. Mitchell and Elizabeth Robinson. The Raber family history places the family in Hillham, Tennessee, before a reported 1833 move to southeastern Hendricks County. Hadley describes Samuel as a farmer in Liberty Township and a Presbyterian minister in Hendricks and Carroll counties.",
       "sources": [
         "fs-mhjj-cgr",
         "fs-m4fl-132",
@@ -7342,8 +7352,8 @@
       "branch": "Sanderson / Ward / Long",
       "birth": "c. 1804",
       "death": "1855-09 (reported)",
-      "place": "",
-      "notes": "Recorded as Polly P. in 1850 and as Samuel C. Mitchell’s wife Polly in an 1837 indenture abstract. The Raber family history identifies her as Mary (Polly) Davis, names her as Mary Ann’s mother and places her death in September 1855. The Davis maiden name is reported by the family history and awaits a primary record. Earlier North Carolina marriage index entries attached to the compiled profile name different grooms.",
+      "place": "Hillham, Tennessee and Hendricks County, Indiana",
+      "notes": "Recorded as Polly P. in 1850 and as Samuel C. Mitchell’s wife Polly in an 1837 indenture abstract. The Raber family history identifies her as Mary (Polly) Davis, names her as Mary Ann’s mother and places her death in September 1855. The Davis maiden name is reported by the family history and awaits a primary record. Earlier North Carolina marriage index entries attached to the compiled profile name different grooms. The Raber history places her early married life in Hillham and dates the family’s move to Hendricks County to 1833.",
       "sources": [
         "fs-mhjj-cgr",
         "fs-xf92-2t5",
@@ -7721,7 +7731,9 @@
       ],
       "status": "tentative",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Samuel Stephenson"
+      ]
     },
     {
       "id": "margaret-king-wallace",
@@ -7797,6 +7809,21 @@
         "fs-kv27-85j"
       ],
       "status": "tentative",
+      "private": false,
+      "aliases": []
+    },
+    {
+      "id": "william-c-mitchell-tennessee",
+      "name": "William C. Mitchell",
+      "branch": "Sanderson / Ward / Long",
+      "birth": "",
+      "death": "",
+      "place": "Tennessee and Indiana",
+      "notes": "Hadley’s county history identifies him as a Tennessee native, names Samuel and Polly Mitchell as his parents and reports that he moved to Indiana at about age five.",
+      "sources": [
+        "hadley-hendricks-county-1914-p442"
+      ],
+      "status": "supported",
       "private": false,
       "aliases": []
     }
@@ -14890,6 +14917,26 @@
       "note": "Compiled family group. Seek independent parentage evidence.",
       "from": "margaret-king-1773",
       "to": "margaret-king-wallace"
+    },
+    {
+      "from": "samuel-calhoun-mitchell",
+      "to": "william-c-mitchell-tennessee",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "hadley-hendricks-county-1914-p442"
+      ],
+      "note": "The Amos L. Mitchell biography in Hadley’s county history identifies Samuel and Polly as William’s parents."
+    },
+    {
+      "from": "polly-p-mitchell",
+      "to": "william-c-mitchell-tennessee",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "hadley-hendricks-county-1914-p442"
+      ],
+      "note": "The Amos L. Mitchell biography in Hadley’s county history identifies Samuel and Polly as William’s parents."
     }
   ],
   "sources": [
@@ -17870,7 +17917,7 @@
       "id": "hadley-hendricks-county-1914-p442",
       "title": "John V. Hadley, History of Hendricks County, Indiana (1914), p. 442",
       "kind": "County history",
-      "detail": "The Amos L. Mitchell biography identifies Samuel and Polly as the parents of William C. Mitchell, who was born in Tennessee and moved to Indiana in childhood."
+      "detail": "The Amos L. Mitchell biography identifies Samuel and Polly as the parents of William C. Mitchell, who was born in Tennessee and moved to Indiana in childhood. It describes Samuel’s farm in Liberty Township and his Presbyterian ministry in Hendricks and Carroll counties."
     },
     {
       "id": "cole-scott-testimony",
@@ -19612,6 +19659,23 @@
       ],
       "note": "Marriage reported in the Raber family history.",
       "kind": "Marriage"
+    },
+    {
+      "year": 1833,
+      "date": "1833 (reported)",
+      "title": "Samuel and Polly Mitchell move to Hendricks County",
+      "people": [
+        "samuel-calhoun-mitchell",
+        "polly-p-mitchell"
+      ],
+      "place": "Tennessee to Hendricks County, Indiana",
+      "sources": [
+        "raber-family-history-p2",
+        "hadley-hendricks-county-1914-p442",
+        "gilleland-indenture-1837"
+      ],
+      "kind": "Migration",
+      "note": "The Raber family history gives 1833. Hadley reports William moved to Indiana at about age five and does not establish the exact year. The 1837 indenture places Samuel and Polly in Liberty Township."
     }
   ],
   "issues": [
@@ -20743,5 +20807,5 @@
       "root": "minnie-allen"
     }
   ],
-  "sourceModified": "2026-12-31T15:11:44.159Z"
+  "sourceModified": "2026-12-31T15:18:28.964Z"
 }

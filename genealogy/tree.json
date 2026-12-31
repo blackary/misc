@@ -414,14 +414,15 @@
       "birth": "1930-10-31",
       "death": "2011-04-13",
       "place": "Cadiz, Henry County, Indiana",
-      "notes": "James (Jim) Cole is conclusively identified in his original funeral-home obituary. Graduated Cadiz High School 1949; retired 1993 after 28 years at GM Delco Remy in Anderson; a founding member of New Life Wesleyan Church and Daybreak Community Church, led music and sang with the Cole quartet. Enjoyed camping, water sports, gardening and finding mushrooms. Buried Mechanicsburg Cemetery. Marriage c.1952 (59 years at death); exact date not yet documented. The 1950 Cadiz census lists James, 19, an automobile manufacturing laborer; the middle initial appears to be M, but the obituary supplies Andrew. The household continues onto the next census sheet. A later family wedding at Cadiz Friends Church documents a connection to the meeting’s venue, not formal membership.",
+      "notes": "James (Jim) Cole is conclusively identified in his original funeral-home obituary. Graduated Cadiz High School 1949; retired 1993 after 28 years at GM Delco Remy in Anderson; a founding member of New Life Wesleyan Church and Daybreak Community Church, led music and sang with the Cole quartet. Enjoyed camping, water sports, gardening and finding mushrooms. Buried Mechanicsburg Cemetery. Marriage c.1952 (59 years at death); exact date not yet documented. The 1950 Cadiz census lists James, 19, an automobile manufacturing laborer; the middle initial appears to be M, but the obituary supplies Andrew. The household continues onto the next census sheet. A later family wedding at Cadiz Friends Church documents a connection to the meeting’s venue, not formal membership. His wife confirmed that they were third cousins once removed. The Wisehart lines trace four generations from Jim to Mary Adair and five from his wife.",
       "sources": [
         "jamescole-obit",
         "jackiecole-obit",
         "cole",
         "cole-census50a",
         "cole-census50b",
-        "cole-friends1953"
+        "cole-friends1953",
+        "cole-scott-testimony"
       ],
       "status": "supported",
       "private": false,
@@ -1339,13 +1340,14 @@
       "birth": "1885-02-07",
       "death": "1966-09-25",
       "place": "Waukesha County, Wisconsin and Denison, Kansas",
-      "notes": "Wisconsin’s birth index matches the ministerial directory and the 1950 Kansas census. A farmer and Denison church elder. The index does not name his parents. The directory supplies the day of death.",
+      "notes": "Wisconsin’s birth index matches the ministerial directory and the 1950 Kansas census. A farmer and Denison church elder. The index does not name his parents. The directory supplies the day of death. FamilySearch proposes Isaiah and Julia McLaughlin and lists the 1930 household under Taris.",
       "sources": [
         "faris",
         "research",
         "wi-henry",
         "henry-directory",
-        "faris50"
+        "faris50",
+        "fs-gdf7-ykl"
       ],
       "status": "tentative",
       "private": false,
@@ -1358,13 +1360,14 @@
       "birth": "1886 (cemetery) or c. 1884–1885 (census)",
       "death": "1975",
       "place": "Kansas",
-      "notes": "Paul's mother, named in obituary. The family marker at Denison Cemetery gives 1886–1975. The family account names Simeon McCrory and Agnes Jane Stevenson as her parents.",
+      "notes": "Paul's mother, named in obituary. The family marker at Denison Cemetery gives 1886–1975. The family account names Simeon McCrory and Agnes Jane Stevenson as her parents. The compiled profile reports marriage to Henry on 30 August 1911 in Denison. Look for Alice E Taris in 1930.",
       "sources": [
         "faris",
         "faris50",
         "henry-directory",
         "denison-cemetery-faris",
-        "mccrory-stevenson-family"
+        "mccrory-stevenson-family",
+        "fs-lyp9-vxc"
       ],
       "status": "supported",
       "private": false,
@@ -1410,10 +1413,11 @@
       "birth": "1857",
       "death": "1935",
       "place": "Vernon, Wisconsin",
-      "notes": "Second wife of Isaiah, married 26 Oct 1880; not established as Henry's mother. The Denison Cemetery transcription gives her vital years.",
+      "notes": "Second wife of Isaiah, married 26 Oct 1880; not established as Henry's mother. The Denison Cemetery transcription gives her vital years. Henry’s compiled profile names her as his mother. The Wisconsin birth entry needs verification.",
       "sources": [
         "isaiah",
-        "denison-cemetery-faris"
+        "denison-cemetery-faris",
+        "fs-gdf7-ykl"
       ],
       "status": "supported",
       "private": false,
@@ -8473,9 +8477,10 @@
       "status": "tentative",
       "sources": [
         "research",
-        "isaiah"
+        "isaiah",
+        "fs-gdf7-ykl"
       ],
-      "note": "Family chain; no direct parentage record yet. Do not assign mother.",
+      "note": "Family account and compiled profile agree. Seek a record naming both parents.",
       "from": "isaiah-faris"
     },
     {
@@ -14714,6 +14719,16 @@
         "raber-family-history-p2"
       ],
       "note": "The Raber family history dates the Camden marriage to 29 January 1889."
+    },
+    {
+      "type": "parent",
+      "status": "tentative",
+      "sources": [
+        "fs-gdf7-ykl"
+      ],
+      "note": "Proposed in Henry’s compiled family group. The published Wisconsin index omits parents.",
+      "from": "julia-mclaughlin",
+      "to": "henry-faris"
     }
   ],
   "sources": [
@@ -17695,6 +17710,33 @@
       "title": "John V. Hadley, History of Hendricks County, Indiana (1914), p. 442",
       "kind": "County history",
       "detail": "The Amos L. Mitchell biography identifies Samuel and Polly as the parents of William C. Mitchell, who was born in Tennessee and moved to Indiana in childhood."
+    },
+    {
+      "id": "cole-scott-testimony",
+      "title": "Cole and Scott family testimony",
+      "kind": "Family account",
+      "detail": "One spouse confirmed that the couple were third cousins once removed. The account was relayed by a family member."
+    },
+    {
+      "id": "indiana-marriages-1410397",
+      "title": "FamilySearch · Indiana marriage records, 1811–2019",
+      "kind": "Collection guide",
+      "detail": "Index and images. The Scott and Reynolds application and return have not been verified.",
+      "url": "https://www.familysearch.org/en/search/collection/1410397"
+    },
+    {
+      "id": "fs-gdf7-ykl",
+      "title": "FamilySearch · Henry Faris (GDF7-YKL)",
+      "url": "https://ancestors.familysearch.org/en/GDF7-YKL/henry-faris-1885-1966",
+      "kind": "Compiled tree",
+      "detail": "Names Isaiah Faris and Julia Mc Laughlin. Lists a Wisconsin Births and Christenings entry and a 1930 census entry under Henry Taris. Neither underlying entry has been verified here."
+    },
+    {
+      "id": "fs-lyp9-vxc",
+      "title": "FamilySearch · Alice Elizabeth McCrory (LYP9-VXC)",
+      "url": "https://ancestors.familysearch.org/en/LYP9-VXC/alice-elizabeth-mccrory-1886-1975",
+      "kind": "Compiled tree",
+      "detail": "Lists Alice E Taris in Henry Taris’s household in 1930 and gives a marriage on 30 August 1911 at Denison."
     }
   ],
   "events": [
@@ -19450,7 +19492,7 @@
         "ruth-reynolds"
       ],
       "detail": "The original obituary and 1950 census identify James and his parents. The 1926 license and wedding notices support Howard B. Scott and Ruth Reynolds’s marriage, likely 3 February. A compiled FamilySearch pedigree gives the initial E. The March 1956 Markleville notice names Howard B. Scott but implies a different birth year from the census. A 1971 index candidate remains unverified.",
-      "next": "Compare the original Scott–Reynolds application and return, the complete 1956 obituary, the 1950 census and the compiled Howard E. profile before assigning a death date. Confirm Ruth’s later surname and the Cole–Scott marriage from original records.",
+      "next": "Search under Ruth Reynolds and both Howard B. and Howard E. Scott in January and February 1926, using Cadiz and Charlottesville to distinguish couples. Compare the original Scott–Reynolds application and return, the complete 1956 obituary, the 1950 census and the compiled Howard E. profile before assigning a death date. Confirm Ruth’s later surname and the Cole–Scott marriage from original records.",
       "sources": [
         "jamescole-obit",
         "jackiecole-obit",
@@ -19461,7 +19503,8 @@
         "scott-license1926",
         "scott-wedding1926",
         "anderson-herald-scott-1956",
-        "research"
+        "research",
+        "indiana-marriages-1410397"
       ],
       "status": "open"
     },
@@ -19536,19 +19579,21 @@
       "status": "resolved"
     },
     {
-      "title": "Faris father-son link",
+      "title": "Were Isaiah Faris and Julia McLaughlin Henry’s parents?",
       "people": [
         "henry-faris",
-        "isaiah-faris"
+        "isaiah-faris",
+        "julia-mclaughlin"
       ],
-      "detail": "The Wisconsin birth index, the ministerial directory and the Kansas household agree on the identification of Henry. The published birth index omits the parents.",
+      "detail": "The Wisconsin birth index, the ministerial directory and the Kansas household agree on the identification of Henry. The published birth index omits the parents. FamilySearch proposes Isaiah and Julia McLaughlin and lists the 1930 household under Taris.",
       "next": "Read Wisconsin Historical Society microfilm reel 298, Waukesha birth 1951 (BR2556392), for the parents. The record number is 1951.",
       "sources": [
         "faris",
         "isaiah",
         "wi-henry",
         "faris50",
-        "henry-directory"
+        "henry-directory",
+        "fs-gdf7-ykl"
       ],
       "status": "open"
     },
@@ -19671,7 +19716,7 @@
       "status": "open"
     },
     {
-      "title": "Wisehart branches on both sides",
+      "title": "Which Indiana Wiseharts were Mary Adair’s heirs?",
       "people": [
         "rosa-wisehart",
         "george-m-wisehart",
@@ -19685,7 +19730,7 @@
         "thomas-wisehart",
         "mary-adair"
       ],
-      "detail": "The Cole and Scott spouses were likely third cousins once removed: one line runs four generations to Mary Adair, the other five. The 1848 Pulaski County estate papers establish that Mary had sons named James and Andrew among her nine children. The linked FamilySearch profiles group James (29MG-8XZ) and the older Andrew (GWHX-YNF) as full brothers, consistent with the heir list. George’s obituary names Andrew and Dosie. If the heirs were the two Henry County men and Thomas fathered both, Nelson and George were first cousins. This is a strong working reconstruction, but the court file names Indiana without spouses or counties, and the compiled profiles do not independently prove the identities or paternity. Two 1820 Wayne County entries may represent distinct households or duplicate counts; neither names the boys, and both give adult ages younger than one compiled reconstruction.",
+      "detail": "Family testimony confirms the cousin relationship. The 1848 Pulaski County estate papers establish that Mary had sons named James and Andrew among her nine children. The linked FamilySearch profiles group James (29MG-8XZ) and the older Andrew (GWHX-YNF) as full brothers, consistent with the heir list. George’s obituary names Andrew and Dosie. If the heirs were the two Henry County men and Thomas fathered both, Nelson and George were first cousins. This is a strong working reconstruction, but the court file names Indiana without spouses or counties, and the compiled profiles do not independently prove the identities or paternity. Two 1820 Wayne County entries may represent distinct households or duplicate counts; neither names the boys, and both give adult ages younger than one compiled reconstruction.",
       "next": "Look for the reported sale to William Miller in Pulaski County assignments and Henry County deeds around 1845–48, starting with the Henry County grantor indexes. A residence or a signature with Sarah or Dosie could identify each heir.",
       "sources": [
         "rosa-wisehart-tree",
@@ -19712,7 +19757,8 @@
         "adair-heirs-3",
         "adair-heirs-44",
         "henry-county-deed-indexes",
-        "fs-lz2t-62k"
+        "fs-lz2t-62k",
+        "cole-scott-testimony"
       ],
       "status": "open"
     },
@@ -20294,6 +20340,39 @@
         "fs-qvv3-ydmv"
       ],
       "status": "open"
+    },
+    {
+      "title": "Cole and Scott spouses were third cousins once removed",
+      "people": [
+        "jim-cole",
+        "rosa-wisehart",
+        "charity-wisehart",
+        "mary-adair"
+      ],
+      "status": "resolved",
+      "detail": "The bride confirmed the relationship. Jim’s line runs through Rosa, George and Andrew Wisehart to Mary Adair. His wife’s runs through Ruth Reynolds, Charity, Nelson and James Wisehart to Mary. The four and five generations agree with the family account.",
+      "next": "The identification of each Indiana heir is tracked separately.",
+      "sources": [
+        "cole-scott-testimony",
+        "adair-heirs-12",
+        "wisehart-james-fs",
+        "fs-gwhx-ynf"
+      ]
+    },
+    {
+      "title": "Who were Lucy Rooney’s parents?",
+      "people": [
+        "lucy-frances-rooney",
+        "mary-leuthardt",
+        "morton-benjamin-long"
+      ],
+      "status": "open",
+      "detail": "The compiled tree supplies only Rooney for the father and proposes Mary Leuthardt. The couple’s Cook County marriage index entries are listed under Lucy Rooney and Mortin Long.",
+      "next": "Compare the Chicago birth entry for 31 December 1890 and the marriage file for 28 September 1910. Test maternal identity against the 1900 household.",
+      "sources": [
+        "fs-g45m-fry",
+        "fs-g38t-92j"
+      ]
     }
   ],
   "branches": [
@@ -20370,5 +20449,5 @@
       "root": "minnie-allen"
     }
   ],
-  "sourceModified": "2026-12-31T14:28:43.598Z"
+  "sourceModified": "2026-12-31T15:10:03.349Z"
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Blackwood family atlas",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "description": "Historical family research, with evidence and working hypotheses distinguished.",
   "people": [
     {
@@ -3832,10 +3832,10 @@
       "id": "david-t-sanderson",
       "name": "David Thomas Sanderson",
       "branch": "Sanderson / Ward / Long",
-      "birth": "1837-02-26",
-      "death": "1905-02-02",
+      "birth": "1837-02-26 or 1837-02-16",
+      "death": "1905-02-02 or 1905-02-08",
       "place": "",
-      "notes": "Listed as a parent of Frank C. Sanderson in the linked family profile. Thomas in the 1870 and 1880 households. The two earlier censuses place him with Alexander.",
+      "notes": "Recorded as Thomas in the 1870 and 1880 households. Earlier censuses place him with Alexander. Odell’s county history reports a birth on 16 February 1837 in Union County, Indiana, a move to Carroll County in 1838 and a death on 8 February 1905. The previously recorded dates differ. The biography identifies Mary Mitchell as his first wife and Mary C. Warnock as his second wife.",
       "sources": [
         "fs-mh1d-1m9",
         "fs-fcx5-22f",
@@ -3843,7 +3843,9 @@
         "fs-mxx3-v53",
         "fs-xxvm-fjs",
         "fs-mhvv-3sh",
-        "fs-m4fg-cy6"
+        "fs-m4fg-cy6",
+        "odell-carroll-county-1916-p184",
+        "raber-family-history-p2"
       ],
       "status": "supported",
       "private": false,
@@ -3854,9 +3856,9 @@
       "name": "Mary Ann Mitchell",
       "branch": "Sanderson / Ward / Long",
       "birth": "1838-03-27",
-      "death": "1876-02-02",
+      "death": "1876-02-22 or 1876-02-02",
       "place": "",
-      "notes": "Listed as a parent of Frank C. Sanderson in the linked family profile. Buried at Camden Cemetery in 1876. The 1880 household attached to her profile requires a different identification. Mary’s reported birthplace changes between the proposed households.",
+      "notes": "The Raber family history names Samuel Calhoun Mitchell and Mary (Polly) Davis as her parents. The 1850 and 1860 household matches have differing reported birthplaces. Both the Raber and Odell histories give 22 February 1876 for her death. The Camden Cemetery index gives 2 February. The Mary in the 1880 Sanderson household was likely David’s second wife, Mary C. Warnock.",
       "sources": [
         "fs-mh1d-1m9",
         "fs-fcx5-22f",
@@ -3865,7 +3867,10 @@
         "fs-qvv8-g53w",
         "fs-mhjj-cgr",
         "fs-m4fl-132",
-        "fs-xxvm-d5v"
+        "fs-xxvm-d5v",
+        "raber-family-history-p2",
+        "odell-carroll-county-1916-p184",
+        "gilleland-indenture-1837"
       ],
       "status": "supported",
       "private": false,
@@ -7305,33 +7310,47 @@
       "birth": "1806-04-20",
       "death": "1862-08-06",
       "place": "",
-      "notes": "The cemetery dates fit the 1850 Samuel C. Mitchell. The 1860 birthplace differs.",
+      "notes": "The Raber family history names him as Mary Ann Mitchell’s father. An 1837 indenture names his wife Polly, and the 1850 census records Mary Ann in their household. The cemetery dates fit the 1850 Samuel C. Mitchell. His reported birthplace differs in the 1860 census. An 1856 Carroll County license names Samuel C. Mitchell and Elizabeth Robinson.",
       "sources": [
         "fs-mhjj-cgr",
         "fs-m4fl-132",
         "fs-xxvm-d5v",
-        "fs-qvv3-ydmv"
+        "fs-qvv3-ydmv",
+        "raber-family-history-p2",
+        "gilleland-indenture-1837",
+        "hadley-hendricks-county-1914-p442"
       ],
-      "status": "tentative",
+      "status": "supported",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Samuel C. Mitchell"
+      ]
     },
     {
       "id": "polly-p-mitchell",
-      "name": "Polly P. Mitchell",
+      "name": "Mary (Polly) Davis Mitchell",
       "branch": "Sanderson / Ward / Long",
       "birth": "c. 1804",
-      "death": "",
+      "death": "1855-09 (reported)",
       "place": "",
-      "notes": "Age 46 in 1850. The attached Davis and Greggory entries name other husbands. Maiden name unverified.",
+      "notes": "Recorded as Polly P. in 1850 and as Samuel C. Mitchell’s wife Polly in an 1837 indenture abstract. The Raber family history identifies her as Mary (Polly) Davis, names her as Mary Ann’s mother and places her death in September 1855. The Davis maiden name is reported by the family history and awaits a primary record. Earlier North Carolina marriage index entries attached to the compiled profile name different grooms.",
       "sources": [
         "fs-mhjj-cgr",
         "fs-xf92-2t5",
-        "fs-f8bd-g4y"
+        "fs-f8bd-g4y",
+        "raber-family-history-p2",
+        "gilleland-indenture-1837",
+        "hadley-hendricks-county-1914-p442"
       ],
-      "status": "tentative",
+      "status": "supported",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Polly P. Mitchell",
+        "Polly Mitchell",
+        "Polly Davis",
+        "Mary Davis",
+        "Mary Mitchell"
+      ]
     },
     {
       "id": "james-elias-seneker",
@@ -7627,6 +7646,56 @@
         "Aminda Center",
         "Amanda Center"
       ]
+    },
+    {
+      "id": "mary-c-warnock",
+      "name": "Mary C. Warnock",
+      "branch": "Sanderson / Ward / Long",
+      "birth": "",
+      "death": "",
+      "place": "Howard and Carroll counties, Indiana",
+      "notes": "Odell’s county history identifies her as David T. Sanderson’s second wife. She is the likely Mary in the 1880 Sanderson household.",
+      "sources": [
+        "odell-carroll-county-1916-p184",
+        "fs-mhmf-mtf"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "Mary C. Sanderson"
+      ]
+    },
+    {
+      "id": "luella-agnes-sanderson",
+      "name": "Luella Agnes Sanderson",
+      "branch": "Sanderson / Ward / Long",
+      "birth": "1871-12-11",
+      "death": "1936-10-26",
+      "place": "Camden, Carroll County, Indiana",
+      "notes": "The Raber family history identifies her parents as David Thomas Sanderson and Mary Ann Mitchell and records her marriage to John A. Raber.",
+      "sources": [
+        "raber-family-history-p2"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": [
+        "Luella Agnes Raber"
+      ]
+    },
+    {
+      "id": "john-a-raber",
+      "name": "John A. Raber",
+      "branch": "Sanderson / Ward / Long",
+      "birth": "",
+      "death": "",
+      "place": "Camden, Carroll County, Indiana",
+      "notes": "Reported in the Raber family history as marrying Luella Agnes Sanderson in Camden in 1889.",
+      "sources": [
+        "raber-family-history-p2"
+      ],
+      "status": "supported",
+      "private": false,
+      "aliases": []
     }
   ],
   "links": [
@@ -14286,9 +14355,11 @@
       "type": "spouse",
       "sources": [
         "fs-mxx3-v53",
-        "fs-xxvm-fjs"
+        "fs-xxvm-fjs",
+        "raber-family-history-p2",
+        "odell-carroll-county-1916-p184"
       ],
-      "note": "Carroll County license dated 11 September 1860.",
+      "note": "Carroll County issued the license on 11 September 1860. Both the Raber and Odell histories give 13 September 1860 for the marriage.",
       "status": "supported"
     },
     {
@@ -14332,10 +14403,12 @@
       "sources": [
         "fs-mhjj-cgr",
         "fs-m4fl-132",
-        "fs-xxvm-d5v"
+        "fs-xxvm-d5v",
+        "raber-family-history-p2",
+        "gilleland-indenture-1837"
       ],
-      "note": "The initials and ages fit, but the two returns do not state parentage.",
-      "status": "tentative"
+      "note": "The Raber family history explicitly names Samuel as her father. The census households support the identification, and the indenture independently documents Samuel and Polly as a couple.",
+      "status": "supported"
     },
     {
       "from": "polly-p-mitchell",
@@ -14343,10 +14416,13 @@
       "type": "parent",
       "sources": [
         "fs-mhjj-cgr",
-        "fs-m4fl-132"
+        "fs-m4fl-132",
+        "raber-family-history-p2",
+        "gilleland-indenture-1837",
+        "fs-xxvm-d5v"
       ],
-      "note": "Polly is in the proposed 1850 household. Elisabeth appears in 1860.",
-      "status": "tentative"
+      "note": "The Raber family history names Polly Davis as her mother. Polly P. appears in the 1850 household. Elisabeth in 1860 is consistent with the subsequent Robinson marriage license.",
+      "status": "supported"
     },
     {
       "from": "james-elias-seneker",
@@ -14586,6 +14662,58 @@
         "young-boone-census-1920"
       ],
       "note": "Recorded together as a married couple in the census. The 1900 report of five years married needs reconciliation with Orpha’s birth records."
+    },
+    {
+      "from": "samuel-calhoun-mitchell",
+      "to": "polly-p-mitchell",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "gilleland-indenture-1837",
+        "fs-mhjj-cgr",
+        "raber-family-history-p2"
+      ],
+      "note": "The 1837 indenture abstract names Polly as Samuel’s wife. The marriage return remains unlocated."
+    },
+    {
+      "from": "david-t-sanderson",
+      "to": "mary-c-warnock",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "odell-carroll-county-1916-p184"
+      ],
+      "note": "Odell’s biography dates the marriage to 5 August 1878 in Howard County, Indiana."
+    },
+    {
+      "from": "david-t-sanderson",
+      "to": "luella-agnes-sanderson",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "raber-family-history-p2"
+      ],
+      "note": "The Raber family history names David and Mary Ann as Luella’s parents."
+    },
+    {
+      "from": "mary-ann-mitchell",
+      "to": "luella-agnes-sanderson",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "raber-family-history-p2"
+      ],
+      "note": "The Raber family history names David and Mary Ann as Luella’s parents."
+    },
+    {
+      "from": "luella-agnes-sanderson",
+      "to": "john-a-raber",
+      "type": "spouse",
+      "status": "supported",
+      "sources": [
+        "raber-family-history-p2"
+      ],
+      "note": "The Raber family history dates the Camden marriage to 29 January 1889."
     }
   ],
   "sources": [
@@ -17543,6 +17671,30 @@
       "title": "Missouri State Archives · Lewis Jeff Young death certificate (1957)",
       "kind": "Death certificate",
       "detail": "Greene County, 11 August 1957. State file 28074 on certificate, indexed as 28076. The certificate gives a 7 November 1876 Missouri birth and names Terall Young and Aminda Center as his parents."
+    },
+    {
+      "id": "raber-family-history-p2",
+      "title": "Raber family history, p. 2",
+      "kind": "Compiled family history",
+      "detail": "Copy at the Plainfield-Guilford Township Public Library. Identifies Mary Ann as a daughter of Samuel Calhoun Mitchell and Mary (Polly) Davis. Gives Mary Ann’s marriage and death dates and records Luella Agnes Sanderson’s marriage to John A. Raber."
+    },
+    {
+      "id": "odell-carroll-county-1916-p184",
+      "title": "John C. Odell, History of Carroll County, Indiana (1916), p. 184",
+      "kind": "County history",
+      "detail": "David T. Sanderson’s biography gives his Union County birth, the family’s move to Carroll County, both marriages, the death of his first wife, and his own death date."
+    },
+    {
+      "id": "gilleland-indenture-1837",
+      "title": "Hendricks County indenture of Lauricy Elvina Gilleland (1837)",
+      "kind": "Record abstract",
+      "detail": "Records of Indentures, Apprentices and Poor Children, book 1, p. 9, dated 2 June and recorded 3 August 1837, abstracted by Meredith Thompson. Names Samuel C. Mitchell and his wife Polly in Liberty Township. Evan Davis was one of the township overseers."
+    },
+    {
+      "id": "hadley-hendricks-county-1914-p442",
+      "title": "John V. Hadley, History of Hendricks County, Indiana (1914), p. 442",
+      "kind": "County history",
+      "detail": "The Amos L. Mitchell biography identifies Samuel and Polly as the parents of William C. Mitchell, who was born in Tennessee and moved to Indiana in childhood."
     }
   ],
   "events": [
@@ -19104,6 +19256,68 @@
       ],
       "note": "The reported duration of marriage and Orpha’s indexed birth date need comparison with original records.",
       "kind": "Record"
+    },
+    {
+      "year": 1837,
+      "date": "1837-06-02",
+      "title": "Indenture names Samuel and Polly Mitchell",
+      "people": [
+        "samuel-calhoun-mitchell",
+        "polly-p-mitchell"
+      ],
+      "place": "Liberty Township, Hendricks County, Indiana",
+      "sources": [
+        "gilleland-indenture-1837"
+      ],
+      "note": "The abstract identifies Polly as Samuel’s wife. The indenture was recorded on 3 August 1837.",
+      "kind": "Record"
+    },
+    {
+      "year": 1860,
+      "date": "1860-09-13",
+      "title": "David Sanderson marries Mary Ann Mitchell",
+      "people": [
+        "david-t-sanderson",
+        "mary-ann-mitchell"
+      ],
+      "place": "Carroll County, Indiana",
+      "sources": [
+        "fs-xxvm-fjs",
+        "raber-family-history-p2",
+        "odell-carroll-county-1916-p184"
+      ],
+      "note": "The published and family histories agree on the wedding date. The indexed license was issued two days earlier.",
+      "kind": "Marriage"
+    },
+    {
+      "year": 1878,
+      "date": "1878-08-05",
+      "title": "David Sanderson marries Mary C. Warnock",
+      "people": [
+        "david-t-sanderson",
+        "mary-c-warnock"
+      ],
+      "place": "Howard County, Indiana",
+      "sources": [
+        "odell-carroll-county-1916-p184"
+      ],
+      "note": "The county biography supplies the date and identifies Warnock as his second wife.",
+      "kind": "Marriage"
+    },
+    {
+      "year": 1889,
+      "date": "1889-01-29",
+      "title": "Luella Agnes Sanderson marries John A. Raber",
+      "people": [
+        "luella-agnes-sanderson",
+        "john-a-raber"
+      ],
+      "place": "Camden, Carroll County, Indiana",
+      "sources": [
+        "raber-family-history-p2"
+      ],
+      "note": "Marriage reported in the Raber family history.",
+      "kind": "Marriage"
     }
   ],
   "issues": [
@@ -20045,6 +20259,41 @@
         "grissom-greene-census-1860"
       ],
       "status": "open"
+    },
+    {
+      "title": "Conflicting dates for David and Mary Ann Sanderson",
+      "people": [
+        "david-t-sanderson",
+        "mary-ann-mitchell",
+        "mary-c-warnock"
+      ],
+      "detail": "Odell gives David’s birth as 16 February 1837 and his death as 8 February 1905. The prior dates are 26 February 1837 and 2 February 1905. The Raber and Odell histories give Mary Ann’s death as 22 February 1876, while the cemetery index gives 2 February. David’s reported 1878 remarriage explains the likely identity of the Mary in the 1880 household.",
+      "next": "Check the grave inscription and contemporaneous death or estate records, and find the original 1878 marriage return.",
+      "sources": [
+        "odell-carroll-county-1916-p184",
+        "raber-family-history-p2",
+        "fs-mh1d-1m9",
+        "fs-qvv8-g53w",
+        "fs-mhmf-mtf"
+      ],
+      "status": "conflict"
+    },
+    {
+      "title": "Earlier Mitchell and Davis generations",
+      "people": [
+        "samuel-calhoun-mitchell",
+        "polly-p-mitchell",
+        "mary-ann-mitchell"
+      ],
+      "detail": "The Raber history names Robert Mitchell and Esther as Samuel’s parents, Thomas Davis and Mary Parker as Polly’s parents, and Evan Davis as Polly’s brother. The indenture places Evan Davis in the same township as an overseer. It gives no kinship.",
+      "next": "Check the original indenture, look for Samuel and Polly’s marriage return and Samuel’s 1862 estate or church records, and seek probate evidence for the proposed parents.",
+      "sources": [
+        "raber-family-history-p2",
+        "gilleland-indenture-1837",
+        "hadley-hendricks-county-1914-p442",
+        "fs-qvv3-ydmv"
+      ],
+      "status": "open"
     }
   ],
   "branches": [
@@ -20121,5 +20370,5 @@
       "root": "minnie-allen"
     }
   ],
-  "sourceModified": "2026-12-30T15:10:10.084Z"
+  "sourceModified": "2026-12-31T14:28:43.598Z"
 }

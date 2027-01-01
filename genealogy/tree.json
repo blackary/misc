@@ -187,7 +187,9 @@
       ],
       "status": "supported",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Samuel Morrow Blackwood"
+      ]
     },
     {
       "id": "margaret-martin",
@@ -809,7 +811,7 @@
       "birth": "1839-06-28",
       "death": "1913-06-10",
       "place": "Indiana",
-      "notes": "County history says Fall Creek Township, prior tree says Frankfort. Farmer, Methodist Episcopal. Biography names parents, wife Nancy and six surviving children.",
+      "notes": "County history says Fall Creek Township, prior tree says Frankfort. Farmer, Methodist Episcopal. The 1884 biography names his parents and wife Nancy and reports eight children born to the couple, with six then surviving.",
       "sources": [
         "wisehart",
         "scottwiki",
@@ -856,7 +858,7 @@
       "birth": "1807-03-25 or 1807-05-25",
       "death": "1868-10-02 or 1868-10-24",
       "place": "Montgomery County, Virginia",
-      "notes": "Moved Virginia to Ohio to Fall Creek Township, Indiana. Likely the James in Mary Adair’s list of Indiana children. The papers omit his wife and township. Hazzard’s 1906 history gives March 25 and October 2 rather than the earlier compilation’s May 25 and October 24, describes James as justice of the peace and host of Methodist ministers, and dates his marriage to 10 February 1831. The linked FamilySearch profiles explicitly group James and the older Andrew as full brothers. A reported Wayne County marriage record gives 8 February 1831.",
+      "notes": "Moved Virginia to Ohio to Fall Creek Township, Indiana. Likely the James in Mary Adair’s list of Indiana children. The papers omit his wife and township. Hazzard’s 1906 history gives March 25 and October 2 rather than the earlier compilation’s May 25 and October 24, describes James as justice of the peace and host of Methodist ministers, and dates his marriage to 10 February 1831. The linked FamilySearch profiles explicitly group James and the older Andrew as full brothers. A reported Wayne County marriage record gives 8 February 1831. The 1884 county history reports ten children for James and Sarah, four living when the account was written. Hazzard’s 1906 biography reports thirteen. The accounts leave the full roster unresolved.",
       "sources": [
         "wisehart",
         "adair",
@@ -871,7 +873,9 @@
         "adair-heirs-44",
         "fs-lz2t-62k",
         "fs-gwhx-ynf",
-        "wisehart-wayne-marriage-1831"
+        "wisehart-wayne-marriage-1831",
+        "wisehart-history911",
+        "james-wisehart-hazzard-scan"
       ],
       "status": "conflict",
       "private": false,
@@ -933,9 +937,9 @@
       "name": "Mary Adair / Addair",
       "branch": "Wisehart / McCarty",
       "birth": "1769 (compiled)",
-      "death": "1845 or earlier",
+      "death": "Before 1845-03-24 (inferred)",
       "place": "Virginia",
-      "notes": "The estate file of Mary’s half brother names her nine children in Indiana. Her compiled profile gives 1769–1845. The marriage abstract names James Addair as her father. The half-sibling relationship casts doubt on the claim that Annis Harbison was Mary’s mother.",
+      "notes": "The estate file of Mary’s half brother names her nine children in Indiana and says that she died before him. A letter dated 27 June 1845 reports his death on 24 March 1845. Taken together, these records put Mary’s death before that date, in conflict with the reported September 1845 date. The marriage abstract names James Addair as her father. The half-sibling relationship casts doubt on the claim that Annis Harbison was Mary’s mother.",
       "sources": [
         "adair",
         "wisehart-va1810",
@@ -943,9 +947,10 @@
         "adair-heirs-12",
         "adair-heirs-3",
         "adair-heirs-44",
-        "fs-lz2t-62k"
+        "fs-lz2t-62k",
+        "kirby-parks-wisehart-correspondence"
       ],
-      "status": "supported",
+      "status": "conflict",
       "private": false,
       "aliases": [
         "Mary Adair",
@@ -3580,7 +3585,8 @@
         "long-household",
         "long-profile",
         "lucy-rooney-memorial",
-        "fs-g45m-fry"
+        "fs-g45m-fry",
+        "fs-g38t-92j"
       ],
       "status": "supported",
       "private": false,
@@ -8339,7 +8345,8 @@
         "wisehart",
         "wisehart-fall1850",
         "james-wisehart-hazzard",
-        "wisehart-fall1860"
+        "wisehart-fall1860",
+        "james-wisehart-hazzard-scan"
       ],
       "note": "",
       "from": "james-wisehart"
@@ -10835,7 +10842,8 @@
         "scottwiki",
         "wisehart-fall1850",
         "james-wisehart-hazzard",
-        "fs-kc1j-pm9"
+        "fs-kc1j-pm9",
+        "james-wisehart-hazzard-scan"
       ],
       "note": "Hazzard names Jackson as a son. The identification as Andrew Jackson relies on a compiled profile."
     },
@@ -11116,7 +11124,8 @@
       "type": "spouse",
       "status": "supported",
       "sources": [
-        "long-household"
+        "long-household",
+        "fs-g38t-92j"
       ],
       "note": ""
     },
@@ -14979,6 +14988,17 @@
         "denison-cemetery-faris"
       ],
       "note": "The Denison Cemetery family transcription identifies Willard as their son."
+    },
+    {
+      "from": "samuel-robert-stevenson",
+      "to": "margaret-king-wallace",
+      "type": "spouse",
+      "status": "tentative",
+      "sources": [
+        "fs-kv27-85j",
+        "fs-lh74-nxl"
+      ],
+      "note": "A compiled profile points to an Ohio index entry under Samuel Stephenson on 13 January 1837. Verify the original marriage record."
     }
   ],
   "sources": [
@@ -15528,7 +15548,7 @@
       "title": "History of Henry County, Indiana (1884), printed p. 911",
       "kind": "Contemporary biography",
       "url": "https://archive.org/download/historyofhenryco00unse/page/911.jpg",
-      "detail": "Printed biography identifies Charity E. among Nelson and Nancy’s children and the couple as Methodist Episcopal."
+      "detail": "Printed biography identifies Charity E. among Nelson and Nancy’s children and the couple as Methodist Episcopal. The biography reports eight children born to Nelson and Nancy, six then surviving. It gives a separate count of ten children for James and Sarah, four then living."
     },
     {
       "id": "james-wisehart-hazzard",
@@ -18099,6 +18119,34 @@
       "kind": "Census candidate",
       "detail": "DGS 004200053, image 202, household 151. The index lists Elizabeth Grisham, age 32, born Georgia, with Hardin, Isaac, George, Sarah, Ellis and others. No James appears in the indexed household.",
       "url": "https://www.familysearch.org/ark:/61903/1:1:M4LN-BHS"
+    },
+    {
+      "id": "kirby-parks-wisehart-correspondence",
+      "title": "Jackson County Historical Association · Kirby–Parks correspondence, pp. 16–19",
+      "kind": "Transcribed correspondence",
+      "url": "https://www.jchaweb.org/downloads/ChristineSumnerV47_KirbyParks.pdf#page=16",
+      "detail": "The letter of 27 June 1845 reports the death of the younger James Addair on 24 March. The correspondence also discusses William Miller’s purchase of an interest and the estate acreage. The December 1846 letter supplies an outer date for the reported transaction."
+    },
+    {
+      "id": "james-wisehart-hazzard-scan",
+      "title": "Hazzard’s History of Henry County, volume 1 (1906), printed p. 256",
+      "kind": "Original printed page",
+      "url": "https://archive.org/download/hazzardshistoryo01hazz/page/256.jpg",
+      "detail": "The biography reports thirteen children for James Wisehart and Sarah Fowler. It names both Jackson and Nelson and says Jackson lived in Iowa and Georgia."
+    },
+    {
+      "id": "grisham-frances-henry-1860",
+      "title": "1860 U.S. census index · Frances Grisham in Henry County, Tennessee",
+      "kind": "Census candidate",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MCDV-Z1R",
+      "detail": "The index lists Tennessee-born Frances Grisham, age eight, as female, in a household headed by James Grisham with Sarah. Compare the original schedule before drawing conclusions about this entry."
+    },
+    {
+      "id": "grisham-francis-phillips-1860",
+      "title": "1860 U.S. census index · Francis Grisham in Phillips County, Arkansas",
+      "kind": "Census candidate",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M67D-2RJ",
+      "detail": "The index lists Mississippi-born Francis Grisham, age eight, as female, in a household with Caroline. This household differs from the Greene County, Missouri, household."
     }
   ],
   "events": [
@@ -18448,9 +18496,10 @@
       "sources": [
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "kirby-parks-wisehart-correspondence"
       ],
-      "note": "Mary’s children inherited through her half brother James Adair. The case lists them in Indiana and reports that they sold their shares to William Miller. The two Henry County identifications remain provisional.",
+      "note": "The summons lists nine heirs of Polly Wisehart, formerly Polly Adair. Other filings place her children in Indiana and report that they sold their interests to William Miller. Transcribed correspondence independently discusses Miller’s acquisition. The exact assignment date and the identities of the two proposed Henry County heirs remain open.",
       "kind": "Record"
     },
     {
@@ -19755,6 +19804,37 @@
       ],
       "note": "The 1912 McClenahan family history dates the marriage to 23 March 1800.",
       "kind": "Marriage"
+    },
+    {
+      "year": 1910,
+      "date": "28 September 1910 (indexed)",
+      "title": "Lucy Rooney and Morton Long marriage index",
+      "people": [
+        "lucy-frances-rooney",
+        "morton-benjamin-long"
+      ],
+      "place": "Cook County, Illinois",
+      "sources": [
+        "fs-g38t-92j"
+      ],
+      "note": "The index references use Lucy Rooney and Mortin Long. The original record may identify Lucy’s parents.",
+      "kind": "Marriage"
+    },
+    {
+      "year": 1837,
+      "date": "13 January 1837 (reported)",
+      "title": "Samuel Stephenson and Margaret King Wallace marriage lead",
+      "people": [
+        "samuel-robert-stevenson",
+        "margaret-king-wallace"
+      ],
+      "place": "Muskingum County, Ohio",
+      "sources": [
+        "fs-kv27-85j",
+        "fs-lh74-nxl"
+      ],
+      "note": "The compiled family group points to an Ohio index entry under Stephenson. Consult the original marriage record before treating the identification as established.",
+      "kind": "Marriage"
     }
   ],
   "issues": [
@@ -20106,7 +20186,7 @@
         "nancy-cunningham"
       ],
       "detail": "Proposed generation links above Luther rely on compiled trees and transcribed record leads. The 1867 Tunis estate is particularly promising. The marriage and census indexes use Tunas Cole and Tunies Coal. Compare the older Tunis’s deed reference with the 1867 estate before assigning a father.",
-      "next": "Check Luther's birth and Andrew/Mariah marriage, 1870/1880 census, complete Tunis estate and 1804 original bond.",
+      "next": "Check Luther’s birth, Andrew and Mariah’s marriage, the 1850–1880 census households, the full 1867 Rockingham County estate and the original 1804 bond. Compare the deed parties and tract descriptions with the estate before connecting the two men named Tunis.",
       "sources": [
         "luthercole-fs",
         "andrew-cole-tree",
@@ -20134,8 +20214,8 @@
         "thomas-wisehart",
         "mary-adair"
       ],
-      "detail": "Family testimony confirms the cousin relationship. The 1848 Pulaski County estate papers establish that Mary had sons named James and Andrew among her nine children. The linked FamilySearch profiles group James (29MG-8XZ) and the older Andrew (GWHX-YNF) as full brothers, consistent with the heir list. George’s obituary names Andrew and Dosie. If the heirs were the two Henry County men and Thomas fathered both, Nelson and George were first cousins. This is a strong working reconstruction, but the court file names Indiana without spouses or counties, and the compiled profiles do not independently prove the identities or paternity. Two 1820 Wayne County entries may represent distinct households or duplicate counts; neither names the boys, and both give adult ages younger than one compiled reconstruction.",
-      "next": "Look for the reported sale to William Miller in Pulaski County assignments and Henry County deeds around 1845–48, starting with the Henry County grantor indexes. A residence or a signature with Sarah or Dosie could identify each heir.",
+      "detail": "Family testimony confirms the cousin relationship. The 1848 Pulaski County estate papers establish that Mary had sons named James and Andrew among her nine children. The linked FamilySearch profiles group James (29MG-8XZ) and the older Andrew (GWHX-YNF) as full brothers, consistent with the heir list. George’s obituary names Andrew and Dosie. If the heirs were the two Henry County men and Thomas fathered both, Nelson and George were first cousins. This is a strong working reconstruction, but the court file names Indiana without spouses or counties, and the compiled profiles do not independently prove the identities or paternity. Two 1820 Wayne County entries may represent distinct households or duplicate counts; neither names the boys, and both give adult ages younger than one compiled reconstruction. Transcribed 1845–1846 correspondence gives a separate record of Miller’s purchase of an estate interest. The surviving references leave the original assignment date and the identities of the Indiana heirs open.",
+      "next": "Trace Miller’s acquisition in the Pulaski County estate papers and Henry County grantor indexes, using the 1845–1846 correspondence to narrow the search. Look for residences or signatures with Sarah or Dosie.",
       "sources": [
         "rosa-wisehart-tree",
         "wisehart",
@@ -20162,7 +20242,8 @@
         "adair-heirs-44",
         "henry-county-deed-indexes",
         "fs-lz2t-62k",
-        "cole-scott-testimony"
+        "cole-scott-testimony",
+        "kirby-parks-wisehart-correspondence"
       ],
       "status": "open"
     },
@@ -20247,13 +20328,15 @@
         "james-wisehart",
         "sarah-fowler"
       ],
-      "detail": "Hazzard’s 1906 biography disagrees with the prior compiled birth/death dates; both versions are preserved. The reported Wayne County marriage record dates their marriage to 8 February 1831, versus 10 February in Hazzard.",
-      "next": "Compare cemetery, probate, church and marriage records.",
+      "detail": "Hazzard’s 1906 biography disagrees with the prior compiled birth/death dates; both versions are preserved. The reported Wayne County marriage record dates their marriage to 8 February 1831, versus 10 February in Hazzard. The 1884 county history reports ten children for the couple, while Hazzard reports thirteen. Its list is evidence for named children but the accounts require reconciliation.",
+      "next": "Compare cemetery, probate, church and marriage records, then reconcile the family lists with the census households.",
       "sources": [
         "james-wisehart-hazzard",
         "scottwiki",
         "wisehart",
-        "wisehart-wayne-marriage-1831"
+        "wisehart-wayne-marriage-1831",
+        "wisehart-history911",
+        "james-wisehart-hazzard-scan"
       ],
       "status": "conflict"
     },
@@ -20789,7 +20872,7 @@
         "margaret-king-wallace",
         "robert-wallace-1772"
       ],
-      "detail": "The proposed family connects Ohio with Page County, Iowa. The 1860 household listing alone cannot establish parentage.",
+      "detail": "The proposed family connects Ohio with Page County, Iowa. The 1860 household listing alone cannot establish parentage. A compiled profile cites a Muskingum County marriage under Samuel Stephenson and Margaret King Wallace dated 13 January 1837. The marriage lead concerns the couple’s identity. Agnes’s parentage still needs separate evidence.",
       "next": "Compare Agnes in 1860 with the 1870 Iowa marriage under Agnus. Inspect the 1837 Stephenson–Wallace marriage and probate for Samuel and Robert before accepting the earlier generations.",
       "sources": [
         "fs-lh74-nxl",
@@ -20827,6 +20910,37 @@
         "adair"
       ],
       "status": "conflict"
+    },
+    {
+      "title": "When did Mary Adair die?",
+      "people": [
+        "mary-adair",
+        "thomas-wisehart"
+      ],
+      "detail": "The Pulaski County petition says Mary predeceased her half brother James. A letter dated 27 June 1845 reports his death on 24 March 1845, which puts Mary’s death before that date if both accounts are correct. A reported September 1845 death for Mary conflicts with this sequence.",
+      "next": "Compare the original letter and chancery filings with burial or probate evidence for Mary. Keep the elder James Addair’s estate separate from the younger James’s estate.",
+      "sources": [
+        "adair-heirs-3",
+        "adair-heirs-44",
+        "fs-2mq8-1rt",
+        "kirby-parks-wisehart-correspondence"
+      ],
+      "status": "conflict"
+    },
+    {
+      "title": "Do two 1860 Grisham index entries fit the Greene County family?",
+      "people": [
+        "james-grissom-virginia",
+        "elizabeth-blythe"
+      ],
+      "detail": "The Henry County, Tennessee, and Phillips County, Arkansas, indexes each list an eight-year-old Frances or Francis Grisham as female. The surrounding households differ from each other and from James and Elizabeth’s likely household in Greene County, Missouri. These are weak identity candidates.",
+      "next": "Compare the original schedules for name, sex, age and adjacent households before treating either entry as the same person or ruling it out.",
+      "sources": [
+        "grisham-frances-henry-1860",
+        "grisham-francis-phillips-1860",
+        "grissom-greene-census-1860"
+      ],
+      "status": "open"
     }
   ],
   "branches": [
@@ -20903,5 +21017,5 @@
       "root": "minnie-allen"
     }
   ],
-  "sourceModified": "2027-01-01T05:41:03.949Z"
+  "sourceModified": "2027-01-01T14:56:33.926Z"
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Blackwood family atlas",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "description": "Historical family research, with evidence and working hypotheses distinguished.",
   "people": [
     {
@@ -908,7 +908,7 @@
       "birth": "1770 or 1774",
       "death": "1844-09-15 (compiled)",
       "place": "Virginia",
-      "notes": "Thomas married Mary Addair in Montgomery County in 1805. The Adair papers identify him as Mary’s husband and list her nine children. His middle name Jefferson comes from a compiled tree. The 1810 and 1820 schedules leave the children unnamed. The compiled sources disagree on his birth year and give 15 September 1844 as his death. The marriage date is reported as 26 or 27 July 1805.",
+      "notes": "Thomas married Mary Addair in Montgomery County in 1805. The Adair papers identify him as Mary’s husband and list her nine children. His middle name Jefferson comes from a compiled tree. The 1810 and 1820 schedules leave the children unnamed. The compiled sources disagree on his birth year and give 15 September 1844 as his death. The compiled tree gives 26 July 1805; the derivative marriage abstract gives 27 July. Check the original bond, license and return to distinguish the dates.",
       "sources": [
         "adair",
         "fs-2mq8-1rt",
@@ -3864,9 +3864,12 @@
         "odell-carroll-county-1916-p184",
         "raber-family-history-p2"
       ],
-      "status": "supported",
+      "status": "conflict",
       "private": false,
-      "aliases": []
+      "aliases": [
+        "Thomas Sanderson",
+        "David T. Sanderson"
+      ]
     },
     {
       "id": "mary-ann-mitchell",
@@ -3889,7 +3892,7 @@
         "odell-carroll-county-1916-p184",
         "gilleland-indenture-1837"
       ],
-      "status": "supported",
+      "status": "conflict",
       "private": false,
       "aliases": []
     },
@@ -5608,7 +5611,7 @@
       "birth": "1856-10-20 (death certificate)",
       "death": "1912-08-20",
       "place": "Mississippi or Tennessee; Wright County, Missouri",
-      "notes": "The death certificate calls him Max Fountain Grissom and names James Grissom and Elizabeth Blythe as his parents. The reported Mississippi birthplace differs from the Tennessee birthplace of Mac F. in 1900, although the month and year agree. Earlier census entries for Mc or Mack have conflicting ages and remain possible matches. The likely 1910 Wright County entry agrees with the death certificate on Mississippi and preserves the 1900 report of his parents’ birthplaces.",
+      "notes": "The death certificate calls him Max Fountain Grissom and names James Grissom and Elizabeth Blythe as his parents. The reported Mississippi birthplace differs from the Tennessee birthplace of Mac F. in 1900, although the month and year agree. Earlier census entries for Mc or Mack have conflicting ages and remain possible matches. The likely 1910 Wright County entry agrees with the death certificate on Mississippi and preserves the 1900 report of his parents’ birthplaces. Maurice is listed as Mack F.’s son in the 1910 household and appears as the informant on Max’s 1912 certificate, strengthening the identification of the two records.",
       "sources": [
         "fs-l8b4-g9c",
         "mo-death-grissom-1912",
@@ -7828,6 +7831,22 @@
       "status": "supported",
       "private": false,
       "aliases": []
+    },
+    {
+      "id": "willard-mccrory-faris",
+      "name": "Willard McCrory Faris",
+      "branch": "Faris",
+      "birth": "1921-08-21",
+      "death": "1957-12-15",
+      "place": "Denison, Kansas",
+      "notes": "The Denison Cemetery family transcription identifies him as a son of Henry and Alice Faris.",
+      "sources": [
+        "denison-cemetery-faris"
+      ],
+      "status": "supported",
+      "aliases": [
+        "Mac Faris"
+      ]
     }
   ],
   "links": [
@@ -8886,9 +8905,10 @@
         "adair",
         "adair-heirs-12",
         "adair-heirs-3",
-        "adair-heirs-44"
+        "adair-heirs-44",
+        "fs-2mq8-1rt"
       ],
-      "note": "",
+      "note": "The compiled tree gives 26 July 1805; the derivative marriage abstract gives 27 July. Check the original bond, license and return to distinguish the dates.",
       "from": "thomas-wisehart"
     },
     {
@@ -8958,7 +8978,7 @@
       "sources": [
         "mcc"
       ],
-      "note": "",
+      "note": "The 1912 McClenahan family history dates the marriage to 23 March 1800.",
       "from": "john-mcc"
     },
     {
@@ -14939,6 +14959,26 @@
         "hadley-hendricks-county-1914-p442"
       ],
       "note": "The Amos L. Mitchell biography in Hadley’s county history identifies Samuel and Polly as William’s parents."
+    },
+    {
+      "from": "henry-faris",
+      "to": "willard-mccrory-faris",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "denison-cemetery-faris"
+      ],
+      "note": "The Denison Cemetery family transcription identifies Willard as their son."
+    },
+    {
+      "from": "alice-mccrory",
+      "to": "willard-mccrory-faris",
+      "type": "parent",
+      "status": "supported",
+      "sources": [
+        "denison-cemetery-faris"
+      ],
+      "note": "The Denison Cemetery family transcription identifies Willard as their son."
     }
   ],
   "sources": [
@@ -16139,7 +16179,7 @@
       "title": "FamilySearch · Thomas Jefferson Wisehart (2MQ8-1RT)",
       "kind": "Compiled tree",
       "url": "https://ancestors.familysearch.org/en/2MQ8-1RT",
-      "detail": "The profile lists John W Wisehart and Elizabeth Langely as parents. This is a lead for original records. The compiled family group also lists nine children matching the names in the Pulaski County case, including James and the older Andrew."
+      "detail": "The profile lists John W Wisehart and Elizabeth Langely as parents. This is a lead for original records. The compiled family group also lists nine children matching the names in the Pulaski County case, including James and the older Andrew. The profile dates the marriage to 26 July 1805."
     },
     {
       "id": "fs-27c7-ywq",
@@ -16576,7 +16616,7 @@
       "id": "denison-cemetery-faris",
       "title": "Denison Cemetery · Faris family markers",
       "kind": "Cemetery transcription",
-      "detail": "The Faris family markers give the vital years of Henry, Alice Elizabeth, Isaiah, Julia and Willard."
+      "detail": "The Faris family markers give the vital years of Henry, Alice Elizabeth, Isaiah, Julia and Willard. The transcription gives Willard’s full dates and identifies him as the son of Henry and Alice."
     },
     {
       "id": "mccrory-stevenson-family",
@@ -17055,7 +17095,7 @@
       "id": "mo-death-grissom-1912",
       "title": "Missouri State Archives · Max Fountain Grissom death certificate (1912)",
       "kind": "Death certificate",
-      "detail": "Wright County file 28586 names James Grissom and Elizabeth Blythe as his parents. The informant reports a Mississippi birth on 20 October 1856. He died in Pleasant Valley Township on 20 August 1912.",
+      "detail": "Wright County file 28586 names James Grissom and Elizabeth Blythe as his parents. The informant reports a Mississippi birth on 20 October 1856. He died in Pleasant Valley Township on 20 August 1912. The informant was Maurice Grissom of Mansfield.",
       "url": "https://sos.mo.gov/images/archives/deathcerts/1912/1912_00028726.PDF"
     },
     {
@@ -17167,7 +17207,7 @@
       "id": "grissom-boone-census-1910",
       "title": "1910 U.S. census · Boone Township, Wright County, Missouri, Grissom household",
       "kind": "Census",
-      "detail": "Film 1374841, image 779. Mack F. Grissom, age 53, reports Mississippi as his birthplace and Virginia and Tennessee as his parents’ birthplaces. Mary appears as wife. The parental birthplaces agree with the 1900 Mac F. entry, which gives Tennessee for Mac himself.",
+      "detail": "Film 1374841, image 779. Mack F. Grissom, age 53, reports Mississippi as his birthplace and Virginia and Tennessee as his parents’ birthplaces. Mary appears as wife. The parental birthplaces agree with the 1900 Mac F. entry, which gives Tennessee for Mac himself. The schedule lists Maurice as a son in Mack F.’s household.",
       "url": "https://www.familysearch.org/ark:/61903/1:1:MLM8-BX7"
     },
     {
@@ -18052,6 +18092,13 @@
       "kind": "Archival guide",
       "url": "https://www.in.gov/library/files/Indiana-BMD-records-rev-2024-09.pdf#page=1",
       "detail": "Original marriage records belong with the court clerk in the issuing county. A ceremony elsewhere does not identify that county. State collection began in 1958."
+    },
+    {
+      "id": "grisham-tishomingo-census-candidate-1850",
+      "title": "1850 U.S. census · Tishomingo County, Mississippi, Elizabeth Grisham candidate",
+      "kind": "Census candidate",
+      "detail": "DGS 004200053, image 202, household 151. The index lists Elizabeth Grisham, age 32, born Georgia, with Hardin, Isaac, George, Sarah, Ellis and others. No James appears in the indexed household.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:M4LN-BHS"
     }
   ],
   "events": [
@@ -18191,7 +18238,7 @@
     },
     {
       "year": 1805,
-      "date": "27 Jul 1805",
+      "date": "26 or 27 July 1805",
       "title": "Thomas Wisehart marries Mary Addair",
       "people": [
         "thomas-wisehart",
@@ -18199,9 +18246,10 @@
       ],
       "place": "Montgomery County, Virginia",
       "sources": [
-        "adair"
+        "adair",
+        "fs-2mq8-1rt"
       ],
-      "note": "Their relationship to James F. is still tentative.",
+      "note": "The compiled tree gives 26 July 1805; the derivative marriage abstract gives 27 July. Check the original bond, license and return to distinguish the dates. Their relationship to James F. is still tentative.",
       "kind": "Marriage"
     },
     {
@@ -19692,6 +19740,21 @@
       ],
       "kind": "Migration",
       "note": "The Raber family history gives 1833. Hadley reports William moved to Indiana at about age five and does not establish the exact year. The 1837 indenture places Samuel and Polly in Liberty Township."
+    },
+    {
+      "year": 1800,
+      "date": "1800-03-23",
+      "title": "John McClenahan marries Mary Urie",
+      "people": [
+        "john-mcc",
+        "mary-urie"
+      ],
+      "place": "",
+      "sources": [
+        "mcc"
+      ],
+      "note": "The 1912 McClenahan family history dates the marriage to 23 March 1800.",
+      "kind": "Marriage"
     }
   ],
   "issues": [
@@ -20579,7 +20642,7 @@
         "orpha-orma-young",
         "minnie-allen"
       ],
-      "detail": "The 1912 death certificate gives an October 1856 Mississippi birth for Max Fountain Grissom. The 1900 Mac F. entry gives the same month and year but Tennessee. The 1860 Mc and 1870 Mack entries disagree on age. The 1880 Mississippi candidate gives different parental birthplaces. An Elizabeth Grissom household near the 1870 Mack entry offers a lead. Leroy W.’s March 1892 census birth agrees with the 1917 card, but would make him 19 when the 1911 license said he was over 21. The likely 1910 entry records Mississippi and agrees with the 1900 entry on parental birthplaces.",
+      "detail": "The 1912 death certificate gives an October 1856 Mississippi birth for Max Fountain Grissom. The 1900 Mac F. entry gives the same month and year but Tennessee. The 1860 Mc and 1870 Mack entries disagree on age. The 1880 Mississippi candidate gives different parental birthplaces. An Elizabeth Grissom household near the 1870 Mack entry offers a lead. Leroy W.’s March 1892 census birth agrees with the 1917 card, but would make him 19 when the 1911 license said he was over 21. The likely 1910 entry records Mississippi and agrees with the 1900 entry on parental birthplaces. Maurice Grissom links the likely 1910 household to Max’s 1912 death certificate as the recorded son and informant, respectively.",
       "next": "Compare census, probate and vital records for each identity, and verify Mary Reber’s and Leroy’s family links independently.",
       "sources": [
         "mo-death-grissom-1912",
@@ -20637,14 +20700,15 @@
         "james-grissom-virginia",
         "elizabeth-blythe"
       ],
-      "detail": "Three indexed James Grissom households offer comparisons with the 1860 Greene County, Missouri, household. The two Tippah County entries give South Carolina and Tennessee birthplaces, and the Gibson County entry gives North Carolina. The household comparisons leave the identification open.",
+      "detail": "Three indexed James Grissom households offer comparisons with the 1860 Greene County, Missouri, household. The two Tippah County entries give South Carolina and Tennessee birthplaces, and the Gibson County entry gives North Carolina. The household comparisons leave the identification open. An Elizabeth Grisham in Tishomingo County is also a weak candidate. Her reported Georgia birthplace and household differ from the 1860 Greene County entry, which records Elizabeth as Tennessee-born.",
       "next": "Compare the original 1850 census images, household members and neighbors against the 1838 marriage and 1860 census before assigning a household to this couple.",
       "sources": [
         "grissom-tippah-sc-census-candidate-1850",
         "grissom-tippah-tn-census-candidate-1850",
         "grissom-gibson-census-candidate-1850",
         "grissom-blythe-marriage-1838",
-        "grissom-greene-census-1860"
+        "grissom-greene-census-1860",
+        "grisham-tishomingo-census-candidate-1850"
       ],
       "status": "open"
     },
@@ -20749,6 +20813,20 @@
         "fs-24rh-67h",
         "fs-kp4q-2zj"
       ]
+    },
+    {
+      "title": "Which July 1805 date belongs to the Wisehart–Addair marriage?",
+      "people": [
+        "thomas-wisehart",
+        "mary-adair"
+      ],
+      "detail": "The compiled tree gives 26 July 1805; the derivative marriage abstract gives 27 July. The two sources agree on the couple and year.",
+      "next": "Check the original Montgomery County bond, license and return for the date each records.",
+      "sources": [
+        "fs-2mq8-1rt",
+        "adair"
+      ],
+      "status": "conflict"
     }
   ],
   "branches": [
@@ -20825,5 +20903,5 @@
       "root": "minnie-allen"
     }
   ],
-  "sourceModified": "2026-12-31T15:18:28.964Z"
+  "sourceModified": "2027-01-01T05:41:03.949Z"
 }

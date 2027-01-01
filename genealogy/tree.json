@@ -446,7 +446,8 @@
         "scott-license1926",
         "scott-wedding1926",
         "anderson-herald-scott-1956",
-        "research"
+        "research",
+        "indiana-marriage-custody"
       ],
       "status": "conflict",
       "private": false,
@@ -1349,7 +1350,8 @@
         "wi-henry",
         "henry-directory",
         "faris50",
-        "fs-gdf7-ykl"
+        "fs-gdf7-ykl",
+        "wi-2070-reel-161"
       ],
       "status": "tentative",
       "private": false,
@@ -18036,6 +18038,20 @@
       "url": "https://www.familysearch.org/en/search/collection/1708703/records",
       "kind": "Collection guide",
       "detail": "Name index listed on Henry’s profile. The profile does not display the indexed parents."
+    },
+    {
+      "id": "wi-2070-reel-161",
+      "title": "Wisconsin Historical Society · Series 2070, Waukesha County, reel 161",
+      "kind": "Archival guide",
+      "url": "https://digital.library.wisc.edu/1711.dl/wiarchives.uw-whs-ser02070",
+      "detail": "The contents list places indexed reel 297, document 2979 through indexed reel 299, document 2635 on physical reel 161. Registrations follow filing order. The reference locates Henry’s entry without identifying his parents."
+    },
+    {
+      "id": "indiana-marriage-custody",
+      "title": "Indiana State Library · Birth, Marriage, and Death Records in Indiana, p. 1",
+      "kind": "Archival guide",
+      "url": "https://www.in.gov/library/files/Indiana-BMD-records-rev-2024-09.pdf#page=1",
+      "detail": "Original marriage records belong with the court clerk in the issuing county. A ceremony elsewhere does not identify that county. State collection began in 1958."
     }
   ],
   "events": [
@@ -19808,7 +19824,7 @@
         "ruth-reynolds"
       ],
       "detail": "The original obituary and 1950 census identify James and his parents. The 1926 license and wedding notices support Howard B. Scott and Ruth Reynolds’s marriage, likely 3 February. A compiled FamilySearch pedigree gives the initial E. The March 1956 Markleville notice names Howard B. Scott but implies a different birth year from the census. A 1971 index candidate remains unverified.",
-      "next": "If the license was issued in Henry County, search marriage volumes 22–23, M-13 (GSU 1887603), under Ruth Reynolds and Howard B. or E. Scott around 28 January–4 February 1926. Check the application for parents and return for date. Compare the 1956 obituary with the 1950 census before assigning a death date.",
+      "next": "If the license was issued in Henry County, search marriage volumes 22–23, M-13 (GSU 1887603), under Ruth Reynolds and Howard B. or E. Scott around 28 January–4 February 1926. Check the application for parents and return for date. Compare the 1956 obituary with the 1950 census before assigning a death date. If the book contains only a return, use its license number to locate the applications with the issuing clerk. The ceremony near Modoc alone does not establish jurisdiction.",
       "sources": [
         "jamescole-obit",
         "jackiecole-obit",
@@ -19821,7 +19837,8 @@
         "anderson-herald-scott-1956",
         "research",
         "indiana-marriages-1410397",
-        "henry-county-m13"
+        "henry-county-m13",
+        "indiana-marriage-custody"
       ],
       "status": "open"
     },
@@ -19904,7 +19921,7 @@
         "julia-mclaughlin"
       ],
       "detail": "The Wisconsin birth index, the ministerial directory and the Kansas household agree on the identification of Henry. The published birth index omits the parents. FamilySearch proposes Isaiah and Julia McLaughlin and lists the 1930 household under Taris.",
-      "next": "Check Waukesha County, 7 February 1885, Wisconsin Historical Society reel 298, record 1951 (BR2556392). UW–Milwaukee holds registrations in Wisconsin Series 2070. Compare both parents and the mother’s maiden name against the FamilySearch index.",
+      "next": "Request Wisconsin Historical Society Series 2070, physical reel 161, Waukesha County. Within the film find indexed reel 298, document 1951 (BR2556392), for the 7 February 1885 birth. Check the father’s name and occupation and mother’s maiden name. Registration may be later than birth.",
       "sources": [
         "faris",
         "isaiah",
@@ -19913,7 +19930,8 @@
         "henry-directory",
         "fs-gdf7-ykl",
         "uwm-series-2070",
-        "fs-wis-births-1708703"
+        "fs-wis-births-1708703",
+        "wi-2070-reel-161"
       ],
       "status": "open"
     },
